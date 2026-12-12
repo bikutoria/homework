@@ -1,0 +1,1481 @@
+{
+  "id": "ep29",
+  "podcast": "The PRovoke Media Podcast",
+  "title": "PRovoke Podcast: PR Newswire's Susan Wohleking On Brand Authority In The Age Of AI",
+  "page": "https://provoke.podbean.com/e/provoke-podcast-pr-newswires-susan-wohleking-on-brand-authority-in-the-age-of-ai/",
+  "audio_url": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3",
+  "published": "Fri, 18 Sep 2026 09:03:21 +0000",
+  "duration": 1982.8,
+  "segments": [
+    {
+      "start": 2.08,
+      "end": 8.64,
+      "text": "The Provoke Podcast, brought to you by Provoke Media and produced by the International Broadcast Specialist Marketeers.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=2"
+    },
+    {
+      "start": 25.76,
+      "end": 28.16,
+      "text": "Hello and welcome to the Provoke Media Podcast.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=25"
+    },
+    {
+      "start": 28.48,
+      "end": 31.6,
+      "text": "My name is Camilla Das, APEC Editor at Provoke Media.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=28"
+    },
+    {
+      "start": 32.06,
+      "end": 39.02,
+      "text": "Now we've just recently wrapped up the Provoke Media Asia Pacific Summit in Singapore, where unsurprisingly, AI was everywhere.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=32"
+    },
+    {
+      "start": 39.42,
+      "end": 44.3,
+      "text": "But what I found particularly interesting this year was how much the conversation has moved on.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=39"
+    },
+    {
+      "start": 45.26,
+      "end": 48.86,
+      "text": "We're no longer simply talking about whether communicators should be using AI.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=45"
+    },
+    {
+      "start": 49.26,
+      "end": 53.34,
+      "text": "We're talking about what happens when AI becomes an audience in its own right.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=49"
+    },
+    {
+      "start": 53.82,
+      "end": 60.46,
+      "text": "When it starts deciding what sources are credible, which brands are authoritative, and ultimately what information people see.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=53"
+    },
+    {
+      "start": 61.1,
+      "end": 72.68,
+      "text": "Today I'm joined by Susan Walking, Senior Vice President of Marketing at PR Newswire to unpack what the shift means for brands, marketers, and communications teams, particularly here in Asia Pacific.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=61"
+    },
+    {
+      "start": 73.08,
+      "end": 74.6,
+      "text": "Susan, thank you so much for joining me.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=73"
+    },
+    {
+      "start": 76.04,
+      "end": 76.92,
+      "text": "Thanks for having me.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=76"
+    },
+    {
+      "start": 78.04,
+      "end": 85.16,
+      "text": "So I want to start with the summit because we've both just come out of it and, you know, there's so many issues that were being discussed throughout the day.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=78"
+    },
+    {
+      "start": 85.8,
+      "end": 91.32,
+      "text": "Um, we were talking about AI, we were talking about trust and the changing role of communications.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=85"
+    },
+    {
+      "start": 91.8,
+      "end": 96.92,
+      "text": "What stood out to you from the conversations or did anything challenge or reinforce your thinking?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=91"
+    },
+    {
+      "start": 99.26,
+      "end": 103.42,
+      "text": "Yeah, I think, you know, if we're, if we're honest about what we do for a living, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=99"
+    },
+    {
+      "start": 103.42,
+      "end": 110.38,
+      "text": "Communicators should always have been considering the trust that their audiences have in their brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=103"
+    },
+    {
+      "start": 110.86,
+      "end": 126.62,
+      "text": "So I think much of what we see and hear at conferences like the recent APAC Summit, or when I'm speaking to colleagues, clients, partners, you know, there's, there's maybe a return to this focus on trust, but it shouldn't, shouldn't have ever gone anywhere.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=110"
+    },
+    {
+      "start": 126.62,
+      "end": 129.5,
+      "text": "That's what brands should rely and, and live by.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=126"
+    },
+    {
+      "start": 130.36,
+      "end": 138.36,
+      "text": "Um, what I, I think is exciting is that there seems to be kind of a common hunger for information about this sort of chang changing landscape.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=130"
+    },
+    {
+      "start": 138.36,
+      "end": 148.28,
+      "text": "And that's why the, the discussions like that you were having at the, um, the Provoke Media APAC Summit are so exciting and interesting.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=138"
+    },
+    {
+      "start": 148.68,
+      "end": 153.16,
+      "text": "There's anticipation, sure, there's some trepidation about the changes that need to be made.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=148"
+    },
+    {
+      "start": 153.88,
+      "end": 159.72,
+      "text": "Um, but I think overall this is a tremendous opportunity for the community.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=153"
+    },
+    {
+      "start": 160.12,
+      "end": 169.56,
+      "text": "I don't I, I hear a lot of conversations about how so much is going to change and things are going to be drastically different and will communicators even be necessary?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=160"
+    },
+    {
+      "start": 170.04,
+      "end": 172.04,
+      "text": "Will corporate communications exist?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=170"
+    },
+    {
+      "start": 172.6,
+      "end": 185.64,
+      "text": "I think it's as important as ever and I think we need to all stick to the core of what we do, what we should be doing, stay diligent in what we say about our brands and to do it consistently.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=172"
+    },
+    {
+      "start": 185.64,
+      "end": 188.6,
+      "text": "That's how you establish that credibility and that trust.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=185"
+    },
+    {
+      "start": 189.48,
+      "end": 205.92,
+      "text": "And then, you know, layer in a bit of agility and being open about Challenging the way we communicate, where we send our messages, what channels and networks we send them through, and then consider what tools, uh, we use to do so and what metrics we measure, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=189"
+    },
+    {
+      "start": 205.92,
+      "end": 218.72,
+      "text": "This is a, it's a, it's a change that I think is more an evolution than a revolution, even though at times it feels very much like we're throwing all the old out and, and starting fresh with new.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=205"
+    },
+    {
+      "start": 219.52,
+      "end": 233.12,
+      "text": "Um, so I think generally the conversations I'm a part of and, and the, the thought leadership that I hear sort of reinforces My thinking on this, AI is undoubtedly shaping, reshaping communications and doing so rapidly.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=219"
+    },
+    {
+      "start": 234.16,
+      "end": 243.92,
+      "text": "Um, and it's challenging for sure, but I feel like it's, it's an opportunity and, and the industry is at varying degrees of speed aligning around that opportunity.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=234"
+    },
+    {
+      "start": 244.56,
+      "end": 255.28,
+      "text": "I actually agree with you because I think, I think, you know, when AI first came into play a few years ago, you know, a lot of communicators were grappling with, you know, what's our role now?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=244"
+    },
+    {
+      "start": 255.28,
+      "end": 259.04,
+      "text": "Because if AI can put out a press release, then, you know.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=255"
+    },
+    {
+      "start": 259.18,
+      "end": 266.06,
+      "text": "You know, and if, if AI can can decide who to send things to, then you know, where, where do I sit in the ecosystem?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=259"
+    },
+    {
+      "start": 266.62,
+      "end": 274.78,
+      "text": "Um, and, and it it's been so exciting to kind of see how the role has developed as AI has developed over the last four or five years.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=266"
+    },
+    {
+      "start": 275.5,
+      "end": 281.34,
+      "text": "Um, so I really like that you mentioned trust, and I think that leads nicely into this idea of authority.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=275"
+    },
+    {
+      "start": 281.66,
+      "end": 290.94,
+      "text": "So we talk constantly about brand visibility, about being seen, being found, you know, getting attention, but visibility and authority aren't necessarily the same thing, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=281"
+    },
+    {
+      "start": 291.38,
+      "end": 299.86,
+      "text": "So what does brand authority actually mean today, particularly when brands increasingly need to communicate with both human audiences and AI?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=291"
+    },
+    {
+      "start": 301.47,
+      "end": 303.47,
+      "text": "Yeah, yeah, it's true.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=301"
+    },
+    {
+      "start": 303.47,
+      "end": 307.79,
+      "text": "I spend a lot of time thinking about, you know, our visibility.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=303"
+    },
+    {
+      "start": 307.87,
+      "end": 311.71,
+      "text": "I, I I've started referring to that more as discoverability, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=307"
+    },
+    {
+      "start": 311.71,
+      "end": 321.31,
+      "text": "It's not just about that visibility, but how are you discovered and what are these new, um, platforms and LLMs helping to do for your discovery?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=311"
+    },
+    {
+      "start": 321.31,
+      "end": 326.27,
+      "text": "And sometimes, you know, just creating the wrong perception about your brand as well.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=321"
+    },
+    {
+      "start": 326.83,
+      "end": 329.95,
+      "text": "Um, and both are still really important visibility and authority.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=326"
+    },
+    {
+      "start": 330.11,
+      "end": 346.19,
+      "text": "Um, a lot of what We care about and have focused on in the marketing world is making our brand as visible as possible, um, and ensuring that the message is on brand, um, and that we are being surfaced as the solution to a question or a, a problem, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=330"
+    },
+    {
+      "start": 346.75,
+      "end": 350.11,
+      "text": "And that hasn't changed, nor has the concept of brand authority.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=346"
+    },
+    {
+      "start": 350.27,
+      "end": 353.87,
+      "text": "It is still vital for brands to be trusted and have credibility.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=350"
+    },
+    {
+      "start": 354.27,
+      "end": 363.87,
+      "text": "I have a feeling in this conversation, I'm going to be saying trust and credible a lot because, um, those are the core of what your brand should have.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=354"
+    },
+    {
+      "start": 364.29,
+      "end": 377.33,
+      "text": "For audiences, um, and they need to be the reliable source of information and offer thought leadership and subject matter expertise to their audiences, and do that consistently.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=364"
+    },
+    {
+      "start": 378.05,
+      "end": 384.93,
+      "text": "Um, this is, has been as desirable for humans, if we're honest, as it will be and is for AI.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=378"
+    },
+    {
+      "start": 385.41,
+      "end": 392.61,
+      "text": "So again, I think if we stick to the core of what we do or return to that, we'll find success in this AI environment.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=385"
+    },
+    {
+      "start": 393.17,
+      "end": 398.61,
+      "text": "Both audiences, human and machine, need to trust the brand offering the answer to their question.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=393"
+    },
+    {
+      "start": 398.99,
+      "end": 400.43,
+      "text": "Or the solution to their problem.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=398"
+    },
+    {
+      "start": 401.15,
+      "end": 408.03,
+      "text": "Um, I do think, however, uh, that the ways we measure that authority has evolved and needs to evolve.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=401"
+    },
+    {
+      "start": 408.19,
+      "end": 411.07,
+      "text": "Um, I'm not, I'm not throwing anything out yet.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=408"
+    },
+    {
+      "start": 411.07,
+      "end": 422.75,
+      "text": "I'm still, you know, I'm still using the traditional digital measures like search, uh, ranking, position, the source of the traffic, um, still really important.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=411"
+    },
+    {
+      "start": 423.07,
+      "end": 430.03,
+      "text": "We're looking now, though, in addition at things like citations and mentions, how AI is referencing our brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=423"
+    },
+    {
+      "start": 430.61,
+      "end": 432.93,
+      "text": "And whether it is doing so accurately, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=430"
+    },
+    {
+      "start": 432.93,
+      "end": 443.17,
+      "text": "That's a, that's a challenge that people are, are facing now is that their, their brand might be talked about, but maybe not in the way they thought it would be or were targeting.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=432"
+    },
+    {
+      "start": 444.05,
+      "end": 449.89,
+      "text": "Um, and if your brand is a part of the answer set and for those questions that you want to be answering, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=444"
+    },
+    {
+      "start": 449.97,
+      "end": 452.85,
+      "text": "That's an important, um, component of the equation too.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=449"
+    },
+    {
+      "start": 453.25,
+      "end": 464.53,
+      "text": "So those are some of the elements that factor into the measurement of your brand that are new and different and, and often require additional, uh, approach or tools and different approaches.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=453"
+    },
+    {
+      "start": 465.95,
+      "end": 474.99,
+      "text": "Yeah, and I fully agree in the sense that like, you know, the way that, the way that the, the brands have to show up now, they're so different than what they used to be.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=465"
+    },
+    {
+      "start": 475.15,
+      "end": 492.83,
+      "text": "So as, as you were talking, actually, I was just thinking about how, um, you know, I, I, I was looking at a study today and it was an Austr it was, it was an Australian study and it was about how Australians actually now believe friends and family over, you know, brands and, uh, KOLs.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=475"
+    },
+    {
+      "start": 493.71,
+      "end": 500.41,
+      "text": "And I thought that was a really interesting Um, study because that's not the only study that I've actually come across that mentioned something similar.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=493"
+    },
+    {
+      "start": 501.45,
+      "end": 517.29,
+      "text": "And I think brands are no longer coming in as, I mean, you're right when you say that they they're the key authority, but also they need to know how to wield their power such that they're showing up in the right ways when you consider like, you know, family and friend recommendations and things like that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=501"
+    },
+    {
+      "start": 518.33,
+      "end": 528.17,
+      "text": "Yeah, you know, I've always, um, I've always said to somebody who's bringing me some fact that even especially if it sounds a little questionable, I've always said, What's your source?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=518"
+    },
+    {
+      "start": 528.71,
+      "end": 529.67,
+      "text": "Where is that from?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=528"
+    },
+    {
+      "start": 530.39,
+      "end": 539.11,
+      "text": "And, and look, to be honest, as I use AI for search and to find information and to answer my questions, I do look at the source.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=530"
+    },
+    {
+      "start": 539.59,
+      "end": 545.59,
+      "text": "And if the only source is the brand itself, then I'm a little skeptical, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=539"
+    },
+    {
+      "start": 545.59,
+      "end": 553.67,
+      "text": "I'm looking for other channels and for other voices to also reinforce that brand perception.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=545"
+    },
+    {
+      "start": 553.67,
+      "end": 559.11,
+      "text": "So this is why we spend a lot of time thinking and talking about, you know, earned media.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=553"
+    },
+    {
+      "start": 559.27,
+      "end": 565.81,
+      "text": "It's not you, you can't always and you shouldn't always just Be the source of the information and control the message that tightly.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=559"
+    },
+    {
+      "start": 566.21,
+      "end": 576.21,
+      "text": "You have to have other, uh, voices reinforcing that message because it is trusted, because it is credible, and because it is, it is relevant to audiences.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=566"
+    },
+    {
+      "start": 577.65,
+      "end": 585.97,
+      "text": "And I, I think what's, what's also interesting is that what it potentially does to the value of earned media, you know, the, the changes in discoverability.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=577"
+    },
+    {
+      "start": 586.29,
+      "end": 591.49,
+      "text": "So there was an assumption for a while that generative AI might, you know, diminish the importance of traditional media.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=586"
+    },
+    {
+      "start": 592.05,
+      "end": 599.93,
+      "text": "But if AI systems themselves are looking For authoritative information, you could argue that credible third party coverage becomes even more valuable.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=592"
+    },
+    {
+      "start": 600.23,
+      "end": 609.59,
+      "text": "Right. So does the rise of generative AI then make earned media and credible third party coverage more important to marketers rather than less?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=600"
+    },
+    {
+      "start": 610.31,
+      "end": 633.75,
+      "text": "Yeah, yeah, and look, I think this is perhaps the aspect of AI search that sort of snuck up on me, surprised me, um, because, you know, I think, I think press releases are always important and a core part of, uh, uh, a communication strategy, but I think they also started to be kind of just like the box that you checked, like yeah, we need to do it, but that's it, that's where it starts and ends.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=610"
+    },
+    {
+      "start": 634.37,
+      "end": 639.09,
+      "text": "Um, but yeah, don't sleep on the earned media piece and its relevance to AI discovery.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=634"
+    },
+    {
+      "start": 639.25,
+      "end": 642.45,
+      "text": "Earned media tends to be cited more by AI.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=639"
+    },
+    {
+      "start": 643.25,
+      "end": 650.61,
+      "text": "Um, press releases are considered, and I'm I know I I'm from PR Newswire, but press releases are considered a source of truth.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=643"
+    },
+    {
+      "start": 651.33,
+      "end": 657.17,
+      "text": "Um, and so LLMs look to them as the authority on a brand, especially if there's nothing else available.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=651"
+    },
+    {
+      "start": 657.57,
+      "end": 662.45,
+      "text": "And we, we know press releases are, are the start of your earned media strategy, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=657"
+    },
+    {
+      "start": 662.45,
+      "end": 681.47,
+      "text": "And you distribute those press releases across a trusted Distribution network, they get picked up by journalists that your distribution network may partner with in particular industries and, and suddenly you're targeting your story and your news in all the right directions so that it's seen and, and picked up.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=662"
+    },
+    {
+      "start": 681.79,
+      "end": 690.67,
+      "text": "Um, you know, I think, um, PR Newswire, it it's interesting because I'm, I'm a marketer, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=681"
+    },
+    {
+      "start": 690.75,
+      "end": 702.85,
+      "text": "And I'm able to use the PR Newswire tools and networks to, to do what I do and, and to, to promote what Um, PR Newswire does particularly well.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=690"
+    },
+    {
+      "start": 703.25,
+      "end": 709.41,
+      "text": "So it's been a lot of fun because I'm, I'm evolving, but I'm evolving with access to this fantastic tool and network.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=703"
+    },
+    {
+      "start": 709.49,
+      "end": 732.21,
+      "text": "We've launched something called Amplify that is really as much a communicator's tool as it a mar- as it a marketer's tool because it takes that press release, it allows you to, to create it and or refine it to learn from our decades of press release distribution experience and help you optimize it for AEO and GEO.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=709"
+    },
+    {
+      "start": 733.73,
+      "end": 735.89,
+      "text": "And then send it out across this distribution network.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=733"
+    },
+    {
+      "start": 736.13,
+      "end": 737.33,
+      "text": "I'm, I'm using it too.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=736"
+    },
+    {
+      "start": 737.73,
+      "end": 743.65,
+      "text": "But then the, the next step in Amplify is that you turn it into other types of content, blog posts, articles.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=737"
+    },
+    {
+      "start": 744.21,
+      "end": 753.17,
+      "text": "We have feature story amplification, which puts that story out in a different format over different channels to get picked up again and treated as earned media.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=744"
+    },
+    {
+      "start": 753.73,
+      "end": 755.97,
+      "text": "So yeah, it's, it's super important.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=753"
+    },
+    {
+      "start": 756.05,
+      "end": 774.95,
+      "text": "And I think, you know, it, um, it alone, a press release, won't accomplish as much as That press release and the story and the tone in which you tell it told over multiple channels in multiple places and consistently over time.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=756"
+    },
+    {
+      "start": 775.67,
+      "end": 792.07,
+      "text": "Um, if it, all of the, the, um, tools that you use and all of the content reiterates the same narrative using the same proof points, that reinforces the credibility of the message and how you both, and that is how you both build and protect your brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=775"
+    },
+    {
+      "start": 792.79,
+      "end": 807.99,
+      "text": "Um, you know, I think it's, It's as I, as I said earlier, it's always been important to, to be credible, to be trusted, and to stick to your kind of core narrative, um, across channels.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=792"
+    },
+    {
+      "start": 808.15,
+      "end": 811.99,
+      "text": "I think more than ever, we need to be conscious of doing that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=808"
+    },
+    {
+      "start": 812.47,
+      "end": 829.03,
+      "text": "I think the challenge is to do so maybe more regularly and with a more frequent cadence, so that just like in the early days of SEO, where you couldn't just get your content right and walk away and assume you were going to be at the top of the Search, uh, lists.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=812"
+    },
+    {
+      "start": 829.35,
+      "end": 831.91,
+      "text": "You've got to keep kind of feeding the beast a little bit, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=829"
+    },
+    {
+      "start": 831.91,
+      "end": 845.75,
+      "text": "So it sees you as the persistent source of, of that in information, and doing so, you know, with the right structure, the right format, so that machines can scan it and read it and absorb it as easily as, as people can.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=831"
+    },
+    {
+      "start": 846.87,
+      "end": 857.51,
+      "text": "I like that you brought up Amplify because I think, you know, back in the day when I was first starting out to be a journalist, you know, Pure Newswire used to just, you know, just put out press releases and that used to just be it.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=846"
+    },
+    {
+      "start": 857.87,
+      "end": 867.79,
+      "text": "Um, but I really like that you guys are now, you know, taking that information and actually like doing something with that information and making yourselves like the that one source of truth.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=857"
+    },
+    {
+      "start": 867.87,
+      "end": 878.03,
+      "text": "Um, which is also very helpful for me as a journalist, by the way, because, you know, when, when I'm searching for something on a brand on Chat GPT, um, very often it will pull from PR Newswire as well.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=867"
+    },
+    {
+      "start": 878.35,
+      "end": 881.87,
+      "text": "And that's extremely helpful because you know that that's a credible source.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=878"
+    },
+    {
+      "start": 883.39,
+      "end": 897.77,
+      "text": "Yeah, and, you know, we are very focused on not only our clients who are putting news out But on the journalists who are, you know, more and more challenged to find the news that they want to cover and the credible source for that news.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=883"
+    },
+    {
+      "start": 898.17,
+      "end": 899.85,
+      "text": "Um, you can't get it from all just your...",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=898"
+    },
+    {
+      "start": 899.94,
+      "end": 900.9,
+      "text": "Friends and family, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=899"
+    },
+    {
+      "start": 900.9,
+      "end": 905.54,
+      "text": "You're still looking for, um, you know, industry, uh, sources.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=900"
+    },
+    {
+      "start": 905.94,
+      "end": 910.74,
+      "text": "We, um, PR Newswire puts out every fall, um, the state of the press release.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=905"
+    },
+    {
+      "start": 911.22,
+      "end": 925.14,
+      "text": "And we've been asking for the last couple of years what, um, how our, um, clients and the people and the brands that put out press releases use AI and what they consider to be, you know, an effective use of AI.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=911"
+    },
+    {
+      "start": 925.54,
+      "end": 935.54,
+      "text": "But we also, um, from the decision side ask journalists how they like to See AI used by the people putting out stories and press releases.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=925"
+    },
+    {
+      "start": 935.54,
+      "end": 943.46,
+      "text": "And as you might imagine, both audiences are seeing an increase in their use of and their acceptance of and tolerance of AI.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=935"
+    },
+    {
+      "start": 943.46,
+      "end": 948.9,
+      "text": "I think there was a lot of hesitation and, um, sort of suspicion in the early days.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=943"
+    },
+    {
+      "start": 949.3,
+      "end": 972.24,
+      "text": "But, um, I think as people see purpose-built tools like Amplify coming onto the scene who are doing it thoughtfully and with bespoke, um, technology and by, by focusing on industry best practices, Um, it's, it tends to be, uh, a more valuable tool because it is more specifically focused on the purpose.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=949"
+    },
+    {
+      "start": 972.72,
+      "end": 978.24,
+      "text": "Um, you know, people ask us, Well, why can't I just use ChatGPT to create a press release that works?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=972"
+    },
+    {
+      "start": 978.88,
+      "end": 984.32,
+      "text": "Um, because ChatGPT doesn't craft press releases for a living.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=978"
+    },
+    {
+      "start": 984.32,
+      "end": 987.44,
+      "text": "So yeah, it could learn over time, over a long period of time.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=984"
+    },
+    {
+      "start": 988.08,
+      "end": 994.32,
+      "text": "But PR Newswire has a 70 year history of sending out effective press releases that the media picks up.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=988"
+    },
+    {
+      "start": 994.4,
+      "end": 1014.82,
+      "text": "So we're feeding our Platform AI with all of that, um, you know, vast knowledge and layering in our, you know, exceptional human layer of subject matter expertise to make sure that your press release has the absolute best chance of, of being seen.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=994"
+    },
+    {
+      "start": 1015.3,
+      "end": 1020.58,
+      "text": "Very true. Um, and, and, you know, I really like that you kind of mentioned, you know, the whole idea of feeding the beast.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1015"
+    },
+    {
+      "start": 1021.14,
+      "end": 1024.98,
+      "text": "Um, you know, so whose job is it really, do you think?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1021"
+    },
+    {
+      "start": 1025.06,
+      "end": 1031.14,
+      "text": "Because, you know, we still, we tend to still have, you know, marketing, communications, SEO, and digital teams that kind of operate.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1025"
+    },
+    {
+      "start": 1031.42,
+      "end": 1039.9,
+      "text": "With their own remits and their own metrics, but AI doesn't necessarily rec recognize any of those internal boundaries when it's trying to understand a brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1031"
+    },
+    {
+      "start": 1040.3,
+      "end": 1043.58,
+      "text": "So who should ultimately own a brand's visibility in AI?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1040"
+    },
+    {
+      "start": 1043.74,
+      "end": 1045.26,
+      "text": "Is it marketing? Is it comms?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1043"
+    },
+    {
+      "start": 1045.26,
+      "end": 1047.1,
+      "text": "Is it SEO? Digital?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1045"
+    },
+    {
+      "start": 1047.5,
+      "end": 1050.06,
+      "text": "Or is it, is it no longer making sense?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1047"
+    },
+    {
+      "start": 1051.18,
+      "end": 1068.58,
+      "text": "Yeah, I, I mean, I feel like, um, I feel like this could almost be a little bit of a cop out answer because I'm, I'm going to say what I believe, which is all of those teams and more or less, depending on what How an organization has decided to structure their communications teams.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1051"
+    },
+    {
+      "start": 1069.06,
+      "end": 1071.14,
+      "text": "They just, they need to work together.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1069"
+    },
+    {
+      "start": 1071.7,
+      "end": 1078.82,
+      "text": "There needs to be a narrative strategy that all of those teams are aligned with and working towards.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1071"
+    },
+    {
+      "start": 1078.9,
+      "end": 1090.9,
+      "text": "So, you know, I think historically marketing has controlled the brand narrative and, and the tone and the approach that we take to telling our brand story.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1078"
+    },
+    {
+      "start": 1091.38,
+      "end": 1097.46,
+      "text": "Um, I don't know that that has to change, but I also don't know that it has to be so distinctly defined.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1091"
+    },
+    {
+      "start": 1098.04,
+      "end": 1107.56,
+      "text": "I think when the most successful organizations have that close collaboration between all of those teams that are somewhere telling the story to the market.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1098"
+    },
+    {
+      "start": 1107.96,
+      "end": 1124.76,
+      "text": "And I think, you know, historically with the advent of digital, variations on that narrative or departures from that, that narrative, um, were kind of surfaced more quickly, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1107"
+    },
+    {
+      "start": 1124.76,
+      "end": 1128.68,
+      "text": "So it became really imperative for everybody to be aligned.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1124"
+    },
+    {
+      "start": 1128.84,
+      "end": 1138.82,
+      "text": "Um, I think it's even more so now with AI because AI is moving even faster and surfacing even more, and from places that you might not expect it.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1128"
+    },
+    {
+      "start": 1138.82,
+      "end": 1147.94,
+      "text": "AI goes back; they will go back and find things that were written about, you know, your brand or that you posted about your brand from years ago.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1138"
+    },
+    {
+      "start": 1148.42,
+      "end": 1150.34,
+      "text": "It's learning and training all the time.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1148"
+    },
+    {
+      "start": 1150.66,
+      "end": 1163.62,
+      "text": "So I think that's the other reason why I feel like the beast needs to be fed from whoever can feed it, but done so in a way that is on message, on brand, and, and aligned with, with all of the, the teams that are doing so.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1150"
+    },
+    {
+      "start": 1163.94,
+      "end": 1169.86,
+      "text": "But then how much control can a brand like, you know, realistically have over the way it appears in, in, in an AI generated answer?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1163"
+    },
+    {
+      "start": 1169.86,
+      "end": 1178.58,
+      "text": "You know, because yeah you can keep feeding it current and good stuff but, but like you mentioned, you know, it can really scale and like go back and dig up stuff.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1169"
+    },
+    {
+      "start": 1180.1,
+      "end": 1183.06,
+      "text": "Yeah, I mean, I think that's, that's the big question right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1180"
+    },
+    {
+      "start": 1183.14,
+      "end": 1190.9,
+      "text": "Um, it does feel like we're a little bit out of control with out of control of our own brand and brand message.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1183"
+    },
+    {
+      "start": 1191.38,
+      "end": 1199.7,
+      "text": "What we have found and what I am going to continue to Um, pursue as a, as a head of marketing is to...",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1191"
+    },
+    {
+      "start": 1200.1,
+      "end": 1203.06,
+      "text": "Just stick to my knitting, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1200"
+    },
+    {
+      "start": 1203.22,
+      "end": 1204.5,
+      "text": "Keep doing what we do.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1203"
+    },
+    {
+      "start": 1204.5,
+      "end": 1212.18,
+      "text": "Make sure that we don't get distracted by how, you know, scary and unknown AI might might feel and what it might do next.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1204"
+    },
+    {
+      "start": 1212.34,
+      "end": 1215.86,
+      "text": "I, I truly believe, and like I said, this is what we practice.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1212"
+    },
+    {
+      "start": 1216.42,
+      "end": 1237.14,
+      "text": "If we continue to tell our truth and do so across different channels in different ways, understanding where our audiences get their news, understanding that there's this AI layer that's also looking to get its news from the same sources, really, that Your customers always have and your audiences have.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1216"
+    },
+    {
+      "start": 1238.34,
+      "end": 1248.1,
+      "text": "If you keep a regular cadence of your narrative in front of the market and in front of AI, um, that's the control you have.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1238"
+    },
+    {
+      "start": 1248.1,
+      "end": 1249.06,
+      "text": "That's what you can do.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1248"
+    },
+    {
+      "start": 1249.06,
+      "end": 1272.64,
+      "text": "If you can get others to talk about you and to tell your story in a, in a similar manner, and they will do if you're consistent and you, you stick to your, um, your message, um, that's really what you can do to ensure that You know, AI search is surfacing the right news and the right perception of your brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1249"
+    },
+    {
+      "start": 1273.2,
+      "end": 1288.72,
+      "text": "I think, um, you know, just like in, in the old when there were crises that occurred around a brand and a brand had to address that, and your comms person was, was picking up the phone and making phone calls and you were issuing press releases and you were making statements.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1273"
+    },
+    {
+      "start": 1289.28,
+      "end": 1293.68,
+      "text": "You know, maybe think of it as you're, you're in sort of more crisis comms mode all the time.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1289"
+    },
+    {
+      "start": 1294.16,
+      "end": 1295.68,
+      "text": "Keep telling your story.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1294"
+    },
+    {
+      "start": 1295.68,
+      "end": 1299.68,
+      "text": "I think the mistake brands would make in this new environment.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1295"
+    },
+    {
+      "start": 1300.12,
+      "end": 1305.88,
+      "text": "Is to wait until they have a product launch or a new executive or something to announce.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1300"
+    },
+    {
+      "start": 1307.08,
+      "end": 1315.16,
+      "text": "Brands need to keep telling their story consistently across all of these channels to be the source and to be relevant.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1307"
+    },
+    {
+      "start": 1315.56,
+      "end": 1326.44,
+      "text": "I think gone are the days where you send one press release a year or you attend one conference and have a panelist on the stage telling your story.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1315"
+    },
+    {
+      "start": 1326.92,
+      "end": 1330.68,
+      "text": "It's got to be a, a kind of full suite all year.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1326"
+    },
+    {
+      "start": 1331.22,
+      "end": 1334.34,
+      "text": "Full on approach to, um, storytelling.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1331"
+    },
+    {
+      "start": 1334.5,
+      "end": 1335.46,
+      "text": "Oh, I fully agree.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1334"
+    },
+    {
+      "start": 1335.46,
+      "end": 1343.86,
+      "text": "I mean, like now with, with so many brands popping up with so, with so much digital clutter, you know, to stand, to stand out, you really need to stand out.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1335"
+    },
+    {
+      "start": 1344.9,
+      "end": 1346.82,
+      "text": "And there are very clear ways to do that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1344"
+    },
+    {
+      "start": 1346.9,
+      "end": 1352.02,
+      "text": "Um, you know, it it's really not about, about your ads anymore.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1346"
+    },
+    {
+      "start": 1352.74,
+      "end": 1356.66,
+      "text": "It's about when I type into ChatGPT, you know, what's gonna, what's gonna pop out.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1352"
+    },
+    {
+      "start": 1357.7,
+      "end": 1371.28,
+      "text": "Um, and, and I mean, something, something I'm also quite interested in, in is, um, So the question of control makes me wonder whether some of the ways that, you know, we've traditionally measured digital visibility are going to become sort of less useful.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1357"
+    },
+    {
+      "start": 1371.68,
+      "end": 1378.4,
+      "text": "So if I asked an AI platform a question and get everything I need from its answer, I may never visit the brand's website at all, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1371"
+    },
+    {
+      "start": 1378.96,
+      "end": 1382.56,
+      "text": "Um, you know, even if the brand's information helped to shape that answer.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1378"
+    },
+    {
+      "start": 1383.04,
+      "end": 1393.68,
+      "text": "So if audiences increasingly get the information they need without ever clicking through to a company website, do traditional metrics such as traffic or clicks or search rankings become less meaningful?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1383"
+    },
+    {
+      "start": 1394.0,
+      "end": 1397.92,
+      "text": "So in that case, then what should marketers and communicators be measuring instead?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1394"
+    },
+    {
+      "start": 1400.38,
+      "end": 1402.78,
+      "text": "Yeah, this is the one that sort of keeps me up at night.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1400"
+    },
+    {
+      "start": 1403.02,
+      "end": 1403.9,
+      "text": "It does, it does.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1403"
+    },
+    {
+      "start": 1404.06,
+      "end": 1405.18,
+      "text": "We get this question a lot.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1404"
+    },
+    {
+      "start": 1405.18,
+      "end": 1413.02,
+      "text": "Yeah, yeah. Because listen, I mean, I because we care, right, about that, that visibility and that discoverability.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1405"
+    },
+    {
+      "start": 1413.02,
+      "end": 1435.1,
+      "text": "And, and a lot of brands and the ones that I've represented included have spent a lot of resources, spent a lot of their resources on ensuring that we're visible both in paid and organic search results and that people click through and we Tell them the story we want them to hear on our websites and, and other properties.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1413"
+    },
+    {
+      "start": 1435.66,
+      "end": 1441.9,
+      "text": "Um, and look, organic traffic is absolutely decreasing, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1435"
+    },
+    {
+      "start": 1441.9,
+      "end": 1452.06,
+      "text": "We have seen, um, kind of across the board decreases in some cases of up to 20 to 30% year over year in organic driven traffic to websites.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1441"
+    },
+    {
+      "start": 1452.7,
+      "end": 1459.5,
+      "text": "Um, and then of course, if your, your website is the source for your leads and new business, that's going to have an impact on sales.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1452"
+    },
+    {
+      "start": 1460.06,
+      "end": 1471.6,
+      "text": "Um, but, I still care about SEO, and I think even if I think of it as a proxy for AEO and GEO, it's important.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1460"
+    },
+    {
+      "start": 1471.6,
+      "end": 1474.56,
+      "text": "Those, again, those fundamentals still work.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1471"
+    },
+    {
+      "start": 1474.64,
+      "end": 1492.08,
+      "text": "If you are aligning your messaging with the searches that people are out doing, whether it's on Google and Bing, or if it's on ChatGPT or some other LLM, um, those fundamentals still work, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1474"
+    },
+    {
+      "start": 1492.08,
+      "end": 1499.76,
+      "text": "Those, the information that people are looking for is Is reflected in search volumes just like it's going to be reflected.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1492"
+    },
+    {
+      "start": 1499.89,
+      "end": 1503.01,
+      "text": "And, you know, what they're, what questions they're asking.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1499"
+    },
+    {
+      "start": 1503.49,
+      "end": 1511.09,
+      "text": "So I think the same practices that have helped brands successfully achieve, say, a high SERP will help with AEO and GEO.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1503"
+    },
+    {
+      "start": 1511.73,
+      "end": 1532.29,
+      "text": "And traffic information is still relevant, um, because while organic search traffic might be down, AI source traffic and direct traffic is probably going up for most of the brands out there if they have a good story in market and it is being told across channels, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1511"
+    },
+    {
+      "start": 1532.29,
+      "end": 1534.05,
+      "text": "And if they're controlling their narrative.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1532"
+    },
+    {
+      "start": 1534.77,
+      "end": 1565.85,
+      "text": "Um, and what we're finding and we're hearing from our clients and we're seeing ourselves is that, um, the quality of that direct traffic and the AI source traffic is, uh, higher and the people who are coming in are better informed about the brand because we are out telling our story and because they might be asking a question that puts us in the answer set, but the answer to their question is Aligned",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1534"
+    },
+    {
+      "start": 1565.85,
+      "end": 1569.05,
+      "text": "with what they're, they need and what they're asking.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1565"
+    },
+    {
+      "start": 1569.45,
+      "end": 1573.29,
+      "text": "So the connections are being made, they're just not being made as early on our site.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1569"
+    },
+    {
+      "start": 1573.77,
+      "end": 1592.89,
+      "text": "But we still are seeing high quality traffic coming to our website because ultimately people who are looking to buy or are looking to create a partnership need to act, need to take that action to buy or to get more information or to connect with an organization.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1573"
+    },
+    {
+      "start": 1593.61,
+      "end": 1598.55,
+      "text": "So, um, I'm still measuring traffic.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1593"
+    },
+    {
+      "start": 1598.63,
+      "end": 1603.19,
+      "text": "I'm still looking at my traffic sources, my clicks and search rankings.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1598"
+    },
+    {
+      "start": 1603.59,
+      "end": 1621.11,
+      "text": "But I'm also, and I encourage every brand to also, um, monitor the presence of your brand and whether it's mentioned, uh, whether it's cited and how early in the citations it's mentioned and what the source of that information is.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1603"
+    },
+    {
+      "start": 1621.35,
+      "end": 1622.63,
+      "text": "Is it your press release?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1621"
+    },
+    {
+      "start": 1622.95,
+      "end": 1625.11,
+      "text": "Is it your own website, your own social channels?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1622"
+    },
+    {
+      "start": 1626.07,
+      "end": 1628.55,
+      "text": "I mentioned earlier that AI loves earned media.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1626"
+    },
+    {
+      "start": 1628.95,
+      "end": 1646.23,
+      "text": "But we are seeing that earned media supported and backed up in AI searches with, um, with the social channels and the work that you do across social and with some of the owned properties that people are, um, maintaining like their websites.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1628"
+    },
+    {
+      "start": 1646.95,
+      "end": 1651.11,
+      "text": "Um, so yeah, I think it's all, it's all still really relevant.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1646"
+    },
+    {
+      "start": 1651.19,
+      "end": 1662.07,
+      "text": "I wouldn't, I wouldn't walk away from, you know, optimizing your site for organic because I think there'll be a carryover impact and effect on AEO and GEO.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1651"
+    },
+    {
+      "start": 1662.63,
+      "end": 1672.15,
+      "text": "And then I think You know, find yourself a good source of search intelligence so that you really can understand what AI is saying about your brand.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1662"
+    },
+    {
+      "start": 1672.39,
+      "end": 1681.27,
+      "text": "Um, the best ones provide some recommendations for how to shape the perception to improve your position and your, your citations.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1672"
+    },
+    {
+      "start": 1681.75,
+      "end": 1695.91,
+      "text": "Um, we've got one built into Amplify, which again, I use to understand how, um, AI is perceiving my brand and, and it has helped me kind of refine some of my, um, tactics and, and efforts.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1681"
+    },
+    {
+      "start": 1696.83,
+      "end": 1703.71,
+      "text": "Well, that's reassuring because, you know, as, as journalists, of course, we're all trying to grapple with, you know, how do we get people onto our sites?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1696"
+    },
+    {
+      "start": 1703.71,
+      "end": 1705.71,
+      "text": "How do we get them reading our articles?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1703"
+    },
+    {
+      "start": 1706.11,
+      "end": 1710.27,
+      "text": "Um, especially because we have no, we have no brand product to promote, really.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1706"
+    },
+    {
+      "start": 1710.27,
+      "end": 1718.11,
+      "text": "We're just talking. Um, and it's, yeah, and it's, it's been a, it's been a, it's been a journey trying to figure out how to, how to do that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1710"
+    },
+    {
+      "start": 1718.75,
+      "end": 1723.31,
+      "text": "Um, you know, we've talked quite a bit about what communicators need to start doing.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1718"
+    },
+    {
+      "start": 1723.63,
+      "end": 1728.67,
+      "text": "So I want to flip that around for a moment and kind of talk about perhaps what we should stop doing.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1723"
+    },
+    {
+      "start": 1729.37,
+      "end": 1733.93,
+      "text": "Um, I, I think I need to hear that too, you know, as a journalist who was raised on SEO.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1729"
+    },
+    {
+      "start": 1734.41,
+      "end": 1742.89,
+      "text": "Um, what are some marketers and communicators still doing today that kind of belongs to the old search and social media era that you need to think that, you know, we should leave behind?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1734"
+    },
+    {
+      "start": 1744.97,
+      "end": 1747.29,
+      "text": "Yeah, it's a, it's a good question.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1744"
+    },
+    {
+      "start": 1747.45,
+      "end": 1755.29,
+      "text": "I, um, I don't know that, that anything pops to mind that I think, oh my gosh, if you're doing that, stop.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1747"
+    },
+    {
+      "start": 1755.53,
+      "end": 1756.81,
+      "text": "Well, I, I shouldn't say that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1755"
+    },
+    {
+      "start": 1756.81,
+      "end": 1766.61,
+      "text": "I mean, look, if you're still doing the old school stuff like Um, hashtag stuffing or, you know, flooding the zone with content loaded with keywords.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1756"
+    },
+    {
+      "start": 1767.09,
+      "end": 1769.41,
+      "text": "Um, you should stop doing that.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1767"
+    },
+    {
+      "start": 1769.49,
+      "end": 1774.21,
+      "text": "But I'm guessing most of your listeners have already kind of evolved away from those old practices.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1769"
+    },
+    {
+      "start": 1775.41,
+      "end": 1780.61,
+      "text": "Right? Um, if not, they will hopefully after this, uh, after this podcast.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1775"
+    },
+    {
+      "start": 1780.69,
+      "end": 1791.41,
+      "text": "But, um, look, I think the, and I've been guilty of this in the past too, move away from a heavy reliance on a single platform.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1780"
+    },
+    {
+      "start": 1791.67,
+      "end": 1799.83,
+      "text": "Right? I think we all got, especially those brands with, you know, limited budgets, we all got heavily.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1791"
+    },
+    {
+      "start": 1799.85,
+      "end": 1804.89,
+      "text": "Reliant on Google. And I think Google is still a very powerful, I'm not walking away from Google, certainly.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1799"
+    },
+    {
+      "start": 1805.37,
+      "end": 1817.77,
+      "text": "But explore some of the other Google, um, offerings as well, like their new ish developed Demand Gen, um, tool to put your content and different types of content in front of audiences.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1805"
+    },
+    {
+      "start": 1818.41,
+      "end": 1826.49,
+      "text": "I say a lot you need to find your audiences where they are and deliver your content there and in the way that they need to receive it.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1818"
+    },
+    {
+      "start": 1826.97,
+      "end": 1830.25,
+      "text": "We have, um, started doing a lot more video.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1826"
+    },
+    {
+      "start": 1830.83,
+      "end": 1841.31,
+      "text": "We, um, tell our story in video and then we can clip it into short little snippets and put it out over YouTube and advertise it, um, in different, um, different, on different platforms.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1830"
+    },
+    {
+      "start": 1841.71,
+      "end": 1843.07,
+      "text": "And that's been really exciting.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1841"
+    },
+    {
+      "start": 1843.07,
+      "end": 1845.47,
+      "text": "So I would say, you know, diversify.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1843"
+    },
+    {
+      "start": 1845.47,
+      "end": 1853.55,
+      "text": "So it's not necessarily stop doing something except stop being a single channel marketer or communicator.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1845"
+    },
+    {
+      "start": 1854.03,
+      "end": 1857.55,
+      "text": "You've got to kind of expand your horizons and try new things.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1854"
+    },
+    {
+      "start": 1857.55,
+      "end": 1866.27,
+      "text": "And I think we're in a little bit of a trial and error stage of our lives where we're going to have to You know, try things and fail fast.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1857"
+    },
+    {
+      "start": 1866.91,
+      "end": 1873.79,
+      "text": "Start with the things that you've never tried or that you've never done, but that you see other brands doing, right?",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1866"
+    },
+    {
+      "start": 1873.79,
+      "end": 1875.55,
+      "text": "You don't have to be the pioneer in this.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1873"
+    },
+    {
+      "start": 1876.03,
+      "end": 1885.95,
+      "text": "You just have to kind of look at some brands that you admire or that, um, you consider successful and look at what they're doing and look at what, where they are.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1876"
+    },
+    {
+      "start": 1886.27,
+      "end": 1911.91,
+      "text": "So I think I'm less about, you know, stop doing this today, um, unless as I said, it's those old school practices and, and look at what you, Could be doing that you're not, that is available to you but you haven't maybe leveraged because, you know, SEO and SEM on Google was doing fine, and, you know, that was where you were getting a lot of your, your inbound.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1886"
+    },
+    {
+      "start": 1913.19,
+      "end": 1931.83,
+      "text": "That's a that's actually really great advice and, you know, I think that that's a great note to end it on as well because, you know, I, I, I mean, even us personally, you know, we're trying new things every day and trying to see where it goes and you're right when you say, you know Try something new and fail fast and try again.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1913"
+    },
+    {
+      "start": 1932.39,
+      "end": 1933.35,
+      "text": "I love that. That's right.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1932"
+    },
+    {
+      "start": 1934.55,
+      "end": 1935.75,
+      "text": "Susan, thank you so much.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1934"
+    },
+    {
+      "start": 1935.83,
+      "end": 1946.47,
+      "text": "I think that, um, you know, we've had a very interesting conversation, particularly this idea that in an AI mediated information environment, you know, being visible isn't necessarily enough.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1935"
+    },
+    {
+      "start": 1946.79,
+      "end": 1951.83,
+      "text": "Brands increasingly have to think about whether they're understood, trusted, and authoritative as well.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1946"
+    },
+    {
+      "start": 1952.39,
+      "end": 1954.87,
+      "text": "So thank you again, Susan, for joining me.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1952"
+    },
+    {
+      "start": 1954.95,
+      "end": 1955.99,
+      "text": "And thank you to everyone.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1954"
+    },
+    {
+      "start": 1955.99,
+      "end": 1957.35,
+      "text": "It's been a pleasure.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1955"
+    },
+    {
+      "start": 1957.99,
+      "end": 1960.15,
+      "text": "It really has. And thank you to everyone listening.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1957"
+    },
+    {
+      "start": 1960.47,
+      "end": 1961.99,
+      "text": "We'll see you on the next episode.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1960"
+    },
+    {
+      "start": 1967.39,
+      "end": 1975.47,
+      "text": "You've been listening to the Provoke Podcast, brought to you by Provoke Media and produced by the international broadcast specialist Marketeers.",
+      "link": "https://mcdn.podbean.com/mf/web/f59hq37yukbwb86k/PRovoke_Podcast_-_Brand_Authority_in_the_AI_Era7kym7.mp3#t=1967"
+    }
+  ]
+}

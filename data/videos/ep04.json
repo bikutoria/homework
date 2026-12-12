@@ -1,0 +1,2069 @@
+{
+  "id": "ep04",
+  "podcast": "The Digiday Podcast",
+  "title": "The case for and against publishers blocking Google",
+  "page": "https://digiday.com/podcasts/the-case-for-and-against-turning-off-google-crawlers/",
+  "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3",
+  "published": "Tue, 25 Aug 2026 04:00:00 -0000",
+  "duration": 2459.7,
+  "segments": [
+    {
+      "start": 10.08,
+      "end": 18.96,
+      "text": "Hello, hello, and welcome to another episode of the DigiDay Podcast, a show for anyone wondering if publishers will actually cut off Google this time.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=10"
+    },
+    {
+      "start": 19.44,
+      "end": 21.84,
+      "text": "I'm Kamika McCoy, Senior Marketing Reporter here at DigiDay.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=19"
+    },
+    {
+      "start": 22.64,
+      "end": 26.08,
+      "text": "And I'm Tim Peterson, Executive Editor of Video and Audio at DigiDay Media.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=22"
+    },
+    {
+      "start": 26.56,
+      "end": 27.36,
+      "text": "Kamika, what do you think?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=26"
+    },
+    {
+      "start": 27.52,
+      "end": 29.44,
+      "text": "Should DigiDay cut off Google Search?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=27"
+    },
+    {
+      "start": 29.6,
+      "end": 34.38,
+      "text": "Absolutely not, um. I, uh, but I also think this is where I break.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=29"
+    },
+    {
+      "start": 34.38,
+      "end": 35.74,
+      "text": "Quick with the answer on that one.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=34"
+    },
+    {
+      "start": 36.94,
+      "end": 40.46,
+      "text": "Listen, that, that good, good, uh, SEO juice, you know what I mean?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=36"
+    },
+    {
+      "start": 40.54,
+      "end": 42.94,
+      "text": "Um, but what's your, your take?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=40"
+    },
+    {
+      "start": 43.02,
+      "end": 44.62,
+      "text": "Do you think publishers will do it?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=43"
+    },
+    {
+      "start": 45.5,
+      "end": 47.34,
+      "text": "Should they? Do I think publishers will do it?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=45"
+    },
+    {
+      "start": 47.74,
+      "end": 49.5,
+      "text": "No, I don't think publishers will do it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=47"
+    },
+    {
+      "start": 50.06,
+      "end": 54.14,
+      "text": "Should they? Probably not.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=50"
+    },
+    {
+      "start": 54.14,
+      "end": 55.74,
+      "text": "I don't think they have enough.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=54"
+    },
+    {
+      "start": 56.3,
+      "end": 59.26,
+      "text": "Well, let's say this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=56"
+    },
+    {
+      "start": 59.5,
+      "end": 62.38,
+      "text": "I don't think most publishers should do it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=59"
+    },
+    {
+      "start": 63.26,
+      "end": 85.5,
+      "text": "I think those publishers that should do it will may cut off Google search as an organic crawler, but will probably need to be running ads on Google to make up for it, which is part of a bigger thing I've been thinking for since.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=63"
+    },
+    {
+      "start": 85.66,
+      "end": 90.3,
+      "text": "So we had the Digitech Publishing Summit in Europe last October, November.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=85"
+    },
+    {
+      "start": 91.1,
+      "end": 97.34,
+      "text": "And I remember talking in the room with publishers about referral traffic declines and kind of.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=91"
+    },
+    {
+      "start": 97.64,
+      "end": 99.0,
+      "text": "The AI of it all.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=97"
+    },
+    {
+      "start": 100.04,
+      "end": 115.48,
+      "text": "And one thing some of the publishers were talking about is how they need to be acting more like marketers and doing more paid media, which, sure, but also that seems really smart to me.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=100"
+    },
+    {
+      "start": 116.04,
+      "end": 120.92,
+      "text": "Like, what's the most leverage anyone in business has?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=116"
+    },
+    {
+      "start": 121.16,
+      "end": 127.56,
+      "text": "Money. And how do you get other entities to be cooperative with you?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=121"
+    },
+    {
+      "start": 127.8,
+      "end": 129.8,
+      "text": "You align financial incentives.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=127"
+    },
+    {
+      "start": 130.46,
+      "end": 137.18,
+      "text": "So that's a whole other conversation, which actually we probably should have on the show at some point sooner than later.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=130"
+    },
+    {
+      "start": 137.42,
+      "end": 160.14,
+      "text": "But to our question, the conversation we had in this week's episode was we had on Sarah Gualione, who's our senior media reporter, and Seb Joseph, our executive editor of news, to finally talk about this question that's really bubbled up and seems to be hitting something of a tipping point or reaching it of.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=137"
+    },
+    {
+      "start": 161.52,
+      "end": 164.32,
+      "text": "Are publishers going to cut off Google search?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=161"
+    },
+    {
+      "start": 165.2,
+      "end": 169.44,
+      "text": "Absolutely. Do they play nice with the tech overlords again?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=165"
+    },
+    {
+      "start": 169.44,
+      "end": 172.24,
+      "text": "This is where I break out into cabaret, maybe this time.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=169"
+    },
+    {
+      "start": 172.4,
+      "end": 175.36,
+      "text": "Um, but nonetheless, very good conversation with Sarah and Seb.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=172"
+    },
+    {
+      "start": 175.44,
+      "end": 176.48,
+      "text": "Excited for people to listen.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=175"
+    },
+    {
+      "start": 184.0,
+      "end": 185.76,
+      "text": "Sarah and Seb, welcome back to the show.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=184"
+    },
+    {
+      "start": 185.76,
+      "end": 186.88,
+      "text": "Thanks for joining me and Kamiko.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=185"
+    },
+    {
+      "start": 187.44,
+      "end": 188.08,
+      "text": "Good to be here.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=187"
+    },
+    {
+      "start": 188.56,
+      "end": 189.76,
+      "text": "Yeah, thanks for having us.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=188"
+    },
+    {
+      "start": 190.8,
+      "end": 193.44,
+      "text": "I feel like this is an overdue conversation.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=190"
+    },
+    {
+      "start": 193.44,
+      "end": 201.68,
+      "text": "Like, Kamiko, as much as we've Been talking about publishers and platforms and AI for a couple years now.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=193"
+    },
+    {
+      "start": 202.4,
+      "end": 211.12,
+      "text": "I feel like we haven't had the episode tackling the issue head on in terms of search traffic is now going down.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=202"
+    },
+    {
+      "start": 211.2,
+      "end": 215.6,
+      "text": "We've had, you know, last decade it was social traffic was going down in 2018.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=211"
+    },
+    {
+      "start": 215.68,
+      "end": 224.08,
+      "text": "January of 2018 was when Facebook made made the big algorithm change that cut a lot of social traffic for publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=215"
+    },
+    {
+      "start": 224.32,
+      "end": 227.44,
+      "text": "At that time, publishers were like, okay, this sucks, but.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=224"
+    },
+    {
+      "start": 227.76,
+      "end": 228.88,
+      "text": "Thank God we have search.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=227"
+    },
+    {
+      "start": 229.44,
+      "end": 233.6,
+      "text": "And now it seems like, well, maybe you don't have search anymore.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=229"
+    },
+    {
+      "start": 233.76,
+      "end": 246.96,
+      "text": "Sarah, so, you know, at the Digital Publishing Summit, which we host two times a year, search referral traffic declines have been a topic of conversation for, I feel like, at least a few years now.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=233"
+    },
+    {
+      "start": 247.36,
+      "end": 257.44,
+      "text": "But it feels like this year the tenor of the conversation has changed, where there are publishers now publicly talking about cutting off Google altogether.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=247"
+    },
+    {
+      "start": 257.44,
+      "end": 260.44,
+      "text": "What's changed? Yeah, it's a great question.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=257"
+    },
+    {
+      "start": 260.44,
+      "end": 263.88,
+      "text": "And I think it's less of like a sudden breaking point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=260"
+    },
+    {
+      "start": 264.04,
+      "end": 271.96,
+      "text": "And I think more of like we sort of reached this tipping point now where publishers have seen the writing on the wall.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=264"
+    },
+    {
+      "start": 272.04,
+      "end": 290.52,
+      "text": "I think for a while, you know, given the conversations we've had at DPS and all the reporting we've been doing on the decline in search referral traffic over the past few years and how, you know, I think publishers at first were trying to do a lot of different things to see if they could bring that back to see if it was a short term thing.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=272"
+    },
+    {
+      "start": 291.0,
+      "end": 295.08,
+      "text": "Um, to see if things would change and that doesn't seem to be the case.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=291"
+    },
+    {
+      "start": 295.08,
+      "end": 299.64,
+      "text": "If anything, it seems AI search is only growing and...",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=295"
+    },
+    {
+      "start": 300.27,
+      "end": 301.39,
+      "text": "You know, it's not going anywhere.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=300"
+    },
+    {
+      "start": 301.55,
+      "end": 304.43,
+      "text": "And so that search referral traffic is not coming back.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=301"
+    },
+    {
+      "start": 305.07,
+      "end": 323.07,
+      "text": "And I think at this point, publishers have done a lot to try to figure out if they can kind of wean themselves off of Google search referral traffic, diversifying their businesses, diversifying, you know, their sort of content discovery and audience acquisition tactics.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=305"
+    },
+    {
+      "start": 323.39,
+      "end": 330.11,
+      "text": "And now we're at this place where I think publishers are feeling more confident, I would say in threatening.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=323"
+    },
+    {
+      "start": 330.65,
+      "end": 335.05,
+      "text": "To block Google's crawlers, um, because they're not seeing that value exchange, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=330"
+    },
+    {
+      "start": 335.05,
+      "end": 343.05,
+      "text": "Before it was always like, we let Google crawl our content, we get indexed in search, and that brings people to our website.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=335"
+    },
+    {
+      "start": 343.05,
+      "end": 344.01,
+      "text": "So we're fine with that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=343"
+    },
+    {
+      "start": 344.09,
+      "end": 346.41,
+      "text": "That's how, you know, that's a big part of our business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=344"
+    },
+    {
+      "start": 346.65,
+      "end": 352.65,
+      "text": "And now that that is eroding, I think publishers are thinking, wait, why are we doing this?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=346"
+    },
+    {
+      "start": 352.89,
+      "end": 357.05,
+      "text": "If we're able to diversify successfully, what's the value exchange now?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=352"
+    },
+    {
+      "start": 357.05,
+      "end": 358.41,
+      "text": "Because it's really broken down.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=357"
+    },
+    {
+      "start": 359.77,
+      "end": 363.05,
+      "text": "Seb, do you see it as publishers feeling confident?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=359"
+    },
+    {
+      "start": 363.39,
+      "end": 366.59,
+      "text": "And therefore, in a position to say, Google, we're going to cut you off?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=363"
+    },
+    {
+      "start": 366.67,
+      "end": 370.19,
+      "text": "Or is that the level of desperation it's come to?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=366"
+    },
+    {
+      "start": 374.75,
+      "end": 386.75,
+      "text": "See, I'm going to come across a bit contrarian because, like, I understand like why publishers are talking about making this move.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=374"
+    },
+    {
+      "start": 386.91,
+      "end": 392.59,
+      "text": "Um, to kind of Sarah's point, you know, it has reached some sort of inflection point with regards to.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=386"
+    },
+    {
+      "start": 393.77,
+      "end": 399.29,
+      "text": "Just how much of a, of a dip in traffic publishers are, are kind of feeling and therefore reeling from all of this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=393"
+    },
+    {
+      "start": 399.29,
+      "end": 418.17,
+      "text": "But like, you know, you look at Sarah's reporting throughout this year and the gap between them like thinking about this and them actually doing it or putting in the, the necessary, uh, guardrails to kind of even get to that point is massive.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=399"
+    },
+    {
+      "start": 419.13,
+      "end": 449.21,
+      "text": "Even in the story, the media briefing that Sarah wrote a couple of weeks ago, it didn't really get much more beyond, you know, we're constantly monitoring it like of course they are i sort of liken it to, um, so i support Liverpool Football Club and for about a year now we've been monitoring a player who plays for Paris Saint-Germain called Bradley Barkler and over that year the relationship between Liverpool and that player it's kind of gone through various, uh, phrases",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=419"
+    },
+    {
+      "start": 449.21,
+      "end": 464.81,
+      "text": "right? From admiring him to thinking highly of him to rating him and yet a year later the there's no deal and i kind of feel like all of that talk amounts is is that's all it is Until the deal, the move is kind of done.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=449"
+    },
+    {
+      "start": 465.37,
+      "end": 489.13,
+      "text": "And, you know, I'm sure we'll get into it kind of later on, but there are so many, um, issues that come with, you know, switching off kind of Google that, um, you know, I, I just don't think it's as easy as, you know, well, publishers are at that point now where they're thinking about it and it's just a matter of kind of time before they do.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=465"
+    },
+    {
+      "start": 489.13,
+      "end": 494.57,
+      "text": "I think, um, Yeah, because it was what July of 2025 when Cloudflare defaulted.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=489"
+    },
+    {
+      "start": 494.95,
+      "end": 497.43,
+      "text": "Declared Independence Day from publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=494"
+    },
+    {
+      "start": 497.67,
+      "end": 503.19,
+      "text": "Yeah, right. And, you know, kind of, you know, the, you know, the Vogel kind of people talked about it, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=497"
+    },
+    {
+      "start": 503.19,
+      "end": 519.03,
+      "text": "When he was saying that, you know, yeah, we, we, we, we think about it, but there's a, you know, if we switch off the, the, you know, the, the, the, the Google bot from, from scraping, we'll also it's also going to have an impact on how we show up in, in traditional search as well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=503"
+    },
+    {
+      "start": 519.35,
+      "end": 526.63,
+      "text": "Yes, that traffic is, you know, notably less than it was even a year ago, but it's still traffic.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=519"
+    },
+    {
+      "start": 528.01,
+      "end": 540.49,
+      "text": "You know, so I, I, I think that is a that's a massive thing for publishers to sort of reconcile with, and it will be interesting to see how that evolves over the next kind of year or so.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=528"
+    },
+    {
+      "start": 541.13,
+      "end": 554.65,
+      "text": "Um, and if, you know, this time next year, you know, we're actually seeing examples of, you know, kind of more publishers that are actually committed to this and have done it and are able to kind of talk about the impact that has or hasn't had.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=541"
+    },
+    {
+      "start": 555.37,
+      "end": 567.53,
+      "text": "Yeah, I think that's a great point because I feel like we're seeing lots of reports that all these Very large digital publishers were suddenly threatening to, you know, sort of end their relationship with Google's crawlers by blocking them.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=555"
+    },
+    {
+      "start": 567.93,
+      "end": 577.69,
+      "text": "But then in a bunch of earnings calls a couple of weeks ago, it was actually very evident, uh, when, uh, executives were answering questions to analysts who asked them about this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=567"
+    },
+    {
+      "start": 577.69,
+      "end": 585.77,
+      "text": "Like, how far along are you in your, you know, a, a decision to, you know, eventually block Google or not?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=577"
+    },
+    {
+      "start": 585.85,
+      "end": 590.09,
+      "text": "And a bunch of executives actually admitted like, actually we're not that close.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=585"
+    },
+    {
+      "start": 590.49,
+      "end": 591.85,
+      "text": "So we may be talking about it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=590"
+    },
+    {
+      "start": 592.21,
+      "end": 599.89,
+      "text": "I think there's a lot of press around it, but I think in reality, publishers are farther away from making that decision than I think it may.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=592"
+    },
+    {
+      "start": 599.99,
+      "end": 602.55,
+      "text": "Seem, and I thought that was really revealing.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=599"
+    },
+    {
+      "start": 603.99,
+      "end": 612.47,
+      "text": "Yeah, it reminds me of when I was a kid and throwing a temper tantrum and threatening my parents, I'm gonna run away, and then being like, There's the door.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=603"
+    },
+    {
+      "start": 613.43,
+      "end": 614.71,
+      "text": "You know how to unlock it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=613"
+    },
+    {
+      "start": 616.23,
+      "end": 627.35,
+      "text": "So real. So much of this hinges on what you said earlier, Sarah, about like, if they do make the decision to cut off Google's crawlers, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=616"
+    },
+    {
+      "start": 627.75,
+      "end": 634.87,
+      "text": "Um, and maybe this is where we get into the case for and against, but The key word that you mentioned was a successful business, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=627"
+    },
+    {
+      "start": 634.87,
+      "end": 641.43,
+      "text": "To diversify. I'm curious, like, how much of that is the hang up in cutting off Google?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=634"
+    },
+    {
+      "start": 641.43,
+      "end": 643.75,
+      "text": "Because to some point, you know, traffic is still traffic.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=641"
+    },
+    {
+      "start": 643.99,
+      "end": 648.95,
+      "text": "If you say, Well, I'm going to go be an events business now, like, how viable are any of these, um, alternatives?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=643"
+    },
+    {
+      "start": 650.07,
+      "end": 651.27,
+      "text": "Yeah, it's a really good point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=650"
+    },
+    {
+      "start": 651.27,
+      "end": 659.91,
+      "text": "I think a lot of folks that I've talked to for the story and the reporting that I've been doing around this said it really comes down to your business model.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=651"
+    },
+    {
+      "start": 660.39,
+      "end": 676.31,
+      "text": "You know, if you're a publisher that is mostly reliant on subscriptions, Then you're going to have a lot more, I think, wiggle room to decide whether or not you want to block Google because you're not as reliant on search traffic, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=660"
+    },
+    {
+      "start": 676.71,
+      "end": 689.11,
+      "text": "But if you are, then it's pretty unlikely that you're going to be like, actually, we don't need 40% of our traffic anymore just to sort of stick it to Google because we think the value exchange has eroded.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=676"
+    },
+    {
+      "start": 689.11,
+      "end": 693.43,
+      "text": "You know, it's, it's, it would be detrimental to your business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=689"
+    },
+    {
+      "start": 693.43,
+      "end": 696.23,
+      "text": "You know, we saw some of this happen in, I think it was 2014.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=693"
+    },
+    {
+      "start": 696.77,
+      "end": 705.17,
+      "text": "When a couple of publishers, um, in Europe, uh, were getting fed up with, you know, Google not paying them enough for their content, they blocked Google.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=696"
+    },
+    {
+      "start": 705.17,
+      "end": 713.01,
+      "text": "And what happened? Their referral traffic crashed and they were like, Uh, oh, we need to turn these back on because we can't survive without that traffic.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=705"
+    },
+    {
+      "start": 713.01,
+      "end": 729.25,
+      "text": "And I think a lot has changed obviously since then, but I do think if you're like extremely diversified, if you are mostly reliant on subscriptions and maybe you have a very large newsletter audience or things like that, then maybe you have a little bit more, um, leverage.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=713"
+    },
+    {
+      "start": 729.79,
+      "end": 734.11,
+      "text": "Uh, but if not, then I don't think you could even seriously think about doing this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=729"
+    },
+    {
+      "start": 735.15,
+      "end": 743.31,
+      "text": "So to take it back to Tim's running away POV, Google is the parent that holds all the cards, and unless you've got a condo somewhere, your options are limited.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=735"
+    },
+    {
+      "start": 744.11,
+      "end": 749.71,
+      "text": "Exactly. So bef before we get to the cases against, let's get to the case for.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=744"
+    },
+    {
+      "start": 749.71,
+      "end": 755.15,
+      "text": "It seems like the biggest case for is this specter of Google Zero.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=749"
+    },
+    {
+      "start": 755.15,
+      "end": 760.99,
+      "text": "And credit to Neelai Patel, editor in chief of The Verge, for coining the term Google Zero a couple of years ago.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=755"
+    },
+    {
+      "start": 760.99,
+      "end": 762.35,
+      "text": "He gets very upset.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=760"
+    },
+    {
+      "start": 762.57,
+      "end": 766.17,
+      "text": "It seems when people don't credit him for that, so credit to him for that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=762"
+    },
+    {
+      "start": 766.81,
+      "end": 771.29,
+      "text": "Sarah, what's the biggest case for publishers cutting off Google?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=766"
+    },
+    {
+      "start": 771.29,
+      "end": 777.05,
+      "text": "Is it that Google search traffic has already declined so much that they have to take such a drastic measure?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=771"
+    },
+    {
+      "start": 777.13,
+      "end": 778.49,
+      "text": "Is it a preemptive thing?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=777"
+    },
+    {
+      "start": 778.73,
+      "end": 782.57,
+      "text": "Is there another reason that's kind of the primary reason for publishers?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=778"
+    },
+    {
+      "start": 782.65,
+      "end": 785.37,
+      "text": "I think it's a combination of all of those, to be honest.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=782"
+    },
+    {
+      "start": 785.37,
+      "end": 798.61,
+      "text": "I think it's, um, you know, a byproduct of the digital environment that we're all in right now, which is exactly, you know, search referral traffic has Declined, you know, 30, 40% for some publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=785"
+    },
+    {
+      "start": 798.85,
+      "end": 801.01,
+      "text": "So they're not seeing that same value exchange.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=798"
+    },
+    {
+      "start": 801.09,
+      "end": 803.41,
+      "text": "And then of course AI is a huge part of this too.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=801"
+    },
+    {
+      "start": 803.49,
+      "end": 812.53,
+      "text": "The idea that, you know, they're allowing Google's crawlers in, in order to have their, uh, information indexed and search that, that was always fine, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=803"
+    },
+    {
+      "start": 812.85,
+      "end": 826.05,
+      "text": "But the idea now is those crawlers are now also giving content to help inform Google's AI products like AI mode and AI overviews, which, you know, studies, data, all kinds of reports show.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=812"
+    },
+    {
+      "start": 826.37,
+      "end": 829.17,
+      "text": "That's not bringing much referral traffic to publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=826"
+    },
+    {
+      "start": 829.41,
+      "end": 839.33,
+      "text": "So it's kind of like, why are we letting Google take our content, you know, package it up into these summaries for readers that never end up coming to our site and then we can't monetize?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=829"
+    },
+    {
+      "start": 839.57,
+      "end": 843.49,
+      "text": "So I think that's just really, you know, irked publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=839"
+    },
+    {
+      "start": 843.97,
+      "end": 845.97,
+      "text": "Um, and I think as well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=843"
+    },
+    {
+      "start": 845.97,
+      "end": 847.57,
+      "text": "So that's a bit of a defensive measure.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=845"
+    },
+    {
+      "start": 847.57,
+      "end": 849.89,
+      "text": "Yeah. Yeah. That's, yeah, you're right.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=847"
+    },
+    {
+      "start": 849.89,
+      "end": 856.85,
+      "text": "That is defensive. And I think also publishers have been working for a while now on, like you're saying, sort of modeling for Google Zero.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=849"
+    },
+    {
+      "start": 857.09,
+      "end": 860.13,
+      "text": "So they do have plans in place for what that would look like.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=857"
+    },
+    {
+      "start": 860.87,
+      "end": 861.99,
+      "text": "What are those plans?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=860"
+    },
+    {
+      "start": 861.99,
+      "end": 869.67,
+      "text": "Because they've talked about plans, but I don't know that I've really seen specifics on those plans other than we have them.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=861"
+    },
+    {
+      "start": 870.55,
+      "end": 879.99,
+      "text": "Like, do they have like a red line of like how much traffic would have to like be like dented by this or ad revenue they'd have to lose before they're sort of pushed into action?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=870"
+    },
+    {
+      "start": 880.31,
+      "end": 884.47,
+      "text": "It's a great question, and no one specifically has given me anything like that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=880"
+    },
+    {
+      "start": 884.63,
+      "end": 892.87,
+      "text": "It seems more like, you know, as they diversify their businesses, they're trying to see how much of that is reliant on search traffic.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=884"
+    },
+    {
+      "start": 893.47,
+      "end": 899.71,
+      "text": "And, you know, sort of modeling for what that looks like if search traffic continues to decline in the same trend that it has been.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=893"
+    },
+    {
+      "start": 900.18,
+      "end": 914.58,
+      "text": "Um, and I think the idea is that many publishers feel, I shouldn't say many, some publishers feel like they're at this point where if they did block Google, they would survive and everything would be okay because they've been able to diversify.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=900"
+    },
+    {
+      "start": 914.98,
+      "end": 923.14,
+      "text": "But it doesn't mean that they're feeling necessarily ready to take that sort of like proactive measure and to be like, fine, then we don't need it right now.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=914"
+    },
+    {
+      "start": 924.74,
+      "end": 929.06,
+      "text": "Yeah, it's like if you have a, you know, a sh shitty employer or something like that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=924"
+    },
+    {
+      "start": 929.14,
+      "end": 930.66,
+      "text": "I mean, you put up with it until you've got it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=929"
+    },
+    {
+      "start": 930.82,
+      "end": 935.14,
+      "text": "A job, a job offer in hand for something else to, to your point, Sarah.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=930"
+    },
+    {
+      "start": 935.86,
+      "end": 942.74,
+      "text": "Right. Yeah, exactly. To Mika's point there, like that implies you have, you can play a bit of offense.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=935"
+    },
+    {
+      "start": 942.82,
+      "end": 946.26,
+      "text": "You can give up the job because you have something to go to.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=942"
+    },
+    {
+      "start": 946.66,
+      "end": 953.14,
+      "text": "Seb, to what extent is there a case for publishers cutting off Google as an offensive play?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=946"
+    },
+    {
+      "start": 953.14,
+      "end": 961.62,
+      "text": "The idea of if we cut off Google, that'll force Google to the negotiating table to pay us, or it'll be enough to get.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=953"
+    },
+    {
+      "start": 962.46,
+      "end": 967.66,
+      "text": "Create an opening for an open AI, maybe an Anthropic to come in and do deals.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=962"
+    },
+    {
+      "start": 967.66,
+      "end": 969.1,
+      "text": "That seems to be part of the hope.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=967"
+    },
+    {
+      "start": 969.1,
+      "end": 972.46,
+      "text": "I don't know how realistic a case for that is though.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=969"
+    },
+    {
+      "start": 972.46,
+      "end": 976.62,
+      "text": "Yeah, I was going to say publishers and offensive seems like an oxymoron to me, but like.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=972"
+    },
+    {
+      "start": 981.02,
+      "end": 986.78,
+      "text": "I think potentially, but it feels like a lot of moving parts would have to align, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=981"
+    },
+    {
+      "start": 986.78,
+      "end": 989.26,
+      "text": "Particularly regulatory pressure, pressure.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=986"
+    },
+    {
+      "start": 989.82,
+      "end": 992.14,
+      "text": "You've seen, you know, what can happen.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=989"
+    },
+    {
+      "start": 992.64,
+      "end": 1011.52,
+      "text": "When that does click into gear, right, with what the CMA was able to kind of do in the UK, where it forced Google to introduce a kind of opt out in a way that wouldn't mean that publishers would be penalized in the UK, at least for switching off, um, uh, switching off being, being scraped by the, the kind of Google bot, um, um, um, crawler.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=992"
+    },
+    {
+      "start": 1011.52,
+      "end": 1025.12,
+      "text": "So I'd like to kind of hope that because Google has kind of been through a lot of regulatory pressure, like recently, you know, both on the kind of ad tech and search side, it wouldn't necessarily want to trigger anything more than that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1011"
+    },
+    {
+      "start": 1025.12,
+      "end": 1036.22,
+      "text": "And so, Would respond to what publishers are kind of doing and come to, to the table to, to sort of create something a bit more, um, amenable for both sides.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1025"
+    },
+    {
+      "start": 1036.78,
+      "end": 1052.38,
+      "text": "But like I feel like every big technological shift we've reported on over the last what fifteen twenty years, we've had this conversation about Google doing the right thing by the open web and it like I feel like it never ever happens, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1036"
+    },
+    {
+      "start": 1052.54,
+      "end": 1065.74,
+      "text": "Like it's, it's just thinking too far ahead of the rest of the market and by the time Regulators do catch up, it's already kind of essentially mapped out the next, like, monopoly, um, essentially.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1052"
+    },
+    {
+      "start": 1065.82,
+      "end": 1089.5,
+      "text": "So, like, I don't know, like, I'd, yeah, potentially, like, other platforms may come to the table and be, um, more open to sort of working with publishers, but, like, the cynic in me says no, unfortunately, with regards to, you know, publishers being on the offensive, making this move, and then something constructive coming out of the back of it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1065"
+    },
+    {
+      "start": 1091.18,
+      "end": 1118.78,
+      "text": "I feel like one of the more legitimate cases I've heard around it's not necessarily a case for publishers cutting off Google, but kind of it's the ultimate consequence of Google limiting publishers' traffic and therefore like publishers going out of business if they can't make up for that search traffic is then there becomes this void of information.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1091"
+    },
+    {
+      "start": 1118.94,
+      "end": 1134.98,
+      "text": "And so therefore search engines, AI models don't have the information that People would need to stay up on what's going on in their communities or the world, or just to know, like, hey, what was the score of the game yesterday?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1118"
+    },
+    {
+      "start": 1134.98,
+      "end": 1137.62,
+      "text": "Now, there are alternative ways to get that stuff.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1134"
+    },
+    {
+      "start": 1137.62,
+      "end": 1140.9,
+      "text": "You can get some of that stuff on TikTok at this point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1137"
+    },
+    {
+      "start": 1141.3,
+      "end": 1152.66,
+      "text": "But it seems to be the idea of if publishers cut off Google, then Google's going to see its AI overviews, its AI mode, its answers to people suffer.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1141"
+    },
+    {
+      "start": 1152.66,
+      "end": 1157.52,
+      "text": "People are not dumb, they're going to catch that, like, Yo, Google got a lot worse.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1152"
+    },
+    {
+      "start": 1157.68,
+      "end": 1164.72,
+      "text": "I'm gonna stop using Google, but that's such a long, slow, cold war approach to it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1157"
+    },
+    {
+      "start": 1165.68,
+      "end": 1171.84,
+      "text": "Yeah, it would require I think also like a coalition of publishers to agree to do this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1165"
+    },
+    {
+      "start": 1171.84,
+      "end": 1190.16,
+      "text": "Like if you're one publisher that decides you're no longer gonna appear on Google search, um, you know, I've heard some people say one of the reasons against doing something like that is because then you're just making more space for your competitors to come in and take up that white space that's left in Google search results, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1171"
+    },
+    {
+      "start": 1190.64,
+      "end": 1199.92,
+      "text": "I think it would, and I've heard people say this, um, to me, that it would require a large number of large media companies to all to do this together in order.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1190"
+    },
+    {
+      "start": 1199.94,
+      "end": 1212.42,
+      "text": "To kind of push Google to change what it's doing or offer more compensation to publishers, because obviously Google doesn't want their search results page to suffer from something like that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1199"
+    },
+    {
+      "start": 1212.5,
+      "end": 1219.78,
+      "text": "But I mean, we've seen in the past when publishers try to come together and form some sort of coalition to pressure tech companies.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1212"
+    },
+    {
+      "start": 1219.86,
+      "end": 1223.3,
+      "text": "I mean, it doesn't always work very well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1219"
+    },
+    {
+      "start": 1223.3,
+      "end": 1225.46,
+      "text": "I'm trying to think of an example when it has worked very well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1223"
+    },
+    {
+      "start": 1225.86,
+      "end": 1234.18,
+      "text": "Um, and to Seb's point, I think that's why, you know, regulation may play like a bigger part in this because it's, you know, it's sort of a bigger move.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1225"
+    },
+    {
+      "start": 1236.26,
+      "end": 1238.26,
+      "text": "Regulation in the UK, maybe in the US.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1236"
+    },
+    {
+      "start": 1239.46,
+      "end": 1245.62,
+      "text": "The publishers would need to be wary of that coming across as being coordinated action as well, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1239"
+    },
+    {
+      "start": 1245.86,
+      "end": 1260.02,
+      "text": "Like we saw what happened with the WFA and X when, when, when, when stuff like that can kind of get misconstrued as, as, as being part of some coordinated effort to kind of wrangle or strong arm platforms into doing something.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1245"
+    },
+    {
+      "start": 1260.02,
+      "end": 1266.02,
+      "text": "So any movement like that would need to be very carefully choreographed.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1260"
+    },
+    {
+      "start": 1266.54,
+      "end": 1270.3,
+      "text": "In order for it not to get turned against them later on down the line.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1266"
+    },
+    {
+      "start": 1271.18,
+      "end": 1275.74,
+      "text": "Or have like at this point a, a Fox News type of publication as part of it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1271"
+    },
+    {
+      "start": 1276.78,
+      "end": 1288.22,
+      "text": "100%. So I feel like we've exhausted the cases for, unless there's any like other big case for here, because there's plenty of cases against as we've been teasing already.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1276"
+    },
+    {
+      "start": 1288.78,
+      "end": 1291.98,
+      "text": "Any cases for that we haven't covered before we move to case against?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1288"
+    },
+    {
+      "start": 1292.78,
+      "end": 1301.64,
+      "text": "I think one other thing to mention is just that I think publishers are very frustrated by the lack of control they have over their content right now.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1292"
+    },
+    {
+      "start": 1301.96,
+      "end": 1318.28,
+      "text": "I don't think there's anything necessarily new about that, but I think the fact again that they're not getting anything back from that in a way that they think is fair, I think has really, you know, reached a point where they're feeling like they want to try to take control back.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1301"
+    },
+    {
+      "start": 1318.52,
+      "end": 1321.64,
+      "text": "But again, I think there are so many barriers to that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1318"
+    },
+    {
+      "start": 1321.64,
+      "end": 1327.4,
+      "text": "Unfortunately, it's almost like, you know, sand slipping through their fingers at this point, um, but.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1321"
+    },
+    {
+      "start": 1327.72,
+      "end": 1343.4,
+      "text": "Yeah, I feel like, uh, people I talk to would be annoyed if I didn't mention that because I think ultimately that is the biggest thing for them is that, you know, they want to be able to have control over the content that their journalists produce and work really hard to do and all of that good stuff.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1327"
+    },
+    {
+      "start": 1345.0,
+      "end": 1347.16,
+      "text": "And to an extent, they do have that control.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1345"
+    },
+    {
+      "start": 1347.16,
+      "end": 1353.24,
+      "text": "They could take their ball and walk, go home with it, but that's really the only control they have.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1347"
+    },
+    {
+      "start": 1353.4,
+      "end": 1357.64,
+      "text": "Well, what control is that really if you do walk away and then your business crumbles, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1353"
+    },
+    {
+      "start": 1359.14,
+      "end": 1361.3,
+      "text": "I think they call that a pirate victory, but yeah.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1359"
+    },
+    {
+      "start": 1361.38,
+      "end": 1369.14,
+      "text": "Yeah. But it's also one of those things where like if cutting off Google leads to your business crumbling, did you really have that business?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1361"
+    },
+    {
+      "start": 1370.9,
+      "end": 1372.5,
+      "text": "Yeah, that's a great point, Tim.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1370"
+    },
+    {
+      "start": 1372.66,
+      "end": 1382.66,
+      "text": "It's kind of like with YouTube creators where, you know, the idea of if a YouTube creator like shut down their channel or left YouTube and their business evaporates overnight.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1372"
+    },
+    {
+      "start": 1382.98,
+      "end": 1383.94,
+      "text": "Well, that wasn't their business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1382"
+    },
+    {
+      "start": 1383.94,
+      "end": 1386.58,
+      "text": "That was YouTube's. It's an interesting point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1383"
+    },
+    {
+      "start": 1386.58,
+      "end": 1391.26,
+      "text": "I think that's the subtext to a lot of, What you're seeing play out in the earnings calls.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1386"
+    },
+    {
+      "start": 1391.26,
+      "end": 1404.14,
+      "text": "I think a lot of the CEOs accepted that a long time ago and bit by bit have tried to build more durable businesses that can survive and thrive outside of kind of like Google.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1391"
+    },
+    {
+      "start": 1404.54,
+      "end": 1409.9,
+      "text": "Um, but, you know, as ever, it's, it's going to be, you know, an ongoing process, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1404"
+    },
+    {
+      "start": 1409.98,
+      "end": 1412.94,
+      "text": "Because of how tightly entwined those two were together.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1409"
+    },
+    {
+      "start": 1413.26,
+      "end": 1420.86,
+      "text": "I will say, Sarah, do you think there's an opportunity for any platform outside of Google to kind of almost play, come in and play the good cop here?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1413"
+    },
+    {
+      "start": 1421.54,
+      "end": 1426.34,
+      "text": "And potentially take advantage of that situation, those frustrations.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1421"
+    },
+    {
+      "start": 1427.3,
+      "end": 1428.82,
+      "text": "Um, I don't know.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1427"
+    },
+    {
+      "start": 1428.82,
+      "end": 1430.5,
+      "text": "I mean, not really.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1428"
+    },
+    {
+      "start": 1430.5,
+      "end": 1435.54,
+      "text": "Like, I think in, you know, conversations that I've had, there's not really like an alternative to Google.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1430"
+    },
+    {
+      "start": 1436.34,
+      "end": 1437.86,
+      "text": "Wasn't Microsoft trying to do that?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1436"
+    },
+    {
+      "start": 1438.02,
+      "end": 1443.78,
+      "text": "Wasn't that like part of the reason why they hired Julia Bazer from Bloomberg to run like Content Marketplace?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1438"
+    },
+    {
+      "start": 1443.78,
+      "end": 1446.26,
+      "text": "They were like the big one that People Inc.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1443"
+    },
+    {
+      "start": 1446.26,
+      "end": 1450.42,
+      "text": "would cite when it came to this Content Marketplace push towards the end of last year.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1446"
+    },
+    {
+      "start": 1450.66,
+      "end": 1452.5,
+      "text": "Yeah, and I mean, it's in development, but.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1450"
+    },
+    {
+      "start": 1452.74,
+      "end": 1456.5,
+      "text": "It's going to take a while is, you know, what I'm hearing.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1452"
+    },
+    {
+      "start": 1456.5,
+      "end": 1457.86,
+      "text": "So yeah, you're right.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1456"
+    },
+    {
+      "start": 1457.94,
+      "end": 1460.74,
+      "text": "I mean, maybe, maybe, maybe it is an alternative.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1457"
+    },
+    {
+      "start": 1460.74,
+      "end": 1465.14,
+      "text": "You know, maybe ChatGPT can figure out how to do some sort of ad revenue share deal with publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1460"
+    },
+    {
+      "start": 1465.62,
+      "end": 1485.22,
+      "text": "It's possible, but I think in the, sh in the shorter term, I think there's less of an alternative for Google and more about diversification, which is ironic because as you're saying, it's like, well, if you're relying on a platform to sustain your business and the answer is then to diversify across more platforms, then.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1465"
+    },
+    {
+      "start": 1485.44,
+      "end": 1488.72,
+      "text": "You know, aren't you sort of falling into a similar pattern?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1485"
+    },
+    {
+      "start": 1488.88,
+      "end": 1495.84,
+      "text": "It's, it's just like instead of, I guess, putting all of your eggs in, you know, one basket, you're putting them in a bunch of different ones.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1488"
+    },
+    {
+      "start": 1496.0,
+      "end": 1499.84,
+      "text": "But yeah, uh, and yeah, which worked for Voldemort for a while.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1496"
+    },
+    {
+      "start": 1499.89,
+      "end": 1505.01,
+      "text": "Oh, yeah. Yeah, that's true.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1499"
+    },
+    {
+      "start": 1507.25,
+      "end": 1519.89,
+      "text": "It's, it's just interesting though, like when you think about whatever the next phase of the internet is going to be, publishers are going to be a, a really key point of how people access that information.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1507"
+    },
+    {
+      "start": 1520.21,
+      "end": 1527.41,
+      "text": "So whoever wants to kind of win that, to Tim's earlier point, you'd think that publishers would be a stakeholder that they're trying to get on side.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1520"
+    },
+    {
+      "start": 1528.29,
+      "end": 1530.53,
+      "text": "A lot of this to me sounds like musical chairs.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1528"
+    },
+    {
+      "start": 1530.53,
+      "end": 1535.27,
+      "text": "You just move from one, um, you know, tech overlord to the next.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1530"
+    },
+    {
+      "start": 1535.27,
+      "end": 1541.43,
+      "text": "And the thing about like, even with diversification, I start to question when publishers find something that works.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1535"
+    },
+    {
+      "start": 1541.43,
+      "end": 1545.35,
+      "text": "They just squeeze as much juice out of that as they can.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1541"
+    },
+    {
+      "start": 1545.35,
+      "end": 1549.91,
+      "text": "And then you end up in just the next seat as opposed with a truly diversified business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1545"
+    },
+    {
+      "start": 1549.91,
+      "end": 1557.35,
+      "text": "So at what point do you really own, you know, your own business and, and don't have to have a conversation about cutting off Google or anybody else?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1549"
+    },
+    {
+      "start": 1558.39,
+      "end": 1562.47,
+      "text": "Kamika, I worked for the Shogun in Japan like centuries ago.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1558"
+    },
+    {
+      "start": 1564.17,
+      "end": 1567.69,
+      "text": "Cool work now. Publishers as vessels.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1564"
+    },
+    {
+      "start": 1570.57,
+      "end": 1581.37,
+      "text": "So I feel like one of the biggest cases against Google publishers cutting off Google is, Sarah, you mentioned it earlier, this Axel Springer example from 2014.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1570"
+    },
+    {
+      "start": 1581.37,
+      "end": 1585.61,
+      "text": "So in 2014, Axel Springer did a two week test.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1581"
+    },
+    {
+      "start": 1585.69,
+      "end": 1590.01,
+      "text": "I don't remember if they said it was going to be two weeks before it started or two weeks into it.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1585"
+    },
+    {
+      "start": 1590.01,
+      "end": 1592.65,
+      "text": "They were just like, Holy crap, we're cutting it now.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1590"
+    },
+    {
+      "start": 1592.89,
+      "end": 1595.13,
+      "text": "So they cut off Google.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1592"
+    },
+    {
+      "start": 1595.63,
+      "end": 1598.03,
+      "text": "search traffic to a number of their sites.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1595"
+    },
+    {
+      "start": 1598.43,
+      "end": 1608.75,
+      "text": "And after two weeks, they're just like, That's enough because traffic overall to those sites dropped by nearly 40%, which is just massive.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1598"
+    },
+    {
+      "start": 1608.75,
+      "end": 1611.71,
+      "text": "Now, this was 2014, 12 years ago.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1608"
+    },
+    {
+      "start": 1612.51,
+      "end": 1616.11,
+      "text": "Could be like a lot of different conditions at that point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1612"
+    },
+    {
+      "start": 1616.51,
+      "end": 1619.95,
+      "text": "Um, at the same time, it could be a worse situation there.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1616"
+    },
+    {
+      "start": 1619.95,
+      "end": 1627.87,
+      "text": "But to me, that feels like the biggest case against of publishers tried this before, at least one publisher tried this before.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1619"
+    },
+    {
+      "start": 1627.87,
+      "end": 1628.91,
+      "text": "It did not go well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1627"
+    },
+    {
+      "start": 1631.03,
+      "end": 1635.51,
+      "text": "Yeah, and I think a lot of things have changed, but at the same time, not that much has.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1631"
+    },
+    {
+      "start": 1635.51,
+      "end": 1645.67,
+      "text": "I mean, I think People Inc., which is one of the more vocal companies, um, you know, coming out against Google and they're, you know, trying to move away from their reliance on Google.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1635"
+    },
+    {
+      "start": 1646.07,
+      "end": 1650.15,
+      "text": "20, 20 plus percent of their traffic still comes from Google search.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1646"
+    },
+    {
+      "start": 1650.15,
+      "end": 1651.51,
+      "text": "And that's gone down significantly.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1650"
+    },
+    {
+      "start": 1651.51,
+      "end": 1653.51,
+      "text": "I think it was 60% a couple of years ago.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1651"
+    },
+    {
+      "start": 1653.75,
+      "end": 1659.91,
+      "text": "So they've done a lot of work and it's, it's, it's been working, but still 20% of your traffic is a lot, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1653"
+    },
+    {
+      "start": 1659.91,
+      "end": 1671.55,
+      "text": "And, and at the end of the day, you know, someone was making this argument to me, which is that You know, people still use Google to find information as their, you know, default search engine.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1659"
+    },
+    {
+      "start": 1671.55,
+      "end": 1680.11,
+      "text": "So if you're going to Google and you're trying to find information, like you might even do a branded search, you might even type in, you know, DigiDay Google Publishers, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1671"
+    },
+    {
+      "start": 1680.19,
+      "end": 1683.31,
+      "text": "And, and that's, that's a loyal reader, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1680"
+    },
+    {
+      "start": 1683.31,
+      "end": 1685.47,
+      "text": "Who wants to find information from you.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1683"
+    },
+    {
+      "start": 1685.71,
+      "end": 1693.71,
+      "text": "And if you're not there, then what does that sort of do to the whole sort of, you know, audience acquisition funnel, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1685"
+    },
+    {
+      "start": 1695.13,
+      "end": 1701.69,
+      "text": "Right. And if they opt out as well, like Google's not going to stop giving people answers, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1695"
+    },
+    {
+      "start": 1701.77,
+      "end": 1711.21,
+      "text": "It could potentially just go to arrivals and therefore, you know, you're giving your competitor, um, like, you know, like you're driving more, more, more credit and access to, to them.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1701"
+    },
+    {
+      "start": 1711.21,
+      "end": 1724.41,
+      "text": "So, um, I think that's also an interesting sort of tension point and maybe part of the reason why we haven't seen more UK publishers make that move to switch it off despite having the air cover from the CMA.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1711"
+    },
+    {
+      "start": 1725.33,
+      "end": 1742.85,
+      "text": "Yeah, which reminds me of so at the IAB's annual leadership meeting in January of this year, Liz Reed, who is, I believe her title is VP of Search at Google, was on stage talking and was talking about AI overviews and AI mode and the impact on traffic to publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1725"
+    },
+    {
+      "start": 1742.93,
+      "end": 1744.85,
+      "text": "And she made a point.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1742"
+    },
+    {
+      "start": 1745.33,
+      "end": 1758.45,
+      "text": "Actually, we're seeing even more sites, you know, get surfaced in Google search results and AI overviews and, you know, this mid to long tail of publishers that otherwise might have gotten crowded out by.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1745"
+    },
+    {
+      "start": 1758.77,
+      "end": 1760.29,
+      "text": "The big names that everyone knows.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1758"
+    },
+    {
+      "start": 1760.61,
+      "end": 1772.05,
+      "text": "And she seemed to be positioning this as like a good thing, a democratization of the internet and media of Google's beneficence.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1760"
+    },
+    {
+      "start": 1773.17,
+      "end": 1781.17,
+      "text": "I took it as we don't need you all because there are so many other people that we can be getting this information from.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1773"
+    },
+    {
+      "start": 1781.17,
+      "end": 1790.05,
+      "text": "And in fact, with AI overviews, we've gotten so much better at finding those people that you can cut us off and we're just going to keep it moving.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1781"
+    },
+    {
+      "start": 1791.37,
+      "end": 1795.77,
+      "text": "That struck me as like the other big case against cutting off Google search.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1791"
+    },
+    {
+      "start": 1797.45,
+      "end": 1799.69,
+      "text": "Totally. I mean, ChatGPT has been doing something similar.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1797"
+    },
+    {
+      "start": 1799.85,
+      "end": 1808.57,
+      "text": "Right. I mean, you know, if I look for information through ChatGPT, I see all kinds of websites cited and mentioned that I've never even heard of before.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1799"
+    },
+    {
+      "start": 1808.57,
+      "end": 1811.85,
+      "text": "And I think, you know, in some ways, okay, great.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1808"
+    },
+    {
+      "start": 1811.85,
+      "end": 1820.49,
+      "text": "If you're maybe a smaller website owner, but, you know, I think ultimately it it's, that's not a good thing for big publishers, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1811"
+    },
+    {
+      "start": 1821.53,
+      "end": 1824.49,
+      "text": "That have worked so hard to sort of be an authoritative source.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1821"
+    },
+    {
+      "start": 1824.89,
+      "end": 1827.21,
+      "text": "When you see those random sites, do you click on them?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1824"
+    },
+    {
+      "start": 1827.69,
+      "end": 1830.49,
+      "text": "No. So, no, you don't.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1827"
+    },
+    {
+      "start": 1830.49,
+      "end": 1843.15,
+      "text": "I don't. Well, also keep in mind as I'm talking to brands, um, they're also kind of caught up in this and wanting to position themselves as publishers in a way with their own blogs and their own AEO dedicated sites.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1830"
+    },
+    {
+      "start": 1843.23,
+      "end": 1851.23,
+      "text": "So in addition to having this, you know, stiff competition from other publishers, you've also got brands kind of positioning themselves here to take in some of that traffic as well.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1843"
+    },
+    {
+      "start": 1852.75,
+      "end": 1857.07,
+      "text": "So real. I actually do see a lot of brand pages cited in ChatGPT.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1852"
+    },
+    {
+      "start": 1857.15,
+      "end": 1860.67,
+      "text": "Yeah, for sure. Exactly.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1857"
+    },
+    {
+      "start": 1860.83,
+      "end": 1864.75,
+      "text": "Which if you're concerned about the quality of, you know, on the, on the internet, but.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1860"
+    },
+    {
+      "start": 1867.01,
+      "end": 1877.41,
+      "text": "Yeah, and so then I feel like a third case against publishers cutting off Google search is the Lehman Brothers case.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1867"
+    },
+    {
+      "start": 1877.81,
+      "end": 1881.57,
+      "text": "Of so you have Lehman Brothers, 2008 financial crisis.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1877"
+    },
+    {
+      "start": 1881.89,
+      "end": 1883.89,
+      "text": "It was the first one out of business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1881"
+    },
+    {
+      "start": 1884.37,
+      "end": 1890.13,
+      "text": "It was the casualty that effectively led to the other banks being saved.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1884"
+    },
+    {
+      "start": 1890.45,
+      "end": 1895.89,
+      "text": "But there had to be a casualty, it seemed like, for that to happen, for the government to act.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1890"
+    },
+    {
+      "start": 1896.25,
+      "end": 1926.65,
+      "text": "For everyone to, you know, come together and say, \"All right, we're going to give a bunch of taxpayer money to these banks to save these financial institutions, but not Lehman Brothers.\" So it feels like whether it's USA Today who's talked about cutting off Google, whether it's Reddit or Politico who reportedly are considering cutting off Google, it feels like, or if it's another publisher who does that, maybe those publishers do it, maybe those publishers don't make it though, but maybe",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1896"
+    },
+    {
+      "start": 1926.65,
+      "end": 1932.15,
+      "text": "that. Is the thing that brings Google to the table or gets regulators involved?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1926"
+    },
+    {
+      "start": 1932.15,
+      "end": 1942.23,
+      "text": "Of if you have a Reddit go down because they cut off Google, then someone notices and says, \"Okay, we got to do something about this.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1932"
+    },
+    {
+      "start": 1942.23,
+      "end": 1948.23,
+      "text": "We can't have a domino effect and see this with other websites.\" That's really interesting.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1942"
+    },
+    {
+      "start": 1948.23,
+      "end": 1954.23,
+      "text": "So it'll take like a martyr in order to sort of, you know, create real change.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1948"
+    },
+    {
+      "start": 1955.51,
+      "end": 1956.39,
+      "text": "Yeah, well, who wants to?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1955"
+    },
+    {
+      "start": 1956.47,
+      "end": 1958.23,
+      "text": "Who yeah, who wants to be that?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1956"
+    },
+    {
+      "start": 1959.75,
+      "end": 1961.27,
+      "text": "Or who can afford to be that?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1959"
+    },
+    {
+      "start": 1961.35,
+      "end": 1969.71,
+      "text": "Right. Yeah, yeah. Which I imagine there are some publishers who could afford to be that to a way.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1961"
+    },
+    {
+      "start": 1969.71,
+      "end": 1987.15,
+      "text": "You think of a CNN who has a business beyond Google or some of the other like big, you know, TV conglomerates like a Disney, an NBC Universal, even a New York Times that has a pretty strong direct subscriber business.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1969"
+    },
+    {
+      "start": 1988.03,
+      "end": 1991.95,
+      "text": "They're going to still take a hit, but they may be able to withstand that hit.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1988"
+    },
+    {
+      "start": 1993.27,
+      "end": 1994.63,
+      "text": "Yeah, that's really true.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1993"
+    },
+    {
+      "start": 1994.71,
+      "end": 1997.67,
+      "text": "Yeah. I wonder who'll be first.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1994"
+    },
+    {
+      "start": 1999.51,
+      "end": 2001.99,
+      "text": "I'm sure there's a ton of cases against there.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=1999"
+    },
+    {
+      "start": 2001.99,
+      "end": 2009.51,
+      "text": "You wrote a whole media briefing earlier this month on kind of the cases against publishers cutting off Google search.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2001"
+    },
+    {
+      "start": 2009.91,
+      "end": 2011.75,
+      "text": "Any big ones that we haven't covered?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2009"
+    },
+    {
+      "start": 2012.63,
+      "end": 2019.35,
+      "text": "Um, not necessarily. I feel like we've gone through a lot of the big ones.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2012"
+    },
+    {
+      "start": 2019.51,
+      "end": 2022.07,
+      "text": "Um, I'm trying to think.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2019"
+    },
+    {
+      "start": 2022.07,
+      "end": 2040.61,
+      "text": "Yeah, I, I mean I think, you know, just to go back to the content discovery element of all of this, which is, I think often people see the sort of adoption of, you know, AI search platforms and kind of take that to mean that, you know, is Google even going to be important anymore?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2022"
+    },
+    {
+      "start": 2040.61,
+      "end": 2043.73,
+      "text": "Like, why would we need Google if, if that were the case?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2040"
+    },
+    {
+      "start": 2044.05,
+      "end": 2072.21,
+      "text": "But when I talk to a lot of heads of SEO at, you know, different publishers, they still really value the relationship that they do have with Google in the sense of You know, again, those branded searches, you know, if someone's looking for you, but not necessarily typing in www.digitay.com, but is looking for your reporting or your take on something using Google as the channel for that, like by taking that away, you're actually kind of doing a disservice to your own audience.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2044"
+    },
+    {
+      "start": 2072.53,
+      "end": 2077.97,
+      "text": "And ultimately, isn't this all hopefully about, you know, your audience who's the backbone of your business?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2072"
+    },
+    {
+      "start": 2078.45,
+      "end": 2089.85,
+      "text": "So I think that to me is a very valid argument against blocking Google's crawlers because, you know, Then you're kind of taking away something from your own readership.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2078"
+    },
+    {
+      "start": 2092.01,
+      "end": 2099.77,
+      "text": "But then it kind of raises the question of like, is it really your readership if a person can't think to go to your website directly?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2092"
+    },
+    {
+      "start": 2101.12,
+      "end": 2103.68,
+      "text": "I don't know. I mean, how many websites do you go to directly a lot?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2101"
+    },
+    {
+      "start": 2105.76,
+      "end": 2107.04,
+      "text": "I'll go for a number actually.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2105"
+    },
+    {
+      "start": 2108.0,
+      "end": 2110.24,
+      "text": "Oh, okay. Sorry, sorry, Sarah.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2108"
+    },
+    {
+      "start": 2111.52,
+      "end": 2114.4,
+      "text": "But, but their search engines are generally garbage.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2111"
+    },
+    {
+      "start": 2114.64,
+      "end": 2124.64,
+      "text": "Yeah. So like, even Digiday, I will use Google to find Digiday articles because Digiday search engine leaves a lot to be desired, like most website search engines.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2114"
+    },
+    {
+      "start": 2124.64,
+      "end": 2128.8,
+      "text": "Yeah. Yeah, exactly. That's what I do too, because, because of what you're saying.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2124"
+    },
+    {
+      "start": 2128.8,
+      "end": 2132.0,
+      "text": "Like I don't love the search function on many websites.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2128"
+    },
+    {
+      "start": 2132.0,
+      "end": 2136.64,
+      "text": "So I use Google effectively as you know, as, as that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2132"
+    },
+    {
+      "start": 2136.64,
+      "end": 2152.24,
+      "text": "So I'm curious what whether we'll find any new cases for or cases against in a little under a month when Sarah, you and I will be at the DigiDay Publishing Summit, which I believe kicks off September 14th.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2136"
+    },
+    {
+      "start": 2152.32,
+      "end": 2160.56,
+      "text": "September 15th is when Cloudflare will be enabling blot blocking by default for new websites.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2152"
+    },
+    {
+      "start": 2160.56,
+      "end": 2164.08,
+      "text": "So very timely that we'll be having the event there.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2160"
+    },
+    {
+      "start": 2164.16,
+      "end": 2165.44,
+      "text": "What do you expect to be?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2164"
+    },
+    {
+      "start": 2165.94,
+      "end": 2171.38,
+      "text": "The level of conversation there is it going to be a lot of what we covered in this conversation?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2165"
+    },
+    {
+      "start": 2171.38,
+      "end": 2172.5,
+      "text": "Are you expecting new things?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2171"
+    },
+    {
+      "start": 2172.5,
+      "end": 2175.14,
+      "text": "Do you have new questions for the publishers that'll be in the room?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2172"
+    },
+    {
+      "start": 2175.38,
+      "end": 2190.18,
+      "text": "Yeah, I think this sort of debate that we're having here, I expect to be a huge topic of conversation at the publishing summit, especially because that, you know, Cloudflare sort of deadline, um, falls right at the same time.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2175"
+    },
+    {
+      "start": 2190.66,
+      "end": 2196.42,
+      "text": "I think ultimately, and I've heard this argument a lot ever since sort of the explosion of AI.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2190"
+    },
+    {
+      "start": 2197.12,
+      "end": 2202.16,
+      "text": "You know, larger publishers are in a very different camp than smaller ones.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2197"
+    },
+    {
+      "start": 2202.64,
+      "end": 2217.04,
+      "text": "Um, so, you know, and we're going to have a lot of larger ones on stage, so they'll be able to talk about this and be able to, you know, sort of give the pros and cons and, and, and talk very boldly about the potential to block Google's crawlers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2202"
+    },
+    {
+      "start": 2217.36,
+      "end": 2227.68,
+      "text": "I think if you're anyone smaller than that, um, unless you have a very, you know, specific business that's reliant on maybe newsletters or memberships or something like that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2217"
+    },
+    {
+      "start": 2228.32,
+      "end": 2234.4,
+      "text": "Um, it's going to be a lot harder for you to be able to talk as boldly, is my sort of prediction.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2228"
+    },
+    {
+      "start": 2234.4,
+      "end": 2236.88,
+      "text": "So we'll see. I'm, uh, what do you think, Tim?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2234"
+    },
+    {
+      "start": 2236.96,
+      "end": 2240.16,
+      "text": "Yeah. Well, I'm excited for the follow up.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2236"
+    },
+    {
+      "start": 2240.16,
+      "end": 2248.72,
+      "text": "So in October, Seb, you'll be at the our media strategies event with UK and European publishers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2240"
+    },
+    {
+      "start": 2248.72,
+      "end": 2260.08,
+      "text": "And one thing I'm curious to hear from you, Seb, when you're there and when you come back from that is if any of those publishers, especially the UK publishers, talk about.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2248"
+    },
+    {
+      "start": 2260.42,
+      "end": 2268.66,
+      "text": "Having used that opt out for Google that the CMA forced about, and what impact they've seen from that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2260"
+    },
+    {
+      "start": 2268.66,
+      "end": 2276.34,
+      "text": "Because Google's talked about testing it beyond the UK, but it hasn't said anything official for US publishers to be able to do that.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2268"
+    },
+    {
+      "start": 2277.22,
+      "end": 2291.22,
+      "text": "Yeah, 100%. So that will be one of the kind of big through line, um, sort of talking points that we'll be asking, you know, everyone from, you know, kind of John Roberts from sort of People Inc.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2277"
+    },
+    {
+      "start": 2291.3,
+      "end": 2293.38,
+      "text": "He'll be doing one of our keynote sessions.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2291"
+    },
+    {
+      "start": 2293.44,
+      "end": 2319.52,
+      "text": "To Christian Broughton, the CEO of The Independent, to sort of talk through, because you're right, I think that is going to be such a, a big through line throughout all of our reporting over the next kind of year, as the, um, kind of Google Zero question becomes even more prominent and backed up by an abundance of even more kind of data points and more sort of hot takes.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2293"
+    },
+    {
+      "start": 2320.4,
+      "end": 2341.0,
+      "text": "We'll be sort of using that event to, to, to, to talk to Publishers, CEOs, um, and the people really at the coalface of this sort of change, um, to get a handle on whether or not that is a, a consideration that they are actively sort of thinking almost as a follow up to this conversation that we've had, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2320"
+    },
+    {
+      "start": 2341.0,
+      "end": 2355.4,
+      "text": "If they have weighed up the cases kind of for and against making that call, like where, what did they decide and what's the timeline, um, like in terms of the, for them to sort of instigate the kind of course of action from there.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2341"
+    },
+    {
+      "start": 2355.4,
+      "end": 2358.32,
+      "text": "So, um, That'll be the kind of big thing.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2355"
+    },
+    {
+      "start": 2358.8,
+      "end": 2378.32,
+      "text": "Outside of that, a lot of it will revolve around, I'm sure what you guys are going to be talking about at your event next month, which is more about just how publishers are starting to turn a lot of the disruption that we've sort of been writing about, you know, over the last, what, 18 months or so into, into strategies, right?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2358"
+    },
+    {
+      "start": 2378.48,
+      "end": 2393.06,
+      "text": "Whether from sort of how they're thinking about how AI can help them with their, you know, kind of paywall strategies to, you know, kind of talking about, you know, the role of synthetic audiences into, when it comes to how they talk to, Or sell to sort of advertisers.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2378"
+    },
+    {
+      "start": 2393.46,
+      "end": 2398.1,
+      "text": "Maybe even we'll get an update on, you know, the kind of seller agent sort of topic.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2393"
+    },
+    {
+      "start": 2398.18,
+      "end": 2399.7,
+      "text": "So which I know you spoke to sort of.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2398"
+    },
+    {
+      "start": 2399.79,
+      "end": 2400.67,
+      "text": "Um, who was it?",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2399"
+    },
+    {
+      "start": 2400.67,
+      "end": 2435.79,
+      "text": "News UK about last this time sort of last year so yeah it it'll be an it'll be a great event, um, filled with a lot of senior execs from the great and the good of the sort of publishing industry, uh, and, uh, yeah hopefully some of the listeners I'll, I'll get to see them there we may have to have Sarah and Seb back on in October once we're on this other side of the i was just gonna say thank you guys so much, uh, for joining us and we'll see you here again soon thank you thank you Thanks",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2400"
+    },
+    {
+      "start": 2435.79,
+      "end": 2437.95,
+      "text": "for listening to this episode of the Digiday Podcast.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2435"
+    },
+    {
+      "start": 2438.11,
+      "end": 2442.59,
+      "text": "If you enjoyed it, please leave us a rating and a review on Apple Podcasts, Spotify, or wherever you're listening.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2438"
+    },
+    {
+      "start": 2443.07,
+      "end": 2446.19,
+      "text": "Get more from Digiday with our daily newsletter sent out each weekday morning.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2443"
+    },
+    {
+      "start": 2446.35,
+      "end": 2448.91,
+      "text": "Visit Digiday.com/newsletters to sign up.",
+      "link": "https://pdst.fm/e/traffic.megaphone.fm/DIGI6703303653.mp3#t=2446"
+    }
+  ]
+}

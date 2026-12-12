@@ -1,0 +1,2555 @@
+{
+  "id": "ep13",
+  "podcast": "The Rebooting Show",
+  "title": "Why AI could speed micropayments",
+  "page": "https://www.therebooting.com/podcast/s/the_rebooting_show/why_ai_could_speed_micropayments",
+  "audio_url": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3",
+  "published": "Thu, 09 Jul 2026 13:41:02 +0000",
+  "duration": 2566.6,
+  "segments": [
+    {
+      "start": 9.92,
+      "end": 11.36,
+      "text": "Welcome to the Rebooting Show.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=9"
+    },
+    {
+      "start": 11.36,
+      "end": 12.8,
+      "text": "This is a canned edition.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=11"
+    },
+    {
+      "start": 12.8,
+      "end": 16.08,
+      "text": "We are doing this from the PayPal Ads Studio.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=12"
+    },
+    {
+      "start": 16.08,
+      "end": 18.32,
+      "text": "They have a lovely studio just off the Quassette.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=16"
+    },
+    {
+      "start": 18.32,
+      "end": 21.68,
+      "text": "The cannot see it, but the C is right there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=18"
+    },
+    {
+      "start": 22.0,
+      "end": 24.16,
+      "text": "I'm joined by Cosmin N.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=22"
+    },
+    {
+      "start": 24.56,
+      "end": 27.28,
+      "text": "Cosmin is the CEO of SuperTab.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=24"
+    },
+    {
+      "start": 27.44,
+      "end": 34.48,
+      "text": "And Cosmin and I have talked over the years about one of my favorite topics, which is micropayments.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=27"
+    },
+    {
+      "start": 34.9,
+      "end": 47.14,
+      "text": "And one of the things that I, I always come back to is that, you know, a lot of times in publishing, there's this dichotomy that's artificial between it's either subscriptions or it's ads.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=34"
+    },
+    {
+      "start": 47.46,
+      "end": 52.82,
+      "text": "And, you know, both have their pluses, but they also have their minuses.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=47"
+    },
+    {
+      "start": 53.14,
+      "end": 60.26,
+      "text": "And can you just talk a little bit just to, to open up, like with your thinking around like that dichotomy?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=53"
+    },
+    {
+      "start": 61.54,
+      "end": 63.38,
+      "text": "Sure. Well, thanks for having me.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=61"
+    },
+    {
+      "start": 63.54,
+      "end": 68.3,
+      "text": "You've been very. vocal about micropayments, but also about like many other models.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=63"
+    },
+    {
+      "start": 68.38,
+      "end": 71.82,
+      "text": "You mean skeptical? Skeptical over the years and rightly so.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=68"
+    },
+    {
+      "start": 71.82,
+      "end": 72.94,
+      "text": "And I enjoy your show.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=71"
+    },
+    {
+      "start": 72.94,
+      "end": 77.34,
+      "text": "I saw how Doug was on your show talking about Doug Leeds, yes.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=72"
+    },
+    {
+      "start": 77.82,
+      "end": 79.34,
+      "text": "And there was an interesting one as well.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=77"
+    },
+    {
+      "start": 79.34,
+      "end": 87.82,
+      "text": "And what I like about your show is that you're always you you're less concerned about what doesn't really work, but more concerned about and with what works.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=79"
+    },
+    {
+      "start": 88.54,
+      "end": 91.42,
+      "text": "And, and so let's talk about some of those items today.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=88"
+    },
+    {
+      "start": 92.06,
+      "end": 94.22,
+      "text": "Let's maybe start by looking at where the market is today.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=92"
+    },
+    {
+      "start": 94.7,
+      "end": 100.58,
+      "text": "So over the last 20 months The world has changed more than over the last 20 years.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=94"
+    },
+    {
+      "start": 101.54,
+      "end": 106.74,
+      "text": "We literally went from building Lego structures to now building skyscrapers with AI.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=101"
+    },
+    {
+      "start": 107.78,
+      "end": 114.18,
+      "text": "And this has given birth to a new player in web ecosystem, and that's AI systems and agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=107"
+    },
+    {
+      "start": 115.06,
+      "end": 127.38,
+      "text": "What they do is they consume crazy amounts of content and data at an unprecedented scale and speed, but they don't watch ads, they don't subscribe, and they don't click.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=115"
+    },
+    {
+      "start": 128.4,
+      "end": 132.8,
+      "text": "So if that continues, the web as we know it today will die.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=128"
+    },
+    {
+      "start": 134.0,
+      "end": 141.36,
+      "text": "Simply because it cannot afford to have content providers who put out content without being compensated for it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=134"
+    },
+    {
+      "start": 141.68,
+      "end": 151.12,
+      "text": "Yeah. So if you want, picture content providers as supermarkets and AI agents and AI systems as chefs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=141"
+    },
+    {
+      "start": 152.08,
+      "end": 160.0,
+      "text": "Over the last few years, those chefs have been consuming crazy amounts of content, taking everything off the shelves, all the ingredients they needed.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=152"
+    },
+    {
+      "start": 160.54,
+      "end": 162.38,
+      "text": "But they didn't pay for it for most parts.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=160"
+    },
+    {
+      "start": 163.26,
+      "end": 171.26,
+      "text": "And now more and more supermarkets are closing doors and only allow you to pass through if you're willing to pay and, and, and buy their products.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=163"
+    },
+    {
+      "start": 172.06,
+      "end": 176.62,
+      "text": "But now it's not just the five big LLMs, not just the five big chefs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=172"
+    },
+    {
+      "start": 176.62,
+      "end": 182.62,
+      "text": "Now we're looking at a billion agents that are coming up, a billion small chefs, and they all want the same content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=176"
+    },
+    {
+      "start": 183.42,
+      "end": 189.26,
+      "text": "So what's going to happen is more and more supermarkets close down and only open for those who are willing to pay.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=183"
+    },
+    {
+      "start": 190.06,
+      "end": 196.08,
+      "text": "And over time, Those agents are not going to find any good content anymore, fresh content anymore.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=190"
+    },
+    {
+      "start": 196.72,
+      "end": 197.84,
+      "text": "And what are they going to do?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=196"
+    },
+    {
+      "start": 198.4,
+      "end": 199.76,
+      "text": "They're going for the dumpsters.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=198"
+    },
+    {
+      "start": 200.56,
+      "end": 205.36,
+      "text": "Yeah. And you and I will end up with stale bread and last week's salami.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=200"
+    },
+    {
+      "start": 205.92,
+      "end": 213.36,
+      "text": "Yeah. Which means if the AI, AI answers back to you and provides an answer, that answer will not be precise anymore.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=205"
+    },
+    {
+      "start": 213.52,
+      "end": 218.56,
+      "text": "The quality is going to deteriorate and you will not even find it out easily.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=213"
+    },
+    {
+      "start": 218.64,
+      "end": 221.2,
+      "text": "It's going to hallucinate in a confident way.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=218"
+    },
+    {
+      "start": 222.28,
+      "end": 234.44,
+      "text": "So that leads to the, you know, if, if you want the, the clear impression here that content providers are way more important than we think today.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=222"
+    },
+    {
+      "start": 234.84,
+      "end": 238.6,
+      "text": "AI needs great content to stay good.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=234"
+    },
+    {
+      "start": 239.24,
+      "end": 250.36,
+      "text": "Yeah. Now, when you look at what are the models that were traditionally used to monetize content, we had ads, we had subscriptions, and then we had the, the experiments with micropayments.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=239"
+    },
+    {
+      "start": 251.72,
+      "end": 256.28,
+      "text": "Ads don't work in AI because there's no real surface to show those to.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=251"
+    },
+    {
+      "start": 256.48,
+      "end": 265.76,
+      "text": "Bots to agents and to AI companies, they, they don't, they don't consume because the, the ads were predicated on attention, human attention.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=256"
+    },
+    {
+      "start": 266.0,
+      "end": 271.84,
+      "text": "Yeah. Do we, do we know that like agents will not be influenced by like sponsor content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=266"
+    },
+    {
+      "start": 271.92,
+      "end": 280.56,
+      "text": "Like, I mean, in that, I mean, there are some people who are saying, okay, you got to create like a, a version of your site for agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=271"
+    },
+    {
+      "start": 281.04,
+      "end": 287.84,
+      "text": "And the idea is you can use, you can introduce the agents, the sponsor content and influence.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=281"
+    },
+    {
+      "start": 288.26,
+      "end": 292.26,
+      "text": "You know, AEO, Answer Engine Optimization, or GEO.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=288"
+    },
+    {
+      "start": 292.26,
+      "end": 294.18,
+      "text": "I don't think we've decided which one it is.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=292"
+    },
+    {
+      "start": 294.98,
+      "end": 297.86,
+      "text": "Well, I think the results or the verdict is still out.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=294"
+    },
+    {
+      "start": 298.18,
+      "end": 299.54,
+      "text": "I, I, I just think that the web.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=298"
+    },
+    {
+      "start": 300.03,
+      "end": 302.75,
+      "text": "It was never built for machine consumption at scale.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=300"
+    },
+    {
+      "start": 302.75,
+      "end": 305.63,
+      "text": "It was built for human attention and, and human commitment.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=302"
+    },
+    {
+      "start": 306.11,
+      "end": 311.63,
+      "text": "And we monetize attention with ads traditionally and we monetize commitment with subscriptions.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=306"
+    },
+    {
+      "start": 312.19,
+      "end": 318.35,
+      "text": "Assuming that AI ads will not work as properly for agents, you might get redirected somewhere.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=312"
+    },
+    {
+      "start": 318.59,
+      "end": 326.27,
+      "text": "Your decision might be influenced, but it's not going to happen probably at the same scale as it happened today with humans.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=318"
+    },
+    {
+      "start": 327.47,
+      "end": 331.87,
+      "text": "Now for subscriptions, don't subscriptions don't work properly in AI.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=327"
+    },
+    {
+      "start": 332.61,
+      "end": 346.37,
+      "text": "Because if you want to picture all you can eat restaurant and, and, and then, you know, as an all you can eat restaurant, you can stock up for the weekend because you know how many people are going to approximately show up to your restaurant.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=332"
+    },
+    {
+      "start": 346.77,
+      "end": 354.61,
+      "text": "And at 11 o'clock when you open up, imagine 10 buses full of hungry basketball players to invade your restaurant all over your buffet.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=346"
+    },
+    {
+      "start": 355.01,
+      "end": 357.33,
+      "text": "When they're done, the next 10 buses arrive.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=355"
+    },
+    {
+      "start": 357.57,
+      "end": 359.81,
+      "text": "And when those are done, the next one arrives.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=357"
+    },
+    {
+      "start": 360.21,
+      "end": 366.77,
+      "text": "So we've created with agents and with AI companies a new category of eaters that never stop.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=360"
+    },
+    {
+      "start": 368.01,
+      "end": 371.85,
+      "text": "And subscription models were never built for those.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=368"
+    },
+    {
+      "start": 371.93,
+      "end": 383.45,
+      "text": "Subscriptions model models live of, you know, people forget to cancel their subscriptions, people get a lot of value out of that, but actually they never, they never consume more than what they're paying for.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=371"
+    },
+    {
+      "start": 383.93,
+      "end": 388.33,
+      "text": "Right. Yeah. So in and then you have micropayments.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=383"
+    },
+    {
+      "start": 388.41,
+      "end": 395.93,
+      "text": "And micropayments traditionally were trying to monetize the 97, 98%, 99% of people who never subscribe.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=388"
+    },
+    {
+      "start": 396.89,
+      "end": 400.01,
+      "text": "Which is the ultimate flaw of subscription models, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=396"
+    },
+    {
+      "start": 400.01,
+      "end": 413.91,
+      "text": "Like, I mean, this was always my problem with Substack in that the idea that you should only make money off of 3% of your audience, that that is the only value that you would realize.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=400"
+    },
+    {
+      "start": 413.91,
+      "end": 423.67,
+      "text": "I'm like, surely there must be some value that is created for the other 97% that can, that, you know, you can, you create value and then you extract some of that value.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=413"
+    },
+    {
+      "start": 424.15,
+      "end": 427.99,
+      "text": "And advertising, you know, sometimes that's the right model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=424"
+    },
+    {
+      "start": 427.99,
+      "end": 429.43,
+      "text": "Sometimes it's not the model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=427"
+    },
+    {
+      "start": 430.07,
+      "end": 431.51,
+      "text": "But with agents, it's totally different.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=430"
+    },
+    {
+      "start": 431.51,
+      "end": 442.79,
+      "text": "And also like, you know, one stat is, You know, Cloudflare has has said that we've crossed where bots are now like the majority of traffic versus humans.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=431"
+    },
+    {
+      "start": 442.79,
+      "end": 449.11,
+      "text": "So we already are moving into an internet that is majority non-human.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=442"
+    },
+    {
+      "start": 449.75,
+      "end": 455.27,
+      "text": "Yeah, and they expect very simple, fast transactions.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=449"
+    },
+    {
+      "start": 455.59,
+      "end": 459.19,
+      "text": "They need a specific type of content for a specific purpose.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=455"
+    },
+    {
+      "start": 459.67,
+      "end": 462.55,
+      "text": "And what they expect to see in the future is what are the terms?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=459"
+    },
+    {
+      "start": 462.55,
+      "end": 467.39,
+      "text": "What's the price? And if you agree, then they can get the content and that's it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=462"
+    },
+    {
+      "start": 467.79,
+      "end": 469.23,
+      "text": "They, they can use the content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=467"
+    },
+    {
+      "start": 469.87,
+      "end": 470.83,
+      "text": "So there's a lot.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=469"
+    },
+    {
+      "start": 471.31,
+      "end": 473.71,
+      "text": "The, the web itself has changed.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=471"
+    },
+    {
+      "start": 473.87,
+      "end": 478.11,
+      "text": "So now micropayments are not only getting a second chance.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=473"
+    },
+    {
+      "start": 478.11,
+      "end": 481.71,
+      "text": "It's almost like micropayments have been early for humans for 20 years.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=478"
+    },
+    {
+      "start": 481.95,
+      "end": 495.95,
+      "text": "Yeah. Well, to be, to be fair in my skepticism, it was always couched with that micropayments are an idea that is inevitable, that it must happen because of the reasons I said.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=481"
+    },
+    {
+      "start": 496.43,
+      "end": 497.31,
+      "text": "I, I just said.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=496"
+    },
+    {
+      "start": 497.61,
+      "end": 520.41,
+      "text": "It was always never the right time, like after, like, you know, but maybe I, I think you make a very compelling case that with agents, it is completely different because publishers, I believe, like, let's just say, like, what was publisher, what were publishers hesitancies like when it came to micropayments for Yumi?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=497"
+    },
+    {
+      "start": 521.61,
+      "end": 524.73,
+      "text": "Mostly cannibalization of the subscription models, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=521"
+    },
+    {
+      "start": 524.73,
+      "end": 528.97,
+      "text": "If I do this, is this going to eat up some of my subscription revenue?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=524"
+    },
+    {
+      "start": 529.75,
+      "end": 536.47,
+      "text": "And we were able to actually show for the customers that we had, we had like 200 customers in Europe and, and ten twenty in the United States.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=529"
+    },
+    {
+      "start": 536.87,
+      "end": 543.35,
+      "text": "We were able to show that you increase revenue from subscriptions in average by about 10%.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=536"
+    },
+    {
+      "start": 544.79,
+      "end": 552.79,
+      "text": "And that's because people find they understand the, the, the value of your content and then they commit to something that's more economical for them.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=544"
+    },
+    {
+      "start": 553.59,
+      "end": 561.35,
+      "text": "So people are not against subscriptions, they are against being pushed into a corner before it's, it's, it's time for it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=553"
+    },
+    {
+      "start": 562.17,
+      "end": 569.05,
+      "text": "So we had an interesting experiment with, with an AI customer where we are powering their, their entire payment method, payment models.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=562"
+    },
+    {
+      "start": 569.85,
+      "end": 578.73,
+      "text": "And they are reaching 19.7% conversion of people who started using SuperTab into subscribers over four months.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=569"
+    },
+    {
+      "start": 579.93,
+      "end": 582.33,
+      "text": "But it takes three to four months to get them there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=579"
+    },
+    {
+      "start": 582.65,
+      "end": 589.77,
+      "text": "Yeah. Because people understand the value of the content and then they, they are hooked and then it's easier and more economical for them to, to jump onto that.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=582"
+    },
+    {
+      "start": 590.17,
+      "end": 594.33,
+      "text": "So the main reason why publishers push back was the fear of cannibalization.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=590"
+    },
+    {
+      "start": 594.33,
+      "end": 596.39,
+      "text": "Right. But that doesn't exist.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=594"
+    },
+    {
+      "start": 596.47,
+      "end": 597.19,
+      "text": "That's what I'm saying.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=596"
+    },
+    {
+      "start": 597.19,
+      "end": 599.91,
+      "text": "It's like, it doesn't exist with this emergency.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=597"
+    },
+    {
+      "start": 600.39,
+      "end": 605.19,
+      "text": "Agent space, because I mean, you're talking about like a billion agents and agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=600"
+    },
+    {
+      "start": 606.07,
+      "end": 614.63,
+      "text": "I feel like even though you walk up and down the closet and like I see a little agent, agent, agent, agent, like, I mean, a lot of ad tech people are claiming agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=606"
+    },
+    {
+      "start": 614.63,
+      "end": 616.23,
+      "text": "So I think, I don't know.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=614"
+    },
+    {
+      "start": 616.23,
+      "end": 624.15,
+      "text": "I mean, I might want to, I might want to check on that exactly, but we're still very early with consumer adoption of agents, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=616"
+    },
+    {
+      "start": 624.15,
+      "end": 630.63,
+      "text": "Because I think one of the questions would be like, how, how big right now is, you know, the agent market?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=624"
+    },
+    {
+      "start": 630.63,
+      "end": 632.87,
+      "text": "There's clearly a lot of bots out there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=630"
+    },
+    {
+      "start": 633.37,
+      "end": 647.45,
+      "text": "One of the things that we've seen, if you think about like with the, with the, the big AI providers, or just anyone using AI, like, you know, we've seen like the token, the amount of tokens they're burning through go massively through the roof, like companies, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=633"
+    },
+    {
+      "start": 647.85,
+      "end": 655.53,
+      "text": "And a lot of it to me, maybe says an American, it reminds me of like how Americans like have like the air conditioning on and the doors open, you know?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=647"
+    },
+    {
+      "start": 656.49,
+      "end": 666.45,
+      "text": "That's the same way like American businesses, I feel like have been adopting like AI and that like now they're starting to figure out like, okay, We've got to route this to the right model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=656"
+    },
+    {
+      "start": 666.45,
+      "end": 670.45,
+      "text": "We don't have to use the most expensive thing at the at the same time.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=666"
+    },
+    {
+      "start": 670.61,
+      "end": 674.77,
+      "text": "So it's obviously an area that is going to mature.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=670"
+    },
+    {
+      "start": 675.17,
+      "end": 677.09,
+      "text": "But like, why do you think that?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=675"
+    },
+    {
+      "start": 677.33,
+      "end": 682.93,
+      "text": "I think the initial reaction to AI was, and this is typical.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=677"
+    },
+    {
+      "start": 682.93,
+      "end": 686.45,
+      "text": "I feel like publishing, it's always fighting the last war.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=682"
+    },
+    {
+      "start": 686.77,
+      "end": 691.73,
+      "text": "It was always fighting over the training because it felt wrong.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=686"
+    },
+    {
+      "start": 692.13,
+      "end": 696.37,
+      "text": "It felt like someone came into the supermarket, took everything off the shelves.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=692"
+    },
+    {
+      "start": 696.75,
+      "end": 703.39,
+      "text": "And then went and like, you know, opened up an alternative, like a restaurant where it's like, no, no, you don't need to go to the supermarket.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=696"
+    },
+    {
+      "start": 703.39,
+      "end": 704.67,
+      "text": "You don't need to cook it yourself.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=703"
+    },
+    {
+      "start": 704.67,
+      "end": 708.59,
+      "text": "We've got all the stuff like here and we've already done it for you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=704"
+    },
+    {
+      "start": 709.07,
+      "end": 714.67,
+      "text": "And that feels like moral injury, not to mention financial injury.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=709"
+    },
+    {
+      "start": 715.71,
+      "end": 720.43,
+      "text": "But that's finished. Well, I mean, it's like baking bread.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=715"
+    },
+    {
+      "start": 720.59,
+      "end": 722.11,
+      "text": "The, the bread has been baked.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=720"
+    },
+    {
+      "start": 722.59,
+      "end": 724.35,
+      "text": "Yeah. And you cannot unbake bread.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=722"
+    },
+    {
+      "start": 724.35,
+      "end": 728.19,
+      "text": "You cannot say, take the, you know, take the salt out of it for me, please.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=724"
+    },
+    {
+      "start": 728.27,
+      "end": 735.03,
+      "text": "It's done. So, so now the next frontier is, and I think it always was the right frontier, it's grounding.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=728"
+    },
+    {
+      "start": 736.15,
+      "end": 737.83,
+      "text": "Explain grounding for this, Dylan.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=736"
+    },
+    {
+      "start": 737.99,
+      "end": 748.63,
+      "text": "So grounding is when the LLM reaches out to the web to find new information, accurate information to inform its answer be before it's playing something back to you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=737"
+    },
+    {
+      "start": 748.95,
+      "end": 757.27,
+      "text": "So for example, if let's start by illustrating how, how an LLM would work if you just work, work it locally.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=748"
+    },
+    {
+      "start": 757.35,
+      "end": 762.81,
+      "text": "So if you download an LLM, And run it locally without any access to the web.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=757"
+    },
+    {
+      "start": 763.85,
+      "end": 766.81,
+      "text": "It can tell you everything about molecular biology.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=763"
+    },
+    {
+      "start": 767.29,
+      "end": 773.45,
+      "text": "It would take, it would tell you everything about how to can, you know, drink water, change a tire, do all those things.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=767"
+    },
+    {
+      "start": 774.01,
+      "end": 778.49,
+      "text": "But what it cannot tell you is whether the restaurant next door is open or not.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=774"
+    },
+    {
+      "start": 778.65,
+      "end": 784.25,
+      "text": "It cannot tell you whether the Knicks have won or lost the, the, the game or not.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=778"
+    },
+    {
+      "start": 784.81,
+      "end": 793.77,
+      "text": "Because it doesn't have access to the web and through the web to the latest information that informs, informs what what's right and what's, what's not right.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=784"
+    },
+    {
+      "start": 794.21,
+      "end": 798.85,
+      "text": "So think of it as a professor who knows everything and you just lock him up in a cave.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=794"
+    },
+    {
+      "start": 799.49,
+      "end": 801.65,
+      "text": "Yeah. Right? He knows everything.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=799"
+    },
+    {
+      "start": 801.65,
+      "end": 804.45,
+      "text": "He's the smartest, but the most clueless, like in some ways.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=801"
+    },
+    {
+      "start": 804.85,
+      "end": 807.89,
+      "text": "Right? He has all the information that he needs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=804"
+    },
+    {
+      "start": 807.89,
+      "end": 811.65,
+      "text": "He has knowledge, but what he doesn't have is access to reality.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=807"
+    },
+    {
+      "start": 812.29,
+      "end": 815.57,
+      "text": "Right? So grounding provides that access to reality.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=812"
+    },
+    {
+      "start": 816.37,
+      "end": 827.81,
+      "text": "And if you monetize or aim to monetize at grounding, it means you can charge a very small fee every time when the AI reaches out to you to grab the content that informs its answers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=816"
+    },
+    {
+      "start": 828.27,
+      "end": 836.99,
+      "text": "Yeah. So there's been this idea also that's been popular of, okay, we need to establish leverage in any negotiation.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=828"
+    },
+    {
+      "start": 837.23,
+      "end": 844.59,
+      "text": "You need leverage. Last year here at Cannes, I did a podcast with, with Neil Vogel, CEO of People Inc.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=837"
+    },
+    {
+      "start": 845.15,
+      "end": 847.47,
+      "text": "And Neil was saying, it's very simple.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=845"
+    },
+    {
+      "start": 847.47,
+      "end": 848.91,
+      "text": "We got to like create leverage.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=847"
+    },
+    {
+      "start": 849.23,
+      "end": 853.07,
+      "text": "And that was like basically saying, we're going to block the bots.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=849"
+    },
+    {
+      "start": 853.39,
+      "end": 856.19,
+      "text": "Okay? And it was like the underpants.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=853"
+    },
+    {
+      "start": 856.19,
+      "end": 859.55,
+      "text": "No, it was like step one, block the bots.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=856"
+    },
+    {
+      "start": 860.13,
+      "end": 861.65,
+      "text": "You know, step three is profit.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=860"
+    },
+    {
+      "start": 861.97,
+      "end": 863.81,
+      "text": "Step two is Johnny question mark.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=861"
+    },
+    {
+      "start": 864.77,
+      "end": 868.77,
+      "text": "These AI engines had created, they'd done a few deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=864"
+    },
+    {
+      "start": 868.77,
+      "end": 869.97,
+      "text": "They'd done some deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=868"
+    },
+    {
+      "start": 869.97,
+      "end": 875.57,
+      "text": "Like Google is not, Google will not separate its crawler, but OpenAI has cut a few deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=869"
+    },
+    {
+      "start": 875.81,
+      "end": 894.29,
+      "text": "This always seemed to me to be more of almost like PR in some ways because obviously these engines, first of all, it's going to be when you're talking about a billion agents, we're not just talking about like a couple of like, you know, massive frontier labs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=875"
+    },
+    {
+      "start": 894.57,
+      "end": 898.25,
+      "text": "We're talking about is a giant ecosystem, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=894"
+    },
+    {
+      "start": 898.57,
+      "end": 899.85,
+      "text": "And so you're never going to be able to.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=898"
+    },
+    {
+      "start": 899.94,
+      "end": 903.3,
+      "text": "To cut all these deals, how, how is anyone going to be able to cut these deals, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=899"
+    },
+    {
+      "start": 904.42,
+      "end": 907.06,
+      "text": "So, let's take this one step back.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=904"
+    },
+    {
+      "start": 907.06,
+      "end": 917.22,
+      "text": "What, what we've seen, what we are seeing in the market right now, are a lot of lawsuits and a lot of, you know, anger, which are all, you know, justified actions.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=907"
+    },
+    {
+      "start": 917.3,
+      "end": 935.4,
+      "text": "And then you see those coalitions between publishers, where they're like the Spur Coalition and others, where they're bringing together publishers who are trying to orchestrate their demands with one voice and get leverage, because you, you, you spoke about leverage now Leverage is not a business model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=917"
+    },
+    {
+      "start": 936.04,
+      "end": 940.44,
+      "text": "So I believe when you, when you're, it's a good episode title right there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=936"
+    },
+    {
+      "start": 940.68,
+      "end": 947.64,
+      "text": "She's been so when you think about those, those losses that are happening is what they have achieved is they have gotten AI to the table.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=940"
+    },
+    {
+      "start": 949.08,
+      "end": 953.56,
+      "text": "But being at the table and winning at the table are two separate things.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=949"
+    },
+    {
+      "start": 953.56,
+      "end": 961.64,
+      "text": "Yeah. So what, what I, what I think is happening is they're trying to extract money out of AI companies.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=953"
+    },
+    {
+      "start": 961.64,
+      "end": 966.92,
+      "text": "I think extracting money out of meaningful revenues out of those AI companies.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=961"
+    },
+    {
+      "start": 967.54,
+      "end": 971.94,
+      "text": "Is probably going to be very difficult on a structural level.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=967"
+    },
+    {
+      "start": 972.34,
+      "end": 975.22,
+      "text": "Let me, let me talk you through, through this by the numbers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=972"
+    },
+    {
+      "start": 975.86,
+      "end": 981.78,
+      "text": "AI right now optimizes for two things: distribution and unit economics.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=975"
+    },
+    {
+      "start": 982.82,
+      "end": 992.98,
+      "text": "They want everyone to use their systems, and they need to make sure that the cost of what they are servicing doesn't exceed its value.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=982"
+    },
+    {
+      "start": 994.02,
+      "end": 996.9,
+      "text": "Because if that happens, their business model is dead in the waters.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=994"
+    },
+    {
+      "start": 997.72,
+      "end": 1005.72,
+      "text": "If you do the math, if you look at OpenAI's numbers, which they published a few days ago, thirty-four billion dollars in cost for 2025.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=997"
+    },
+    {
+      "start": 1006.52,
+      "end": 1010.28,
+      "text": "They had a thirty billion dollar, uh, accounting charge.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1006"
+    },
+    {
+      "start": 1011.08,
+      "end": 1019.0,
+      "text": "They had thirteen billion in revenue, and they ended the year with like burning through eight billion of cash.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1011"
+    },
+    {
+      "start": 1019.8,
+      "end": 1026.36,
+      "text": "It's very difficult to extract a meaningful check out of someone who's burning through eight billion dollars.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1019"
+    },
+    {
+      "start": 1027.72,
+      "end": 1031.08,
+      "text": "And what you're going to achieve is that they're going to fight it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1027"
+    },
+    {
+      "start": 1032.12,
+      "end": 1037.48,
+      "text": "They're going to substitute your content and they are going to try to find ways around your content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1032"
+    },
+    {
+      "start": 1038.52,
+      "end": 1041.64,
+      "text": "So the question is, how do you change this?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1038"
+    },
+    {
+      "start": 1041.72,
+      "end": 1042.68,
+      "text": "How do you make?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1041"
+    },
+    {
+      "start": 1043.4,
+      "end": 1047.08,
+      "text": "There's like whitelist and blacklist approaches that people are trying.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1043"
+    },
+    {
+      "start": 1047.88,
+      "end": 1053.16,
+      "text": "Well, you, you, you would want to become part of their, uh, you want to become a line in their revenue.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1047"
+    },
+    {
+      "start": 1053.8,
+      "end": 1056.04,
+      "text": "Right. Not a line in their, in their process.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1053"
+    },
+    {
+      "start": 1056.04,
+      "end": 1059.32,
+      "text": "I mean, the ideal is there's a, there's a line for compute.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1056"
+    },
+    {
+      "start": 1059.96,
+      "end": 1066.68,
+      "text": "And there's a line for, I guess, they'll, they'll probably call it like data or something like this, but I know the rest of us will call it content or journals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1059"
+    },
+    {
+      "start": 1066.92,
+      "end": 1071.64,
+      "text": "Yeah, if you just continue by the numbers, like just imagine we get all those lawsuits settled.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1066"
+    },
+    {
+      "start": 1071.72,
+      "end": 1073.8,
+      "text": "What could be an amount that could make sense?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1071"
+    },
+    {
+      "start": 1073.96,
+      "end": 1075.4,
+      "text": "Is it a billion dollars?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1073"
+    },
+    {
+      "start": 1075.56,
+      "end": 1077.48,
+      "text": "It could be, you know, two billion dollars.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1075"
+    },
+    {
+      "start": 1077.48,
+      "end": 1087.24,
+      "text": "Let's say. If you take 10,000 newsrooms and now divide those two billion by 10,000 newsrooms, you end up with $200,000 per newsroom.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1077"
+    },
+    {
+      "start": 1087.72,
+      "end": 1089.96,
+      "text": "That's not, and that this is a one-time check.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1087"
+    },
+    {
+      "start": 1090.52,
+      "end": 1091.72,
+      "text": "This is not really enough.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1090"
+    },
+    {
+      "start": 1092.12,
+      "end": 1105.96,
+      "text": "So the shift that needs to happen and will happen probably, this is what I, I believe, is going to be to the, the switch be from, from, from being a cost generating event to being a revenue generating event.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1092"
+    },
+    {
+      "start": 1106.36,
+      "end": 1115.8,
+      "text": "Yeah. To be part of their revenue stack, as you said, you have a line item for, for publisher costs and you monetize the grounding.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1106"
+    },
+    {
+      "start": 1115.88,
+      "end": 1121.48,
+      "text": "Every time the AI needs your content, they pay you a very small fee.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1115"
+    },
+    {
+      "start": 1121.48,
+      "end": 1126.22,
+      "text": "Yeah. That compounds over time and their revenue grow, your revenue grows.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1121"
+    },
+    {
+      "start": 1126.22,
+      "end": 1127.42,
+      "text": "Well, I think that's the important.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1126"
+    },
+    {
+      "start": 1127.42,
+      "end": 1135.42,
+      "text": "It's like inevitably for this to be sustainable and long term, you're going to have to be business partners.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1127"
+    },
+    {
+      "start": 1135.58,
+      "end": 1137.66,
+      "text": "Like you're just going to have to cut a deal.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1135"
+    },
+    {
+      "start": 1138.22,
+      "end": 1142.78,
+      "text": "Too bad. So sad about the, uh, you know, what went on with how these models were built.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1138"
+    },
+    {
+      "start": 1142.78,
+      "end": 1146.86,
+      "text": "That is finished. You cannot put the toothpaste back in the tube.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1142"
+    },
+    {
+      "start": 1146.86,
+      "end": 1153.58,
+      "text": "Choose your cliche. But in order to, to be business partners, you have to align yourself, your interests, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1146"
+    },
+    {
+      "start": 1153.58,
+      "end": 1155.74,
+      "text": "And, and honestly, I go back to.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1153"
+    },
+    {
+      "start": 1156.1,
+      "end": 1161.14,
+      "text": "The ad-based internet with Google and all the distribution challenges that were going on right now.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1156"
+    },
+    {
+      "start": 1161.22,
+      "end": 1163.54,
+      "text": "Now, broadly, the interests were aligned.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1161"
+    },
+    {
+      "start": 1163.54,
+      "end": 1168.74,
+      "text": "Google wanted to send traffic because they monetized that traffic, by the way, with its ad tech.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1163"
+    },
+    {
+      "start": 1168.74,
+      "end": 1176.74,
+      "text": "This was not like, you know, they weren't running like a charity with it being like, you know, they might have like said that publicly, but that was not the case.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1168"
+    },
+    {
+      "start": 1177.14,
+      "end": 1190.3,
+      "text": "But then their interests sort of didn't, and we're seeing this, you know, they're, the interests of publishers and I'll pick on Google, but like, and Google have You know, they've broken apart a little bit and, and that is a reality.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1177"
+    },
+    {
+      "start": 1190.3,
+      "end": 1194.38,
+      "text": "So I think one of the, so how do you align those interests?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1190"
+    },
+    {
+      "start": 1194.38,
+      "end": 1199.74,
+      "text": "I guess? Well, I think first you need to understand that you, you can't tax.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1194"
+    },
+    {
+      "start": 1199.94,
+      "end": 1201.62,
+      "text": "Input into being valuable.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1199"
+    },
+    {
+      "start": 1202.58,
+      "end": 1209.54,
+      "text": "But if you make it easy enough for both partners to license from one another, then you have a business model there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1202"
+    },
+    {
+      "start": 1209.78,
+      "end": 1212.74,
+      "text": "So you need an economic model and you need the rails.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1209"
+    },
+    {
+      "start": 1213.06,
+      "end": 1220.26,
+      "text": "You need both. The technology, the rails need to be available and the economic model that supports those rails need to be needs to be available as well.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1213"
+    },
+    {
+      "start": 1220.9,
+      "end": 1233.7,
+      "text": "But let me go back because you mentioned Google and Google is actually pretty interesting because they are setting the precedent for a model that has worked in the past and that's very related to what I'm suggesting now, which is YouTube.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1220"
+    },
+    {
+      "start": 1234.72,
+      "end": 1243.44,
+      "text": "Remember when YouTube in 2007 said we are going to share revenue with publishers and we're going to we invite publishers to be part of, of YouTube?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1234"
+    },
+    {
+      "start": 1243.68,
+      "end": 1247.6,
+      "text": "Publishers didn't like it because they feared cannibalization.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1243"
+    },
+    {
+      "start": 1248.88,
+      "end": 1251.68,
+      "text": "The typical analog dollars for digital pennies.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1248"
+    },
+    {
+      "start": 1252.56,
+      "end": 1262.0,
+      "text": "But then what happened is Google or YouTube changed the dynamics of the game by inviting publishers to participate in it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1252"
+    },
+    {
+      "start": 1262.16,
+      "end": 1267.44,
+      "text": "So they got attribution, they got all the analytics, they got revenue share.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1262"
+    },
+    {
+      "start": 1268.12,
+      "end": 1271.24,
+      "text": "And in the next three years or so, not much happened.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1268"
+    },
+    {
+      "start": 1271.24,
+      "end": 1273.8,
+      "text": "So revenues were very modest in the first three years.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1271"
+    },
+    {
+      "start": 1274.28,
+      "end": 1276.68,
+      "text": "They were small in the next three years.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1274"
+    },
+    {
+      "start": 1277.08,
+      "end": 1283.48,
+      "text": "And then they started to re-regrow into what is today a $22 billion payout market to publishers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1277"
+    },
+    {
+      "start": 1283.8,
+      "end": 1293.4,
+      "text": "Right. So YouTube has set the precedent that it works if you have content providers as a line in your revenue model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1283"
+    },
+    {
+      "start": 1294.04,
+      "end": 1298.68,
+      "text": "So talk me through now how this will be done.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1294"
+    },
+    {
+      "start": 1299.0,
+      "end": 1301.16,
+      "text": "Like how these rails will be set.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1299"
+    },
+    {
+      "start": 1301.68,
+      "end": 1304.96,
+      "text": "Because there are, like I mentioned, Cloudflare.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1301"
+    },
+    {
+      "start": 1305.04,
+      "end": 1311.68,
+      "text": "There there's people at the CDN level who say that they're going to, you know, intercept.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1305"
+    },
+    {
+      "start": 1311.68,
+      "end": 1321.52,
+      "text": "And then I think in the underpants gnome sort of thing, the, the step two is sort of unclear where the marketplace, where the transactions are going to take place.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1311"
+    },
+    {
+      "start": 1321.92,
+      "end": 1327.2,
+      "text": "Because there isn't, as far as I can tell, a lot of transactions taking place.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1321"
+    },
+    {
+      "start": 1327.44,
+      "end": 1334.8,
+      "text": "Like whether it's through Cloudflare, whether it's through, through Tolbit, like it doesn't seem like there's a ton of transactions taking place.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1327"
+    },
+    {
+      "start": 1335.44,
+      "end": 1341.52,
+      "text": "No, I think the market is right now in the phase of creating the ecosystem.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1335"
+    },
+    {
+      "start": 1341.92,
+      "end": 1349.04,
+      "text": "So you have a variety of players that now show up and they all take parts of this ecosystem.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1341"
+    },
+    {
+      "start": 1349.6,
+      "end": 1366.0,
+      "text": "When I mean Rails is, what I mean is you need a technical and technological infrastructure for content providers to sell access to rights-cleared content in a very simple way to AI companies, but also to agents, which means automation.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1349"
+    },
+    {
+      "start": 1366.32,
+      "end": 1371.6,
+      "text": "You cannot have a human in the middle when you're discussing for when you when you're selling content to, to agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1366"
+    },
+    {
+      "start": 1372.72,
+      "end": 1380.88,
+      "text": "And then on the other side, you need also protocols in the infrastructure for AI companies to be able to play back information to the content provider.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1372"
+    },
+    {
+      "start": 1381.6,
+      "end": 1384.0,
+      "text": "So all those things are happening right now.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1381"
+    },
+    {
+      "start": 1384.16,
+      "end": 1397.36,
+      "text": "You have the RSL protocol, really simple licensing, which enables you to claim your rights, to assert your rights and tell the AI what is it able to do with your content or not.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1384"
+    },
+    {
+      "start": 1397.92,
+      "end": 1400.36,
+      "text": "So You do you allow grounding?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1397"
+    },
+    {
+      "start": 1400.36,
+      "end": 1402.76,
+      "text": "Do you allow, do you allow caching?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1400"
+    },
+    {
+      "start": 1402.76,
+      "end": 1403.88,
+      "text": "Do you allow training?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1402"
+    },
+    {
+      "start": 1404.28,
+      "end": 1407.32,
+      "text": "What do you allow the AI to do with your content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1404"
+    },
+    {
+      "start": 1408.68,
+      "end": 1410.12,
+      "text": "And I'll talk about that in a second.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1408"
+    },
+    {
+      "start": 1411.24,
+      "end": 1416.6,
+      "text": "Then you have protocols which enable the AI to express its intent.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1411"
+    },
+    {
+      "start": 1417.16,
+      "end": 1419.88,
+      "text": "What does it plan to do with your content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1417"
+    },
+    {
+      "start": 1420.68,
+      "end": 1423.32,
+      "text": "That's the COMP protocol provided by IAB.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1420"
+    },
+    {
+      "start": 1424.2,
+      "end": 1432.28,
+      "text": "And then you have those new protocols that are now being pushed into the market by the Spur Coalition, like the Content Telemetry.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1424"
+    },
+    {
+      "start": 1433.12,
+      "end": 1439.52,
+      "text": "Standard, which enables the AI to tell the content provider what it has done with the content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1433"
+    },
+    {
+      "start": 1439.92,
+      "end": 1447.04,
+      "text": "So now you have a whole loop that is a transactional unit that that facilitates a transactional unit right there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1439"
+    },
+    {
+      "start": 1447.92,
+      "end": 1449.52,
+      "text": "Okay. So that's one level.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1447"
+    },
+    {
+      "start": 1449.6,
+      "end": 1455.52,
+      "text": "The standards that enable the information to travel between parties so that everybody's informed about what's important.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1449"
+    },
+    {
+      "start": 1455.92,
+      "end": 1461.2,
+      "text": "Then secondly, you need the right gates to open and close access to those who pay or don't pay.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1455"
+    },
+    {
+      "start": 1461.44,
+      "end": 1463.28,
+      "text": "I mentioned before the supermarkets.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1461"
+    },
+    {
+      "start": 1463.84,
+      "end": 1466.24,
+      "text": "Like what we're building is the door to the supermarket.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1463"
+    },
+    {
+      "start": 1467.04,
+      "end": 1473.28,
+      "text": "And then you need models that enable you to, to run those transactions and to settle those transactions.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1467"
+    },
+    {
+      "start": 1473.84,
+      "end": 1482.0,
+      "text": "So you have multiple layers where you have multiple players coming up and providing individual parts of those layers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1473"
+    },
+    {
+      "start": 1483.28,
+      "end": 1491.52,
+      "text": "And the part that we do with SuperTap Connect is this is part of what we call the economic infrastructure for AI companies and agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1483"
+    },
+    {
+      "start": 1492.08,
+      "end": 1499.84,
+      "text": "What I mean by that is we, we take every transaction, we take every agent task, every token exchange, every",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1492"
+    },
+    {
+      "start": 1499.89,
+      "end": 1506.21,
+      "text": "A content request. We meter, price, aggregate and settle that.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1499"
+    },
+    {
+      "start": 1507.57,
+      "end": 1520.21,
+      "text": "Okay. So when I, when I go one level deeper, you, the very first step, and maybe to make this very vivid for, for publishers, what would a publisher do the first day when they sign up with someone like SuperTal Connect?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1507"
+    },
+    {
+      "start": 1521.17,
+      "end": 1522.85,
+      "text": "First, they have to assert their rights.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1521"
+    },
+    {
+      "start": 1523.57,
+      "end": 1526.05,
+      "text": "What do I allow the AI to do with my content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1523"
+    },
+    {
+      "start": 1526.05,
+      "end": 1526.77,
+      "text": "Can it ground it?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1526"
+    },
+    {
+      "start": 1526.77,
+      "end": 1528.29,
+      "text": "Can it, can it cache it?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1526"
+    },
+    {
+      "start": 1528.37,
+      "end": 1530.85,
+      "text": "Can it quote parts of my content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1528"
+    },
+    {
+      "start": 1531.01,
+      "end": 1532.29,
+      "text": "What is it what it can do with it?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1531"
+    },
+    {
+      "start": 1533.05,
+      "end": 1537.53,
+      "text": "Then that bake gets baked into a file and that file gets published on the web.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1533"
+    },
+    {
+      "start": 1538.17,
+      "end": 1547.93,
+      "text": "So when the AI hits your site, and that could be a big LLM just as well as an agent, they right away see what do you allow with your content to happen.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1538"
+    },
+    {
+      "start": 1548.17,
+      "end": 1549.93,
+      "text": "That's your, your licensing file.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1548"
+    },
+    {
+      "start": 1551.29,
+      "end": 1553.37,
+      "text": "Then secondly, you can set a price.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1551"
+    },
+    {
+      "start": 1554.17,
+      "end": 1558.25,
+      "text": "And we are right now experimenting with, this is at a, you know, experimental level.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1554"
+    },
+    {
+      "start": 1559.53,
+      "end": 1562.09,
+      "text": "What's the right price to charge for your content?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1559"
+    },
+    {
+      "start": 1562.09,
+      "end": 1563.37,
+      "text": "Because no one knows right now.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1562"
+    },
+    {
+      "start": 1563.77,
+      "end": 1579.21,
+      "text": "So we're training the models quite a bit of information to suggest to you based on the quality of your content, the nature of your content, how up to date is your content, what could you charge for the variety types of usage to the LLMs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1563"
+    },
+    {
+      "start": 1580.49,
+      "end": 1581.69,
+      "text": "Then you need to meter.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1580"
+    },
+    {
+      "start": 1582.57,
+      "end": 1585.29,
+      "text": "Because if you cannot meter, you cannot control anything.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1582"
+    },
+    {
+      "start": 1585.77,
+      "end": 1591.53,
+      "text": "So you need to meter every single access that happens to your site after you published your, your license.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1585"
+    },
+    {
+      "start": 1592.01,
+      "end": 1593.21,
+      "text": "Which type of bots?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1592"
+    },
+    {
+      "start": 1593.21,
+      "end": 1595.45,
+      "text": "Are they on the whitelist, on the blacklist?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1593"
+    },
+    {
+      "start": 1596.03,
+      "end": 1599.79,
+      "text": "Which types of bots and agents are coming to your site?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1596"
+    },
+    {
+      "start": 1600.43,
+      "end": 1613.31,
+      "text": "And you need to visualize those by, by, you know, by, by, by access, by, by number of requests, by URL, by a variety of factors, which provide intelligence back to the content provider.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1600"
+    },
+    {
+      "start": 1613.39,
+      "end": 1616.35,
+      "text": "It makes visible to them what happens with their content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1613"
+    },
+    {
+      "start": 1617.47,
+      "end": 1628.59,
+      "text": "Then you would have to aggregate different billable events into one invoice, which is the power of micropayments, because you cannot process like a 10 cent transaction.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1617"
+    },
+    {
+      "start": 1628.59,
+      "end": 1629.63,
+      "text": "It doesn't make any sense.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1628"
+    },
+    {
+      "start": 1629.71,
+      "end": 1637.85,
+      "text": "Right. So you need to aggregate and then settle that either end of the week, end of the month, or whenever a specific amount has been reached.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1629"
+    },
+    {
+      "start": 1638.97,
+      "end": 1642.25,
+      "text": "All those things we are providing with SuperTap Connect.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1638"
+    },
+    {
+      "start": 1642.33,
+      "end": 1647.29,
+      "text": "That's our part, if you want, of the of the rail that we are providing.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1642"
+    },
+    {
+      "start": 1647.61,
+      "end": 1655.53,
+      "text": "And this rail enables content providers to sell rights-cleared content to AI companies, to LLMs.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1647"
+    },
+    {
+      "start": 1656.01,
+      "end": 1661.05,
+      "text": "So it seems like the framework is less licensing exactly, and it's more metering.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1656"
+    },
+    {
+      "start": 1661.81,
+      "end": 1663.01,
+      "text": "It's a combination of both.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1661"
+    },
+    {
+      "start": 1663.09,
+      "end": 1670.93,
+      "text": "You need the, the licensing, the permissioning, and the permissioning will be hypercritical when agents are coming to your site.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1663"
+    },
+    {
+      "start": 1671.09,
+      "end": 1678.13,
+      "text": "I guess what I mean is like, you know, in some of in, in the deals that go back to your metaphor, like, you know, it's all it's been all you can eat.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1671"
+    },
+    {
+      "start": 1678.29,
+      "end": 1689.65,
+      "text": "It's like, okay, you know, Axel Springer cuts a deal with OpenAI, and OpenAI is going to feast, you know, and it's like the old Pizza Hut buffet.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1678"
+    },
+    {
+      "start": 1689.89,
+      "end": 1694.53,
+      "text": "Well, like, if I can interrupt for a second, right there, this is one of the, the.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1689"
+    },
+    {
+      "start": 1694.85,
+      "end": 1700.77,
+      "text": "The downsides of making this kind of one-off deals, this, this bulk licensing deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1694"
+    },
+    {
+      "start": 1701.25,
+      "end": 1705.73,
+      "text": "What they do is they actually provide an information asymmetry.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1701"
+    },
+    {
+      "start": 1706.69,
+      "end": 1709.41,
+      "text": "AI knows everything that happens with your content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1706"
+    },
+    {
+      "start": 1709.57,
+      "end": 1713.73,
+      "text": "You know nothing. You might guess what's happening to your content and with your content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1709"
+    },
+    {
+      "start": 1714.45,
+      "end": 1719.97,
+      "text": "But the second when you have consumption-based models and metering, you have aligned interest.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1714"
+    },
+    {
+      "start": 1720.13,
+      "end": 1728.03,
+      "text": "You see exactly who is consuming how much content for which purpose, which also informs Your content creation, which is important for you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1720"
+    },
+    {
+      "start": 1728.75,
+      "end": 1733.23,
+      "text": "I need to know which kind of content is being used the most for which purpose.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1728"
+    },
+    {
+      "start": 1733.47,
+      "end": 1735.07,
+      "text": "I can create more of that.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1733"
+    },
+    {
+      "start": 1736.03,
+      "end": 1741.39,
+      "text": "Yeah. So they, they, those big deals actually are not very favorable.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1736"
+    },
+    {
+      "start": 1741.47,
+      "end": 1744.51,
+      "text": "What you're doing is you're capping the upside on day one.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1741"
+    },
+    {
+      "start": 1745.31,
+      "end": 1747.87,
+      "text": "Right. But you're protecting the downside.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1745"
+    },
+    {
+      "start": 1747.87,
+      "end": 1757.23,
+      "text": "I think one of the things that's tricky is like, how is the price, like what is the price discovery mechanism?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1747"
+    },
+    {
+      "start": 1757.95,
+      "end": 1759.79,
+      "text": "Because I, I'm pretty sure.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1757"
+    },
+    {
+      "start": 1760.07,
+      "end": 1769.43,
+      "text": "Publishers are gonna think that the price should be like this and that a, uh, the agents are gonna say, mm, it's more like down here.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1760"
+    },
+    {
+      "start": 1769.83,
+      "end": 1771.91,
+      "text": "That's, that's definitely an itchy topic.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1769"
+    },
+    {
+      "start": 1771.91,
+      "end": 1777.59,
+      "text": "This is where I spend quite a bit of time on right now, trying to visualize pricing for both sides.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1771"
+    },
+    {
+      "start": 1777.67,
+      "end": 1785.19,
+      "text": "Why a publisher should not charge too much for the content and, and why also the AI should not offer too little for the content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1777"
+    },
+    {
+      "start": 1785.75,
+      "end": 1793.51,
+      "text": "And, and this is, and that's why I called it in our chat also, it's, it's in beta or even in alpha right now because there's a lot of work that needs to go into that.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1785"
+    },
+    {
+      "start": 1793.85,
+      "end": 1799.77,
+      "text": "Both sides will need to see that the price is either too high or too low, and they need to find the right middle.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1793"
+    },
+    {
+      "start": 1800.97,
+      "end": 1810.41,
+      "text": "And what's going to happen is if you offer your price for your content at a price that's too high, bots, agents, AI systems are not going to buy it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1800"
+    },
+    {
+      "start": 1811.13,
+      "end": 1814.09,
+      "text": "So you're going to get first hand feedback.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1811"
+    },
+    {
+      "start": 1815.21,
+      "end": 1820.57,
+      "text": "Over time, when you lower the price and you find the right middle together, you're going to see consumption go up.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1815"
+    },
+    {
+      "start": 1820.97,
+      "end": 1824.57,
+      "text": "So the market, and I have no doubt about that, will regulate itself.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1820"
+    },
+    {
+      "start": 1825.69,
+      "end": 1830.81,
+      "text": "This is the beauty of a fully autonomous market compared to, let's say, the pre AI.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1825"
+    },
+    {
+      "start": 1831.21,
+      "end": 1834.73,
+      "text": "Era, where humans have set the price, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1831"
+    },
+    {
+      "start": 1834.97,
+      "end": 1856.65,
+      "text": "When, when you think about, you know, on on a higher level, you had supply and demand with publishing and, and, and their subscription models, where, where supply, meaning publishers, offered to their to their audience only subscription models, mostly, and you had one, two, three, four, 5% of people ever subscribing to their products.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1834"
+    },
+    {
+      "start": 1857.53,
+      "end": 1870.45,
+      "text": "So 95 plus percent of people never subscribe to their products, which means The, the, the, the demand side of the market showed you a signal which you have ignored for whatever reasons.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1857"
+    },
+    {
+      "start": 1870.93,
+      "end": 1873.97,
+      "text": "Now with AI, you cannot ignore that anymore.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1870"
+    },
+    {
+      "start": 1874.21,
+      "end": 1879.57,
+      "text": "If you miss the price finding, you are going to you miss that middle.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1874"
+    },
+    {
+      "start": 1879.73,
+      "end": 1880.69,
+      "text": "There will be no business.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1879"
+    },
+    {
+      "start": 1881.01,
+      "end": 1886.29,
+      "text": "Agents are going to simply bump into your content and just walk away, try to find it somewhere else cheaper.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1881"
+    },
+    {
+      "start": 1886.77,
+      "end": 1892.61,
+      "text": "So I have big hopes that the market is going to regulate itself by pricing.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1886"
+    },
+    {
+      "start": 1893.57,
+      "end": 1898.83,
+      "text": "So. Some of this like conversation reminds me of like the early days of programmatic.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1893"
+    },
+    {
+      "start": 1899.47,
+      "end": 1903.71,
+      "text": "And I started covering programmatic really when it's when it started, you know, it was ad networks.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1899"
+    },
+    {
+      "start": 1903.79,
+      "end": 1908.51,
+      "text": "I remember that. And then like and it all made sense, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1903"
+    },
+    {
+      "start": 1908.51,
+      "end": 1922.35,
+      "text": "It's, you know, you could only work with a certain number of advertisers and you weren't able to serve this like massive amount of, you know, presumed demand because you were doing it through human processing, et cetera.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1908"
+    },
+    {
+      "start": 1922.75,
+      "end": 1935.85,
+      "text": "And then in order but in order to do that There ended up being like a gigantic number of intermediaries, many of which are, are, are here in Canada, you know, in a, in a harbor nearby.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1922"
+    },
+    {
+      "start": 1936.33,
+      "end": 1938.73,
+      "text": "Although they're mostly about CTV and recycling.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1936"
+    },
+    {
+      "start": 1939.37,
+      "end": 1947.85,
+      "text": "Because they ended up, at least in the publisher's view, extracting more value out of the transaction.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1939"
+    },
+    {
+      "start": 1947.85,
+      "end": 1951.29,
+      "text": "Now they said, Look, we're the one who overlaid data and stuff like this.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1947"
+    },
+    {
+      "start": 1951.53,
+      "end": 1955.69,
+      "text": "How do you see this market developing where it doesn't like repeat?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1951"
+    },
+    {
+      "start": 1956.23,
+      "end": 1966.31,
+      "text": "The same kind of dynamics that publishers kind of felt like a little bit burned by, and that they felt like intermediaries were taking more value than they were creating.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1956"
+    },
+    {
+      "start": 1967.59,
+      "end": 1979.43,
+      "text": "Well, there is a certain challenge that we need to be aware of, which is as an agent, if, if you charge an agent too much, you are going to break their unit economics.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1967"
+    },
+    {
+      "start": 1979.99,
+      "end": 1985.35,
+      "text": "So they will simply not be able to buy and then use or resell that type of content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1979"
+    },
+    {
+      "start": 1985.91,
+      "end": 1994.11,
+      "text": "So in this case, It is a bottom-up approach where you need to learn at which price are agents willing to buy and who is behind an agent.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1985"
+    },
+    {
+      "start": 1994.19,
+      "end": 1994.91,
+      "text": "Well, it's a human.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1994"
+    },
+    {
+      "start": 1995.55,
+      "end": 2004.19,
+      "text": "So if the human is willing to spend 10 cents on a piece of information, then that's the price signal that you start to have right there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=1995"
+    },
+    {
+      "start": 2004.75,
+      "end": 2012.27,
+      "text": "And so it's, it's human influence because the human is going to tell the agent what it is able to spend for which type of content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2004"
+    },
+    {
+      "start": 2013.23,
+      "end": 2023.93,
+      "text": "And, and then it's also going to be distributed across a variety of sources because an agent doesn't just query one simple source, they're going to three, four, five, twenty.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2013"
+    },
+    {
+      "start": 2024.65,
+      "end": 2034.89,
+      "text": "So you, you, you, you will have to set the price as the owner of the agent that will get translated down to what the agent is able to spend on publisher content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2024"
+    },
+    {
+      "start": 2035.53,
+      "end": 2036.73,
+      "text": "But the other way around as well.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2035"
+    },
+    {
+      "start": 2036.73,
+      "end": 2047.21,
+      "text": "The publisher will be able to set price and say in and, and state their expectations and then if the agent matches those expectations then there's a deal, like the matchmaking.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2036"
+    },
+    {
+      "start": 2047.69,
+      "end": 2051.69,
+      "text": "And it will happen much faster than it happened in programmatic.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2047"
+    },
+    {
+      "start": 2052.11,
+      "end": 2064.67,
+      "text": "And what you see here is the democratization of the market because we are talking about the one billion and five, five big LLMs on, on the buy side and a billion agents on a buy side as well.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2052"
+    },
+    {
+      "start": 2065.31,
+      "end": 2069.15,
+      "text": "Okay. Yeah. So, I mean, it is like a, it's a scale thing, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2065"
+    },
+    {
+      "start": 2069.15,
+      "end": 2083.07,
+      "text": "So, I mean, because we're talking about fractions of fractions, you're starting to say, well, I mean, is this going to amount to like all that much of the revenue pie, particularly if others are taking little fees in between?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2069"
+    },
+    {
+      "start": 2083.33,
+      "end": 2088.93,
+      "text": "You know, in order to enable that, which obviously, you know, they, they should because they're adding value to the transaction.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2083"
+    },
+    {
+      "start": 2088.93,
+      "end": 2099.81,
+      "text": "I think most like programmatic providers were providing value, but I would always hear from publishers that they were taking too much, they were extracting too much value.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2088"
+    },
+    {
+      "start": 2099.84,
+      "end": 2100.96,
+      "text": "Value for the transaction.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2099"
+    },
+    {
+      "start": 2101.28,
+      "end": 2109.28,
+      "text": "Well, that's, that's exactly right, which is why I think the power of like micropayments and microtransactions is now coming back.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2101"
+    },
+    {
+      "start": 2110.16,
+      "end": 2118.96,
+      "text": "I'm convinced that 90 plus percent of all grounding transactions will happen between the penny and the dollar.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2110"
+    },
+    {
+      "start": 2120.0,
+      "end": 2124.72,
+      "text": "And, and many of them will also happen sub penny, sub 1 cent value.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2120"
+    },
+    {
+      "start": 2125.2,
+      "end": 2138.9,
+      "text": "Right. But they compound because this agent, when you think about ChatGPT, ChatGPT, when you ask a question and get an answer back, that costs the agent or that that that that costs you about like 5,000 tokens.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2125"
+    },
+    {
+      "start": 2139.62,
+      "end": 2144.26,
+      "text": "But when you're talking about an agentic workflow, you're looking at up to a million tokens.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2139"
+    },
+    {
+      "start": 2144.66,
+      "end": 2159.22,
+      "text": "And that's because the agent needs to understand what you want, branch out to the web, find the information, process that information for you, reason whether it's a right result, do it again if needed, and then present the end result to you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2144"
+    },
+    {
+      "start": 2160.02,
+      "end": 2162.26,
+      "text": "So now you're grounding a variety of sources.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2160"
+    },
+    {
+      "start": 2162.58,
+      "end": 2166.74,
+      "text": "And yes, this is going to cost a little bit of money, but the results are so much better.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2162"
+    },
+    {
+      "start": 2166.74,
+      "end": 2171.94,
+      "text": "Just think about how you're using Those AI tools today and the value that you're extracting out of them.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2166"
+    },
+    {
+      "start": 2172.42,
+      "end": 2179.46,
+      "text": "So what I've seen in the micropayments times is that people see value in the content that they are purchasing.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2172"
+    },
+    {
+      "start": 2179.86,
+      "end": 2188.82,
+      "text": "So people will see value in the results that agents are providing and they're going to pay for those agents to get access to the right information.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2179"
+    },
+    {
+      "start": 2188.82,
+      "end": 2192.66,
+      "text": "Otherwise you're buying stale bread and last week's salami.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2188"
+    },
+    {
+      "start": 2192.82,
+      "end": 2197.62,
+      "text": "Yeah. So do you expect this to be more than an incremental revenue stream?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2192"
+    },
+    {
+      "start": 2198.26,
+      "end": 2199.7,
+      "text": "One of the unclear things.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2198"
+    },
+    {
+      "start": 2199.94,
+      "end": 2209.3,
+      "text": "For me is if this look, I mean, publishers always lead that like incremental, but it never, you know, it's called incremental for a reason.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2199"
+    },
+    {
+      "start": 2209.46,
+      "end": 2211.7,
+      "text": "Like it means like it's just literal increment.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2209"
+    },
+    {
+      "start": 2212.42,
+      "end": 2213.86,
+      "text": "100%. They've got a hole.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2212"
+    },
+    {
+      "start": 2214.5,
+      "end": 2217.06,
+      "text": "I, I, I'm, I'm always glass half full.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2214"
+    },
+    {
+      "start": 2217.7,
+      "end": 2219.62,
+      "text": "Okay. But I expect this to be like both.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2217"
+    },
+    {
+      "start": 2219.7,
+      "end": 2220.66,
+      "text": "Uh, I don't know.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2219"
+    },
+    {
+      "start": 2220.74,
+      "end": 2226.58,
+      "text": "You might be. No, I'm positive, but I expect this to really be more than just incremental revenue.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2220"
+    },
+    {
+      "start": 2226.58,
+      "end": 2231.06,
+      "text": "I expect this to be like a third monetization model for the AI web.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2226"
+    },
+    {
+      "start": 2231.84,
+      "end": 2239.68,
+      "text": "When you like just, just think about what I mentioned before with, with, with, with YouTube, we have precedents out there for like a meaningful big revenue model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2231"
+    },
+    {
+      "start": 2239.92,
+      "end": 2245.84,
+      "text": "And I think AI is preparing for their YouTube moment and publishers need to be ready.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2239"
+    },
+    {
+      "start": 2246.72,
+      "end": 2250.16,
+      "text": "You are looking at one billion and five customers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2246"
+    },
+    {
+      "start": 2250.88,
+      "end": 2258.64,
+      "text": "So publishers are now not just looking at a, a few people who are trying to buy content and, and bumping their paywall and then not subscribe.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2250"
+    },
+    {
+      "start": 2259.04,
+      "end": 2264.32,
+      "text": "You are looking at a democratized market where agents can buy at scale.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2259"
+    },
+    {
+      "start": 2264.52,
+      "end": 2268.84,
+      "text": "Very fast for small amounts, and that's what compounds.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2264"
+    },
+    {
+      "start": 2269.16,
+      "end": 2277.24,
+      "text": "Because when you wake up in the morning and you ask your agent a question, \"What's going on in the world?\" You don't want the answer to be the Knicks won.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2269"
+    },
+    {
+      "start": 2277.88,
+      "end": 2296.36,
+      "text": "You want the answer to be they were 29 points behind, they turned the game in one and a half seconds before it finished, and, and Madison Square Garden erupted, and people were dancing in the streets, and there was incredible joy because no one saw this coming.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2277"
+    },
+    {
+      "start": 2297.14,
+      "end": 2309.54,
+      "text": "And then you go in and you might be willing to spend a little bit more money to get more results or, you know, dive deeper into the content, but you want really, you want quality results from your agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2297"
+    },
+    {
+      "start": 2309.7,
+      "end": 2315.22,
+      "text": "Yeah. I mean, you mentioned the YouTube example, but that took time, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2309"
+    },
+    {
+      "start": 2315.38,
+      "end": 2320.5,
+      "text": "Like, cause I think sometimes publishers think, you know, they, they want immediate revenue.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2315"
+    },
+    {
+      "start": 2320.9,
+      "end": 2321.78,
+      "text": "And I, I get it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2320"
+    },
+    {
+      "start": 2321.86,
+      "end": 2330.74,
+      "text": "Like, because there's a lot of pressures on them, but this seems like it's going to take some time to develop this market to be very Swiss there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2321"
+    },
+    {
+      "start": 2331.26,
+      "end": 2339.66,
+      "text": "I don't think that publishers can expect meaningful revenue on on a on a broader scale in the next 12 to 24 months.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2331"
+    },
+    {
+      "start": 2340.46,
+      "end": 2345.1,
+      "text": "Simply because right now the ecosystem is being built, the market is being built.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2340"
+    },
+    {
+      "start": 2345.98,
+      "end": 2350.54,
+      "text": "And those things take time to develop, especially when you think about Rails.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2345"
+    },
+    {
+      "start": 2350.94,
+      "end": 2361.1,
+      "text": "But the beauty of this is once you have Rails in place and you bring in automated processes, once they start scaling, they, they scale pretty big.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2350"
+    },
+    {
+      "start": 2361.84,
+      "end": 2373.44,
+      "text": "So when I'm, when I'm saying that AI is, is getting ready for the YouTube moment and publishers need to get ready, what I mean is that publishers need to have infrastructure in place and there needs to be an economic model that makes sense.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2361"
+    },
+    {
+      "start": 2374.24,
+      "end": 2380.48,
+      "text": "And then the consumption-based model, in my opinion, is the, the one model that I believe will happen.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2374"
+    },
+    {
+      "start": 2381.52,
+      "end": 2382.88,
+      "text": "Then you want to be ready.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2381"
+    },
+    {
+      "start": 2384.0,
+      "end": 2388.4,
+      "text": "So what I cannot promise publishers is fast revenues.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2384"
+    },
+    {
+      "start": 2388.4,
+      "end": 2391.84,
+      "text": "There are companies out there who, who I think are doing that and did that.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2388"
+    },
+    {
+      "start": 2392.28,
+      "end": 2397.08,
+      "text": "And what they reached is they disappointed publishers because obvious reasons.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2392"
+    },
+    {
+      "start": 2397.64,
+      "end": 2399.56,
+      "text": "But what I can promise is...",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2397"
+    },
+    {
+      "start": 2400.99,
+      "end": 2404.11,
+      "text": "And the infrastructure and the economic model.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2400"
+    },
+    {
+      "start": 2404.83,
+      "end": 2408.27,
+      "text": "So, you need to be ready when the market starts to pick up.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2404"
+    },
+    {
+      "start": 2408.59,
+      "end": 2412.51,
+      "text": "And you also want to be able to influence what's happening on your content with your content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2408"
+    },
+    {
+      "start": 2412.51,
+      "end": 2414.43,
+      "text": "You want to be part of those conversations.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2412"
+    },
+    {
+      "start": 2414.51,
+      "end": 2422.67,
+      "text": "You don't want to sit on the sideline and wait until someone else is entirely out of your control, building everything for you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2414"
+    },
+    {
+      "start": 2422.83,
+      "end": 2424.11,
+      "text": "Then you're going to be late to the game.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2422"
+    },
+    {
+      "start": 2424.51,
+      "end": 2431.39,
+      "text": "Yeah. But what you're going to do is you're going to learn incredibly much about what's going on in the market, who is using your content.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2424"
+    },
+    {
+      "start": 2431.49,
+      "end": 2441.97,
+      "text": "How people are using and agents and LLMs are using your content, and this intelligence you can then turn into better content, better products, better offerings, better pricing.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2431"
+    },
+    {
+      "start": 2442.45,
+      "end": 2445.97,
+      "text": "Right. So, final thing is just just to summarize all this.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2442"
+    },
+    {
+      "start": 2445.97,
+      "end": 2454.93,
+      "text": "What are three things that you would say that publishers should do to be like ready for, for this agentic world?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2445"
+    },
+    {
+      "start": 2455.01,
+      "end": 2460.93,
+      "text": "Because it seems it's very clear that we're moving into an agentic framework, right?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2455"
+    },
+    {
+      "start": 2461.09,
+      "end": 2469.51,
+      "text": "And I the timing, you know, I, I would expect it to go pr pretty quickly, at least when you look at like the numbers out there.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2461"
+    },
+    {
+      "start": 2469.75,
+      "end": 2474.15,
+      "text": "But what are, what are things what are three things you think the publisher should do like right now?",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2469"
+    },
+    {
+      "start": 2475.59,
+      "end": 2478.63,
+      "text": "One of them is use SuperTap Connect to learn.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2475"
+    },
+    {
+      "start": 2478.95,
+      "end": 2483.83,
+      "text": "Mm-hmm. Get insights into what's working, declare your rights.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2478"
+    },
+    {
+      "start": 2483.99,
+      "end": 2490.39,
+      "text": "Like you need to assert your rights so that AI already knows what is it what you allow to happen with your content and whatnot.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2483"
+    },
+    {
+      "start": 2490.79,
+      "end": 2503.51,
+      "text": "Number one. Number two, to get this insights and intelligence that puts you in a position to either determine pricing or the right content to provide and the right models to offer to AI companies and to agents.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2490"
+    },
+    {
+      "start": 2504.39,
+      "end": 2508.31,
+      "text": "And then you would want to also be prepared for the one billion five customers.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2504"
+    },
+    {
+      "start": 2508.63,
+      "end": 2510.31,
+      "text": "It's not just the big deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2508"
+    },
+    {
+      "start": 2510.31,
+      "end": 2527.03,
+      "text": "You you can continue to argue with them and you know try to find bigger licensing deals if you if you feel like it, but start having water flowing through your pipes at small scale, understand exactly what's happening, and also bring in your existing licensing deals.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2510"
+    },
+    {
+      "start": 2527.35,
+      "end": 2541.19,
+      "text": "You might Find that the next deal, you know, when, when you opt for extending your licensing deal with a with an LLM, you might find that it's better to, to have a consumption-based deal, and you want to bring that in and measure everything that happens.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2527"
+    },
+    {
+      "start": 2541.59,
+      "end": 2546.31,
+      "text": "So, right now, we are we I think we're in a phase one of monetizing intelligence.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2541"
+    },
+    {
+      "start": 2547.11,
+      "end": 2553.51,
+      "text": "You need to get the intelligence first, then you need the rails to monetize it, and then you scale it.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2547"
+    },
+    {
+      "start": 2554.07,
+      "end": 2556.23,
+      "text": "Excellent, Cosmic. Thank you so much.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2554"
+    },
+    {
+      "start": 2556.79,
+      "end": 2557.19,
+      "text": "Thank you.",
+      "link": "https://podcasts.beehiiv.com/2baa6c6c-c11f-47fb-90cb-e78ab2ff3630/019d4663-59fd-78d0-a75f-51fc06939892/019f22d3-4736-7525-bfab-5a0988c64d4f/019f22d3-4816-7bb2-b606-d3d12bcadd15.mp3#t=2556"
+    }
+  ]
+}

@@ -1,0 +1,1649 @@
+{
+  "id": "ep16",
+  "podcast": "Search Off the Record — Google",
+  "title": "How Googlebot crawls the web",
+  "page": "https://search-off-the-record.libsyn.com/how-googlebot-crawls-the-web",
+  "audio_url": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951",
+  "published": "Thu, 29 May 2025 13:00:00 +0000",
+  "duration": 1960.5,
+  "segments": [
+    {
+      "start": 10.48,
+      "end": 20.72,
+      "text": "Hello and welcome to a new episode of Search of the Record, the podcast coming to you from the Google Search team, where we talk all about search and maybe have some fun along the way.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=10"
+    },
+    {
+      "start": 21.28,
+      "end": 25.44,
+      "text": "My name is Martin and I'm, uh, I'm a, I'm a job title.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=21"
+    },
+    {
+      "start": 25.76,
+      "end": 27.68,
+      "text": "Oh boy, we should update these notes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=25"
+    },
+    {
+      "start": 28.08,
+      "end": 36.14,
+      "text": "Uh, my name is Martin and I'm a Search Relations Engineer on the Search Relations team at Google, but I'm not alone today.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=28"
+    },
+    {
+      "start": 36.14,
+      "end": 38.06,
+      "text": "With me is Gary.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=36"
+    },
+    {
+      "start": 38.22,
+      "end": 42.14,
+      "text": "Moin, Gary. Gary. Yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=38"
+    },
+    {
+      "start": 42.62,
+      "end": 45.74,
+      "text": "Are you here? I hear.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=42"
+    },
+    {
+      "start": 45.98,
+      "end": 48.22,
+      "text": "Are you there? You, you, you are, you hear me?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=45"
+    },
+    {
+      "start": 48.3,
+      "end": 51.02,
+      "text": "Okay, good, good. Gary, I have a question.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=48"
+    },
+    {
+      "start": 51.82,
+      "end": 62.62,
+      "text": "Okay. Um, I noticed that we recently updated the crawler list and someone, um, reached out to me and said like they were crawled by Google.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=51"
+    },
+    {
+      "start": 63.06,
+      "end": 75.22,
+      "text": "I'm like, uh, I don't think that's a thing we like a user agent we use, but apparently that was one we use, and I'm not sure how that happened.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=63"
+    },
+    {
+      "start": 75.22,
+      "end": 76.98,
+      "text": "But I, I think that was a whoopsie.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=75"
+    },
+    {
+      "start": 77.46,
+      "end": 85.06,
+      "text": "But, um, how maybe we should actually explain how Googlebot works and what that part of the pipeline is.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=77"
+    },
+    {
+      "start": 86.02,
+      "end": 86.82,
+      "text": "Uh, what do you think?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=86"
+    },
+    {
+      "start": 86.9,
+      "end": 88.1,
+      "text": "Should we talk about Googlebot?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=86"
+    },
+    {
+      "start": 89.62,
+      "end": 90.66,
+      "text": "We should talk about Googlebot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=89"
+    },
+    {
+      "start": 91.06,
+      "end": 92.82,
+      "text": "I mean, technically that was correct.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=91"
+    },
+    {
+      "start": 92.82,
+      "end": 95.06,
+      "text": "Like they were crawled by Google.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=92"
+    },
+    {
+      "start": 96.08,
+      "end": 99.28,
+      "text": "Hmm, fair. Yeah, coming from a Google IP address.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=96"
+    },
+    {
+      "start": 99.36,
+      "end": 106.56,
+      "text": "Yeah, yeah. Like technically correct, and we all know that the best kind of correct is technically correct.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=99"
+    },
+    {
+      "start": 106.56,
+      "end": 107.92,
+      "text": "Is technically correct. That's true.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=106"
+    },
+    {
+      "start": 108.32,
+      "end": 109.6,
+      "text": "But, um, let's talk about it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=108"
+    },
+    {
+      "start": 110.0,
+      "end": 112.72,
+      "text": "Let let's start with something like very obscure.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=110"
+    },
+    {
+      "start": 112.72,
+      "end": 115.28,
+      "text": "Like let's just call it crawler first.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=112"
+    },
+    {
+      "start": 115.84,
+      "end": 120.32,
+      "text": "And it's been around for as long as Google itself.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=115"
+    },
+    {
+      "start": 121.12,
+      "end": 127.28,
+      "text": "Well, actually, probably predates it because for starting a search engine, you need a.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=121"
+    },
+    {
+      "start": 127.82,
+      "end": 130.86,
+      "text": "Crawler, right? For a bunch of things, you need a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=127"
+    },
+    {
+      "start": 131.26,
+      "end": 135.5,
+      "text": "Yeah, like when you go out pubbing or something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=131"
+    },
+    {
+      "start": 137.74,
+      "end": 146.38,
+      "text": "Oh, okay. No. Uh, no, if you, if you want to use data that is on the network, you need something that requests it, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=137"
+    },
+    {
+      "start": 146.7,
+      "end": 151.5,
+      "text": "And I think, isn't that what a crawler fundamentally is, or part of what a crawler is?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=146"
+    },
+    {
+      "start": 151.66,
+      "end": 153.58,
+      "text": "Crawler probably does more than that, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=151"
+    },
+    {
+      "start": 154.06,
+      "end": 159.74,
+      "text": "I mean, yeah, but technically, crawlers are just HTTP clients, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=154"
+    },
+    {
+      "start": 160.24,
+      "end": 174.0,
+      "text": "Um, like much like your browser, which is also a more advanced, I guess, HTTP client because it can do more things than just fetching data from over the network.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=160"
+    },
+    {
+      "start": 174.56,
+      "end": 180.32,
+      "text": "Um, but technically crawlers are just really dumb bro browsers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=174"
+    },
+    {
+      "start": 181.52,
+      "end": 186.56,
+      "text": "Maybe. I mean, there's this library and also a command line utility called curl, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=181"
+    },
+    {
+      "start": 186.88,
+      "end": 190.64,
+      "text": "C-U-R-L. That's a crawler, kinda, I guess?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=186"
+    },
+    {
+      "start": 191.28,
+      "end": 192.0,
+      "text": "I mean, you can...",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=191"
+    },
+    {
+      "start": 193.14,
+      "end": 194.58,
+      "text": "You, you can use it as a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=193"
+    },
+    {
+      "start": 194.9,
+      "end": 212.1,
+      "text": "Like, I mean, worst case scenario, you would write a shell script, for example, to loop through a set of URLs that you pass on to the curl thingy, and then it fetches the stuff for you, and then you save it to disk.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=194"
+    },
+    {
+      "start": 212.58,
+      "end": 216.82,
+      "text": "And technically, that's what a minimal crawler is as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=212"
+    },
+    {
+      "start": 217.3,
+      "end": 224.58,
+      "text": "I think in, in I don't know if, if it is in curl, but in wget, you definitely have an option to.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=217"
+    },
+    {
+      "start": 225.44,
+      "end": 228.88,
+      "text": "Recursively crawl something or fetch something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=225"
+    },
+    {
+      "start": 229.28,
+      "end": 237.2,
+      "text": "So basically, it will attempt to extract URLs from the blah that you fetched from a particular URL.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=229"
+    },
+    {
+      "start": 237.2,
+      "end": 242.64,
+      "text": "And then it will attempt to access and download those URLs.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=237"
+    },
+    {
+      "start": 242.64,
+      "end": 249.6,
+      "text": "And then you can set the, the depth limit, like how deep do you want to go from the initial URL?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=242"
+    },
+    {
+      "start": 251.36,
+      "end": 255.68,
+      "text": "Uh, and I think also whether you want to stay on domain or not, or something like that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=251"
+    },
+    {
+      "start": 255.92,
+      "end": 258.32,
+      "text": "But technically, that that's, that's already a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=255"
+    },
+    {
+      "start": 258.56,
+      "end": 273.12,
+      "text": "Right, because you go out on the internet, you find URLs, starting from one URL, you find URLs, and then eventually you will re- or fetch those URLs as well that you just found.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=258"
+    },
+    {
+      "start": 274.0,
+      "end": 279.92,
+      "text": "I think there was so so something, um, Sergey, Sergey Brin, our co-founder, I think.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=274"
+    },
+    {
+      "start": 280.4,
+      "end": 283.92,
+      "text": "Well, yeah, I, I know that he's a co-founder, so not think.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=280"
+    },
+    {
+      "start": 284.24,
+      "end": 295.9,
+      "text": "But anyway, uh, I think he said that, um, uh, this was very, very early on that if You take a very popular page.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=284"
+    },
+    {
+      "start": 295.98,
+      "end": 299.98,
+      "text": "Again, this was like mid nineties or end of nineties.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=295"
+    },
+    {
+      "start": 300.19,
+      "end": 301.07,
+      "text": "or something like that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=300"
+    },
+    {
+      "start": 301.79,
+      "end": 304.27,
+      "text": "1990s for the very young listeners.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=301"
+    },
+    {
+      "start": 306.19,
+      "end": 326.43,
+      "text": "And, uh, if you take a very popular page, like the homepage of CNN or Wall Street Journal, Fox, Fox News or whatever, and you can just follow the links where follow means that once you found a URL on a page, you will just fetch it again.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=306"
+    },
+    {
+      "start": 327.07,
+      "end": 333.47,
+      "text": "You will fetch that URL and then so on, basically, recursively just fetch URLs that you found on the internet.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=327"
+    },
+    {
+      "start": 333.95,
+      "end": 342.21,
+      "text": "And If you start from a very popular page, you can actually crawl the whole internet just from that one starting point.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=333"
+    },
+    {
+      "start": 342.53,
+      "end": 352.37,
+      "text": "Now, obviously, that that doesn't hold true anymore, but yeah, it, it was a much simpler internet and it was much easier to fetch back then.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=342"
+    },
+    {
+      "start": 352.77,
+      "end": 368.69,
+      "text": "Hmm. But I guess if I were to write a shell script that loops over a list of URLs and maybe even extracts URLs from these URLs and then keeps going, there's probably more to it than just that because the internet has grown quite a lot and I can.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=352"
+    },
+    {
+      "start": 368.93,
+      "end": 371.97,
+      "text": "Imagine that that approach won't work today.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=368"
+    },
+    {
+      "start": 372.85,
+      "end": 376.93,
+      "text": "I mean, it depends what you want to do, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=372"
+    },
+    {
+      "start": 377.25,
+      "end": 389.89,
+      "text": "Because if you just want to crawl set of pages from a site, for example, like you want to mirror your site, uh, locally, then technically you could do that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=377"
+    },
+    {
+      "start": 390.61,
+      "end": 397.73,
+      "text": "I, I think there are other problems that need you you need to take in consideration, especially nowadays.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=390"
+    },
+    {
+      "start": 398.21,
+      "end": 423.05,
+      "text": "Like there's so much Automatic traffic on the internet, uh, on sites that, like, if, if you want to be on your best behavior, then you want to at least support robots.txt, uh, like the robots exclusion protocol and have some system, I guess.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=398"
+    },
+    {
+      "start": 423.21,
+      "end": 431.29,
+      "text": "I wanted to say algorithm, but I don't, it's not like a singular thing, like have a system that monitors the health of the host.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=423"
+    },
+    {
+      "start": 432.67,
+      "end": 437.71,
+      "text": "And backs out, like slows down if the host is becoming unhealthy.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=432"
+    },
+    {
+      "start": 438.19,
+      "end": 440.75,
+      "text": "Ah, so it adjusts crawl rate, basically.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=438"
+    },
+    {
+      "start": 441.95,
+      "end": 454.83,
+      "text": "Yeah. Mm-hmm. Because you don't necessarily want to be a an ass and you want to kind of behave, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=441"
+    },
+    {
+      "start": 455.07,
+      "end": 461.87,
+      "text": "Mm-hmm. Okay. Otherwise you are just like DOSing the, the server.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=455"
+    },
+    {
+      "start": 462.21,
+      "end": 466.69,
+      "text": "Yeah, I guess your neighborhood is not gonna like that if you bring down all the websites.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=462"
+    },
+    {
+      "start": 466.85,
+      "end": 477.25,
+      "text": "Hmm. So when, when Larry, Larry started, uh, doing his backrub system, that must have eaten a lot of bandwidth.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=466"
+    },
+    {
+      "start": 478.45,
+      "end": 479.65,
+      "text": "I guess it's relative.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=478"
+    },
+    {
+      "start": 479.65,
+      "end": 482.37,
+      "text": "Also, why would anyone name anything backrub?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=479"
+    },
+    {
+      "start": 482.85,
+      "end": 503.79,
+      "text": "Like I always had a beef with that because it's like it's such a weird name to, to give to a Even, even an academia search engine or academic exploration or whatever, like calling it back rub is just it's creepy.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=482"
+    },
+    {
+      "start": 503.79,
+      "end": 505.31,
+      "text": "Why? It's a bit odd.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=503"
+    },
+    {
+      "start": 505.39,
+      "end": 513.23,
+      "text": "Yeah, I mean, it's a backlink and you get something for backlinking and then it's like rubbing someone else's back.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=505"
+    },
+    {
+      "start": 513.23,
+      "end": 516.75,
+      "text": "But I, I like you, Gary, but please don't rub my back.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=513"
+    },
+    {
+      "start": 516.75,
+      "end": 520.75,
+      "text": "Thanks. You sure? Yeah, pretty sure.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=516"
+    },
+    {
+      "start": 520.99,
+      "end": 523.79,
+      "text": "Oh, yeah, sorry. Okay, this is sad.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=520"
+    },
+    {
+      "start": 524.35,
+      "end": 527.31,
+      "text": "No, but I think I.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=524"
+    },
+    {
+      "start": 527.77,
+      "end": 538.65,
+      "text": "To, to your point that that must have consumed lots of bandwidth, like back in the days, one thing was that pages were way more lightweight.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=527"
+    },
+    {
+      "start": 539.53,
+      "end": 541.85,
+      "text": "True. Like way, way, way more lightweight.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=539"
+    },
+    {
+      "start": 542.49,
+      "end": 550.33,
+      "text": "Uh, like I remember when, um, one of the first sites, this was late 90s sites, a few pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=542"
+    },
+    {
+      "start": 550.65,
+      "end": 551.69,
+      "text": "Well, it was a site, I guess.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=550"
+    },
+    {
+      "start": 552.25,
+      "end": 560.79,
+      "text": "And the, the HTML that I put together was, Like 7,000 bytes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=552"
+    },
+    {
+      "start": 561.51,
+      "end": 563.91,
+      "text": "Mm-hmm. Like seven kilobytes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=561"
+    },
+    {
+      "start": 563.91,
+      "end": 567.11,
+      "text": "That's nothing today. That's like an image, basically.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=563"
+    },
+    {
+      "start": 567.11,
+      "end": 569.19,
+      "text": "Actually, images are probably larger these days.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=567"
+    },
+    {
+      "start": 570.39,
+      "end": 582.55,
+      "text": "Yeah, much larger. Like it's so tiny that like even if you crawl like hundreds of thousands of them, it's not going to make a dent in the in your, in your budget.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=570"
+    },
+    {
+      "start": 583.51,
+      "end": 588.63,
+      "text": "But on the flip side, bandwidth was much more expensive than nowadays.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=583"
+    },
+    {
+      "start": 589.39,
+      "end": 596.43,
+      "text": "Uh, so, they must have had some sort of system to monitor that they are not exhausting the very expensive bandwidth.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=589"
+    },
+    {
+      "start": 597.15,
+      "end": 599.95,
+      "text": "Their bandwidth. But then you also have to take in consideration.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=597"
+    },
+    {
+      "start": 599.99,
+      "end": 601.75,
+      "text": "And the site's bandwidth.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=599"
+    },
+    {
+      "start": 601.99,
+      "end": 603.67,
+      "text": "Oh God, yes, true.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=601"
+    },
+    {
+      "start": 604.31,
+      "end": 605.59,
+      "text": "They pay for it as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=604"
+    },
+    {
+      "start": 607.19,
+      "end": 623.83,
+      "text": "Hmm. So yeah, I, I think it was much easier to crawl the internet back in those days when Backrub was coming up online, but it also was trickier for a different reason, and that was probably cost.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=607"
+    },
+    {
+      "start": 624.63,
+      "end": 628.79,
+      "text": "Mm-hmm. But yeah, we had, we had Backrub.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=624"
+    },
+    {
+      "start": 629.19,
+      "end": 631.67,
+      "text": "I don't know how fetching was done for Backrub.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=629"
+    },
+    {
+      "start": 631.83,
+      "end": 634.31,
+      "text": "I would imagine that they just had some.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=631"
+    },
+    {
+      "start": 635.25,
+      "end": 643.17,
+      "text": "Shell script or something that just fetched all those pages for them, um, to create the initial index for Backrub.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=635"
+    },
+    {
+      "start": 643.73,
+      "end": 645.73,
+      "text": "Again, I'm just making this up.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=643"
+    },
+    {
+      "start": 645.73,
+      "end": 657.73,
+      "text": "I, I actually have no idea, but it was likely not that complicated because the web was so, so, so, so much smaller.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=645"
+    },
+    {
+      "start": 659.57,
+      "end": 666.37,
+      "text": "But I mean, yeah, I, I, I was reading, um, just before this recording.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=659"
+    },
+    {
+      "start": 667.23,
+      "end": 676.51,
+      "text": "The anatomy of a large-scale hypertextual web search engine paper that Sergey and, uh, um, Larry published at Stanford.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=667"
+    },
+    {
+      "start": 677.07,
+      "end": 690.91,
+      "text": "And they are talking about 110,000 web pages and web accessible documents for one of the early search engines called That's cute.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=677"
+    },
+    {
+      "start": 691.07,
+      "end": 694.27,
+      "text": "Yeah. World Wide Web Worm or www.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=691"
+    },
+    {
+      "start": 695.95,
+      "end": 706.69,
+      "text": "This was 94. And then There was the other one from the guy that came up with the idea of Robots DX, the Robots Exclusion Protocol.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=695"
+    },
+    {
+      "start": 708.29,
+      "end": 711.09,
+      "text": "I wanted to say his name too fast, I forgot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=708"
+    },
+    {
+      "start": 711.57,
+      "end": 722.37,
+      "text": "Um, and he also had a search engine called Webcrawler and claimed to have indexed about 2 million pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=711"
+    },
+    {
+      "start": 723.17,
+      "end": 730.93,
+      "text": "Oh wow. And in today's scale, 2 million is still like, that's cute.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=723"
+    },
+    {
+      "start": 732.61,
+      "end": 741.41,
+      "text": "Right. I, I think the boundary for someone to worry about crawl budget is what 10 million, one million, something like that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=732"
+    },
+    {
+      "start": 742.69,
+      "end": 746.21,
+      "text": "I would like for a single site, I would say like one million is okay.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=742"
+    },
+    {
+      "start": 746.45,
+      "end": 750.45,
+      "text": "Probably, and that's pretty much like half the index.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=746"
+    },
+    {
+      "start": 750.45,
+      "end": 752.61,
+      "text": "Of course, it also, yeah.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=750"
+    },
+    {
+      "start": 753.89,
+      "end": 761.65,
+      "text": "But I mean, you also have to like when, when we crawl about like crawl budget or how much load we put on the server, um, you also have to think about.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=753"
+    },
+    {
+      "start": 762.47,
+      "end": 775.75,
+      "text": "How the site is constructed, because if you are making expensive operations to construct the page, then of course it's going to put much harder load on your site than a simple HTML site, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=762"
+    },
+    {
+      "start": 775.75,
+      "end": 784.23,
+      "text": "True, that's true. Like for, like for example, if you are making expensive database calls, like that's going to cost the server a lot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=775"
+    },
+    {
+      "start": 784.47,
+      "end": 788.31,
+      "text": "So, yeah, but back then it was much simpler anyway.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=784"
+    },
+    {
+      "start": 788.55,
+      "end": 791.75,
+      "text": "Mm, wild, and, um.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=788"
+    },
+    {
+      "start": 792.63,
+      "end": 795.27,
+      "text": "Okay, so bandwidth is a thing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=792"
+    },
+    {
+      "start": 795.67,
+      "end": 805.19,
+      "text": "We've talked about that, but now Google does a lot of things that probably need to ingest data from the web or want to invest in ingest data from the web.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=795"
+    },
+    {
+      "start": 805.43,
+      "end": 808.95,
+      "text": "Uh, does that mean that we have like lots of shell scripts?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=805"
+    },
+    {
+      "start": 810.31,
+      "end": 811.83,
+      "text": "Or how do we handle that these days?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=810"
+    },
+    {
+      "start": 811.83,
+      "end": 816.23,
+      "text": "Because I think bandwidth bandwidth needs to be taken care of across products, no?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=811"
+    },
+    {
+      "start": 818.87,
+      "end": 832.61,
+      "text": "Um, yeah. But I, I mean, back when we only had, so we had Backrub, or Larry and Sergey had Backrub, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=818"
+    },
+    {
+      "start": 832.61,
+      "end": 835.57,
+      "text": "And then they launched Google in 96.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=832"
+    },
+    {
+      "start": 836.53,
+      "end": 845.57,
+      "text": "Yeah, 96. Then they launched, uh, Googlebot, basically the crawler that they were using for the search engine.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=836"
+    },
+    {
+      "start": 846.05,
+      "end": 849.73,
+      "text": "Um, I think they might have named it Googlebot in 99.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=846"
+    },
+    {
+      "start": 849.89,
+      "end": 852.29,
+      "text": "Like before that, it was just like nothing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=849"
+    },
+    {
+      "start": 853.57,
+      "end": 860.73,
+      "text": "Although I know that from the very beginning of Google, Robots.txt was supported.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=853"
+    },
+    {
+      "start": 861.05,
+      "end": 868.33,
+      "text": "Mm-hmm. So like, whatever they were using, it was already allowed site owners to opt out from crawling.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=861"
+    },
+    {
+      "start": 869.21,
+      "end": 873.05,
+      "text": "But then we started having multiple or new products, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=869"
+    },
+    {
+      "start": 873.61,
+      "end": 879.61,
+      "text": "Um, like we had AdWords coming out in early 2000s.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=873"
+    },
+    {
+      "start": 880.09,
+      "end": 886.49,
+      "text": "Um, and then AdSense 2003, I think ish.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=880"
+    },
+    {
+      "start": 887.05,
+      "end": 891.13,
+      "text": "And then you also have some kind of fetching in Gmail, which is a.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=887"
+    },
+    {
+      "start": 892.01,
+      "end": 899.85,
+      "text": "2005, 2006, thing. So, like, for example, like fetching the images because you don't want to.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=892"
+    },
+    {
+      "start": 900.1,
+      "end": 912.5,
+      "text": "Allow the browser to fetch the images remotely because then you are giving away, um, users metadata to remote sites.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=900"
+    },
+    {
+      "start": 913.7,
+      "end": 917.86,
+      "text": "So you want to proxy somehow those image fetches in, in emails.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=913"
+    },
+    {
+      "start": 918.5,
+      "end": 923.06,
+      "text": "Um, anyway, so more and more products had to do some fetching.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=918"
+    },
+    {
+      "start": 924.5,
+      "end": 939.18,
+      "text": "And for a time, I think everything was done with the Googlebot, which was just like this service that You plugged a URL in and it fetched it for you.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=924"
+    },
+    {
+      "start": 939.74,
+      "end": 957.02,
+      "text": "And it was always just Googlebot and you could give it a million URLs or just five and it would fetch it for you in the limits of the, of the host load, uh, that sites, individual sites would have.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=939"
+    },
+    {
+      "start": 958.62,
+      "end": 973.36,
+      "text": "Not a very nice design when you are, Designing for multiple products because then people can't really tell apart what was the fetch for.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=958"
+    },
+    {
+      "start": 974.48,
+      "end": 984.24,
+      "text": "Right. Okay. Yeah. Because it's just, it just looks like Googlebot came and it fetched something and you're like, ooh, I'm going to be on Google, like early 2000s.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=974"
+    },
+    {
+      "start": 985.2,
+      "end": 987.28,
+      "text": "Gary, Gary very excited about being on Google.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=985"
+    },
+    {
+      "start": 987.92,
+      "end": 1002.68,
+      "text": "Um, but then it was actually a fetch, uh, initiated by Let's say Gmail or AdWords or something, so I never end up in the in the Google index, and not because I was a spammer.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=987"
+    },
+    {
+      "start": 1002.92,
+      "end": 1004.36,
+      "text": "Definitely not because of that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1002"
+    },
+    {
+      "start": 1005.0,
+      "end": 1008.76,
+      "text": "Sure, sure, spammy guy.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1005"
+    },
+    {
+      "start": 1011.72,
+      "end": 1023.88,
+      "text": "So we introduce new crawlers, um, but that would also mean that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1011"
+    },
+    {
+      "start": 1025.88,
+      "end": 1038.92,
+      "text": "With all the engineers, software engineers that we have and computer scientists, every now and then someone would came up with the brilliant idea that, oh, I will just write my own crawler because I need my own user agent.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1025"
+    },
+    {
+      "start": 1040.28,
+      "end": 1047.08,
+      "text": "Which again is not great because then like from maintenance perspective, it's an absolute nightmare.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1040"
+    },
+    {
+      "start": 1048.68,
+      "end": 1059.88,
+      "text": "And then different crawlers that people wrote might have different policies about like robots.txt and host load and, uh, bandwidth usage and whatnot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1048"
+    },
+    {
+      "start": 1061.24,
+      "end": 1076.92,
+      "text": "So eventually, someone had to come up with this idea that, okay, we will just have this one unified system and you can fetch with it from the internet, but you have to specify your own user agent string when you are fetching.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1061"
+    },
+    {
+      "start": 1077.16,
+      "end": 1087.32,
+      "text": "Mm-hmm. And then I think in 2006, 2006 ish, Google AdWords comes out with Google AdSpot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1077"
+    },
+    {
+      "start": 1087.64,
+      "end": 1092.28,
+      "text": "And then from then on, we started having more and more and more.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1087"
+    },
+    {
+      "start": 1093.02,
+      "end": 1097.42,
+      "text": "Um, crawlers named crawlers that is not Googlebot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1093"
+    },
+    {
+      "start": 1099.02,
+      "end": 1101.02,
+      "text": "And all of them behave the same way?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1099"
+    },
+    {
+      "start": 1102.46,
+      "end": 1106.06,
+      "text": "I mean, yes. Yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1102"
+    },
+    {
+      "start": 1106.94,
+      "end": 1110.94,
+      "text": "And that was the nice thing about the shared infrastructure, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1106"
+    },
+    {
+      "start": 1111.34,
+      "end": 1119.9,
+      "text": "Because then you could have like a, a common way to behave on the internet for every crawler that you send out.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1111"
+    },
+    {
+      "start": 1121.66,
+      "end": 1125.02,
+      "text": "All right. Okay. But what that makes sense.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1121"
+    },
+    {
+      "start": 1125.02,
+      "end": 1137.86,
+      "text": "That makes a lot of sense because basically you now Are bundling all the, so to speak, traffic that goes out to websites in terms of crawling through a lens of one piece of code, which I think makes a lot of sense.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1125"
+    },
+    {
+      "start": 1139.06,
+      "end": 1153.54,
+      "text": "Yeah. Yeah. The one thing that I could see is unfortunate is what if, so I, I see that like all of them behave the same way because they are all kind of robotic agents that go out and do something for an automated system.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1139"
+    },
+    {
+      "start": 1154.34,
+      "end": 1160.1,
+      "text": "But what if I need to write a piece of code that does more or less the same, but is like user initiated?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1154"
+    },
+    {
+      "start": 1160.72,
+      "end": 1176.56,
+      "text": "So if a user clicks on something like I don't know, I submit something for a review or for a specific product where I specifically say like, hey, please do this, then I'm not sure if, if following robots makes sense, for instance.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1160"
+    },
+    {
+      "start": 1176.56,
+      "end": 1182.32,
+      "text": "It might make sense in some cases, but it might not because it's not really a robot then if I ask it to do something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1176"
+    },
+    {
+      "start": 1182.88,
+      "end": 1188.24,
+      "text": "Um, I mean, that's a very philosophical question whether it's a robot or not.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1182"
+    },
+    {
+      "start": 1188.32,
+      "end": 1193.92,
+      "text": "And nowadays with all the AI agents and whatnot, there's more and more discussion about this.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1188"
+    },
+    {
+      "start": 1194.64,
+      "end": 1196.16,
+      "text": "But Yeah, you're right.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1194"
+    },
+    {
+      "start": 1196.16,
+      "end": 1198.96,
+      "text": "Like when a user is sitting behind the keyboard and",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1196"
+    },
+    {
+      "start": 1199.94,
+      "end": 1214.66,
+      "text": "wants to complete a specific action, let's say that they want to load something in a spreadsheet from a specific, specific URL, then you are doing a fetch on behalf of a user.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1199"
+    },
+    {
+      "start": 1215.54,
+      "end": 1233.22,
+      "text": "So I think you're right that ignoring robots.txt in those cases is the right way, right, right thing to do, unless the team that is providing that feature Actually wants to follow robots.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1215"
+    },
+    {
+      "start": 1233.38,
+      "end": 1235.78,
+      "text": "So basically, you might want to opt out.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1233"
+    },
+    {
+      "start": 1236.26,
+      "end": 1241.62,
+      "text": "The other thing would be that the other thing would be latency.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1236"
+    },
+    {
+      "start": 1242.66,
+      "end": 1255.78,
+      "text": "Because with, with crawlers, you have like a massive URL database, uh, from where they take the URLs that they need to fetch.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1242"
+    },
+    {
+      "start": 1256.18,
+      "end": 1258.98,
+      "text": "Mm-hmm. And then you have to sort that somehow.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1256"
+    },
+    {
+      "start": 1259.62,
+      "end": 1267.74,
+      "text": "And then basically, by the time and, and then when, when A user would fetch, then you add that to that bucket, to that database.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1259"
+    },
+    {
+      "start": 1268.38,
+      "end": 1278.46,
+      "text": "It ends up on the bottom of the list, and then you have to wait for the ear earlier added URLs to be consumed until you reach the URL that the user just added.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1268"
+    },
+    {
+      "start": 1278.46,
+      "end": 1281.66,
+      "text": "And that that might sometimes take weeks as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1278"
+    },
+    {
+      "start": 1281.66,
+      "end": 1289.1,
+      "text": "Like, like sometimes it's just like you have no time to, to, to fetch fast enough, or you have other limitations.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1281"
+    },
+    {
+      "start": 1289.42,
+      "end": 1309.26,
+      "text": "And then with user agent fetchers, what you can do is that I More or less ignore the signals that the sites give, mm-hmm, and basically just try to make the fetch immediately.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1289"
+    },
+    {
+      "start": 1310.3,
+      "end": 1317.66,
+      "text": "And for example, in, in Search Console, you can see this when you do the, the site verification or the live test.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1310"
+    },
+    {
+      "start": 1317.82,
+      "end": 1319.1,
+      "text": "Well, actually, not the live test.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1317"
+    },
+    {
+      "start": 1319.5,
+      "end": 1322.86,
+      "text": "Site verification. The live test is, uh, is actually a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1319"
+    },
+    {
+      "start": 1323.58,
+      "end": 1325.34,
+      "text": "Oh, yeah, because it needs to.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1323"
+    },
+    {
+      "start": 1325.74,
+      "end": 1329.66,
+      "text": "Yeah. It's a, it's a high priority, but it's still a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1325"
+    },
+    {
+      "start": 1329.98,
+      "end": 1331.26,
+      "text": "Yeah, fair, fair, fair.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1329"
+    },
+    {
+      "start": 1331.26,
+      "end": 1332.94,
+      "text": "But site verification, yeah, that makes sense.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1331"
+    },
+    {
+      "start": 1332.94,
+      "end": 1335.18,
+      "text": "That's a user triggered thing, and yeah, mm-hmm, yeah.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1332"
+    },
+    {
+      "start": 1336.14,
+      "end": 1339.5,
+      "text": "Um, and you don't have to wait for it for hours or weeks.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1336"
+    },
+    {
+      "start": 1339.5,
+      "end": 1343.18,
+      "text": "It, it happens almost instant, instant, instant.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1339"
+    },
+    {
+      "start": 1343.42,
+      "end": 1344.46,
+      "text": "I will not say that word.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1343"
+    },
+    {
+      "start": 1344.94,
+      "end": 1349.1,
+      "text": "Instantaneously. Yeah, that. Okay.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1344"
+    },
+    {
+      "start": 1349.1,
+      "end": 1358.3,
+      "text": "But yeah, I, I think you need both of them because, like, they are different use cases, mm-hmm, really.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1349"
+    },
+    {
+      "start": 1358.78,
+      "end": 1359.9,
+      "text": "That makes, that makes sense.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1358"
+    },
+    {
+      "start": 1359.9,
+      "end": 1365.98,
+      "text": "That makes sense. But I'm in terms of different use cases, it doesn't sound like this is a use case specific to Google.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1359"
+    },
+    {
+      "start": 1365.98,
+      "end": 1370.38,
+      "text": "So, I guess other people have crawlers as well then.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1365"
+    },
+    {
+      "start": 1370.62,
+      "end": 1376.7,
+      "text": "Yeah. And okay. We were not the first ones to do this, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1370"
+    },
+    {
+      "start": 1377.9,
+      "end": 1390.16,
+      "text": "Yeah, exactly. Um, like, uh, the World Wide Web Worm, um, operated their crawlers before Google was even conceptualized.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1377"
+    },
+    {
+      "start": 1390.48,
+      "end": 1397.28,
+      "text": "Like even before Larry had the idea that, hey, PageRank, we could use this to do something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1390"
+    },
+    {
+      "start": 1397.6,
+      "end": 1403.36,
+      "text": "Yeah. And since then we have other search engines and, uh, I, I guess, yeah, a lot of crawlers these days.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1397"
+    },
+    {
+      "start": 1403.68,
+      "end": 1409.52,
+      "text": "Do you see like a change in the way that crawlers work or behave over the years?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1403"
+    },
+    {
+      "start": 1410.16,
+      "end": 1415.44,
+      "text": "Behave, yes. How they crawl, there's probably not that much to, to change.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1410"
+    },
+    {
+      "start": 1415.92,
+      "end": 1439.38,
+      "text": "But well, I guess Back in the days, we had what, uh, HTTP 1.1, or HTTP, probably they were not crawling on 0.9 because no headers and stuff like that's probably hard.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1415"
+    },
+    {
+      "start": 1439.62,
+      "end": 1444.5,
+      "text": "But anyway, um, but nowadays you have, uh, H2, H3.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1439"
+    },
+    {
+      "start": 1445.3,
+      "end": 1450.34,
+      "text": "I mean, we don't support H3 at the moment, but I eventually, why wouldn't we?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1445"
+    },
+    {
+      "start": 1451.06,
+      "end": 1453.78,
+      "text": "And that enables crawling much.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1451"
+    },
+    {
+      "start": 1454.12,
+      "end": 1458.6,
+      "text": "More efficiently, um, because you can stream stuff.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1454"
+    },
+    {
+      "start": 1459.48,
+      "end": 1469.24,
+      "text": "Stream meaning that you open one connection and then you just do multiple things, do multiple things on that one connection instead of, um, opening a bunch of connections.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1459"
+    },
+    {
+      "start": 1470.04,
+      "end": 1481.32,
+      "text": "So yeah, like the, the way the HTTP clients work under the hood, that changes, but technically crawling doesn't actually change.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1470"
+    },
+    {
+      "start": 1481.88,
+      "end": 1483.8,
+      "text": "Okay, um, and then how.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1481"
+    },
+    {
+      "start": 1484.54,
+      "end": 1491.82,
+      "text": "Different companies police their, uh, or set policies for their crawlers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1484"
+    },
+    {
+      "start": 1492.06,
+      "end": 1495.02,
+      "text": "That, of course, differs greatly.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1492"
+    },
+    {
+      "start": 1495.42,
+      "end": 1499.82,
+      "text": "And if you are involved in, in discussions at the ITF, for example",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1495"
+    },
+    {
+      "start": 1500.05,
+      "end": 1517.57,
+      "text": "The Internet Engineering Task Force, uh, about crawler behavior, then you can see that some publishers are complaining that crawler X or crawler B or crawler Y was doing something that they would have considered not nice.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1500"
+    },
+    {
+      "start": 1519.25,
+      "end": 1531.81,
+      "text": "Yeah. So, yeah, like the, the policies might differ between crawler operators, but in general, the I think the, the well behaved crawlers they, they would all try to.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1519"
+    },
+    {
+      "start": 1532.07,
+      "end": 1546.95,
+      "text": "Honor robots.txt or robots exclusion protocol in general and pay some attention to the signals that sites give about their own load or their servers load and back out when they can.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1532"
+    },
+    {
+      "start": 1547.43,
+      "end": 1550.79,
+      "text": "And then you also have the what are they called?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1547"
+    },
+    {
+      "start": 1550.79,
+      "end": 1557.67,
+      "text": "The adversarial crawlers, mm-hmm, like Marvel scanners and privacy scanners and whatnot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1550"
+    },
+    {
+      "start": 1558.23,
+      "end": 1564.55,
+      "text": "And then you would probably need a different kind of policy for them because they are doing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1558"
+    },
+    {
+      "start": 1565.29,
+      "end": 1584.01,
+      "text": "Something that they want to hide, not for malicious reason, but because malware distri- distributors would probably try to hide their malware if they knew that a malware scanner is coming in.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1565"
+    },
+    {
+      "start": 1584.25,
+      "end": 1588.81,
+      "text": "Let's say, okay, I was trying to come up with another example, but I can't.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1584"
+    },
+    {
+      "start": 1589.21,
+      "end": 1592.41,
+      "text": "Anyway, yeah, what, what else do you have?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1589"
+    },
+    {
+      "start": 1592.41,
+      "end": 1598.13,
+      "text": "Okay, well, um I think, ah, and then, and then you have the bad actors, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1592"
+    },
+    {
+      "start": 1598.29,
+      "end": 1602.93,
+      "text": "All right. They are just like, I just want to crawl half of the internet in 25 seconds.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1598"
+    },
+    {
+      "start": 1603.49,
+      "end": 1609.65,
+      "text": "Yeah. They might overpower your server, and that is not a very nice thing to happen, huh?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1603"
+    },
+    {
+      "start": 1611.01,
+      "end": 1623.25,
+      "text": "Yeah. Okay. So we have the need to ingest data from the web, and then you build infrastructure to do that because it's not a trivial thing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1611"
+    },
+    {
+      "start": 1623.25,
+      "end": 1626.77,
+      "text": "And at Google, we have kind of like shared infrastructure for that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1623"
+    },
+    {
+      "start": 1626.85,
+      "end": 1627.81,
+      "text": "That's, that's pretty cool.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1626"
+    },
+    {
+      "start": 1627.81,
+      "end": 1637.73,
+      "text": "And it We try to be a nice citizen of the web, so hopefully other crawlers will continue to do that rather than try to ingest the whole internet in 25 seconds.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1627"
+    },
+    {
+      "start": 1637.73,
+      "end": 1643.33,
+      "text": "That's that sounds fun, but, uh, I don't think that's feasible in the long run.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1637"
+    },
+    {
+      "start": 1643.73,
+      "end": 1650.93,
+      "text": "Also for people operating websites, you might just have like random traffic spikes, and these traffic spikes might still cost you some money.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1643"
+    },
+    {
+      "start": 1651.73,
+      "end": 1656.61,
+      "text": "Yeah, I mean, that that's one thing that, uh, we've been doing last year, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1651"
+    },
+    {
+      "start": 1656.93,
+      "end": 1659.89,
+      "text": "Like we were trying to reduce our footprint on the internet.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1656"
+    },
+    {
+      "start": 1660.23,
+      "end": 1672.23,
+      "text": "Um, and of course, it's not helping that then, like, new products are launching or new, um, like, AI products that do fetching for various reasons.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1660"
+    },
+    {
+      "start": 1672.63,
+      "end": 1680.95,
+      "text": "And then basically, you saved seven bytes from each request that you make, and then this new product will add back eight.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1672"
+    },
+    {
+      "start": 1681.51,
+      "end": 1689.67,
+      "text": "But, like, you, you, like, like, the internet can handle the, the, the load from, from crawlers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1681"
+    },
+    {
+      "start": 1689.91,
+      "end": 1705.23,
+      "text": "Like, I, I firmly believe that the, This will be controversial and I will get yelled at on the internet for this, but it's not crawling that is eating up the, the resources.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1689"
+    },
+    {
+      "start": 1705.71,
+      "end": 1712.75,
+      "text": "It's indexing and potentially serving or what you are doing with the data when you are processing that data that you fetch.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1705"
+    },
+    {
+      "start": 1712.75,
+      "end": 1717.55,
+      "text": "That's, um, what's, um, what's expensive and resource intensive.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1712"
+    },
+    {
+      "start": 1718.19,
+      "end": 1720.99,
+      "text": "So yeah, I will stop there.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1718"
+    },
+    {
+      "start": 1721.55,
+      "end": 1723.07,
+      "text": "Okay. I get in more trouble.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1721"
+    },
+    {
+      "start": 1724.73,
+      "end": 1730.97,
+      "text": "Okay, before I put you in more trouble, thanks a lot, Gary, for explaining, uh, crawlers to me.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1724"
+    },
+    {
+      "start": 1731.05,
+      "end": 1736.17,
+      "text": "And, um, that's the past and present for crawlers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1731"
+    },
+    {
+      "start": 1736.33,
+      "end": 1738.57,
+      "text": "But what's the future gonna look like?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1736"
+    },
+    {
+      "start": 1738.73,
+      "end": 1744.97,
+      "text": "Are we working on something or HTTP three is something that we will eventually get around to, I guess?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1738"
+    },
+    {
+      "start": 1745.53,
+      "end": 1746.89,
+      "text": "But what else? Yeah.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1745"
+    },
+    {
+      "start": 1747.85,
+      "end": 1752.41,
+      "text": "I mean, H three is not going to solve the bigger problems, I don't think.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1747"
+    },
+    {
+      "start": 1752.89,
+      "end": 1760.29,
+      "text": "Um, like what? Like we just get the trailers, but you get the trailers with H2 as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1752"
+    },
+    {
+      "start": 1760.37,
+      "end": 1764.05,
+      "text": "So it's like, like it's not going to fix our bigger problems.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1760"
+    },
+    {
+      "start": 1764.45,
+      "end": 1771.33,
+      "text": "I so. Well, what do you think are the bigger problems first before we talk about solutions?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1764"
+    },
+    {
+      "start": 1771.49,
+      "end": 1780.77,
+      "text": "The web is getting congested, and not and it's because like everyone and my, uh, grandmother is launching a crawler or fetchers or whatever.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1771"
+    },
+    {
+      "start": 1781.01,
+      "end": 1787.49,
+      "text": "We will have more automatic traffic from, from AI agents, for example, um, and other AI.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1781"
+    },
+    {
+      "start": 1788.43,
+      "end": 1795.55,
+      "text": "Shenanigans. So basically, the web is going to be more congested, but it's not something that the web cannot handle.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1788"
+    },
+    {
+      "start": 1797.23,
+      "end": 1799.79,
+      "text": "Like the, the web is designed to be.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1797"
+    },
+    {
+      "start": 1799.93,
+      "end": 1808.25,
+      "text": "to, to handle all that, uh, traffic, even if it's automatic, and it's I, I would say that it's in good good hands.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1799"
+    },
+    {
+      "start": 1808.49,
+      "end": 1823.53,
+      "text": "If they see that there's some, some problem problems with load and whatever, then they will just come up with some new technologies that will fix that, um, or reduce that that issue.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1808"
+    },
+    {
+      "start": 1824.73,
+      "end": 1829.69,
+      "text": "What, what else? I, I, I really like what.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1824"
+    },
+    {
+      "start": 1830.69,
+      "end": 1835.57,
+      "text": "Common crawl is doing because they release datasets.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1830"
+    },
+    {
+      "start": 1835.89,
+      "end": 1843.65,
+      "text": "So basically, they have their crawler and then they crawl some parts of the internet and then they release that as a dataset.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1835"
+    },
+    {
+      "start": 1843.89,
+      "end": 1845.89,
+      "text": "So you don't have to crawl yourself.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1843"
+    },
+    {
+      "start": 1846.45,
+      "end": 1876.55,
+      "text": "And I think that's very nice because then you basically have the same thing that we have internally, basically, a single infrastructure doing the fetching, respecting robots.txt and host load and whatnot, um, and then you can just consume the data of course internally you can just consume the data that's different like you'd still have to do fetches but at least the robots exclusion protocol policies and host load is enforced",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1846"
+    },
+    {
+      "start": 1877.43,
+      "end": 1895.61,
+      "text": "for, for the crawl job that you set up, mm-hmm, um, i don't know if we need more of these but yeah i, i thought it's a good idea and it's a nice idea okay all right well come and crawl then, uh, that's something that i Don't think I looked into.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1877"
+    },
+    {
+      "start": 1895.61,
+      "end": 1897.13,
+      "text": "I should probably have a look at that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1895"
+    },
+    {
+      "start": 1898.25,
+      "end": 1903.69,
+      "text": "Well, in that case, thanks a lot, Gary, for, uh, giving me a journey through the world of crawling.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1898"
+    },
+    {
+      "start": 1903.77,
+      "end": 1908.81,
+      "text": "And, um, I do hope that you all out there enjoyed this episode and, uh, had a good time.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1903"
+    },
+    {
+      "start": 1908.89,
+      "end": 1917.85,
+      "text": "If so, let us know in the comments, like and subscribe to hear more of our episodes, and also tell us if you want to have a specific episode for a specific topic.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1908"
+    },
+    {
+      "start": 1917.85,
+      "end": 1925.37,
+      "text": "So, with that, again, thanks, Gary, and, um, enjoy your time listening to this out there.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1917"
+    },
+    {
+      "start": 1925.45,
+      "end": 1927.53,
+      "text": "And, uh, bye bye, listeners.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1925"
+    },
+    {
+      "start": 1927.99,
+      "end": 1929.59,
+      "text": "Goodbye. Oh, God, why?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1927"
+    },
+    {
+      "start": 1929.59,
+      "end": 1943.11,
+      "text": "Bye, bye, Gary. We've been having fun with these podcast episodes, and we hope that you, the listener, have found them both entertaining and insightful too.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1929"
+    },
+    {
+      "start": 1943.67,
+      "end": 1949.91,
+      "text": "Feel free to drop us a note on LinkedIn or chat with us at one of the next events that we go to if you have any thoughts.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1943"
+    },
+    {
+      "start": 1950.31,
+      "end": 1953.27,
+      "text": "And of course, don't forget to like and subscribe.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1950"
+    },
+    {
+      "start": 1954.07,
+      "end": 1955.75,
+      "text": "Thank you, and goodbye.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR092_v2.mp3?dest-id=2027951#t=1954"
+    }
+  ]
+}

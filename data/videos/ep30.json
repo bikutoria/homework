@@ -1,0 +1,1901 @@
+{
+  "id": "ep30",
+  "podcast": "The PRovoke Media Podcast",
+  "title": "Real Time Stakeholder Intelligence Is Critical for the Function",
+  "page": "https://provoke.podbean.com/e/real-time-stakeholder-intelligence-is-critical-for-the-function/",
+  "audio_url": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3",
+  "published": "Sun, 12 Apr 2026 16:56:04 +0000",
+  "duration": 2589.9,
+  "segments": [
+    {
+      "start": 2.08,
+      "end": 8.64,
+      "text": "The Provoke Podcast, brought to you by Provoke Media and produced by the International Broadcast Specialist Marketeers.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2"
+    },
+    {
+      "start": 17.84,
+      "end": 23.36,
+      "text": "Welcome everybody to the latest edition of our Provoke Podcast.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=17"
+    },
+    {
+      "start": 23.68,
+      "end": 43.58,
+      "text": "We are going to be talking with Tarod Neptune, who will be familiar with many people in our audience, uh, veteran CEO who recently Made the transition to academia, and Shahar Silberschatz, um, who is CEO of Caliber.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=23"
+    },
+    {
+      "start": 43.98,
+      "end": 54.7,
+      "text": "We're going to be talking a little bit about corporate reputation, social listening, reputation measurement, and how, um, that field is advancing.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=43"
+    },
+    {
+      "start": 55.1,
+      "end": 60.7,
+      "text": "Um, but can we just start by, um, doing a better job of introducing each other than you just did?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=55"
+    },
+    {
+      "start": 60.78,
+      "end": 63.02,
+      "text": "Turod, tell us a little about your background.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=60"
+    },
+    {
+      "start": 63.9,
+      "end": 65.48,
+      "text": "Yeah, that'll do. A little bit.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=63"
+    },
+    {
+      "start": 65.48,
+      "end": 66.28,
+      "text": "I think you did okay there.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=65"
+    },
+    {
+      "start": 66.6,
+      "end": 83.64,
+      "text": "Um, so essentially, I admit to your point, I recently in the last semester and a half joined the University of North Carolina at Chapel Hill, where I'm teaching a combination of business reputation management, um, and future research on the evolution of the CCO position role.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=66"
+    },
+    {
+      "start": 83.64,
+      "end": 86.28,
+      "text": "Before that, I divide my career in a half.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=83"
+    },
+    {
+      "start": 86.28,
+      "end": 89.64,
+      "text": "So half spent as a CCO, most recently with Medtronic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=86"
+    },
+    {
+      "start": 90.12,
+      "end": 97.24,
+      "text": "Uh, before that, Lenovo, uh, out of China, and then, uh, tenure with Verizon and Bank of America and senior.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=90"
+    },
+    {
+      "start": 97.38,
+      "end": 99.86,
+      "text": "corporate roles and then the other half was on agency.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=97"
+    },
+    {
+      "start": 100.34,
+      "end": 108.5,
+      "text": "So a combination of big agencies from Weber Shanwick to, um, We Communications and then some small boutiques as well.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=100"
+    },
+    {
+      "start": 108.5,
+      "end": 120.02,
+      "text": "So a little bit of landscape surfing for me, but I'm happy to be in this role now trying to bridge the gap between academia and practice, um, or what our industry really needs in terms of future talent.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=108"
+    },
+    {
+      "start": 120.66,
+      "end": 123.86,
+      "text": "We may have a second conversation about that at some point.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=120"
+    },
+    {
+      "start": 123.94,
+      "end": 125.78,
+      "text": "I think that's a fascinating role.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=123"
+    },
+    {
+      "start": 126.26,
+      "end": 129.14,
+      "text": "Um, Shaha, tell us a little about yourself and Caliba.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=126"
+    },
+    {
+      "start": 131.08,
+      "end": 141.88,
+      "text": "Sure. So, uh, I have about, uh, 25 years of experience in the field of brand and reputation management, um, and, uh, started as a strategist in, uh, New York.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=131"
+    },
+    {
+      "start": 141.88,
+      "end": 156.6,
+      "text": "I was working for a, uh, strategy consultancy there and then later on working for a brand consultancy in London and based over the last 15 years here in Copenhagen, um, during which I've worked, uh, primarily in reputation management and measurement.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=141"
+    },
+    {
+      "start": 157.24,
+      "end": 160.84,
+      "text": "Today I run Caliber, which is a stakeholder intelligence platform.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=157"
+    },
+    {
+      "start": 161.0,
+      "end": 167.3,
+      "text": "Uh, we call it a Platform of choice for companies who understand the connection between stakeholder perceptions and business performance.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=161"
+    },
+    {
+      "start": 167.86,
+      "end": 178.74,
+      "text": "But essentially, we help build trusted business by providing analytical and strategic support, as well as tracking and measurement when it comes to brand and reputation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=167"
+    },
+    {
+      "start": 179.3,
+      "end": 188.18,
+      "text": "Great. So, as far as this conversation is concerned, there were sort of a couple of inciting, um, events.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=179"
+    },
+    {
+      "start": 189.38,
+      "end": 192.98,
+      "text": "The first was I wrote an article a month or so ago.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=189"
+    },
+    {
+      "start": 193.58,
+      "end": 215.1,
+      "text": "Um, in response to the Fortune Most Admired List, um, which despite, in my opinion, being a relatively blunt instrument, um, continues to be of massive importance to CEOs, at least.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=193"
+    },
+    {
+      "start": 215.82,
+      "end": 227.58,
+      "text": "Um, and, um, Shaha, you, you contributed a couple of ideas to, to that, and we also talked about some of the other, um, measurement systems.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=215"
+    },
+    {
+      "start": 227.86,
+      "end": 234.66,
+      "text": "That are available, um, that perhaps provide more actionable information.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=227"
+    },
+    {
+      "start": 235.22,
+      "end": 247.78,
+      "text": "Um, but tell me a little bit about sort of how, how we feel about the way in which companies are, are evaluating their reputations right now.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=235"
+    },
+    {
+      "start": 249.94,
+      "end": 255.38,
+      "text": "So, there's a lot of methodologies out there for reputation measurement, and some of them are better than others.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=249"
+    },
+    {
+      "start": 255.46,
+      "end": 260.26,
+      "text": "But, uh, the way that we see it, the, the problem remains the same across the different methodologies.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=255"
+    },
+    {
+      "start": 260.26,
+      "end": 268.16,
+      "text": "Uh, and the problem is that Most companies use reputation measurement for reporting purposes rather than decision making purposes.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=260"
+    },
+    {
+      "start": 268.88,
+      "end": 278.88,
+      "text": "So in our view, um, of course the measurement needs to be a valid, uh, methodology and, and a valid methodology means that it should be multi-stakeholder and not single stakeholder.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=268"
+    },
+    {
+      "start": 279.36,
+      "end": 281.28,
+      "text": "It should be real time and not periodic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=279"
+    },
+    {
+      "start": 281.84,
+      "end": 296.64,
+      "text": "Um, all of these things, um, primarily these two elements make any methodology more actionable and that lends itself to being used for making decisions and taking action rather than just reporting KPIs, which is not sufficient in our view.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=281"
+    },
+    {
+      "start": 297.28,
+      "end": 299.44,
+      "text": "Right, and, and Gerard, I, I.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=297"
+    },
+    {
+      "start": 300.27,
+      "end": 330.35,
+      "text": "Mentioned in the article, I think, that I'd heard stories over the years of CCOs being held accountable for whether their company went up or down in the Fortune survey, even having part of their bonus, um, connected to, to that outcome, which seems a little unfair given how many of the criteria, um, for that particular study seem to be outside",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=300"
+    },
+    {
+      "start": 330.35,
+      "end": 332.51,
+      "text": "of the control of the CCO.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=330"
+    },
+    {
+      "start": 332.93,
+      "end": 338.13,
+      "text": "Have you ever come across that in your time as a CCO or talking with others in the role?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=332"
+    },
+    {
+      "start": 338.13,
+      "end": 339.73,
+      "text": "And what's your reaction?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=338"
+    },
+    {
+      "start": 340.53,
+      "end": 341.57,
+      "text": "I, I have not, honestly.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=340"
+    },
+    {
+      "start": 341.57,
+      "end": 342.69,
+      "text": "I was actually surprised.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=341"
+    },
+    {
+      "start": 342.69,
+      "end": 346.21,
+      "text": "I, I chuckled when I read that, but, uh, it doesn't surprise me.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=342"
+    },
+    {
+      "start": 346.61,
+      "end": 356.69,
+      "text": "I mean, to the point in your article of that entire body of research largely as an ego driven driven measure of CEOs.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=346"
+    },
+    {
+      "start": 356.69,
+      "end": 362.21,
+      "text": "And I think it is consistently used to try and compare one to the other.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=356"
+    },
+    {
+      "start": 362.37,
+      "end": 364.21,
+      "text": "And so we spend a lot of time.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=362"
+    },
+    {
+      "start": 364.71,
+      "end": 369.99,
+      "text": "and energy ensuring that we had a representative sample of people who were involved in taking it.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=364"
+    },
+    {
+      "start": 370.39,
+      "end": 379.91,
+      "text": "I remember, uh, being involved in tracking board member, you know, participation and, um, harassing people to ensure they completed it on time.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=370"
+    },
+    {
+      "start": 379.91,
+      "end": 390.95,
+      "text": "And so again, it doesn't surprise me, but again, I think it's an indication of where our function is still a bit challenged, um, around those vanity KPI systems.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=379"
+    },
+    {
+      "start": 390.95,
+      "end": 395.51,
+      "text": "And I, I put that in that category as a vanity KPI system, if you will.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=390"
+    },
+    {
+      "start": 396.11,
+      "end": 406.19,
+      "text": "That still lingers in the absence of us being able to, as a function and as, as function leaders, get super clear on a set of KPIs that matter and that are meaningful.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=396"
+    },
+    {
+      "start": 407.39,
+      "end": 429.71,
+      "text": "The second sort of, uh, uh, event that prompted me to hold this discussion, um, was, uh, an announcement I got from, from you guys about, uh, the two of you and a handful of other industry leaders staging what was described as an intervention.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=407"
+    },
+    {
+      "start": 429.93,
+      "end": 435.21,
+      "text": "for our industry, um, which sounds fairly dramatic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=429"
+    },
+    {
+      "start": 435.29,
+      "end": 438.49,
+      "text": "Why, why was that necessary?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=435"
+    },
+    {
+      "start": 441.45,
+      "end": 446.73,
+      "text": "So from, from my perspective, um, or I don't know if Tara, do you want to start, uh, on that?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=441"
+    },
+    {
+      "start": 448.41,
+      "end": 476.25,
+      "text": "I mean, I, I I'd say, I'd say a couple things in relation to what I think Shahar will talk about a bit more in relation to Caliber, but, um, when I think about things that concern me or topics that I speak Consistently about, and if I think about the last several conversations with my counterparts and even CEO conversations, I have been of the view that the communications discipline in general, um, is desperately need in need of becoming an intelligence discipline.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=448"
+    },
+    {
+      "start": 476.73,
+      "end": 491.37,
+      "text": "And so when I think about some of the more significant challenges for me throughout my career as a CCO, one was the inability to really capture real time insight, um, not just quarter forward or quarter back.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=476"
+    },
+    {
+      "start": 491.93,
+      "end": 500.09,
+      "text": "Uh, but to have my finger on the pulse of what was happening across those audiences that mattered to my brand, um, day to day, moment to moment.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=491"
+    },
+    {
+      "start": 500.17,
+      "end": 506.73,
+      "text": "And that was certainly one of the appealing, uh, aspects of the Caliper IP that drew me in.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=500"
+    },
+    {
+      "start": 507.37,
+      "end": 519.21,
+      "text": "But also, I think, to this conversation of, you know, board and CCO level, uh, value that we also desperately as a function need to, uh, establish a toehold in.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=507"
+    },
+    {
+      "start": 519.37,
+      "end": 523.05,
+      "text": "There was a lot of intrigue around, again, what that Caliper team has done there as well to unpack.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=519"
+    },
+    {
+      "start": 523.31,
+      "end": 536.99,
+      "text": "This concept of stakeholder and intelligence, um, and looking at them not just as a collective but individually, uh, based on the organization as well, that align to again where I think most CCOs still struggle.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=523"
+    },
+    {
+      "start": 537.79,
+      "end": 567.91,
+      "text": "Uh, I was looking at some survey in the last couple of weeks that, uh, pointed to the fact that close to 50% of my peers counterparts still lean on historical KPIs, um, activity focused KPIs, if you will, versus those outcomes and And so I, I think this is, you know, a great time, great moment for us to pause and think about how we begin to reconstruct those systems that we need if we're truly going to commit to establishing a C-suite seat,",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=537"
+    },
+    {
+      "start": 568.79,
+      "end": 575.51,
+      "text": "um, for whatever that role is for the person that leads this function, whatever you call it, uh, at brands today.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=568"
+    },
+    {
+      "start": 579.19,
+      "end": 581.11,
+      "text": "Any anything to add to that, Shah?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=579"
+    },
+    {
+      "start": 582.07,
+      "end": 586.07,
+      "text": "I mean, I think the intervention is needed, by the way, both in Europe and in the US.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=582"
+    },
+    {
+      "start": 586.33,
+      "end": 594.17,
+      "text": "And I think the, the one of the issues that we're seeing is there's a lot of talk about how the world is changing, obviously, and, and there's rapid change and there's a lot of turbulence.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=586"
+    },
+    {
+      "start": 594.81,
+      "end": 598.81,
+      "text": "There's also a lot of talk about the comms function needing to become more strategic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=594"
+    },
+    {
+      "start": 599.45,
+      "end": 599.85,
+      "text": "But, uh",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=599"
+    },
+    {
+      "start": 600.07,
+      "end": 603.43,
+      "text": "I'm not sure that there's enough talk about how it can become more strategic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=600"
+    },
+    {
+      "start": 603.91,
+      "end": 625.03,
+      "text": "Um, from our perspective, uh, data-driven decision making is obviously one of those, um, one of those ways to become more strategic, but also having a multi-stakeholder, multi-stakeholder and more of a real-time view of the world is that's also necessary to become more strategic because the role of comms, you know, comms has a very unique role in the business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=603"
+    },
+    {
+      "start": 625.03,
+      "end": 626.15,
+      "text": "It has this dual role.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=625"
+    },
+    {
+      "start": 626.31,
+      "end": 630.95,
+      "text": "It represents the business to the world, but it also represents the world to the business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=626"
+    },
+    {
+      "start": 631.57,
+      "end": 639.17,
+      "text": "In order to represent the world to the business, to help make, help make better decisions, that's a strategic role, but that means you need to understand your stakeholders.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=631"
+    },
+    {
+      "start": 639.73,
+      "end": 643.65,
+      "text": "And what we're seeing today are a lot of blind spots in understanding stakeholders.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=639"
+    },
+    {
+      "start": 643.73,
+      "end": 651.17,
+      "text": "Um, just the fact that a lot of leaders over rely, in our view, on social, social listening, social data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=643"
+    },
+    {
+      "start": 651.73,
+      "end": 654.61,
+      "text": "Um, there's a lot of, uh, what used to be called Twitter storms.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=651"
+    },
+    {
+      "start": 654.61,
+      "end": 662.77,
+      "text": "There's a lot of things that are distracting, um, but are actually not relevant for what's happening to your, uh, to your real stakeholder ecosystem.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=654"
+    },
+    {
+      "start": 662.93,
+      "end": 670.75,
+      "text": "Um, so, so. Leaders rely on the wrong data, or, um, as Tarad said, just don't rely on, on data at all.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=662"
+    },
+    {
+      "start": 670.75,
+      "end": 679.23,
+      "text": "Rely only on data relating to customers or relating to shareholders, not looking at other stakeholders, or looking at outdated data once a quarter or once a year.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=670"
+    },
+    {
+      "start": 679.63,
+      "end": 683.87,
+      "text": "That's just not good enough to truly be strategic and support, uh, support the business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=679"
+    },
+    {
+      "start": 685.71,
+      "end": 698.11,
+      "text": "So, um, it, it sort of feels like you just dismissed the two primary, um, data gathering techniques that our industry Um, relies heavily on.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=685"
+    },
+    {
+      "start": 698.59,
+      "end": 706.83,
+      "text": "Um, so social listening obviously has become de rigueur over the last five, ten years.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=698"
+    },
+    {
+      "start": 707.47,
+      "end": 728.27,
+      "text": "Um, and while I understand the difficulty of discerning signal amid all the noise, um, it's still being deployed by a huge number of senior communications professionals and their agencies, um.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=707"
+    },
+    {
+      "start": 730.43,
+      "end": 746.59,
+      "text": "On the other hand, um, in terms of sort of a benchmark of performance, many of them are still relying on that suite of metrics, um, that are by their nature, uh, backward looking.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=730"
+    },
+    {
+      "start": 747.15,
+      "end": 752.75,
+      "text": "So what's the alternative to those two things?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=747"
+    },
+    {
+      "start": 754.91,
+      "end": 756.67,
+      "text": "So we don't dislike social listening.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=754"
+    },
+    {
+      "start": 756.67,
+      "end": 762.03,
+      "text": "We think it's a great source of insight, but we don't think it works well in isolation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=756"
+    },
+    {
+      "start": 762.37,
+      "end": 763.73,
+      "text": "Because we think it's narrow.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=762"
+    },
+    {
+      "start": 764.29,
+      "end": 776.05,
+      "text": "Uh, when we talk about stakeholder intelligence, actually what we mean is the, the, the collection and synthesis of, uh, relevant data about relevant stakeholders from different multiple sources.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=764"
+    },
+    {
+      "start": 776.53,
+      "end": 784.85,
+      "text": "And, uh, this is exactly the idea to interpret data that comes from different sources about all the people who matter, uh, to the business, matter for the success of the business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=776"
+    },
+    {
+      "start": 785.65,
+      "end": 789.49,
+      "text": "And that means that social media is, is, is too narrow in that sense.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=785"
+    },
+    {
+      "start": 789.57,
+      "end": 794.69,
+      "text": "And also periodic annual, uh, data points, uh, when it comes to stakeholder perceptions.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=789"
+    },
+    {
+      "start": 795.07,
+      "end": 807.47,
+      "text": "In today's world where change is so rapid and when things happen, um, literally every day, I mean, just, just, you know, last week, the importance of the, uh, energy prices to different stakeholders has gone up tremendously.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=795"
+    },
+    {
+      "start": 807.47,
+      "end": 811.87,
+      "text": "I mean, this is not something you can wait for an annual or a quarterly data point on.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=807"
+    },
+    {
+      "start": 811.87,
+      "end": 819.07,
+      "text": "You need to have that in real time because that will drive some of your messaging, uh, in communications and some of the decisions that the business needs to make.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=811"
+    },
+    {
+      "start": 819.79,
+      "end": 826.91,
+      "text": "Um, so for us, stakeholder intelligence requires the real time synthesis and analysis and interpretation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=819"
+    },
+    {
+      "start": 827.27,
+      "end": 857.75,
+      "text": "Of all sources of data, including stakeholder perceptions, which is why we conduct the interviews on a daily basis and, and, uh, um, allow our users to look at the data in real time so that they can be, um, informed of what's going on and can change decisions, not just once a quarter or once a year when they do the, the annual planning, but actually change decisions, not just for mitigating crisis, but also for seizing opportunities, uh, when they see opportunities and, and activities that actually work or navigating certain turbulent",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=827"
+    },
+    {
+      "start": 857.75,
+      "end": 860.71,
+      "text": "periods. That data needs to be available in real time.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=857"
+    },
+    {
+      "start": 861.55,
+      "end": 874.99,
+      "text": "Yeah. Terrell, in, in your experience, um, you know, we're, we're hearing a lot these days about the role of the chief communications officer in helping companies see around corners.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=861"
+    },
+    {
+      "start": 875.63,
+      "end": 884.99,
+      "text": "Um, what, what were the most valuable sources of stakeholder intelligence for you, and where were the blind spots?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=875"
+    },
+    {
+      "start": 886.35,
+      "end": 889.79,
+      "text": "Yeah, it I think it's I think it's a good question and it's a great conversation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=886"
+    },
+    {
+      "start": 889.79,
+      "end": 892.73,
+      "text": "I think to your social listening, Question.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=889"
+    },
+    {
+      "start": 893.05,
+      "end": 894.25,
+      "text": "I do. I do agree.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=893"
+    },
+    {
+      "start": 894.25,
+      "end": 895.21,
+      "text": "It's one. It's a.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=894"
+    },
+    {
+      "start": 895.21,
+      "end": 896.33,
+      "text": "It's a valuable one.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=895"
+    },
+    {
+      "start": 897.61,
+      "end": 899.85,
+      "text": "But if I step back and think about again, what a CEO.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=897"
+    },
+    {
+      "start": 900.02,
+      "end": 916.02,
+      "text": "And a board needs its, its insight, its clarity, and it's being able to connect, uh, intelligence, whether that's social or you know stakeholder intelligence more broadly, the ability to connect that to a P&L statement, if that makes sense.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=900"
+    },
+    {
+      "start": 916.5,
+      "end": 925.78,
+      "text": "And so I think that's a bit of this challenge for a C whomever, CCO in this instance, uh, to understand how to do that.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=916"
+    },
+    {
+      "start": 925.78,
+      "end": 936.14,
+      "text": "And I think what, what is necessary for that is part this, we're calling it ongoing ongoing consistent, um intelligence that is in the moment, real time, if you will.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=925"
+    },
+    {
+      "start": 936.38,
+      "end": 942.46,
+      "text": "But then it, it takes this innate ability to translate KPIs, uh, to these business outcomes.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=936"
+    },
+    {
+      "start": 942.46,
+      "end": 956.46,
+      "text": "This is what we've been talking about forever, uh, being able to attach traditional communications KPIs, volume, sentiment, you know, social, these kinds of things, but to attach them to this next higher order of, you know, business outcomes.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=942"
+    },
+    {
+      "start": 956.46,
+      "end": 959.58,
+      "text": "And again, I refer to that as attaching it to the P&L.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=956"
+    },
+    {
+      "start": 960.46,
+      "end": 965.58,
+      "text": "But I think that's where, you know, social listening, that's those kinds of insights are valuable, but not meaningful enough.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=960"
+    },
+    {
+      "start": 966.42,
+      "end": 997.54,
+      "text": "Uh, for the way a board or a CEO thinks and that desperate need for insight intelligence foresight, uh, predictive insight, uh, that is this next challenge for us as a discipline and tell me, tell me a little bit about sort of how you see progress towards that goal, um, and, and i mean, I'm obviously hearing a lot about the ability of ai with,",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=966"
+    },
+    {
+      "start": 998.02,
+      "end": 1010.66,
+      "text": "you know That ability to sift through vast datasets and find not just correlations, but cause and effect relationships, making a huge difference here.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=998"
+    },
+    {
+      "start": 1010.66,
+      "end": 1013.78,
+      "text": "Is that something that you've begun to see?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1010"
+    },
+    {
+      "start": 1014.34,
+      "end": 1032.5,
+      "text": "Yeah, I, I think for a portion of, again, these are general statements, for a portion of my counterparts, um, I I'd say a third, at best maybe a quarter, are organizing the function around insight and intelligence, whether that's constructing true data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1014"
+    },
+    {
+      "start": 1033.02,
+      "end": 1052.7,
+      "text": "insights analytics teams within the traditional function, um, or whether it's attaching, you know, the function to some really smart, you know, partners, you know, Caliber and others who in the last several years have created much more savvy and sophistication around the tools, the tech, the tech stack, if you will, or the rep stack.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1033"
+    },
+    {
+      "start": 1053.34,
+      "end": 1059.42,
+      "text": "Um, and so I think that's allowed us as CCOs to be much more, uh, savvy about this discipline.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1053"
+    },
+    {
+      "start": 1059.98,
+      "end": 1066.06,
+      "text": "But the opportunity still remains operationalizing that into, into the organization, right?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1059"
+    },
+    {
+      "start": 1066.06,
+      "end": 1082.02,
+      "text": "So this can't All be the purview of a external partner, and I'd use my Medtronic example as a great one where this was one of the top three priorities of the function to integrate data and insights and intelligence, but that had to be done under the guise of a leader, right?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1066"
+    },
+    {
+      "start": 1082.02,
+      "end": 1091.46,
+      "text": "So we recruited a leader from the outside to sit atop this organization and then, uh, integrate smart tools like a caliber, uh, beneath that leader in house.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1082"
+    },
+    {
+      "start": 1091.46,
+      "end": 1098.74,
+      "text": "And so I think we're struggling a bit with the models to figure out how to operationalize this system of intelligence.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1091"
+    },
+    {
+      "start": 1099.34,
+      "end": 1102.86,
+      "text": "Um, that's critical for this next phase for the function.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1099"
+    },
+    {
+      "start": 1102.86,
+      "end": 1106.54,
+      "text": "And so I think that's one example from the Medtronic, uh, point of view.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1102"
+    },
+    {
+      "start": 1106.78,
+      "end": 1119.74,
+      "text": "And I think in some ways might suggest the model that Shahar might say is the way we need to think about how a CCO would leverage a resource like a caliber to help, uh, build this capability in house internally.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1106"
+    },
+    {
+      "start": 1121.74,
+      "end": 1133.58,
+      "text": "Yeah. And if I can just add to that, I think this also goes back to the notion of intervention because I think it's not just a new tech stack that is needed, it's also new skills and new culture, um, you know, new, new.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1121"
+    },
+    {
+      "start": 1133.64,
+      "end": 1144.84,
+      "text": "capabilities in the company and, and, and in a lot of the cases where we work with clients, we realize one of the things that are missing is basically data culture, just just the DNA, um, knowing how to work with data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1133"
+    },
+    {
+      "start": 1145.32,
+      "end": 1148.12,
+      "text": "Um, that requires a lot of work as well within the function.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1145"
+    },
+    {
+      "start": 1148.12,
+      "end": 1150.36,
+      "text": "It's not just having the right tool in place.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1148"
+    },
+    {
+      "start": 1151.88,
+      "end": 1168.04,
+      "text": "Okay. If, if I think back over the last five or six years, there have been a number of, I, I would say, sort of seismic shocks to the Corporate system and to the geopolitical order, really.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1151"
+    },
+    {
+      "start": 1168.76,
+      "end": 1173.08,
+      "text": "Um, the, the first, um, the first was COVID.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1168"
+    },
+    {
+      "start": 1174.04,
+      "end": 1184.6,
+      "text": "Um, the second was the scale of the backlash against things like DEI and ESG.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1174"
+    },
+    {
+      "start": 1185.48,
+      "end": 1191.72,
+      "text": "Um, the third was the scale of Trump's tariffs.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1185"
+    },
+    {
+      "start": 1192.52,
+      "end": 1197.08,
+      "text": "And the fourth is going on right now with the war in Iran.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1192"
+    },
+    {
+      "start": 1197.82,
+      "end": 1199.9,
+      "text": "And it seems...",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1197"
+    },
+    {
+      "start": 1200.02,
+      "end": 1218.02,
+      "text": "To me, that in, in each of those cases, um, a substantial proportion of the people whose job it is to see round corners failed to notice what was coming.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1200"
+    },
+    {
+      "start": 1218.42,
+      "end": 1222.66,
+      "text": "Now, I'd suggest that some of these things were more predictable than others.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1218"
+    },
+    {
+      "start": 1222.66,
+      "end": 1227.62,
+      "text": "I mean, one could have planned for COVID, but not necessarily the timing of it.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1222"
+    },
+    {
+      "start": 1228.34,
+      "end": 1233.22,
+      "text": "Um, but the backlash against DEI was quite a long time building.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1228"
+    },
+    {
+      "start": 1233.94,
+      "end": 1245.54,
+      "text": "Um, the tariffs were spoken about openly on the campaign trail by both candidates as being likely.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1233"
+    },
+    {
+      "start": 1246.02,
+      "end": 1255.7,
+      "text": "Um, you know, Trump talked about 100% tariffs, and as far as I can tell, very few people on the corporate side of the table took that seriously.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1246"
+    },
+    {
+      "start": 1256.34,
+      "end": 1259.3,
+      "text": "Um, the Iran war didn't exactly come out of nowhere.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1256"
+    },
+    {
+      "start": 1259.3,
+      "end": 1267.46,
+      "text": "We'd been building up, you know, troops in, in, in that region for, for quite some time, um.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1259"
+    },
+    {
+      "start": 1269.48,
+      "end": 1273.32,
+      "text": "So, I guess my question is, how did we miss all of those things?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1269"
+    },
+    {
+      "start": 1273.32,
+      "end": 1283.24,
+      "text": "And are there currently extant systems that would have helped us recognize these things before we did?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1273"
+    },
+    {
+      "start": 1284.12,
+      "end": 1287.96,
+      "text": "And I'm using we as a collective for the whole industry, really.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1284"
+    },
+    {
+      "start": 1289.72,
+      "end": 1296.6,
+      "text": "Shah, any thoughts? Well, first of all, I would add the Ukraine war to that list of shocks that you mentioned.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1289"
+    },
+    {
+      "start": 1296.84,
+      "end": 1300.36,
+      "text": "Yes, okay. And indeed, I think, uh, those were shocks.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1296"
+    },
+    {
+      "start": 1300.36,
+      "end": 1302.12,
+      "text": "And, and by the way, the beauty of having...",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1300"
+    },
+    {
+      "start": 1302.72,
+      "end": 1309.76,
+      "text": "Uh, daily figures from around the world for us is we could see immediately also the reputational impact of all of those events that you mentioned.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1302"
+    },
+    {
+      "start": 1309.92,
+      "end": 1320.0,
+      "text": "So, um, they impacted a lot of things, but certainly people's perceptions of different sectors and companies changed, um, dramatically, uh, during those events.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1309"
+    },
+    {
+      "start": 1320.64,
+      "end": 1322.16,
+      "text": "And I think it's a, it's a fair question.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1320"
+    },
+    {
+      "start": 1322.16,
+      "end": 1322.88,
+      "text": "Why are we not?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1322"
+    },
+    {
+      "start": 1322.88,
+      "end": 1328.24,
+      "text": "Why are companies and people in the industry not picking up enough signals to be able to prepare for that?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1322"
+    },
+    {
+      "start": 1328.88,
+      "end": 1341.28,
+      "text": "And I think there this is a combination of, you know, businesses are both, uh, you know, eternal, um, optimists, uh, and also, um You know, uh, uh, working out of a sense of paranoia and pessimism.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1328"
+    },
+    {
+      "start": 1341.28,
+      "end": 1345.28,
+      "text": "So there's a funny mix of this optimism and pessimism in how businesses work.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1341"
+    },
+    {
+      "start": 1346.0,
+      "end": 1357.68,
+      "text": "And I think that, uh, uh, you rightly point out that the role of comms, uh, as part of the strategic advisor to the management is also being on the lookout for some of the risk factors, um, that are out there.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1346"
+    },
+    {
+      "start": 1358.32,
+      "end": 1388.4,
+      "text": "And I think that this is partly down to not having, um, enough tools in place to pick up the signals and maybe not having the openness or the strategic understanding of how those Events will impact the business, and, and, and this is a very important area where we think a lot more work needs to be done, both on the cultural and the skill side, uh, within companies, not just to have the right tools in place, but actually also to, to run the different scenarios and understand what would be the impact and",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1358"
+    },
+    {
+      "start": 1388.4,
+      "end": 1392.32,
+      "text": "prepare for that, uh, because this is essentially a crisis mitigation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1388"
+    },
+    {
+      "start": 1392.32,
+      "end": 1395.12,
+      "text": "And today, crisis is not just issues with your operations.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1392"
+    },
+    {
+      "start": 1395.12,
+      "end": 1402.8,
+      "text": "Today, crisis is external factors, macro events that that seem to impact a company's, uh, a company's reputation quite a lot.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1395"
+    },
+    {
+      "start": 1403.76,
+      "end": 1404.56,
+      "text": "Yeah, I mean, think about.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1403"
+    },
+    {
+      "start": 1405.04,
+      "end": 1405.76,
+      "text": "I'm sorry, go ahead.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1405"
+    },
+    {
+      "start": 1406.24,
+      "end": 1412.0,
+      "text": "No, I was just going to ask you if there was a human element as well as a data element to our failure.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1406"
+    },
+    {
+      "start": 1412.08,
+      "end": 1415.36,
+      "text": "But, uh, please tell me what you were about to say.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1412"
+    },
+    {
+      "start": 1417.04,
+      "end": 1427.12,
+      "text": "I think one one of the last points Shahard made is I, I do think there is a, a challenge that we have to address again as as CCOs, as a discipline at large.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1417"
+    },
+    {
+      "start": 1427.68,
+      "end": 1457.9,
+      "text": "Uh, when you think about the ability to synthesize this insight insights, you know, whether they're cultural, technological, geopolitical, Um, and then combine that with, you know, some data streams, you know, to this real time intelligence conversation that we're talking about, um, and then integrate even further to, you know, the ability most CCOs have to have their to your point their finger on the pulse of, um, conversations that are happening in the, um, you know, broader ecosystem.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1427"
+    },
+    {
+      "start": 1458.7,
+      "end": 1465.34,
+      "text": "That requires a different kind of capability than is traditionally, uh, what we have built.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1458"
+    },
+    {
+      "start": 1466.16,
+      "end": 1474.8,
+      "text": "In this discipline, again, whatever you want to call it, you know, and whatever you want to call the leader of this function, because in many instances, I think it's not the CCO, it's that broader remit.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1466"
+    },
+    {
+      "start": 1475.36,
+      "end": 1487.6,
+      "text": "Um, and so, but it's a fundamentally different capability that, again, to my, you know, earlier suggestion that maybe it's a quarter of my former, former counterparts, um, but that requires some real skill.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1475"
+    },
+    {
+      "start": 1487.6,
+      "end": 1499.6,
+      "text": "And I think that points to the future opportunity for our function and the leader of it, but also points to where there's some risk that we've got to be honest about, um, in our, you know, constant journey to cement the.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1487"
+    },
+    {
+      "start": 1499.89,
+      "end": 1508.21,
+      "text": "The sweet seat and the board presence, stature, credibility of our discipline, um, that still is a, a pain point.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1499"
+    },
+    {
+      "start": 1508.29,
+      "end": 1510.21,
+      "text": "And so it's not easy.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1508"
+    },
+    {
+      "start": 1510.69,
+      "end": 1522.61,
+      "text": "And so it is a combination of not just tools and partners, but acumen and insight that we still need to build in a pretty dynamic way amongst the leadership of the discipline.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1510"
+    },
+    {
+      "start": 1523.01,
+      "end": 1524.61,
+      "text": "That's still a gap today in my mind.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1523"
+    },
+    {
+      "start": 1525.65,
+      "end": 1530.05,
+      "text": "I mean, look, I, I tend to use CCO as a shorthand.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1525"
+    },
+    {
+      "start": 1530.53,
+      "end": 1538.93,
+      "text": "So that I don't have to spell out all of the different functions and I understand that, you know, the nomenclature of our profession is chaotic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1530"
+    },
+    {
+      "start": 1539.57,
+      "end": 1548.29,
+      "text": "Um, whether we want to call this corporate affairs, public affairs, public, I still love public relations, but, you know, I recognize that I'm in a minority.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1539"
+    },
+    {
+      "start": 1548.85,
+      "end": 1555.41,
+      "text": "Um, stakeholder relations, corporate communications, we're, we're, we're all talking about the same thing.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1548"
+    },
+    {
+      "start": 1555.65,
+      "end": 1564.45,
+      "text": "I, I want to stick with this idea, um, uh, uh, about stakeholders for a while because like I've been an enthusiast.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1555"
+    },
+    {
+      "start": 1564.59,
+      "end": 1575.07,
+      "text": "For an advocate for the idea of stakeholder driven management since I first encountered the term about 40 years ago.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1564"
+    },
+    {
+      "start": 1575.07,
+      "end": 1587.55,
+      "text": "And I still think that, you know, this idea of managing relationships with all of your stakeholders in a coordinated strategic way makes perfect sense.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1575"
+    },
+    {
+      "start": 1588.27,
+      "end": 1618.29,
+      "text": "Um, but I do wonder whether in North America at least, That idea doesn't seem a little quaint right now, given that every company seems to understand that there's one stakeholder out there who can, you know, uh, interfere with their business, um, to an extraordinarily damaging extent.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1588"
+    },
+    {
+      "start": 1619.17,
+      "end": 1628.87,
+      "text": "Um, and that therefore that one stakeholder needs to be If not the exclusive focus, the primary focus.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1619"
+    },
+    {
+      "start": 1629.51,
+      "end": 1639.11,
+      "text": "Um, now, that's a little different on the other side of the Atlantic, uh, but not entirely different because tariffs and everything else.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1629"
+    },
+    {
+      "start": 1639.75,
+      "end": 1659.27,
+      "text": "But does that lead anybody else to question whether other stakeholders-I don't want to say they don't matter-but whether, um, whether they're taking a secondary role right now, um, for short-term expediency, hmm?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1639"
+    },
+    {
+      "start": 1659.89,
+      "end": 1661.33,
+      "text": "Yeah. Doha, any thoughts?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1659"
+    },
+    {
+      "start": 1662.37,
+      "end": 1677.01,
+      "text": "Yeah, it's, it's, uh, it's funny because I was asked a while ago about, you know, why a Danish, uh, um, headquartered, uh, or kind of a, uh, a Danish domiciled company should be, uh, bringing the gospel to America.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1662"
+    },
+    {
+      "start": 1677.01,
+      "end": 1683.09,
+      "text": "And, and I talked a little bit about how actually in Denmark, I mean, it's, it's a coincidence in my personal case that I ended up here.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1677"
+    },
+    {
+      "start": 1683.57,
+      "end": 1690.69,
+      "text": "Um, but Denmark does have a history of thinking about, uh, the stakeholder ecosystem companies.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1683"
+    },
+    {
+      "start": 1691.53,
+      "end": 1699.53,
+      "text": "I have to say, the first time that I visited the Nordics, I visited Copenhagen, Stockholm and Oslo.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1691"
+    },
+    {
+      "start": 1699.85,
+      "end": 1701.85,
+      "text": "I missed Helsinki the first time around.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1699"
+    },
+    {
+      "start": 1702.41,
+      "end": 1721.93,
+      "text": "And one of the things that was striking to the point of being shocking was that the people I spoke to talked about their fellow Nordic folk as citizens rather than consumers.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1702"
+    },
+    {
+      "start": 1722.49,
+      "end": 1729.93,
+      "text": "And if you grow up, if you spend time in America, that's quite a surprise, right?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1722"
+    },
+    {
+      "start": 1729.93,
+      "end": 1735.21,
+      "text": "If you talk to people in America, consumers is a synonym for people.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1729"
+    },
+    {
+      "start": 1736.01,
+      "end": 1743.61,
+      "text": "And if you think about it, that's because what we expect them to do is go out and buy our stuff, whatever it is.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1736"
+    },
+    {
+      "start": 1744.01,
+      "end": 1753.53,
+      "text": "If you go to the Nordics, and I this is a generalization, it's probably incredibly reductive, but if you go to the Nordics, they talk about citizens, not consumers.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1744"
+    },
+    {
+      "start": 1753.69,
+      "end": 1755.61,
+      "text": "I think that's very telling.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1753"
+    },
+    {
+      "start": 1756.85,
+      "end": 1767.01,
+      "text": "It is. And I also found that again, after living in London and New York, two, uh, much more consumerist societies moving here, there is, there is something in the DNA here around collectivism.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1756"
+    },
+    {
+      "start": 1767.49,
+      "end": 1772.61,
+      "text": "And that is, has also permeated the business world for, for decades and, and centuries.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1767"
+    },
+    {
+      "start": 1772.61,
+      "end": 1783.57,
+      "text": "So there's a lot of very old companies here that are foundation owned and in their charter from a hundred years ago, it's very clearly stated that they are here to contribute to society and the communities.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1772"
+    },
+    {
+      "start": 1783.57,
+      "end": 1785.65,
+      "text": "This is not a new idea.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1783"
+    },
+    {
+      "start": 1785.65,
+      "end": 1788.45,
+      "text": "This is not some kind of a new fad here in the last 20 years.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1785"
+    },
+    {
+      "start": 1788.45,
+      "end": 1791.51,
+      "text": "So. So there is something here about the importance of stakeholders.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1788"
+    },
+    {
+      "start": 1792.31,
+      "end": 1799.67,
+      "text": "But of course, in recent years, it's also been a commercial reality that stakeholders matter because stakeholders will affect your success.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1792"
+    },
+    {
+      "start": 1799.85,
+      "end": 1802.81,
+      "text": "As a business, and that's true in both sides of the pond.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1799"
+    },
+    {
+      "start": 1803.45,
+      "end": 1808.41,
+      "text": "So also in America, your stakeholders will determine whether you are a successful business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1803"
+    },
+    {
+      "start": 1808.41,
+      "end": 1811.29,
+      "text": "Of course, there is a very, very important stakeholder, government.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1808"
+    },
+    {
+      "start": 1811.85,
+      "end": 1819.69,
+      "text": "And of course, in some certain cases and, and nowadays it's a very vocal stakeholder and a stakeholder that's, that's willing to, to, uh, wield its power.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1811"
+    },
+    {
+      "start": 1820.25,
+      "end": 1827.93,
+      "text": "But that doesn't mean that your perception among talents is not going to matter because if you cannot attract the right talent, you're not going to be successful.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1820"
+    },
+    {
+      "start": 1828.49,
+      "end": 1841.79,
+      "text": "If you cannot attract, uh, the right partners, if you cannot have loyalty among your employees, And your customers, if you are not advocated for by, uh, influencers and other opinion leaders, you will not be successful as a business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1828"
+    },
+    {
+      "start": 1841.79,
+      "end": 1842.67,
+      "text": "That is a fact.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1841"
+    },
+    {
+      "start": 1843.23,
+      "end": 1852.75,
+      "text": "So, uh, of course you need to watch out for, um, for impactful and, and, and, and certain stakeholders that have an impact on your license to operate.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1843"
+    },
+    {
+      "start": 1852.75,
+      "end": 1860.43,
+      "text": "Of course you need to consider that even more so perhaps today than before, but that doesn't mean that the other stakeholders won't impact your success.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1852"
+    },
+    {
+      "start": 1860.51,
+      "end": 1865.55,
+      "text": "And that is, uh, that is a truth, a commercial truth today everywhere and, and certainly in America as well.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1860"
+    },
+    {
+      "start": 1866.27,
+      "end": 1868.67,
+      "text": "Yeah, yeah, I, I, I agree.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1866"
+    },
+    {
+      "start": 1868.67,
+      "end": 1871.87,
+      "text": "I don't think we've ever thought that all stake stakeholders were created equal.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1868"
+    },
+    {
+      "start": 1871.87,
+      "end": 1885.79,
+      "text": "I think to, to your question, Paul, it's here in the West and the US in particular, it's, it's thrown the traditional, you know, stakeholder ecosystem model perhaps into a bit of a tizzy, and I think it it's forced a real recalibration.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1871"
+    },
+    {
+      "start": 1885.79,
+      "end": 1896.75,
+      "text": "And in some instances, a serious question around the degree to which we truly are practicing, you know, stakeholder capitalism, um, or just pragmatic survival, uh, when it comes to our reality, but.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1885"
+    },
+    {
+      "start": 1897.41,
+      "end": 1904.45,
+      "text": "I do think to Shahar's point, it's still true that they all matter, some more than others, depending on the day or the issue or the topic.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1897"
+    },
+    {
+      "start": 1905.09,
+      "end": 1924.93,
+      "text": "Um, and perhaps the situation we find ourselves here in the US is more, uh, incentive for us to think more strategically about these stakeholders, uh, and the plurality of them to help mitigate some of the risk, uh, that we're confronting as well, given some of the government, um, action that we're looking at.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1905"
+    },
+    {
+      "start": 1925.57,
+      "end": 1947.61,
+      "text": "I mean, the, the critical part of the, the role that we're, I'm Calling CCO, um, in this conversation, I it seems to me, has always been to balance those needs in a way that meets the objectives of the company at any given moment, right?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1925"
+    },
+    {
+      "start": 1947.61,
+      "end": 1956.49,
+      "text": "So there are some times when you have to say to employees, \"Sorry, but shareholder demands mean X.\" Yes.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1947"
+    },
+    {
+      "start": 1956.57,
+      "end": 1964.01,
+      "text": "Um, at the same time, um, that doesn't mean that that em that employees and your reputation as a worker.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1956"
+    },
+    {
+      "start": 1964.05,
+      "end": 1968.37,
+      "text": "place and the loyalty that you engender in your people is unimportant.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1964"
+    },
+    {
+      "start": 1968.37,
+      "end": 1971.65,
+      "text": "And so it's, it's finding that balance.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1968"
+    },
+    {
+      "start": 1971.89,
+      "end": 1987.17,
+      "text": "And I guess my question is sort of what's how does data help a CEO and how much of it is still about human judgment and experience and wisdom?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1971"
+    },
+    {
+      "start": 1991.17,
+      "end": 1998.37,
+      "text": "I would say, uh, from my perspective, human judgment is going to continue to be very important because we're talking about building trust.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1991"
+    },
+    {
+      "start": 1998.53,
+      "end": 1999.97,
+      "text": "And trust is a human quality.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=1998"
+    },
+    {
+      "start": 2000.61,
+      "end": 2007.73,
+      "text": "And this is important also in the current discussion about AI and to what extent AI is going to take over decision making from, from humans.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2000"
+    },
+    {
+      "start": 2007.73,
+      "end": 2028.37,
+      "text": "And, and we keep saying, um, at Caliber that, uh, human judgment and, uh, and humor and human involvement and control in these processes is critical if you want to show empathy, if you want to build trust, if you want to engage people and build relationships, because those are all, um, human qualities.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2007"
+    },
+    {
+      "start": 2028.83,
+      "end": 2036.83,
+      "text": "The problem is, I think, in our function is that a lot of decisions were based on gut feeling traditionally in the comms function.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2028"
+    },
+    {
+      "start": 2037.07,
+      "end": 2048.19,
+      "text": "And we believe that today gut feeling, especially because of the complexity of the world today and, and the rapid change that the world is going through, gut feeling is just not good enough.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2037"
+    },
+    {
+      "start": 2048.27,
+      "end": 2052.43,
+      "text": "You really need to understand the different stakeholders at any given moment.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2048"
+    },
+    {
+      "start": 2052.51,
+      "end": 2055.55,
+      "text": "And understanding for us involves data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2052"
+    },
+    {
+      "start": 2055.87,
+      "end": 2068.03,
+      "text": "Data is very useful for understanding and data is very useful for decision making because It's representative and it can be, uh, more valid and more accurate than other anecdotal signals.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2055"
+    },
+    {
+      "start": 2068.51,
+      "end": 2072.51,
+      "text": "And of course, it can now also be processed and analyzed, um, in real time.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2068"
+    },
+    {
+      "start": 2074.11,
+      "end": 2076.51,
+      "text": "Yeah. Yeah. I call, I call it the hunch business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2074"
+    },
+    {
+      "start": 2076.51,
+      "end": 2079.07,
+      "text": "And so I used to challenge my teams that we've got to get out of the hunch business.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2076"
+    },
+    {
+      "start": 2079.07,
+      "end": 2082.59,
+      "text": "Now, our hunches are generally right because we've all seen it before, kind of been there, done that.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2079"
+    },
+    {
+      "start": 2082.91,
+      "end": 2085.47,
+      "text": "But again, a hunch is not going to win you credibility in the boardroom.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2082"
+    },
+    {
+      "start": 2085.71,
+      "end": 2087.47,
+      "text": "And the board doesn't care about your hunches.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2085"
+    },
+    {
+      "start": 2087.87,
+      "end": 2091.55,
+      "text": "And so, to your point, the ability to earn the...",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2087"
+    },
+    {
+      "start": 2092.71,
+      "end": 2095.03,
+      "text": "Power in the conversation is data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2092"
+    },
+    {
+      "start": 2095.43,
+      "end": 2098.47,
+      "text": "It's a reflection of data and intelligence that comes from that.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2095"
+    },
+    {
+      "start": 2099.11,
+      "end": 2099.51,
+      "text": "Our",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2099"
+    },
+    {
+      "start": 2099.84,
+      "end": 2117.92,
+      "text": "Human insight or hunches or key context or how we can contextualize this data gleaned insight that is our entry point into the board conversation or into that CEO conversation because that's what they both care about most.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2099"
+    },
+    {
+      "start": 2118.56,
+      "end": 2130.96,
+      "text": "Show me why I should care, then bring your value, your insight, your acumen, uh, to the table to help me contextualize what I should think about this data.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2118"
+    },
+    {
+      "start": 2131.62,
+      "end": 2135.94,
+      "text": "Uh, again, as a CCO or as a CEO or as a board, and so it's key.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2131"
+    },
+    {
+      "start": 2136.58,
+      "end": 2146.98,
+      "text": "But I do think where we're leaning still on what we know from historical experiences, uh, makes us vulnerable and makes our, uh, function vulnerable.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2136"
+    },
+    {
+      "start": 2147.62,
+      "end": 2156.42,
+      "text": "Uh, certainly in this environment where everything that's not bolted down is at risk of being, you know, cut and eliminated, and AI has kind of sped that journey as well.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2147"
+    },
+    {
+      "start": 2157.54,
+      "end": 2161.38,
+      "text": "So to conclude, the last.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2157"
+    },
+    {
+      "start": 2161.72,
+      "end": 2173.32,
+      "text": "Few months, I've seen a number of pieces of research that have attempted to put a dollar value on reputation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2161"
+    },
+    {
+      "start": 2173.48,
+      "end": 2177.08,
+      "text": "There's more of this out there than there was.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2173"
+    },
+    {
+      "start": 2177.08,
+      "end": 2183.72,
+      "text": "Echo Research has been doing this in terms of market cap in the UK and the US for a while.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2177"
+    },
+    {
+      "start": 2184.28,
+      "end": 2195.08,
+      "text": "Uh, Burson released its reputation capital study a couple of months ago, which came up with another dollar amount, um.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2184"
+    },
+    {
+      "start": 2195.6,
+      "end": 2216.96,
+      "text": "When, when you guys staged your intervention, I saw, um, a claim that there were blind spots in the way companies are analyzing stakeholder sentiment, um, that are costing up to 200 billion, um, I think that was the number, in value.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2195"
+    },
+    {
+      "start": 2217.6,
+      "end": 2226.16,
+      "text": "Um, are we, are we getting close to being able to put a credible?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2217"
+    },
+    {
+      "start": 2226.62,
+      "end": 2235.5,
+      "text": "And convincing dollar value on reputation and stakeholder relationships?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2226"
+    },
+    {
+      "start": 2236.38,
+      "end": 2253.26,
+      "text": "And to what extent will that address the CEO and, um, board level concerns about the contribution of corporate affairs, corporate communications to the business?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2236"
+    },
+    {
+      "start": 2253.66,
+      "end": 2256.78,
+      "text": "Tarot? Yeah, I think the, the Echo research was.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2253"
+    },
+    {
+      "start": 2256.94,
+      "end": 2258.54,
+      "text": "the most recent that I was aware of.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2256"
+    },
+    {
+      "start": 2258.54,
+      "end": 2264.7,
+      "text": "And I think the Echo Research was S&P 500 or again, so I, I think they're all there, there are three or four that I've seen.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2258"
+    },
+    {
+      "start": 2264.94,
+      "end": 2272.86,
+      "text": "I think they are progressive in their value because again, this has been a gap for us, the ability to attach what we do.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2264"
+    },
+    {
+      "start": 2272.94,
+      "end": 2277.82,
+      "text": "Again, I refer to attach what we do to the P&L statement or to quantify the value of the function.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2272"
+    },
+    {
+      "start": 2278.46,
+      "end": 2285.9,
+      "text": "Um, and so I, I look at them all, even though the numbers are you know fairly broad in terms of the, the segmentation between them.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2278"
+    },
+    {
+      "start": 2286.46,
+      "end": 2288.22,
+      "text": "Um, but it's, it's a journey.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2286"
+    },
+    {
+      "start": 2288.22,
+      "end": 2295.2,
+      "text": "And so I think anywhere we can begin to put Pen to paper on a dollar value that can be quantified in the boardroom.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2288"
+    },
+    {
+      "start": 2295.92,
+      "end": 2298.24,
+      "text": "Uh, it's a positive, comma.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2295"
+    },
+    {
+      "start": 2298.24,
+      "end": 2303.6,
+      "text": "The challenge is okay, then translate that now into operationally as a discipline.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2298"
+    },
+    {
+      "start": 2303.6,
+      "end": 2319.52,
+      "text": "Then how do we align ourselves around being able to monetize that, you know, day in, day out, and create early warning systems within our organization so that we are delivering on the ability to point to insight about what's coming?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2303"
+    },
+    {
+      "start": 2320.52,
+      "end": 2333.96,
+      "text": "And to your earlier question about cultural moments, technological moments, geopolitical moments, um, and to be the function that is able to synthesize all that in the context of a value, a dollar value, is progress.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2320"
+    },
+    {
+      "start": 2333.96,
+      "end": 2338.36,
+      "text": "And so I don't look askew on any of them because I see it as meaningful.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2333"
+    },
+    {
+      "start": 2338.36,
+      "end": 2341.32,
+      "text": "It's a journey. We've still got a ways to go.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2338"
+    },
+    {
+      "start": 2341.32,
+      "end": 2346.92,
+      "text": "But I think any place we can point to an actual number is a positive and it's progress.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2341"
+    },
+    {
+      "start": 2347.8,
+      "end": 2349.56,
+      "text": "Shahan, I'm going to give you the last word.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2347"
+    },
+    {
+      "start": 2351.5,
+      "end": 2353.02,
+      "text": "Thanks. I, I agree with Torada.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2351"
+    },
+    {
+      "start": 2353.02,
+      "end": 2358.7,
+      "text": "Uh, those, uh, uh, there's a lot of different studies about the value of reputation, and you mentioned a couple of them.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2353"
+    },
+    {
+      "start": 2358.7,
+      "end": 2364.46,
+      "text": "I think we have about 20 listed in one of our documents of, of different, uh, uh, different financial value.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2358"
+    },
+    {
+      "start": 2364.46,
+      "end": 2370.78,
+      "text": "And of course, uh, it's pretty accepted now that businesses have, uh, a whole lot of intangible, a lot more intangible value.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2364"
+    },
+    {
+      "start": 2370.78,
+      "end": 2382.94,
+      "text": "Certainly, uh, listed businesses and certainly the S&and P 500 and also elsewhere, um, the, the, the volume of intangible asset exceeds, uh, by far, uh, um, the, the value of tangible assets.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2370"
+    },
+    {
+      "start": 2382.94,
+      "end": 2387.3,
+      "text": "Now, intangible. Can be both reputation and brand, but it could also be trademarks.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2382"
+    },
+    {
+      "start": 2387.3,
+      "end": 2388.1,
+      "text": "It can be patents.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2387"
+    },
+    {
+      "start": 2388.1,
+      "end": 2388.98,
+      "text": "It can be a lot of things.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2388"
+    },
+    {
+      "start": 2388.98,
+      "end": 2399.3,
+      "text": "But, but there's sufficient evidence by now that reputations have a financial value, and I think all of these studies contribute to that consensus that reputations are commercially",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2388"
+    },
+    {
+      "start": 2400.03,
+      "end": 2405.07,
+      "text": "And I think that perception is important in the boardroom and important, uh, among management teams.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2400"
+    },
+    {
+      "start": 2405.39,
+      "end": 2409.95,
+      "text": "Whether it's 200 billions or 20 trillions, I don't know if that matters.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2405"
+    },
+    {
+      "start": 2410.03,
+      "end": 2415.15,
+      "text": "I think what matters is they are commercially valuable, hence they need to be managed.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2410"
+    },
+    {
+      "start": 2415.63,
+      "end": 2417.55,
+      "text": "And what does being managed mean?",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2415"
+    },
+    {
+      "start": 2417.63,
+      "end": 2432.43,
+      "text": "It means, uh, having a professional approach to it, having a data-driven approach, but also having the right practices, uh, skills, systems in place to manage that seriously and professionally and to be taken professionally and seriously by the rest of the company.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2417"
+    },
+    {
+      "start": 2433.07,
+      "end": 2434.51,
+      "text": "For us, that's what matters.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2433"
+    },
+    {
+      "start": 2434.51,
+      "end": 2439.23,
+      "text": "And this is why we like those studies and we use those studies as part of the rationale.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2434"
+    },
+    {
+      "start": 2439.79,
+      "end": 2443.63,
+      "text": "But we don't have any, we're not biased towards one study or another.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2439"
+    },
+    {
+      "start": 2443.63,
+      "end": 2449.79,
+      "text": "We're basically just saying, um, those are, uh, very valuable assets that need to be managed professionally.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2443"
+    },
+    {
+      "start": 2452.59,
+      "end": 2462.83,
+      "text": "I think, I think that's a great attitude because it always, it always worries me that there are pretty much as many measurement systems as there are agencies.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2452"
+    },
+    {
+      "start": 2463.27,
+      "end": 2468.63,
+      "text": "Out there, and there are a wide range of dollar amounts being thrown about.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2463"
+    },
+    {
+      "start": 2468.71,
+      "end": 2482.63,
+      "text": "And I, I, I do sometimes think it would be nice if we could all coalesce around a, a single standard of, of measuring reputation and, uh, and, and valuing reputation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2468"
+    },
+    {
+      "start": 2483.35,
+      "end": 2488.55,
+      "text": "Um, but yeah, but I understand that's not quite how the free market works.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2483"
+    },
+    {
+      "start": 2488.55,
+      "end": 2493.43,
+      "text": "So no, and I guess everybody has an interest in having their own approach.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2488"
+    },
+    {
+      "start": 2493.51,
+      "end": 2495.51,
+      "text": "Um, but, but, but we find that.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2493"
+    },
+    {
+      "start": 2495.75,
+      "end": 2507.11,
+      "text": "Just like the, the commercial studies, we find that the methodology doesn't matter as much as what you do with the data and whether the data, um, is sufficiently actionable.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2495"
+    },
+    {
+      "start": 2507.27,
+      "end": 2526.63,
+      "text": "And I think for us, what really matters is if you're going to use data to make decisions in the role of the CCO, make sure that the data is multi-stakeholder, make sure that it's real time, and make sure that it's it comes from a multitude of sources so that you can make the right decisions.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2507"
+    },
+    {
+      "start": 2526.63,
+      "end": 2528.87,
+      "text": "Those three things we believe in today's world.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2526"
+    },
+    {
+      "start": 2529.37,
+      "end": 2532.25,
+      "text": "are necessary for data to be actionable and relevant.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2529"
+    },
+    {
+      "start": 2533.37,
+      "end": 2536.09,
+      "text": "Great. That was a great conversation, guys.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2533"
+    },
+    {
+      "start": 2536.09,
+      "end": 2544.73,
+      "text": "I feel like the three of us could probably go on for another 30 minutes and, um, explore in much more depth and detail.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2536"
+    },
+    {
+      "start": 2545.21,
+      "end": 2553.37,
+      "text": "Um, but, uh, but we have found that there is an ideal listening length for these things, and we pretty much hit it.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2545"
+    },
+    {
+      "start": 2553.53,
+      "end": 2557.05,
+      "text": "So, uh, I'm going to bring an end to the conversation.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2553"
+    },
+    {
+      "start": 2557.13,
+      "end": 2561.21,
+      "text": "I'd love to, to continue again in, uh, in a few months.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2557"
+    },
+    {
+      "start": 2561.37,
+      "end": 2565.13,
+      "text": "And, um, maybe touch on some of these issues in a little more depth.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2561"
+    },
+    {
+      "start": 2565.61,
+      "end": 2566.73,
+      "text": "But thank you very much.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2565"
+    },
+    {
+      "start": 2567.77,
+      "end": 2568.73,
+      "text": "Thanks, Paul. Thank you, Paul.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2567"
+    },
+    {
+      "start": 2574.49,
+      "end": 2582.57,
+      "text": "You've been listening to the Provoke Podcast, brought to you by Provoke Media and produced by the international broadcast specialist, Marketeers.",
+      "link": "https://mcdn.podbean.com/mf/web/xpxzcpw5mhshkr5z/PRovoke_Pod_-_Caliber_Episode7lsu7.mp3#t=2574"
+    }
+  ]
+}

@@ -1,0 +1,3023 @@
+{
+  "id": "ep24",
+  "podcast": "Search with Candour",
+  "title": "The future of SEO | Mark Williams-Cook on AI Search, ChatGPT network data & the latest Google AI Overview patent",
+  "page": "https://withcandour.co.uk/podcast/wiretapping-the-serps-and-betting-on-the-future-of-search",
+  "audio_url": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3",
+  "published": "2026-11-16",
+  "duration": 2848.9,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.88,
+      "text": "Hello and welcome to this week's episode of Search with Candor.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=0"
+    },
+    {
+      "start": 3.04,
+      "end": 4.16,
+      "text": "I'm back in the Candor Studio.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=3"
+    },
+    {
+      "start": 4.32,
+      "end": 6.8,
+      "text": "I'm Jack Chambers Ward and I'm joined by Mark Williams Cook.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=4"
+    },
+    {
+      "start": 6.96,
+      "end": 8.56,
+      "text": "Hello. Welcome back, Mark.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=6"
+    },
+    {
+      "start": 8.56,
+      "end": 9.12,
+      "text": "It's been a while.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=8"
+    },
+    {
+      "start": 9.52,
+      "end": 10.32,
+      "text": "We always say this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=9"
+    },
+    {
+      "start": 10.32,
+      "end": 11.2,
+      "text": "I know. I know.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=10"
+    },
+    {
+      "start": 11.44,
+      "end": 12.24,
+      "text": "You've been traveling a lot.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=11"
+    },
+    {
+      "start": 12.24,
+      "end": 14.56,
+      "text": "You've been speaking, preparing lots of talks.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=12"
+    },
+    {
+      "start": 14.56,
+      "end": 20.48,
+      "text": "And we're going to cover some of your recent talks, an upcoming talk, and a couple of other interesting things on this week's episode.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=14"
+    },
+    {
+      "start": 20.96,
+      "end": 28.08,
+      "text": "I feel like we just need a little bit of a catch up, talk about cool things you've been discovering and talking about, things the industry has been talking about as well, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=20"
+    },
+    {
+      "start": 28.24,
+      "end": 33.28,
+      "text": "Yeah. There's quite a lot of stuff on my radar at the moment that's made me go, huh.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=28"
+    },
+    {
+      "start": 34.1,
+      "end": 40.58,
+      "text": "I feel like it's happening a lot where we've had this kind of internal discussion a lot of what's been going on.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=34"
+    },
+    {
+      "start": 40.58,
+      "end": 43.46,
+      "text": "So I feel like obviously there's a lot of noise in the industry at the moment.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=40"
+    },
+    {
+      "start": 43.86,
+      "end": 54.98,
+      "text": "And I feel like actually finding things that work, things that give results and actual data behind a lot of the stuff people are talking about all the time when it comes to AI search and LLMs and all that kind of stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=43"
+    },
+    {
+      "start": 55.7,
+      "end": 58.98,
+      "text": "So let's kick off with your upcoming MozCon talk topic, shall we?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=55"
+    },
+    {
+      "start": 59.3,
+      "end": 60.98,
+      "text": "Yes. Tell us more about that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=59"
+    },
+    {
+      "start": 61.46,
+      "end": 62.66,
+      "text": "Yeah, I'm really excited about this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=61"
+    },
+    {
+      "start": 62.66,
+      "end": 66.42,
+      "text": "So MozCon is the 13th of November.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=62"
+    },
+    {
+      "start": 67.42,
+      "end": 79.26,
+      "text": "Uh, it's my first time speaking at MozCon and they specifically asked me to do a talk about the kind of making bets on the future of search.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=67"
+    },
+    {
+      "start": 79.66,
+      "end": 81.5,
+      "text": "So crystal ball gazing stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=79"
+    },
+    {
+      "start": 82.06,
+      "end": 90.22,
+      "text": "Um, but it actually lines up really closely with a lot of the work and research I've been doing, uh, this year around that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=82"
+    },
+    {
+      "start": 90.86,
+      "end": 97.9,
+      "text": "And when you put together talks like this and I'm doing bits of research, it's really cool.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=90"
+    },
+    {
+      "start": 97.9,
+      "end": 100.62,
+      "text": "Sometimes you have these moments where bits of the puzzle kind of.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=97"
+    },
+    {
+      "start": 101.04,
+      "end": 105.12,
+      "text": "Come together and you're like, Oh yeah, this is like a, this is an interesting direction.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=101"
+    },
+    {
+      "start": 106.16,
+      "end": 115.28,
+      "text": "And for me, the, the, one of the things I'm going to cover and it, it relates to this whole debate about is SEO dead?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=106"
+    },
+    {
+      "start": 115.76,
+      "end": 116.64,
+      "text": "Is it geo now?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=115"
+    },
+    {
+      "start": 117.52,
+      "end": 130.0,
+      "text": "Is around how AI has increased the amount of levers that are out of our reach to pull when it comes to search.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=117"
+    },
+    {
+      "start": 130.48,
+      "end": 131.68,
+      "text": "So let me walk you.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=130"
+    },
+    {
+      "start": 131.96,
+      "end": 132.92,
+      "text": "Back through that little bit.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=131"
+    },
+    {
+      "start": 133.24,
+      "end": 137.8,
+      "text": "I was thinking about back in the day when you had like AltaVista, say, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=133"
+    },
+    {
+      "start": 137.8,
+      "end": 139.0,
+      "text": "And search engines like this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=137"
+    },
+    {
+      "start": 139.0,
+      "end": 141.16,
+      "text": "You've got an AltaVista T-shirt and you know exactly.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=139"
+    },
+    {
+      "start": 141.48,
+      "end": 150.44,
+      "text": "Love AltaVista. But those search engines basically worked on the premise that it was pretty much what was on your page that was what controlled how you ranked.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=141"
+    },
+    {
+      "start": 150.44,
+      "end": 154.68,
+      "text": "So you had one massive great lever that was directly under your control.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=150"
+    },
+    {
+      "start": 155.16,
+      "end": 159.08,
+      "text": "And that was problematic because everyone just spammed the heck out, basically.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=155"
+    },
+    {
+      "start": 159.72,
+      "end": 165.08,
+      "text": "And then that's when Google came along and they were like, We're going to give other websites a load of levers.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=159"
+    },
+    {
+      "start": 165.76,
+      "end": 169.36,
+      "text": "And it's unspammable because, you know, they're going to decide to link to you.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=165"
+    },
+    {
+      "start": 169.44,
+      "end": 170.88,
+      "text": "You can't convince other people to link to you.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=169"
+    },
+    {
+      "start": 170.88,
+      "end": 176.88,
+      "text": "Exactly. And then people are like, Oh, wait, we can just pay people to pull the levers and we can make our own levers and yada, yada.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=170"
+    },
+    {
+      "start": 176.96,
+      "end": 182.4,
+      "text": "And this kind of progressed down, you know, we had user signals, like various machine learning models.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=176"
+    },
+    {
+      "start": 182.8,
+      "end": 185.84,
+      "text": "So we got more and more of these levers that were kind of out of reach.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=182"
+    },
+    {
+      "start": 187.04,
+      "end": 189.68,
+      "text": "And that's, I think, gone up exponentially now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=187"
+    },
+    {
+      "start": 189.68,
+      "end": 195.12,
+      "text": "When I think about, I would call it like language distribution.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=189"
+    },
+    {
+      "start": 195.12,
+      "end": 211.74,
+      "text": "And by language distribution, I mean, All of the text on the internet is now every little word is a tiny, tiny little lever that's out of your control because it's written by someone else and it would be impossible for you to write a statistically significant chunk of the entire internet yourself, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=195"
+    },
+    {
+      "start": 211.98,
+      "end": 227.34,
+      "text": "And I found this a really interesting concept because it directly relates to what we saw in Chat GPT 5.6, which was a model update where we saw a astronomical spike.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=211"
+    },
+    {
+      "start": 228.06,
+      "end": 235.18,
+      "text": "In how, in rather, in the site search queries for specific brands that ChatGPT was doing internally.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=228"
+    },
+    {
+      "start": 235.42,
+      "end": 249.9,
+      "text": "So this meant if you were searching for, uh, like best video editing software, ChatGPT was already from its model saying, \"Here's five or six brands that I trust for that,\" and kind of preloading them and preloading them, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=235"
+    },
+    {
+      "start": 250.62,
+      "end": 257.98,
+      "text": "And that's coming from this language distribution from this model, which is just unfathomably out of your control.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=250"
+    },
+    {
+      "start": 257.98,
+      "end": 260.94,
+      "text": "To you can only influence it, you can't control it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=257"
+    },
+    {
+      "start": 262.04,
+      "end": 272.6,
+      "text": "And that framed to me that I think this debate between people that say SEO is dead are people that have done, are still trying to do SEO tactics that are very lever pulley, i.e.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=262"
+    },
+    {
+      "start": 272.84,
+      "end": 275.32,
+      "text": "we're going to update keywords on our page.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=272"
+    },
+    {
+      "start": 275.56,
+      "end": 276.6,
+      "text": "We're going to buy some links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=275"
+    },
+    {
+      "start": 277.32,
+      "end": 284.44,
+      "text": "Whereas the other people doing SEO, which is more like, how do we influence these people?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=277"
+    },
+    {
+      "start": 284.52,
+      "end": 286.04,
+      "text": "For instance, how do we do digital PR?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=284"
+    },
+    {
+      "start": 286.2,
+      "end": 288.2,
+      "text": "How do we get people to be interested in this?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=286"
+    },
+    {
+      "start": 289.32,
+      "end": 292.6,
+      "text": "Though the ripples of that kind of tactic.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=289"
+    },
+    {
+      "start": 292.96,
+      "end": 298.48,
+      "text": "Are felt within language distribution, et cetera, as you get coverage picked up, you build communities.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=292"
+    },
+    {
+      "start": 299.12,
+      "end": 299.92,
+      "text": "So that was just a.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=299"
+    },
+    {
+      "start": 300.03,
+      "end": 304.91,
+      "text": "Really interesting for me again about the direction of search and something I'm going to cover in Moscon.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=300"
+    },
+    {
+      "start": 305.47,
+      "end": 315.39,
+      "text": "Nice. Yeah. I think that's a, like you said, we get kind of, the industry kind of gets ahead of itself a lot and we think that use the influence and actually control there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=305"
+    },
+    {
+      "start": 315.39,
+      "end": 325.39,
+      "text": "And I think a lot of us, and again, always as I do on this show, hold my hands up and, and say I've been guilty of this in the past, like thinking you control something when you actually can only influence it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=315"
+    },
+    {
+      "start": 325.39,
+      "end": 328.35,
+      "text": "I think you have more power over something than you do.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=325"
+    },
+    {
+      "start": 328.83,
+      "end": 335.37,
+      "text": "And exactly. You said there, like as much as all of these systems are evolving and things like that, That changes over time as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=328"
+    },
+    {
+      "start": 336.41,
+      "end": 342.65,
+      "text": "Where does that kind of fit into, I guess, like where you think the future of search is going?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=336"
+    },
+    {
+      "start": 342.65,
+      "end": 354.41,
+      "text": "Do you think there's more of this kind of preloading kind of stuff going to be happening in terms of LLMs and, and that kind of them having more of a, uh, uh, easy access reference in the way?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=342"
+    },
+    {
+      "start": 354.41,
+      "end": 358.73,
+      "text": "I don't know. We'll get on to more of like ChatGPT indexing and stuff like that in a bit as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=354"
+    },
+    {
+      "start": 359.53,
+      "end": 362.25,
+      "text": "Yeah, so that's a really, that's a really interesting question, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=359"
+    },
+    {
+      "start": 362.41,
+      "end": 373.67,
+      "text": "Because I again I was thinking about this and At the moment, it feels like, so take ChatGPT as an example, because we can see, as I said, it's doing this shortlist from the model.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=362"
+    },
+    {
+      "start": 375.51,
+      "end": 393.91,
+      "text": "I feel that was introduced as a bit of a knee-jerk reaction to reduce spam, because the big, not problem, but kind of scab, if you like, on the side of LLMs was people having really wild success with stuff like listicles and self-promotional articles.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=375"
+    },
+    {
+      "start": 394.87,
+      "end": 422.25,
+      "text": "Because of the nature of how AI kind of overviews, um, and summarization works though that structure format naturally clicked quite well and it resulted in more listicles probably than should have happened being surfaced from what you would deem as like low quality websites or not really relevant websites.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=394"
+    },
+    {
+      "start": 424.17,
+      "end": 427.85,
+      "text": "So it feels like just sticking to bigger brands, i.e.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=424"
+    },
+    {
+      "start": 427.85,
+      "end": 430.65,
+      "text": "ones that have their own bump in the language graph.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=427"
+    },
+    {
+      "start": 431.01,
+      "end": 437.41,
+      "text": "Because they're so big, feels like a safe, easy way for people like ChatGPT to deal with that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=431"
+    },
+    {
+      "start": 437.81,
+      "end": 454.13,
+      "text": "Although itself is quite limiting, I think we'll see a closer approach to what Google's worked on for so many years, which again, still isn't perfect, but they have such a huge amount of work that goes into relevance and authorship.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=437"
+    },
+    {
+      "start": 454.61,
+      "end": 456.69,
+      "text": "And can this source be trusted?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=454"
+    },
+    {
+      "start": 456.69,
+      "end": 462.53,
+      "text": "Because that's the thing that miss that gets missed, at least at the basic level from large language models, which is.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=456"
+    },
+    {
+      "start": 462.81,
+      "end": 466.49,
+      "text": "All sources are kind of treated as is equal.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=462"
+    },
+    {
+      "start": 466.89,
+      "end": 483.61,
+      "text": "It's just what gets said the most, which again leads you down a rather dark road of dead internet theory, and is the optimal thing to do to get loads of bots just having conversations with each other about how great your brand is as convincingly as possible.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=466"
+    },
+    {
+      "start": 483.61,
+      "end": 488.17,
+      "text": "And we've got obviously bots that are passing the old Turing test.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=483"
+    },
+    {
+      "start": 488.81,
+      "end": 493.29,
+      "text": "We've got all kinds of people trying to evade AI detection for various reasons.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=488"
+    },
+    {
+      "start": 493.29,
+      "end": 494.89,
+      "text": "We've got a cat mouse game.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=493"
+    },
+    {
+      "start": 494.89,
+      "end": 496.81,
+      "text": "I saw, um, a paper out.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=494"
+    },
+    {
+      "start": 497.09,
+      "end": 517.81,
+      "text": "literally a few days ago that could detect AI content not through, um, like a statistical representation of the, the what tokens likely to be next, but it was looking more at how, um, basically that humans more randomly go off on, on tangents, um, which is a similar method but not, not the same.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=497"
+    },
+    {
+      "start": 518.45,
+      "end": 520.69,
+      "text": "Um, it's analyzing podcasters, isn't that what you're trying to say?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=518"
+    },
+    {
+      "start": 521.01,
+      "end": 542.95,
+      "text": "Yeah, right. So yeah, uh, I don't, I don't know really, but the again the You don't want to get too deep in the weeds of what is the bot looking for, because if you are having a strategy that's based around influence, that is a good thing, regardless of whether those other systems exist or not.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=521"
+    },
+    {
+      "start": 543.11,
+      "end": 546.07,
+      "text": "And it, you know, that that's what they're trying to measure at the end of the day.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=543"
+    },
+    {
+      "start": 546.15,
+      "end": 547.43,
+      "text": "Go back to like links, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=546"
+    },
+    {
+      "start": 547.43,
+      "end": 555.51,
+      "text": "When Google said, \"Are we going to do links?\" The idea was that the choice was out of your hands, so it was like a democratic vote of who is good or not.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=547"
+    },
+    {
+      "start": 555.99,
+      "end": 561.83,
+      "text": "It was only because marketers got involved and then focused on the metric that the metric that the measure became.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=555"
+    },
+    {
+      "start": 562.11,
+      "end": 567.79,
+      "text": "less useful. And to me, that's what's interesting is I think it's going to be harder.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=562"
+    },
+    {
+      "start": 568.51,
+      "end": 585.15,
+      "text": "I won't be as naive as Google the first time around saying impossible, but harder to influence at least base model stuff work because just because of the scale, unless we end up with an internet that is mainly just bots talking to each other, which feels terribly depressing.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=568"
+    },
+    {
+      "start": 585.31,
+      "end": 599.87,
+      "text": "Yeah. I mean, that is a lot of what I know Sundar Pichai talked about this recently when it was the future of agent the agentic web and How there's essentially just going to be this agentic layer for everyone and the actual traffic.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=585"
+    },
+    {
+      "start": 600.15,
+      "end": 603.99,
+      "text": "going around on every website is mostly going to be bots and agents at this point.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=600"
+    },
+    {
+      "start": 604.87,
+      "end": 609.59,
+      "text": "When that will happen, I don't know, but yeah, it's kind of a depressing future.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=604"
+    },
+    {
+      "start": 609.91,
+      "end": 611.43,
+      "text": "I think who wants that, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=609"
+    },
+    {
+      "start": 611.83,
+      "end": 614.95,
+      "text": "Now, I want, I, I would like, well, I would, yeah, right.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=611"
+    },
+    {
+      "start": 615.43,
+      "end": 621.35,
+      "text": "I would like the, um, the convenience of being able to get agents just to do shit for me.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=615"
+    },
+    {
+      "start": 621.51,
+      "end": 623.03,
+      "text": "Because like there's too much life happening.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=621"
+    },
+    {
+      "start": 623.27,
+      "end": 626.47,
+      "text": "Yeah. In my opinion, to, you know, just exist now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=623"
+    },
+    {
+      "start": 627.11,
+      "end": 657.17,
+      "text": "Um, but I don't, I don't see why that has to pollute like the web i feel like there should at least be like a, a free range space for humans that's kind of bot free now I'm not saying it has to look like GeoCities or anything but it would be nice if there was just like a, a human area for the web and like i might, you know, i think that's possible that will happen in terms of things like if you have spaces like Reddit that work very hard to exclude,",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=627"
+    },
+    {
+      "start": 657.73,
+      "end": 665.89,
+      "text": "um, bots, um, which will probably add some kind of friction and again it's that's a very challenging thing to do when you get down to it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=657"
+    },
+    {
+      "start": 666.37,
+      "end": 672.77,
+      "text": "Um, unless you go down this real ID route of internet stuff, which is again not necessarily something I agree with.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=666"
+    },
+    {
+      "start": 672.93,
+      "end": 677.17,
+      "text": "Well that's something, uh, Martin Split talked about during his Search and Orange XL talk.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=672"
+    },
+    {
+      "start": 678.29,
+      "end": 685.73,
+      "text": "I made a little clip earlier, earlier today that was that I don't need an agent to do that for me, just build your website right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=678"
+    },
+    {
+      "start": 686.13,
+      "end": 687.73,
+      "text": "That's the, the that's the, that's the PGS.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=686"
+    },
+    {
+      "start": 688.29,
+      "end": 691.89,
+      "text": "Yeah, yeah, yeah. That was seconds after Martin asked us, Can I swear?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=688"
+    },
+    {
+      "start": 691.97,
+      "end": 693.09,
+      "text": "And we both went, Yeah, sure.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=691"
+    },
+    {
+      "start": 693.09,
+      "end": 693.65,
+      "text": "I was like, Okay.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=693"
+    },
+    {
+      "start": 694.03,
+      "end": 698.83,
+      "text": "Here we go. Um, that'll be out on YouTube in, in a in a few weeks, folks, so you can go and check that out.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=694"
+    },
+    {
+      "start": 698.99,
+      "end": 704.35,
+      "text": "But the I think that that is a real thing of like you said the, the admin stuff, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=698"
+    },
+    {
+      "start": 704.51,
+      "end": 712.43,
+      "text": "Like, oh, it's such a pain in the ass to book a Martin used the example of an airport, like booking sorry, booking your flights and stuff like that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=704"
+    },
+    {
+      "start": 712.67,
+      "end": 715.87,
+      "text": "You need to upgrade your luggage, you need to upgrade your seat, you need to pay for the seat.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=712"
+    },
+    {
+      "start": 715.87,
+      "end": 716.75,
+      "text": "Do you want extra legroom?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=715"
+    },
+    {
+      "start": 716.75,
+      "end": 719.23,
+      "text": "How about oh, you have front row, emergency row, blah, blah.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=716"
+    },
+    {
+      "start": 719.23,
+      "end": 720.43,
+      "text": "There's so many different options.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=719"
+    },
+    {
+      "start": 720.99,
+      "end": 724.51,
+      "text": "Like you could just make this process less of a hassle.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=720"
+    },
+    {
+      "start": 724.99,
+      "end": 731.79,
+      "text": "And like we're almost like Building another thing to get over the fact that a bunch of websites are clunky and unpleasant to use.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=724"
+    },
+    {
+      "start": 731.79,
+      "end": 733.15,
+      "text": "Well, it's capitalism friction, isn't it?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=731"
+    },
+    {
+      "start": 733.15,
+      "end": 734.67,
+      "text": "Exactly, yeah. It's capitalism friction.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=733"
+    },
+    {
+      "start": 734.67,
+      "end": 738.51,
+      "text": "Yeah. So I use the same problem then so somebody can make a solution.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=734"
+    },
+    {
+      "start": 738.51,
+      "end": 743.15,
+      "text": "Like, yeah. So I've used the same argument when people talk about not getting clicks to their website.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=738"
+    },
+    {
+      "start": 743.55,
+      "end": 756.91,
+      "text": "And I've made the argument that websites like e-com websites generally are a bit anti consumer in the same way that a supermarket puts all the bread and milk at the back of the shop and puts all of the high calorie sweets.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=743"
+    },
+    {
+      "start": 757.07,
+      "end": 758.43,
+      "text": "treats at the counter.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=757"
+    },
+    {
+      "start": 758.67,
+      "end": 766.59,
+      "text": "They're trying to manipulate you because they're trying to increase their conversion, get you to buy more stuff, look at other stuff that you don't necessarily want.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=758"
+    },
+    {
+      "start": 767.31,
+      "end": 778.51,
+      "text": "So if you could just say, sit in your car and send your little robot into the supermarket and be like, I need these things, go find the best price, these are the brands I want, et cetera, with criteria, they can just whiz in and out and you don't have to deal with any of that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=767"
+    },
+    {
+      "start": 778.51,
+      "end": 780.51,
+      "text": "They're not influenced by the psychology of the layout.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=778"
+    },
+    {
+      "start": 780.67,
+      "end": 794.61,
+      "text": "Exactly. So, um, I can, I can see it, but again, that I, I don't know if I agree with Martin there in terms of the Like that's a market pressure to do that, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=780"
+    },
+    {
+      "start": 794.69,
+      "end": 807.17,
+      "text": "When you're, when you're working and you're told you need to increase revenue on the website, like you do that by adding this sneaky little dark pattern to add your Ryanair luggage, you know, in step 42, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=794"
+    },
+    {
+      "start": 807.41,
+      "end": 812.13,
+      "text": "Yeah, I think obviously Martin's talk is about in an ideal world kind of thing, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=807"
+    },
+    {
+      "start": 812.13,
+      "end": 817.65,
+      "text": "Like you mentioned GeoCities earlier, Martin's example of the Beanie Babies website, and like it had personality.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=812"
+    },
+    {
+      "start": 817.65,
+      "end": 818.21,
+      "text": "Look at all this stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=817"
+    },
+    {
+      "start": 818.45,
+      "end": 823.49,
+      "text": "It's one long page with no like other bits and pieces to it, but.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=818"
+    },
+    {
+      "start": 823.97,
+      "end": 828.53,
+      "text": "It, it feels, uh, maybe we just have nostalgia, just being oldies.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=823"
+    },
+    {
+      "start": 828.93,
+      "end": 832.85,
+      "text": "We remember the days before the internet, remember the early days of the internet, but like.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=828"
+    },
+    {
+      "start": 833.49,
+      "end": 835.09,
+      "text": "Still waiting on my DMOS mission.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=833"
+    },
+    {
+      "start": 835.09,
+      "end": 853.49,
+      "text": "Well, exactly. There's a real kind of like, I feel like we're in this era at the moment, a lot of people are backlashing against, like you said, a lot of modern kind of stuff, but you're not the people that influence that kind of stuff, us being grumpy about this kind of stuff, even somebody at Google who.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=835"
+    },
+    {
+      "start": 854.07,
+      "end": 862.23,
+      "text": "As he stated at the beginning of his talk, not representing Google, just speaking as a human being, as he proceeded to swear and complain about the internet.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=854"
+    },
+    {
+      "start": 862.55,
+      "end": 866.39,
+      "text": "But like you said, it is really driven by revenue at the end of the day, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=862"
+    },
+    {
+      "start": 866.47,
+      "end": 873.51,
+      "text": "That is us complaining about stuff is not going to change how businesses work, how these models work, how any of that stuff happens.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=866"
+    },
+    {
+      "start": 873.99,
+      "end": 879.11,
+      "text": "So, yeah. I mean, I don't see what has to be like that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=873"
+    },
+    {
+      "start": 879.11,
+      "end": 881.11,
+      "text": "It's not like the LLMs are making any money anyway.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=879"
+    },
+    {
+      "start": 881.35,
+      "end": 883.03,
+      "text": "No, that's true. That's true.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=881"
+    },
+    {
+      "start": 883.35,
+      "end": 887.59,
+      "text": "Everyone's losing, losing what millions, if not billions at this point in the LLM space.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=883"
+    },
+    {
+      "start": 887.75,
+      "end": 890.01,
+      "text": "Yeah. Yeah. Yeah. Let's not go down that rabbit hole.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=887"
+    },
+    {
+      "start": 890.81,
+      "end": 899.85,
+      "text": "I guess the other bit of research that's been parallel to all of this, and this is what I did my Brighton SEO talk on, was so the Brighton SEO talk.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=890"
+    },
+    {
+      "start": 899.94,
+      "end": 908.98,
+      "text": "What was called wiretapping the SERP reverse engineering network data, which I will admit, um, was a title perplexity suggested to me.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=899"
+    },
+    {
+      "start": 909.54,
+      "end": 911.06,
+      "text": "Um, so I made the slides myself.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=909"
+    },
+    {
+      "start": 911.06,
+      "end": 913.38,
+      "text": "I don't do AI slides at all.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=911"
+    },
+    {
+      "start": 913.94,
+      "end": 917.7,
+      "text": "Um, and I just gave it slides and I was like, What would be some good names for this?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=913"
+    },
+    {
+      "start": 917.78,
+      "end": 920.74,
+      "text": "And I was like, Oh, that sounds interesting because I'm terrible at coming up with names.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=917"
+    },
+    {
+      "start": 921.22,
+      "end": 924.02,
+      "text": "And it was about like looking at network data.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=921"
+    },
+    {
+      "start": 924.26,
+      "end": 930.1,
+      "text": "And I was like, How am I going to get people in a room being like, Do you want to come look at Chrome network data with me?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=924"
+    },
+    {
+      "start": 930.18,
+      "end": 932.26,
+      "text": "There's a couple of interesting things in there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=930"
+    },
+    {
+      "start": 932.74,
+      "end": 937.18,
+      "text": "Come on. So, um, And it was what 10 o'clock on a Friday?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=932"
+    },
+    {
+      "start": 937.18,
+      "end": 943.66,
+      "text": "Yeah, yeah. Well, it's a nine thirty starting block on Friday after the there's like parties on Thursday.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=937"
+    },
+    {
+      "start": 943.98,
+      "end": 946.06,
+      "text": "So I was surprised people like some people came.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=943"
+    },
+    {
+      "start": 946.3,
+      "end": 953.1,
+      "text": "Um, there was some energy in the room for network data, you know, more, more than the Christmas table anyway.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=946"
+    },
+    {
+      "start": 953.1,
+      "end": 953.74,
+      "text": "I'll tell you that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=953"
+    },
+    {
+      "start": 955.34,
+      "end": 957.1,
+      "text": "Yeah, my mum checked out like straight away.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=955"
+    },
+    {
+      "start": 957.58,
+      "end": 962.54,
+      "text": "Anyway, um, so yeah, this was about research you can do and anyone can do.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=957"
+    },
+    {
+      "start": 962.54,
+      "end": 965.74,
+      "text": "And it was like a approachable like you can do this yourself.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=962"
+    },
+    {
+      "start": 965.82,
+      "end": 967.42,
+      "text": "You have the tools, especially now with AI.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=965"
+    },
+    {
+      "start": 967.92,
+      "end": 994.64,
+      "text": "Um, you don't have to do the painstaking like reading all the stuff yourself, but in a nutshell, when you're doing Google searches, when you're doing ChatGPT prompts, you can watch the network tab and there's, uh, stuff you can see in what's being sent, what's being received, what's being asked for, names of variables, et cetera, that give, uh, you inside information, if you like, that's not by that, I mean, not available in the public UI about what's happening.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=967"
+    },
+    {
+      "start": 995.2,
+      "end": 999.2,
+      "text": "Uh, and I mean, that was actually how we discovered the Google exploit.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=995"
+    },
+    {
+      "start": 999.34,
+      "end": 1004.06,
+      "text": "A few years ago was was playing around with network data, but I've been doing more and more of this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=999"
+    },
+    {
+      "start": 1004.46,
+      "end": 1007.5,
+      "text": "So it's got to the point where I made a, a Chrome extension.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1004"
+    },
+    {
+      "start": 1008.06,
+      "end": 1012.3,
+      "text": "Whenever I'm searching for anything on ChatGPT, it was downloading all of the network data.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1008"
+    },
+    {
+      "start": 1012.62,
+      "end": 1021.18,
+      "text": "And then you can put that into something like Perplexity Computer and be like, I've seen these things, like I'm trying to figure out how it works, what's in this network data?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1012"
+    },
+    {
+      "start": 1021.58,
+      "end": 1025.66,
+      "text": "And it will produce a little report for you on like these variables do this, these do this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1021"
+    },
+    {
+      "start": 1026.22,
+      "end": 1028.06,
+      "text": "Then that gives you routes of exploration.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1026"
+    },
+    {
+      "start": 1028.06,
+      "end": 1030.22,
+      "text": "So it's so much faster than it used to be.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1028"
+    },
+    {
+      "start": 1030.86,
+      "end": 1037.14,
+      "text": "And the value of this, um Because I was like, you know, how do you explain to people why, why you want to do this?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1030"
+    },
+    {
+      "start": 1037.54,
+      "end": 1041.62,
+      "text": "Because it's more than just getting a vague idea of how these things work.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1037"
+    },
+    {
+      "start": 1042.18,
+      "end": 1055.62,
+      "text": "Um, and while people are listening, I'd recommend there's a Chrome extension now called Fan Outbox, which is by, uh, our friend and lovely peer, Saganthan Mahanadasan, which basically does what I've been describing.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1042"
+    },
+    {
+      "start": 1055.62,
+      "end": 1060.74,
+      "text": "It allows you to see the background of what's happening when you do searches on like ChatGPT.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1055"
+    },
+    {
+      "start": 1061.7,
+      "end": 1072.54,
+      "text": "And one of the things that came up in Saganthan's research was at the moment when you do a prompt in ChatGPT and it goes off to do the grounding.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1061"
+    },
+    {
+      "start": 1072.86,
+      "end": 1075.66,
+      "text": "And again, there's various ways it does grounding now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1072"
+    },
+    {
+      "start": 1075.66,
+      "end": 1078.62,
+      "text": "Uh, Peak AI has been doing some really good research there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1075"
+    },
+    {
+      "start": 1079.34,
+      "end": 1090.14,
+      "text": "So Metahan, Yeshul Yurt, um, Tomek Rudsky have published, um, some really great stuff about Labrador, which we found as well and published three or four months ago.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1079"
+    },
+    {
+      "start": 1090.38,
+      "end": 1091.9,
+      "text": "They've done a lot more in-depth research.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1090"
+    },
+    {
+      "start": 1091.98,
+      "end": 1099.18,
+      "text": "Labrador is one of the retrieval mechanisms ChatGPT has, which looks like it's building its own index of the web, which is cool.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1091"
+    },
+    {
+      "start": 1100.2,
+      "end": 1113.32,
+      "text": "But going back to what, um, Saganthan found was in that network data, it was sending a time frame in Windows.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1100"
+    },
+    {
+      "start": 1114.2,
+      "end": 1118.2,
+      "text": "Uh, sorry, a win time frame in Windows, a time frame in days.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1114"
+    },
+    {
+      "start": 1118.44,
+      "end": 1121.4,
+      "text": "So it's like a window of days, how old a result should be.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1118"
+    },
+    {
+      "start": 1121.4,
+      "end": 1131.72,
+      "text": "So the examples Saganthan showed were if, for instance, you're searching for stock prices, it was saying, I want to find information from the last two days.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1121"
+    },
+    {
+      "start": 1132.32,
+      "end": 1142.16,
+      "text": "At the other end of the scale, if you were talking about AI chat software reviews, it was saying, I want to find things in the last year and it went up to 10 years.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1132"
+    },
+    {
+      "start": 1142.88,
+      "end": 1152.16,
+      "text": "And this is like really interesting to me because there's this whole concept about freshness and query deserves freshness and various methods.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1142"
+    },
+    {
+      "start": 1152.16,
+      "end": 1162.56,
+      "text": "Like there's Google patents that look at, um, how the average age of, um, of URLs for specific specific queries to figure out if they should be updated.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1152"
+    },
+    {
+      "start": 1162.72,
+      "end": 1166.4,
+      "text": "But we've never before had an objective like.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1162"
+    },
+    {
+      "start": 1166.7,
+      "end": 1169.1,
+      "text": "This is the date range you need to fall in.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1166"
+    },
+    {
+      "start": 1169.34,
+      "end": 1187.66,
+      "text": "So if you're making like a content workflow and you can, um, do these prompts on Chat GPT for say like a hundred things around your topic, and then you can figure out where those date ranges fall, that's amazing because if you fall outside that date range, you get snipped from the pipeline.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1169"
+    },
+    {
+      "start": 1187.66,
+      "end": 1193.26,
+      "text": "You might get retrieved, but you will not make it into the final mentions, the final citations.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1187"
+    },
+    {
+      "start": 1193.9,
+      "end": 1198.78,
+      "text": "And there's like a million things that are as helpful as this bit of information.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1193"
+    },
+    {
+      "start": 1199.02,
+      "end": 1199.74,
+      "text": "So you've probably seen",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1199"
+    },
+    {
+      "start": 1199.94,
+      "end": 1209.78,
+      "text": "At the grounding stuff as well, and you saw that, um, which was, I love this example as well, which was, uh, recommend a good self help book in Chat GPT.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1199"
+    },
+    {
+      "start": 1210.42,
+      "end": 1216.26,
+      "text": "And it really surprised me that the results were all from the parametric memory; they're all from training data.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1210"
+    },
+    {
+      "start": 1216.26,
+      "end": 1222.18,
+      "text": "Interesting. Um, I would have thought that would have been a thing Chat GPT would have gone off and done a search for.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1216"
+    },
+    {
+      "start": 1222.5,
+      "end": 1227.06,
+      "text": "I guess self help like techniques haven't changed that much.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1222"
+    },
+    {
+      "start": 1227.06,
+      "end": 1228.58,
+      "text": "Maybe I'm being the books probably do, don't they?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1227"
+    },
+    {
+      "start": 1228.58,
+      "end": 1229.38,
+      "text": "Yeah, that's what I thought.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1228"
+    },
+    {
+      "start": 1229.46,
+      "end": 1231.38,
+      "text": "Like they get published every year, I guess.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1229"
+    },
+    {
+      "start": 1231.38,
+      "end": 1232.9,
+      "text": "There's probably thousands of them, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1231"
+    },
+    {
+      "start": 1233.06,
+      "end": 1249.04,
+      "text": "Yeah, yeah. But again If you have a term like that that you're trying to appear in ChatGPT for, it's vital to know that because you're not going to be able to change that unless you somehow make an imprint on the language graph, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1233"
+    },
+    {
+      "start": 1249.28,
+      "end": 1251.68,
+      "text": "Which is not a, a small, a small task.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1249"
+    },
+    {
+      "start": 1252.08,
+      "end": 1267.68,
+      "text": "So all these things are giving you one, 2% edges on your competitors that that stack up because they might be wasting their time chasing that or they're not updating their content so that for this topic where you know it needs to be a month old, so they're dropping off.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1252"
+    },
+    {
+      "start": 1268.24,
+      "end": 1271.2,
+      "text": "And like To me, that's the essence of what optimization is.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1268"
+    },
+    {
+      "start": 1271.2,
+      "end": 1276.72,
+      "text": "It's stacking all of these little gains because it's not something someone can just copy either, like a listicle.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1271"
+    },
+    {
+      "start": 1277.28,
+      "end": 1295.28,
+      "text": "Because if you've been doing that and that's built into your pipeline and you've been, um, that's how you've been working, all those extra bits of traffic, every time you get exposed, there's another brand mention, it's another chance for someone to visit you, link to you, recommend you, do all the, um, kind of invisible web recommendations.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1277"
+    },
+    {
+      "start": 1295.28,
+      "end": 1299.92,
+      "text": "Like, you know, you're appearing in WhatsApp group and Slack chats, which are almost impossible to track now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1295"
+    },
+    {
+      "start": 1300.08,
+      "end": 1302.0,
+      "text": "Yeah, we talked a little bit about that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1300"
+    },
+    {
+      "start": 1302.16,
+      "end": 1308.18,
+      "text": "I remember, um, Peter Sararis's talk from Brighton SEO last year talked about server logs and stuff like that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1302"
+    },
+    {
+      "start": 1308.26,
+      "end": 1313.06,
+      "text": "That is a way to track when people are clicking through from WhatsApp chats and things like that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1308"
+    },
+    {
+      "start": 1313.3,
+      "end": 1315.06,
+      "text": "But a lot of the time, good luck.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1313"
+    },
+    {
+      "start": 1315.22,
+      "end": 1317.46,
+      "text": "Like, good luck accessing that stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1315"
+    },
+    {
+      "start": 1317.46,
+      "end": 1322.18,
+      "text": "Good luck like getting, you know, actual retrievable, usable data for that sort of thing.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1317"
+    },
+    {
+      "start": 1322.66,
+      "end": 1329.3,
+      "text": "Unless you have direct access or you are one of the developers or a network administrator or something.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1322"
+    },
+    {
+      "start": 1329.3,
+      "end": 1335.38,
+      "text": "Like you have to be pretty, uh, senior is maybe the wrong word, but have the right kind of access to get that sort of stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1329"
+    },
+    {
+      "start": 1335.94,
+      "end": 1341.34,
+      "text": "You know. People like us working in agencies, you're not just going to get server logs for every single client you work with, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1335"
+    },
+    {
+      "start": 1341.42,
+      "end": 1343.18,
+      "text": "Like, it's never going to be as simple as that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1341"
+    },
+    {
+      "start": 1343.18,
+      "end": 1345.58,
+      "text": "Server logs are weirdly hard to get hold of.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1343"
+    },
+    {
+      "start": 1345.66,
+      "end": 1351.5,
+      "text": "Yeah. Like, it's very rare when I request server logs, someone's just like, Sure, when do you want?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1345"
+    },
+    {
+      "start": 1351.58,
+      "end": 1356.62,
+      "text": "It's, it's always like the road to Mordor to try and get server logs.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1351"
+    },
+    {
+      "start": 1356.62,
+      "end": 1366.46,
+      "text": "I remember, uh, Stephen Van Vessen's talk again from a couple of Brightons ago, and he opened it with like, Who here has tried to get a server log and not been able to get it?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1356"
+    },
+    {
+      "start": 1366.46,
+      "end": 1368.22,
+      "text": "And all the hands shot up, like, Yeah, yeah.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1366"
+    },
+    {
+      "start": 1368.62,
+      "end": 1372.36,
+      "text": "And then one overly confident guy like was like, I get them all the time.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1368"
+    },
+    {
+      "start": 1372.36,
+      "end": 1375.32,
+      "text": "I was like, All right, mate, what's your secret?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1372"
+    },
+    {
+      "start": 1376.12,
+      "end": 1377.24,
+      "text": "How do you do that kind of thing?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1376"
+    },
+    {
+      "start": 1377.56,
+      "end": 1381.88,
+      "text": "Um, but yeah, I think that's, that's coming around to the, the network data stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1377"
+    },
+    {
+      "start": 1382.52,
+      "end": 1395.08,
+      "text": "Do you think then when you're thinking about the freshness of Chat GPT, when you're thinking about creating content and things like that, how much do you think, and this is going to be perhaps an impossible question to answer.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1382"
+    },
+    {
+      "start": 1395.08,
+      "end": 1396.6,
+      "text": "Love it. You're welcome.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1395"
+    },
+    {
+      "start": 1398.2,
+      "end": 1404.88,
+      "text": "How much do you think other LLMs, Perplexity, Claude, Gemini, AI mode, all that kind of stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1398"
+    },
+    {
+      "start": 1405.2,
+      "end": 1408.48,
+      "text": "Do you think they're working in a similar sort of structure?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1405"
+    },
+    {
+      "start": 1408.48,
+      "end": 1409.12,
+      "text": "Is it, is it?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1408"
+    },
+    {
+      "start": 1409.36,
+      "end": 1417.52,
+      "text": "I had, I had a recent conversation on the podcast about whether there's quite a lot of disparity between the results for different LLMs.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1409"
+    },
+    {
+      "start": 1417.52,
+      "end": 1423.68,
+      "text": "Even, you know, when you take a massive prompt set of data, you still get pretty significant disparity.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1417"
+    },
+    {
+      "start": 1427.84,
+      "end": 1432.08,
+      "text": "You pr get pretty significant disparity between the different platforms.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1427"
+    },
+    {
+      "start": 1432.48,
+      "end": 1436.08,
+      "text": "Do you think other platforms are using a similar kind of thing in terms of that?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1432"
+    },
+    {
+      "start": 1436.32,
+      "end": 1437.52,
+      "text": "Time frame and freshness.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1436"
+    },
+    {
+      "start": 1437.92,
+      "end": 1448.48,
+      "text": "I think probably, um, Gemini or Google's the furthest away in terms of how they work just because of the access to other systems, data infrastructure they've got.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1437"
+    },
+    {
+      "start": 1448.56,
+      "end": 1451.52,
+      "text": "And we can talk about that as well in terms of, of patents.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1448"
+    },
+    {
+      "start": 1452.88,
+      "end": 1467.58,
+      "text": "In terms of the freshness thing, I would strongly suspect, uh, excuse me, I would strongly suspect all of those, uh, LLMs are using something similar just because one, while results, Vary.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1452"
+    },
+    {
+      "start": 1468.14,
+      "end": 1482.46,
+      "text": "One thing we see across LLM results a lot of the time is fresher content, um, because, as part of the grounding process, generally I think that makes sense.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1468"
+    },
+    {
+      "start": 1482.94,
+      "end": 1491.98,
+      "text": "If you're going to ground two things and you've got a newer version, generally you'll lean lean on the, the old one, and it's a very basic.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1482"
+    },
+    {
+      "start": 1492.3,
+      "end": 1493.9,
+      "text": "Does the query deserve freshness?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1492"
+    },
+    {
+      "start": 1493.9,
+      "end": 1499.82,
+      "text": "So, yeah, if you're looking for some chat about Nvidia stock prices, it makes zero sense.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1493"
+    },
+    {
+      "start": 1499.89,
+      "end": 1501.49,
+      "text": "to look at something that's five years old.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1499"
+    },
+    {
+      "start": 1502.05,
+      "end": 1513.41,
+      "text": "Um, so that's quite, it's one of the few things I'd say that's fairly easy to kind of code in, if you like, as a kick them down this road.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1502"
+    },
+    {
+      "start": 1514.13,
+      "end": 1526.13,
+      "text": "Um, yeah. So, uh, the disparity in how the models, uh, and who they mention and cite doesn't surprise me at all because the base models are, are quite, well, are very, very different.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1514"
+    },
+    {
+      "start": 1526.61,
+      "end": 1539.53,
+      "text": "Um, and then all the layers on top in terms of you've got, Um, you know, the training that happens after the model's actually built itself, the post training, which is hundreds of thousands of conversations, they're all going to be different.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1526"
+    },
+    {
+      "start": 1539.53,
+      "end": 1541.29,
+      "text": "They're all going to be steering the model differently.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1539"
+    },
+    {
+      "start": 1541.77,
+      "end": 1546.09,
+      "text": "I think they've got different guiding principles as to that post training as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1541"
+    },
+    {
+      "start": 1546.17,
+      "end": 1549.05,
+      "text": "And the people that do it are different people, obviously.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1546"
+    },
+    {
+      "start": 1549.37,
+      "end": 1550.65,
+      "text": "They're done in different places.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1549"
+    },
+    {
+      "start": 1551.13,
+      "end": 1571.61,
+      "text": "And this was actually interesting that some of the artifacts of speech that make Chat GBT recognizable, Delve, for instance, apparently were, um, Culturally more used in the people that were doing post training and having conversations with Chat GPT.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1551"
+    },
+    {
+      "start": 1572.17,
+      "end": 1579.85,
+      "text": "So it was, I believe, um, like a non native English speaking country where most of the training was happening.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1572"
+    },
+    {
+      "start": 1580.57,
+      "end": 1588.81,
+      "text": "And it was just the way English was taught, learned and spoken there differed from say, for instance, UK English, because it's noticeable, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1580"
+    },
+    {
+      "start": 1589.13,
+      "end": 1596.25,
+      "text": "When you get a Chat GPT answer, it doesn't sound like what we're used to in terms of sentence structure, which is why it's so easy.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1589"
+    },
+    {
+      "start": 1596.77,
+      "end": 1599.09,
+      "text": "At least at the moment, to be like, yeah, that's, that's AI.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1596"
+    },
+    {
+      "start": 1599.57,
+      "end": 1601.01,
+      "text": "So yeah, that, that doesn't surprise me.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1599"
+    },
+    {
+      "start": 1601.01,
+      "end": 1605.17,
+      "text": "But the, the, the freshness stuff, I imagine, is, is just going to be baked in.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1601"
+    },
+    {
+      "start": 1605.17,
+      "end": 1607.97,
+      "text": "Yeah, yeah. You mentioned patents there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1605"
+    },
+    {
+      "start": 1607.97,
+      "end": 1609.73,
+      "text": "We haven't talked about patents in a little while.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1607"
+    },
+    {
+      "start": 1610.37,
+      "end": 1611.41,
+      "text": "Yeah, I kind of gave up.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1610"
+    },
+    {
+      "start": 1611.41,
+      "end": 1613.33,
+      "text": "I did. I had my little SEO patent podcast.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1611"
+    },
+    {
+      "start": 1613.33,
+      "end": 1615.25,
+      "text": "Yeah, I had my little SEO patent podcast.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1613"
+    },
+    {
+      "start": 1615.25,
+      "end": 1622.61,
+      "text": "It was one of the like experiment, not experiments, but I do a bunch of stuff, and sometimes things stick, and sometimes they don't.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1615"
+    },
+    {
+      "start": 1622.93,
+      "end": 1626.85,
+      "text": "And it was, it was fairly popular, but it was.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1622"
+    },
+    {
+      "start": 1627.07,
+      "end": 1628.91,
+      "text": "For the topic, yeah, yeah, absolutely.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1627"
+    },
+    {
+      "start": 1628.99,
+      "end": 1632.99,
+      "text": "Considering how unbelievably dry it is, well, it was so it was using.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1628"
+    },
+    {
+      "start": 1632.99,
+      "end": 1635.31,
+      "text": "If you haven't listened to it, it's called the SEO Payton Podcast.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1632"
+    },
+    {
+      "start": 1635.31,
+      "end": 1639.87,
+      "text": "It was using the early version of Google Notebook LM.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1635"
+    },
+    {
+      "start": 1640.03,
+      "end": 1641.79,
+      "text": "Notebook LM. It's now called Gemini Notebook.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1640"
+    },
+    {
+      "start": 1641.95,
+      "end": 1645.15,
+      "text": "Yeah. Okay. I'll try and keep up with, with Google's.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1641"
+    },
+    {
+      "start": 1645.15,
+      "end": 1646.75,
+      "text": "See, that's, that's how long it's been, man.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1645"
+    },
+    {
+      "start": 1647.71,
+      "end": 1652.35,
+      "text": "And I think I did it because it was super novel at the time, and now it's not so novel.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1647"
+    },
+    {
+      "start": 1652.43,
+      "end": 1661.47,
+      "text": "Yeah. It's a bit like how when the first AI images came out, I was using them all the time on LinkedIn because there weren't many, and I was like, \"Oh, this is so cool.\" And now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1652"
+    },
+    {
+      "start": 1661.67,
+      "end": 1663.99,
+      "text": "I'm just like, you can't move for AI images.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1661"
+    },
+    {
+      "start": 1663.99,
+      "end": 1666.47,
+      "text": "Yeah. And I feel kind of the same.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1663"
+    },
+    {
+      "start": 1666.47,
+      "end": 1670.23,
+      "text": "Like there's so much of this AI content.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1666"
+    },
+    {
+      "start": 1670.47,
+      "end": 1689.27,
+      "text": "I've lost all wish to do it, but I do use AI still to look at patents now, um, because it's a really great way to, you know, if you've got 20 patents you're interested in, you can dump them into your favorite LLM and be like, give me, explain it like I'm five, um, you know, about this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1670"
+    },
+    {
+      "start": 1689.59,
+      "end": 1691.75,
+      "text": "And there's a couple I've been looking at recently.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1689"
+    },
+    {
+      "start": 1692.17,
+      "end": 1696.97,
+      "text": "So, uh, there is US 11769017B1.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1692"
+    },
+    {
+      "start": 1697.37,
+      "end": 1698.49,
+      "text": "Oh. Yeah, you know that one.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1697"
+    },
+    {
+      "start": 1698.49,
+      "end": 1706.25,
+      "text": "Such sexy times. Which is, uh, by Google and it's, it's just called Generative Summaries for Search Results.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1698"
+    },
+    {
+      "start": 1706.81,
+      "end": 1711.13,
+      "text": "And I wanted to explore this one because, you know, like you were saying at the beginning of the podcast, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1706"
+    },
+    {
+      "start": 1711.13,
+      "end": 1718.33,
+      "text": "There's a ton of stuff that's said about LLM generation results, about AIOs.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1711"
+    },
+    {
+      "start": 1718.97,
+      "end": 1723.21,
+      "text": "So it's good to at least get some insight into the research that's happening.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1718"
+    },
+    {
+      "start": 1723.85,
+      "end": 1725.77,
+      "text": "I would caveat it like with all patents.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1723"
+    },
+    {
+      "start": 1726.07,
+      "end": 1728.15,
+      "text": "It doesn't mean it's in production.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1726"
+    },
+    {
+      "start": 1728.63,
+      "end": 1735.91,
+      "text": "It's just like this is someone that's thought a lot about this problem, that's very qualified to think about this problem.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1728"
+    },
+    {
+      "start": 1736.31,
+      "end": 1747.51,
+      "text": "Um, and it gets you out of the box of and I see some SEOs fall into this of there's you, you have some theory about how search works and then they'll say something like, Well, I can't see how Google would be able to do that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1736"
+    },
+    {
+      "start": 1747.75,
+      "end": 1750.07,
+      "text": "People underestimate Google a lot, I feel.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1747"
+    },
+    {
+      "start": 1750.47,
+      "end": 1761.27,
+      "text": "Well, yeah, and it's just like, okay, but it's not your expert area, you've been studying and you're not like a computer science engineer or like high end math person.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1750"
+    },
+    {
+      "start": 1761.27,
+      "end": 1762.79,
+      "text": "So I'm not surprised.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1761"
+    },
+    {
+      "start": 1762.79,
+      "end": 1763.99,
+      "text": "Like I can't figure it out.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1762"
+    },
+    {
+      "start": 1764.23,
+      "end": 1765.27,
+      "text": "That's why I read the thing.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1764"
+    },
+    {
+      "start": 1765.27,
+      "end": 1768.07,
+      "text": "Yeah. Someone smarter than me is like, here's a bunch of maths that does this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1765"
+    },
+    {
+      "start": 1768.07,
+      "end": 1769.19,
+      "text": "And you're like, Whoa.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1768"
+    },
+    {
+      "start": 1769.59,
+      "end": 1772.63,
+      "text": "Because just knowing, I think what's possible is, is helpful.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1769"
+    },
+    {
+      "start": 1772.95,
+      "end": 1789.11,
+      "text": "So there's two main interesting things and I've been posting on LinkedIn about this, which was because Google literally tells you, um, in this patent how it's going about choosing sets of result documents that it uses to generate AI overviews, mm-hmm.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1772"
+    },
+    {
+      "start": 1789.71,
+      "end": 1797.23,
+      "text": "Um, and they're split into, and we've talked about this before, query dependent and query independent factors.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1789"
+    },
+    {
+      "start": 1797.63,
+      "end": 1799.79,
+      "text": "So it's pretty much what it says on the tin query.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1797"
+    },
+    {
+      "start": 1799.85,
+      "end": 1804.65,
+      "text": "Dependent, um, means it's measured against that one particular query.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1799"
+    },
+    {
+      "start": 1805.13,
+      "end": 1810.97,
+      "text": "Query independent means it's a thing that's, uh, measured against maybe the website in, in isolation.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1805"
+    },
+    {
+      "start": 1811.45,
+      "end": 1821.53,
+      "text": "So from this patent, query dependent factors that, um, they use to pick results for AIOs are drum roll, ranking position.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1811"
+    },
+    {
+      "start": 1821.53,
+      "end": 1829.37,
+      "text": "Hey, nice. So Google's old, you know, in turn, they've already got that big index of, of how pages, documents rank against queries.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1821"
+    },
+    {
+      "start": 1829.37,
+      "end": 1830.25,
+      "text": "That's their first stop.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1829"
+    },
+    {
+      "start": 1830.73,
+      "end": 1840.27,
+      "text": "Um They do interestingly look at selection rate for that query, which again is the whole nav boost type thing of when someone types this, which document do they click on?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1830"
+    },
+    {
+      "start": 1840.75,
+      "end": 1845.39,
+      "text": "And of course they look at stuff like location, language for, um, that topic.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1840"
+    },
+    {
+      "start": 1845.39,
+      "end": 1854.59,
+      "text": "Jean Luca, um, commented on this when I put a link to him, uh, saying like, Oh well, I've seen, you know, English stuff cited for Spanish queries.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1845"
+    },
+    {
+      "start": 1855.71,
+      "end": 1861.23,
+      "text": "And I was, I was saying to him, Well, maybe the best content's in English, you know, and it's just been translated.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1855"
+    },
+    {
+      "start": 1861.23,
+      "end": 1864.27,
+      "text": "It doesn't, doesn't mean it has to come from that language location.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1861"
+    },
+    {
+      "start": 1864.27,
+      "end": 1880.77,
+      "text": "It's more like a from what we see it's like a bias, um, you see the same with people also ask as well so sometimes the generated people also ask queries will be in English even when the country isn't English i know we've, we've had people email us about that yes we have, um, is it broken?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1864"
+    },
+    {
+      "start": 1880.77,
+      "end": 1906.51,
+      "text": "You're like no, no go Google that's actually Google that's not us, uh, query independent factors so selection rate over multiple queries okay which is partly actually what the site quality score patent was that we found as well which is essentially How often is your site being picked over other sites, um, as, as, as a whole, which is pretty cool.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1880"
+    },
+    {
+      "start": 1907.07,
+      "end": 1910.99,
+      "text": "Uh, there's trustworthiness, which is very vague.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1907"
+    },
+    {
+      "start": 1911.31,
+      "end": 1919.95,
+      "text": "So the patent quotes it as based on author thereof, a domain thereof and or inbound links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1911"
+    },
+    {
+      "start": 1920.51,
+      "end": 1926.51,
+      "text": "Okay. So it's essentially authorship, um, the reputation of the domain and links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1920"
+    },
+    {
+      "start": 1926.59,
+      "end": 1930.75,
+      "text": "And I think that's something people miss out when they talk about EEAT a lot.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1926"
+    },
+    {
+      "start": 1931.07,
+      "end": 1934.27,
+      "text": "I'm always reminding people part of EEAT is links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1931"
+    },
+    {
+      "start": 1934.69,
+      "end": 1936.13,
+      "text": "Yeah. It's not just author boxes.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1934"
+    },
+    {
+      "start": 1936.13,
+      "end": 1937.41,
+      "text": "Like links are trust.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1936"
+    },
+    {
+      "start": 1937.57,
+      "end": 1944.93,
+      "text": "Yeah. That's what they were as we as you said before, like that is why PageRank was built, is so that other sites can vouch for other sites.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1937"
+    },
+    {
+      "start": 1944.93,
+      "end": 1946.37,
+      "text": "It is literally a signal of trust.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1944"
+    },
+    {
+      "start": 1946.85,
+      "end": 1949.97,
+      "text": "Foundational. I want to link to this thing because I think it's good.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1946"
+    },
+    {
+      "start": 1950.21,
+      "end": 1952.37,
+      "text": "Is a signal. Yeah, a direct signal.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1950"
+    },
+    {
+      "start": 1952.85,
+      "end": 1956.37,
+      "text": "Overall popularity. Interesting. Vague mumbling.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1952"
+    },
+    {
+      "start": 1956.37,
+      "end": 1959.01,
+      "text": "There was very few details about overall popularity.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1956"
+    },
+    {
+      "start": 1959.01,
+      "end": 1965.41,
+      "text": "Surprise, surprise. Yeah. Um, we did see some stuff in the DOJ trial about Chrome popularity data.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1959"
+    },
+    {
+      "start": 1965.49,
+      "end": 1971.71,
+      "text": "Yeah. Um Yeah, I think there's that's very vague, but wouldn't surprise me.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1965"
+    },
+    {
+      "start": 1972.43,
+      "end": 1981.95,
+      "text": "Uh, and freshness, and again, quote from the patent is recency of creation or updating, which again is is pretty straightforward.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1972"
+    },
+    {
+      "start": 1981.95,
+      "end": 1990.91,
+      "text": "Okay. Uh, so, yeah, basically, looks familiar to me because that's all SEO stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1981"
+    },
+    {
+      "start": 1991.07,
+      "end": 2017.23,
+      "text": "Yep. Um, and then I dug a little bit deeper into the patent because it also talks about how Google, when it's making AI summaries How it chooses who to cite, because again, I've seen examples where websites have powered an AI overview, but then a different website gets the little citation link, and this was super interesting.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=1991"
+    },
+    {
+      "start": 2017.23,
+      "end": 2021.23,
+      "text": "So, uh, I broke it down into like bullet points from, from the patent, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2017"
+    },
+    {
+      "start": 2021.63,
+      "end": 2025.31,
+      "text": "Which says Google AI summaries are split into pieces.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2021"
+    },
+    {
+      "start": 2026.03,
+      "end": 2031.87,
+      "text": "A piece can be a sentence, a semantically coherent portion of a sentence.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2026"
+    },
+    {
+      "start": 2032.03,
+      "end": 2032.91,
+      "text": "I hear the word chunk.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2032"
+    },
+    {
+      "start": 2033.03,
+      "end": 2034.87,
+      "text": "I was about to say, yeah, yeah, you beat me to it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2033"
+    },
+    {
+      "start": 2035.35,
+      "end": 2036.55,
+      "text": "By piece, do you mean chunk?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2035"
+    },
+    {
+      "start": 2037.59,
+      "end": 2040.79,
+      "text": "Uh, so, n character or n word span.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2037"
+    },
+    {
+      "start": 2041.03,
+      "end": 2045.75,
+      "text": "So, yeah, I think that's what some people would refer to as a, as a chunk.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2041"
+    },
+    {
+      "start": 2045.83,
+      "end": 2054.87,
+      "text": "Although, again, generally chunking refers to cutoffs when these systems are reading documents of a logical point.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2045"
+    },
+    {
+      "start": 2054.87,
+      "end": 2061.19,
+      "text": "So, I would argue actually it's not chunking in the way it's, it's generally used in discussion.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2054"
+    },
+    {
+      "start": 2061.43,
+      "end": 2062.71,
+      "text": "But hey, people love that word.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2061"
+    },
+    {
+      "start": 2063.43,
+      "end": 2066.39,
+      "text": "Uh, a candidate. Morty started a whole podcast about checking.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2063"
+    },
+    {
+      "start": 2066.71,
+      "end": 2068.39,
+      "text": "Yeah, I can't listen to it just because of the name.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2066"
+    },
+    {
+      "start": 2069.19,
+      "end": 2071.19,
+      "text": "Sorry, Morty. Sorry, Morty.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2069"
+    },
+    {
+      "start": 2071.19,
+      "end": 2072.47,
+      "text": "I've yet to listen to it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2071"
+    },
+    {
+      "start": 2072.47,
+      "end": 2073.83,
+      "text": "It's just too visceral for me.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2072"
+    },
+    {
+      "start": 2075.19,
+      "end": 2089.91,
+      "text": "Uh, so next, a candidate page for a link is chosen either from the pages that fed the LLM answer, or, and this was new information to me, or Google running a new search using that piece as a query.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2075"
+    },
+    {
+      "start": 2090.23,
+      "end": 2094.39,
+      "text": "So it's broken down the AI is generation into pieces.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2090"
+    },
+    {
+      "start": 2095.21,
+      "end": 2099.69,
+      "text": "And if it can't find something that's matching, like one of the.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2095"
+    },
+    {
+      "start": 2100.16,
+      "end": 2105.12,
+      "text": "pieces that it's made, it does another search for that piece to find other sites.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2100"
+    },
+    {
+      "start": 2105.12,
+      "end": 2111.68,
+      "text": "So kind of like a little fan out is is happening at in real time during the generation of this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2105"
+    },
+    {
+      "start": 2112.08,
+      "end": 2121.36,
+      "text": "It actually surprised me how much is going on the background so quickly because they take a few seconds to load the AI summaries, but there's a lot happening in the background.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2112"
+    },
+    {
+      "start": 2122.32,
+      "end": 2137.72,
+      "text": "Um, basically, they're then turned into embeddings and Google runs a pass or fail if the page is a good enough match for that Piece of the summary AI summary they've generated.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2122"
+    },
+    {
+      "start": 2138.2,
+      "end": 2144.12,
+      "text": "So what's important there I've picked out is it doesn't mean the best match.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2138"
+    },
+    {
+      "start": 2144.6,
+      "end": 2149.4,
+      "text": "So it has its little candidate pool and it has a threshold of yes or no.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2144"
+    },
+    {
+      "start": 2149.4,
+      "end": 2151.4,
+      "text": "Yeah. I've generated this sentence.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2149"
+    },
+    {
+      "start": 2151.88,
+      "end": 2160.28,
+      "text": "Basically, are you saying that same thing that it makes sense for me if someone's interested in that statement for me to link to you?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2151"
+    },
+    {
+      "start": 2160.28,
+      "end": 2163.4,
+      "text": "It doesn't have to be verbatim, but is it close enough?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2160"
+    },
+    {
+      "start": 2163.48,
+      "end": 2165.24,
+      "text": "And basically, the first one it finds.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2163"
+    },
+    {
+      "start": 2165.7,
+      "end": 2169.62,
+      "text": "I assume this is for speed reasons where it passes that threshold is just like, cool, you got the link.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2165"
+    },
+    {
+      "start": 2169.94,
+      "end": 2177.86,
+      "text": "Yeah. It's not ranked in terms of like you can control whether you're picked first or whatever.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2169"
+    },
+    {
+      "start": 2177.86,
+      "end": 2179.22,
+      "text": "It's just a yes or no system.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2177"
+    },
+    {
+      "start": 2179.22,
+      "end": 2180.26,
+      "text": "It's a binary system, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2179"
+    },
+    {
+      "start": 2180.5,
+      "end": 2188.66,
+      "text": "Exactly. So it's, yeah, it's not like another ranking because I guess that's going to be like exponential amount of computing or time it's going to take to do that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2180"
+    },
+    {
+      "start": 2188.66,
+      "end": 2192.74,
+      "text": "The people questioning the next thing of like, well, how do I get picked first then?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2188"
+    },
+    {
+      "start": 2193.22,
+      "end": 2194.98,
+      "text": "Yeah. So this is really interesting.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2193"
+    },
+    {
+      "start": 2194.98,
+      "end": 2198.34,
+      "text": "So, uh, I was at search and stuff, and Talia.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2194"
+    },
+    {
+      "start": 2198.72,
+      "end": 2215.36,
+      "text": "Two years ago, I had a conversation with, uh, Rishi Lankani, and he was talking to me about the idea of making a tool that scrapes an AI overview and compares your content to what's in the AI overview.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2198"
+    },
+    {
+      "start": 2215.36,
+      "end": 2237.58,
+      "text": "And I was like, \"Oh yeah, that generally that sounds like a good idea.\" And actually, now, um, that as, as that patent described it, it would be a potentially a tactic to increase your citation rate because, again, bearing in mind the Generated text likely is not deterministic and might change.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2215"
+    },
+    {
+      "start": 2238.86,
+      "end": 2248.94,
+      "text": "It still would likely increase your chances of getting a, a citation link because you you've matched identically or very close.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2238"
+    },
+    {
+      "start": 2248.94,
+      "end": 2250.38,
+      "text": "You're more likely to pass than fail.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2248"
+    },
+    {
+      "start": 2250.7,
+      "end": 2251.82,
+      "text": "So it's quite an interesting.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2250"
+    },
+    {
+      "start": 2251.82,
+      "end": 2253.58,
+      "text": "We know he wanted my help build it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2251"
+    },
+    {
+      "start": 2253.58,
+      "end": 2254.38,
+      "text": "I'm really sorry, Rich.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2253"
+    },
+    {
+      "start": 2254.38,
+      "end": 2255.5,
+      "text": "He never got around to doing that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2254"
+    },
+    {
+      "start": 2257.02,
+      "end": 2259.1,
+      "text": "But yeah, I don't know.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2257"
+    },
+    {
+      "start": 2259.26,
+      "end": 2265.66,
+      "text": "It feels more like a, a tactic to me than like a, a strategy for this is a good idea of things we could do.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2259"
+    },
+    {
+      "start": 2266.54,
+      "end": 2267.62,
+      "text": "But. It would work.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2266"
+    },
+    {
+      "start": 2267.7,
+      "end": 2273.94,
+      "text": "I think the, the other question is that I I'm not convinced about the value of citations.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2267"
+    },
+    {
+      "start": 2274.1,
+      "end": 2298.94,
+      "text": "Um, that's something Tom Kappa, who's also speaking at MozCon, has spoken about quite a lot about it's much more valuable to be the big headline recommendation mentioned from the LLM from the AI overview rather than yeah, you get a tiny little one link out of six on a, you know, asterisk six like you The click through rate is going to be low.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2274"
+    },
+    {
+      "start": 2299.34,
+      "end": 2313.74,
+      "text": "At first glance, that feels similar to, you know, what you've talked about when it comes to and what Chris Green's study using the also our take was like how closely does the or answer match the, the query and then kind of how that aligns up.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2299"
+    },
+    {
+      "start": 2314.54,
+      "end": 2322.38,
+      "text": "Feels kind of similar in principle, but because those systems are so different, there is like in my brain I was like, oh yeah, that does kind of slide a little bit.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2314"
+    },
+    {
+      "start": 2322.38,
+      "end": 2324.38,
+      "text": "The more I thought about it, I was like, actually, no, it is different.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2322"
+    },
+    {
+      "start": 2325.26,
+      "end": 2331.74,
+      "text": "Because like you said, there's so much Yeah, I underestimate how much goes into an AI overview.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2325"
+    },
+    {
+      "start": 2331.74,
+      "end": 2334.3,
+      "text": "Like, for the record, folks, this is the first time I'm hearing this.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2331"
+    },
+    {
+      "start": 2334.38,
+      "end": 2335.9,
+      "text": "I hadn't had time to read the pattern yet.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2334"
+    },
+    {
+      "start": 2335.98,
+      "end": 2339.5,
+      "text": "So, this is interesting for me as, as I'm learning alongside you guys.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2335"
+    },
+    {
+      "start": 2339.9,
+      "end": 2345.74,
+      "text": "And when it comes to, like you said, citation stuff, I find interesting.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2339"
+    },
+    {
+      "start": 2346.54,
+      "end": 2353.74,
+      "text": "Obviously, again, like the, the, the bad side of it being like, oh, how do you rank higher in the little citation sidebar or whatever?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2346"
+    },
+    {
+      "start": 2353.74,
+      "end": 2357.5,
+      "text": "Like, is that even the right question you should be asking?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2353"
+    },
+    {
+      "start": 2357.5,
+      "end": 2358.46,
+      "text": "It's like, probably not.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2357"
+    },
+    {
+      "start": 2359.04,
+      "end": 2370.08,
+      "text": "But I, I do find that interesting where you have this kind of like threshold because often it tends to be like you said, you would think you would pick best rather than just first encountered that passes.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2359"
+    },
+    {
+      "start": 2370.48,
+      "end": 2372.16,
+      "text": "I mean, best is difficult, right?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2370"
+    },
+    {
+      "start": 2372.24,
+      "end": 2375.84,
+      "text": "Well, yeah. Um, best is always a difficult question to ask.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2372"
+    },
+    {
+      "start": 2376.24,
+      "end": 2384.4,
+      "text": "The, um, the other thing that raised my eyebrow was, um, Google saying about how they're sending more clicks to the open web.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2376"
+    },
+    {
+      "start": 2384.56,
+      "end": 2387.28,
+      "text": "You know, they keep saying that and more with AI overviews.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2384"
+    },
+    {
+      "start": 2387.36,
+      "end": 2391.52,
+      "text": "But then when you consider now an AI overview can just be packed with links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2387"
+    },
+    {
+      "start": 2391.6,
+      "end": 2393.52,
+      "text": "Yeah. So even if you have.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2391"
+    },
+    {
+      "start": 2394.22,
+      "end": 2399.74,
+      "text": "Citation in there, you're still, and, and say 100% of people.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2394"
+    },
+    {
+      "start": 2399.79,
+      "end": 2407.39,
+      "text": "Click on a AI citation link, it's still probably going to be like one in seven because it's just like seven links in there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2399"
+    },
+    {
+      "start": 2407.39,
+      "end": 2413.07,
+      "text": "So it's still at the best, best case scenario, um, low odds.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2407"
+    },
+    {
+      "start": 2413.23,
+      "end": 2424.27,
+      "text": "I would yeah, because like you said, Google is obsessed with these sort of grandiose statements that don't give you the full picture of like more people are using AI mode than ever before.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2413"
+    },
+    {
+      "start": 2424.27,
+      "end": 2425.79,
+      "text": "It's like, well yeah, we don't have a choice.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2424"
+    },
+    {
+      "start": 2425.87,
+      "end": 2427.47,
+      "text": "Like I've brought this up on the podcast many times before.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2425"
+    },
+    {
+      "start": 2427.47,
+      "end": 2429.63,
+      "text": "Like more users are using AI overviews.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2427"
+    },
+    {
+      "start": 2430.13,
+      "end": 2433.25,
+      "text": "Yeah, you decide when they pop up, but it's not like I'm.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2430"
+    },
+    {
+      "start": 2433.41,
+      "end": 2435.01,
+      "text": "Oh, yes, please give me an AI overview.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2433"
+    },
+    {
+      "start": 2435.25,
+      "end": 2437.49,
+      "text": "And a similar kind of thing of like more clicks are happening.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2435"
+    },
+    {
+      "start": 2437.49,
+      "end": 2439.49,
+      "text": "It's like, yeah, because there's more links.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2437"
+    },
+    {
+      "start": 2439.49,
+      "end": 2442.21,
+      "text": "I guess I'd be interested to see a comparison of.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2439"
+    },
+    {
+      "start": 2443.57,
+      "end": 2452.13,
+      "text": "It'd be an impossible study, perhaps, but like click through rate and the total number of links on a SERP when you add in things like AI overviews.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2443"
+    },
+    {
+      "start": 2452.13,
+      "end": 2461.17,
+      "text": "Like you said, instead of having typical page one of just 10 links plus some ads plus a few other bits and pieces, you now have half a dozen to a dozen.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2452"
+    },
+    {
+      "start": 2461.57,
+      "end": 2465.17,
+      "text": "links in the AI overview, then other stuff on page one as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2461"
+    },
+    {
+      "start": 2465.89,
+      "end": 2471.25,
+      "text": "Is it just a matter of more links on page as Google claims equals more clicks?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2465"
+    },
+    {
+      "start": 2471.89,
+      "end": 2473.57,
+      "text": "Like, is it as simple as that?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2471"
+    },
+    {
+      "start": 2473.57,
+      "end": 2474.77,
+      "text": "Maybe? I, I don't know.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2473"
+    },
+    {
+      "start": 2475.01,
+      "end": 2476.37,
+      "text": "I think so. Yeah, right.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2475"
+    },
+    {
+      "start": 2476.53,
+      "end": 2478.61,
+      "text": "So, um, you're just giving people more things to click.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2476"
+    },
+    {
+      "start": 2479.01,
+      "end": 2482.21,
+      "text": "I saw last night, I shared it in our, our Slack this morning.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2479"
+    },
+    {
+      "start": 2482.69,
+      "end": 2493.33,
+      "text": "Um, it looks like someone has discovered very similar source of data to the Google exploit we found, which was they found a whole bunch of variables around NavBoost.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2482"
+    },
+    {
+      "start": 2494.35,
+      "end": 2507.55,
+      "text": "And I was going through what they found, and there's a lot of the, so in the Google Warehouse leak from a year or two ago, we, we saw we had like good clicks, bad clicks, um, things like that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2494"
+    },
+    {
+      "start": 2508.27,
+      "end": 2521.71,
+      "text": "This has loads of, um, measurement around things like if the query was resolved by an AI overview, um, whether the search was abandoned, whether it was reformulated.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2508"
+    },
+    {
+      "start": 2522.27,
+      "end": 2533.09,
+      "text": "And there's two systems there, which is the NavBoost, which is the feedback loop for Monitoring, uh, even where people are hovering and what they're hovering over and scrolling to and looking at.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2522"
+    },
+    {
+      "start": 2533.57,
+      "end": 2543.09,
+      "text": "Um, and there's, uh, really specific things like clicks below, which is how many times someone has clicked on a res a result below you.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2533"
+    },
+    {
+      "start": 2543.09,
+      "end": 2544.93,
+      "text": "Yeah, which is super interesting.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2543"
+    },
+    {
+      "start": 2544.93,
+      "end": 2554.53,
+      "text": "But also there's the glue system, and glue is the name for the system that essentially decides how to, I guess, glue all the different SERP features together.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2544"
+    },
+    {
+      "start": 2554.53,
+      "end": 2561.49,
+      "text": "So this search needs video, it wants an AI overview, and it memorizes the SERP layout and they record.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2554"
+    },
+    {
+      "start": 2561.87,
+      "end": 2564.75,
+      "text": "What bits, what features people are interacting with.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2561"
+    },
+    {
+      "start": 2565.39,
+      "end": 2579.87,
+      "text": "So it is a little bit tail wags dogs, but I guess this is the data they're using to say, well, we put AI overviews on here and it looks like people are resolving their questions in a shorter amount of time and they're not clicking.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2565"
+    },
+    {
+      "start": 2579.87,
+      "end": 2583.07,
+      "text": "So the, there is like, I can't remember the exact metric name.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2579"
+    },
+    {
+      "start": 2583.07,
+      "end": 2591.15,
+      "text": "I only started reading it last night, but there's like a, you know, a good, the mission was accomplished kind of thing with this feature.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2583"
+    },
+    {
+      "start": 2591.55,
+      "end": 2592.67,
+      "text": "So I think that's what.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2591"
+    },
+    {
+      "start": 2593.13,
+      "end": 2595.05,
+      "text": "the data that gets fed up the chain.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2593"
+    },
+    {
+      "start": 2595.13,
+      "end": 2598.49,
+      "text": "So, so I could be like, Yeah, people, people love AI overviews.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2595"
+    },
+    {
+      "start": 2598.97,
+      "end": 2603.61,
+      "text": "But like you say, it's so prominent and, you know, there's some sharp edges there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2598"
+    },
+    {
+      "start": 2603.85,
+      "end": 2607.53,
+      "text": "Yeah, definitely, definitely. Is there anything else you want to cover on this episode, Mark?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2603"
+    },
+    {
+      "start": 2607.61,
+      "end": 2609.37,
+      "text": "I think that's a lot of, a lot of bits and pieces.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2607"
+    },
+    {
+      "start": 2609.53,
+      "end": 2614.41,
+      "text": "I think, yeah, I think I've kind of vomited enough stuff at you, but yeah, so throwing your chunks out as it were.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2609"
+    },
+    {
+      "start": 2615.13,
+      "end": 2618.33,
+      "text": "Yeah, this is just all the stuff we're researching internally.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2615"
+    },
+    {
+      "start": 2618.41,
+      "end": 2621.21,
+      "text": "This is what's getting fed back into our teams.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2618"
+    },
+    {
+      "start": 2621.77,
+      "end": 2632.27,
+      "text": "Um, and it's I think it's just super exciting at the moment because like even the network analysis stuff of ChatGPT, it wildly changed over the course of three months.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2621"
+    },
+    {
+      "start": 2632.43,
+      "end": 2634.67,
+      "text": "They just completely changed the format, what was being sent.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2632"
+    },
+    {
+      "start": 2635.31,
+      "end": 2640.91,
+      "text": "Um, when Saganthan and I published some stuff, um, about the result source, it was gone a week later.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2635"
+    },
+    {
+      "start": 2641.23,
+      "end": 2649.31,
+      "text": "So I don't know if literally, because the OpenAI team I know as well is outreaching to SEO people for examples of spam.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2641"
+    },
+    {
+      "start": 2649.31,
+      "end": 2655.31,
+      "text": "So they are desperately trying to fight spam because it's in the way of them making ungodly amounts of money like Google.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2649"
+    },
+    {
+      "start": 2655.87,
+      "end": 2669.71,
+      "text": "Um, yeah, this is the kind of stuff we're researching, feed it back in, and trying to adjust what we're doing to get the best possible results for AI stuff, as well as our old blue links, bless them, that we don't see much anymore.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2655"
+    },
+    {
+      "start": 2670.11,
+      "end": 2673.39,
+      "text": "No, no, I haven't seen a traditional blue link in a little while.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2670"
+    },
+    {
+      "start": 2673.39,
+      "end": 2674.67,
+      "text": "I know, miss them.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2673"
+    },
+    {
+      "start": 2676.27,
+      "end": 2677.87,
+      "text": "Uh, I'll put links for everything in the show notes, folks.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2676"
+    },
+    {
+      "start": 2677.87,
+      "end": 2680.11,
+      "text": "Go and check out if you want to go and read the pattern in full.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2677"
+    },
+    {
+      "start": 2680.11,
+      "end": 2681.47,
+      "text": "Good luck, have fun with that.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2680"
+    },
+    {
+      "start": 2681.71,
+      "end": 2684.51,
+      "text": "Just like Mark said, use AI to summarize it, it's much easier.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2681"
+    },
+    {
+      "start": 2685.55,
+      "end": 2686.91,
+      "text": "Uh, I'll put links to when.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2685"
+    },
+    {
+      "start": 2687.35,
+      "end": 2690.23,
+      "text": "Your Brightness SEO talk comes out, and that's all public and stuff as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2687"
+    },
+    {
+      "start": 2690.23,
+      "end": 2694.87,
+      "text": "Whenever that gets published, and all the other things we talked about, go and check them out in the description down below.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2690"
+    },
+    {
+      "start": 2694.87,
+      "end": 2695.91,
+      "text": "Where can people follow you, Mark?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2694"
+    },
+    {
+      "start": 2695.91,
+      "end": 2696.87,
+      "text": "What are you up to at the moment?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2695"
+    },
+    {
+      "start": 2697.11,
+      "end": 2698.87,
+      "text": "Got any other talks coming up or anything else?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2697"
+    },
+    {
+      "start": 2699.19,
+      "end": 2699.67,
+      "text": "Uh, yeah.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2699"
+    },
+    {
+      "start": 2699.75,
+      "end": 2706.63,
+      "text": "Yes, so we're at, uh, as I said, MozCom, and then we're also at Optimizey in Cambridge.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2699"
+    },
+    {
+      "start": 2706.63,
+      "end": 2709.59,
+      "text": "So nice and local for us, just hour or so down the road.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2706"
+    },
+    {
+      "start": 2709.59,
+      "end": 2710.55,
+      "text": "Pop along to that one for sure.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2709"
+    },
+    {
+      "start": 2710.63,
+      "end": 2712.23,
+      "text": "Yeah. Um, so going to be hanging out there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2710"
+    },
+    {
+      "start": 2712.23,
+      "end": 2713.27,
+      "text": "Shout out to Andrew and the team.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2712"
+    },
+    {
+      "start": 2713.27,
+      "end": 2717.51,
+      "text": "They, they, they used to put on loads of events back in the day and then come back.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2713"
+    },
+    {
+      "start": 2717.59,
+      "end": 2719.67,
+      "text": "I think this is the second or third one back now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2717"
+    },
+    {
+      "start": 2719.75,
+      "end": 2721.11,
+      "text": "I think third. Yeah, I think third.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2719"
+    },
+    {
+      "start": 2721.11,
+      "end": 2721.99,
+      "text": "Yeah. So looking forward.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2721"
+    },
+    {
+      "start": 2721.99,
+      "end": 2729.83,
+      "text": "I haven't been there since I think near when Andrew first started that when he was still fairly new in SEO.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2721"
+    },
+    {
+      "start": 2730.55,
+      "end": 2732.39,
+      "text": "Um, so yeah, I'm looking forward to going back there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2730"
+    },
+    {
+      "start": 2732.55,
+      "end": 2738.13,
+      "text": "And then... Um, there's one SEO FOMO meetup, but I think that's sold out now.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2732"
+    },
+    {
+      "start": 2738.13,
+      "end": 2741.73,
+      "text": "That's in London in December, and then it's next year.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2738"
+    },
+    {
+      "start": 2741.73,
+      "end": 2751.81,
+      "text": "The only thing I've got confirmed for next year is Hive MCR, which will be, I think it's in May, mm-hmm, and that's the, what do they call it, the, uh, conference and things as a festival.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2741"
+    },
+    {
+      "start": 2751.97,
+      "end": 2752.93,
+      "text": "Yeah, yeah, I love it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2751"
+    },
+    {
+      "start": 2753.09,
+      "end": 2756.05,
+      "text": "So looking forward to seeing Charlie, um, and everyone there.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2753"
+    },
+    {
+      "start": 2756.21,
+      "end": 2760.45,
+      "text": "I think I'll definitely be there helping along, hosting, moderating, and various other bits and pieces as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2756"
+    },
+    {
+      "start": 2760.69,
+      "end": 2761.73,
+      "text": "Are you moderating again this year?",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2760"
+    },
+    {
+      "start": 2761.89,
+      "end": 2763.17,
+      "text": "That's the plan, it seems.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2761"
+    },
+    {
+      "start": 2763.25,
+      "end": 2764.77,
+      "text": "Yeah, yeah. You do a very good job.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2763"
+    },
+    {
+      "start": 2764.77,
+      "end": 2767.97,
+      "text": "I haven't confirmed anything with, with Charlie yet, but there's, there's been talks.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2764"
+    },
+    {
+      "start": 2768.47,
+      "end": 2769.27,
+      "text": "Charlie, get on it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2768"
+    },
+    {
+      "start": 2770.47,
+      "end": 2773.19,
+      "text": "Uh, I know he's working on a new venue and stuff as well, apparently.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2770"
+    },
+    {
+      "start": 2773.19,
+      "end": 2774.95,
+      "text": "Oh, really? It's a whole big, big thing.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2773"
+    },
+    {
+      "start": 2775.11,
+      "end": 2777.43,
+      "text": "So, yeah, need to have a call with Charlie soon.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2775"
+    },
+    {
+      "start": 2777.91,
+      "end": 2780.15,
+      "text": "Um, and yeah, I did an episode with Charlie a few weeks ago.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2777"
+    },
+    {
+      "start": 2780.15,
+      "end": 2788.71,
+      "text": "If you want to go and check out, kind of touching on a few things we've been talking about, the comparing SEO and GEO tactics and what works and what doesn't work, all that kind of stuff.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2780"
+    },
+    {
+      "start": 2789.27,
+      "end": 2792.79,
+      "text": "And that is the rest of the season is all talking about LLMs and AI search.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2789"
+    },
+    {
+      "start": 2793.11,
+      "end": 2796.23,
+      "text": "So, stay tuned for more AI search conversations.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2793"
+    },
+    {
+      "start": 2796.39,
+      "end": 2800.31,
+      "text": "LLM, all even got people like Kyle Rushton McGregor coming up.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2796"
+    },
+    {
+      "start": 2800.53,
+      "end": 2806.53,
+      "text": "Probably the week after this episode goes live, talking about tracking LLM traffic using GA4.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2800"
+    },
+    {
+      "start": 2806.69,
+      "end": 2812.61,
+      "text": "So, if you think you might be getting it and you're not tracking it properly, I've got Kyle on the show to teach you how to do it.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2806"
+    },
+    {
+      "start": 2812.85,
+      "end": 2815.81,
+      "text": "And I know we've had many conversations about this internally.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2812"
+    },
+    {
+      "start": 2815.89,
+      "end": 2821.73,
+      "text": "I think I talked about it on the show a little while ago of like, we had some filters that were working and then weren't working.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2815"
+    },
+    {
+      "start": 2821.73,
+      "end": 2828.21,
+      "text": "And then Google introduced a new thing and our regex stuff was completely different to what Google was saying with their new AI assistant filters.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2821"
+    },
+    {
+      "start": 2828.21,
+      "end": 2833.09,
+      "text": "So, if you're as confused as many of us are, stay tuned for my episode with Kyle in a couple of weeks as well.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2828"
+    },
+    {
+      "start": 2833.69,
+      "end": 2835.21,
+      "text": "In the meantime, thanks so much for watching.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2833"
+    },
+    {
+      "start": 2835.21,
+      "end": 2836.09,
+      "text": "Thank you for joining me, Mark.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2835"
+    },
+    {
+      "start": 2836.25,
+      "end": 2837.53,
+      "text": "Always a pleasure. Always, mate.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2836"
+    },
+    {
+      "start": 2838.17,
+      "end": 2838.89,
+      "text": "See you soon, folks.",
+      "link": "https://anchor.fm/s/9bf6644/podcast/play/129374522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F436645939-44100-2-a2b3f7f316d07.mp3#t=2838"
+    }
+  ]
+}

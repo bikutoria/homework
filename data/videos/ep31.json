@@ -1,0 +1,1793 @@
+{
+  "id": "ep31",
+  "podcast": "The Analyse Podcast",
+  "title": "Unlocking the Power of Generative AI in Dow Jones with Ingrid Verschuren",
+  "page": "https://podcasters.spotify.com/pod/show/analyseasia/episodes/Unlocking-the-Power-of-Generative-AI-in-Dow-Jones-with-Ingrid-Verschuren-e39jkm7",
+  "audio_url": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3",
+  "published": "Tue, 19 Nov 2024 20:00:00 GMT",
+  "duration": 1894.0,
+  "segments": [
+    {
+      "start": 1.52,
+      "end": 4.8,
+      "text": "Do you manage your own IT for distributed teams in Asia?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1"
+    },
+    {
+      "start": 5.36,
+      "end": 6.8,
+      "text": "And you know how painful it is.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=5"
+    },
+    {
+      "start": 7.44,
+      "end": 14.88,
+      "text": "Sivel helps your in-house team by taking cumbersome tasks off their hands and giving them the tools to manage IT effectively.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=7"
+    },
+    {
+      "start": 15.52,
+      "end": 24.48,
+      "text": "Get help across eight countries in Asia Pacific from on and offboarding, procuring devices, to real-time IT support and device management.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=15"
+    },
+    {
+      "start": 24.96,
+      "end": 30.88,
+      "text": "With our state-of-the-art platform, gain full control of all your IT infrastructure in one place.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=24"
+    },
+    {
+      "start": 31.2,
+      "end": 34.64,
+      "text": "Our team of IT support pros are keen to help you grow.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=31"
+    },
+    {
+      "start": 35.2,
+      "end": 39.44,
+      "text": "So, check out ESEVEL.com and get a demo today.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=35"
+    },
+    {
+      "start": 39.76,
+      "end": 42.56,
+      "text": "Use our referral code ASIA for three months free.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=39"
+    },
+    {
+      "start": 42.88,
+      "end": 44.16,
+      "text": "Terms and conditions apply.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=42"
+    },
+    {
+      "start": 47.28,
+      "end": 53.04,
+      "text": "So, we are very conscious about the fact that we license the content from other publications.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=47"
+    },
+    {
+      "start": 53.04,
+      "end": 58.48,
+      "text": "And as I mentioned previously, we do that through licensing agreements.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=53"
+    },
+    {
+      "start": 58.8,
+      "end": 63.28,
+      "text": "We are transparent towards the publishers what happens with their content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=58"
+    },
+    {
+      "start": 63.68,
+      "end": 68.48,
+      "text": "We ensure that they are being fairly compensated for the content that we use.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=63"
+    },
+    {
+      "start": 68.88,
+      "end": 83.04,
+      "text": "But as a result of it, when we started talking about how we wanted to use Gen.AI, we actually felt that we had an obligation to go back to publishers and ask for additional licensing rights.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=68"
+    },
+    {
+      "start": 83.36,
+      "end": 87.76,
+      "text": "And part of that, I think, is driven by the fact that Dow Jones is a publisher.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=83"
+    },
+    {
+      "start": 88.08,
+      "end": 89.68,
+      "text": "We are a publisher ourselves.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=88"
+    },
+    {
+      "start": 89.76,
+      "end": 92.24,
+      "text": "We are very protective of our content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=89"
+    },
+    {
+      "start": 92.64,
+      "end": 96.64,
+      "text": "We want to make sure that we understand what's happening with our content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=92"
+    },
+    {
+      "start": 96.64,
+      "end": 97.76,
+      "text": "Where is it going?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=96"
+    },
+    {
+      "start": 97.76,
+      "end": 98.8,
+      "text": "Who is using it?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=97"
+    },
+    {
+      "start": 99.16,
+      "end": 101.56,
+      "text": "And we want to be fairly compensated for it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=99"
+    },
+    {
+      "start": 101.8,
+      "end": 109.72,
+      "text": "So if that's one of our core principles, then we also want to make sure that we treat other, other publishers exactly the same.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=101"
+    },
+    {
+      "start": 110.04,
+      "end": 118.52,
+      "text": "So one of the challenges has been that we had to go back to all publishers and ask for additional Gen AI licensing rights.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=110"
+    },
+    {
+      "start": 119.0,
+      "end": 129.16,
+      "text": "The positive of that is that the content that is now available through Gen AI summarization is that it's actually fully licensed content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=119"
+    },
+    {
+      "start": 129.48,
+      "end": 131.08,
+      "text": "All publishers has given us.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=129"
+    },
+    {
+      "start": 131.34,
+      "end": 136.78,
+      "text": "have given us the permission to use their content for this specific use case.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=131"
+    },
+    {
+      "start": 140.46,
+      "end": 146.54,
+      "text": "Welcome to Analyze Asia, the premier podcast dedicated to dissecting the pulse of business technology and media in Asia.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=140"
+    },
+    {
+      "start": 146.94,
+      "end": 152.86,
+      "text": "I am Bernard Liu, and generative AI has transformed the way how information flow globally.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=146"
+    },
+    {
+      "start": 153.26,
+      "end": 158.3,
+      "text": "How do a business intelligence platform such as Factiva navigate in the age of AI?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=153"
+    },
+    {
+      "start": 158.62,
+      "end": 166.82,
+      "text": "With me today, Ingrid Vashuran, Executive Vice President Data and AI and General Manager Email at Dow Jones.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=158"
+    },
+    {
+      "start": 167.06,
+      "end": 168.34,
+      "text": "Ingrid, welcome to the show.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=167"
+    },
+    {
+      "start": 168.58,
+      "end": 170.26,
+      "text": "Thank you very much for having me.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=168"
+    },
+    {
+      "start": 170.34,
+      "end": 172.74,
+      "text": "I'm super excited to talk about this today.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=170"
+    },
+    {
+      "start": 172.74,
+      "end": 175.78,
+      "text": "Yes, I'm, I'm very, very excited, um, to have this conversation.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=172"
+    },
+    {
+      "start": 175.78,
+      "end": 189.14,
+      "text": "Previously, I have spoken to Joel on the show and we were talking about AI and compliance, but I think this is much more exciting because we're talking about Factiva, which is a platform that a lot of businesses use in the for the flow of financial information.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=175"
+    },
+    {
+      "start": 189.46,
+      "end": 193.54,
+      "text": "But then to begin, we always like to talk about the origin story of our guests.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=189"
+    },
+    {
+      "start": 193.78,
+      "end": 196.74,
+      "text": "So how did you start your career that eventually led you?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=193"
+    },
+    {
+      "start": 197.14,
+      "end": 198.98,
+      "text": "To your current role at Dow Jones?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=197"
+    },
+    {
+      "start": 199.3,
+      "end": 201.06,
+      "text": "Yeah, and I'm happy to talk about that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=199"
+    },
+    {
+      "start": 201.06,
+      "end": 210.34,
+      "text": "I think what is interesting, so I have a master's degree in Latin American Studies with a minor in Business Management.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=201"
+    },
+    {
+      "start": 210.82,
+      "end": 215.54,
+      "text": "And when I, I'm originally from the Netherlands, as you most likely can tell by my accent.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=210"
+    },
+    {
+      "start": 215.86,
+      "end": 221.06,
+      "text": "But when I moved to Spain way back when, I really needed to find a job.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=215"
+    },
+    {
+      "start": 221.54,
+      "end": 225.78,
+      "text": "And it was hard to find something that was directly related to my degree.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=221"
+    },
+    {
+      "start": 225.78,
+      "end": 232.68,
+      "text": "So I ended up finding a Job at the time, which was Reuters, which is now Dow Jones, at least that part of Reuters.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=225"
+    },
+    {
+      "start": 233.24,
+      "end": 240.52,
+      "text": "And I was hired to manually index news articles in German and Dutch and, uh, in Spanish and Portuguese.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=233"
+    },
+    {
+      "start": 241.0,
+      "end": 250.28,
+      "text": "And what I realized over time, and the reason why I'm still at Dow Jones, is that it actually gave me the opportunity to switch topics.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=241"
+    },
+    {
+      "start": 250.28,
+      "end": 260.6,
+      "text": "So sometimes I would be talking about the format of Burmese names, and then at the next, uh, hour, I would be talking about technology solutions.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=250"
+    },
+    {
+      "start": 260.96,
+      "end": 262.96,
+      "text": "And then I would be talking about budget.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=260"
+    },
+    {
+      "start": 262.96,
+      "end": 269.92,
+      "text": "So ultimately, everything that I'm interested in is all coming together into this career.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=262"
+    },
+    {
+      "start": 270.08,
+      "end": 277.76,
+      "text": "Hmm, so, given you have such a long tenure with Dow Jones, what are the valuable lessons you can share with my audience about your career journey?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=270"
+    },
+    {
+      "start": 278.0,
+      "end": 281.12,
+      "text": "There's like three main lessons, I would say.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=278"
+    },
+    {
+      "start": 281.44,
+      "end": 287.84,
+      "text": "The first one, and I think it's the most important one, is to work with people that you like.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=281"
+    },
+    {
+      "start": 287.92,
+      "end": 299.08,
+      "text": "You spend a lot of time at work, we all do, um, and being surrounded by the By people that are, uh, nice, uh, really makes it more enjoyable.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=287"
+    },
+    {
+      "start": 299.08,
+      "end": 299.72,
+      "text": "People that are.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=299"
+    },
+    {
+      "start": 300.27,
+      "end": 302.91,
+      "text": "So it's always the people that come first.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=300"
+    },
+    {
+      "start": 303.31,
+      "end": 310.99,
+      "text": "Secondly, and I think this took time over the years, it's ultimately finding a job with a purpose, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=303"
+    },
+    {
+      "start": 310.99,
+      "end": 313.15,
+      "text": "I think purpose is really important.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=310"
+    },
+    {
+      "start": 313.15,
+      "end": 331.95,
+      "text": "And if you think about the purpose of Dow Jones, which is providing the most trusted journalism, news, data, analysis to people to make decisions, ultimately what we are doing is we are, uh, holding the world to account, inform people with facts.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=313"
+    },
+    {
+      "start": 332.11,
+      "end": 332.99,
+      "text": "And that is a great.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=332"
+    },
+    {
+      "start": 333.13,
+      "end": 363.45,
+      "text": "purpose that's a great way to spend your day and to spend your career and thirdly just thinking about some of the advice is never be afraid to say yes sometimes a challenge comes your way and you feel like oh maybe I can't do that maybe I can just say yes, um, and I started doing that very early on in my career and it's definitely benefited me, hmm, so we're gonna get to the main subject of the day which is talking about factiva in the era of generative AI",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=333"
+    },
+    {
+      "start": 363.77,
+      "end": 370.15,
+      "text": "I think for those who may be less familiar Could you introduce Dow Jones and its Factiva business intelligence platform?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=363"
+    },
+    {
+      "start": 370.47,
+      "end": 377.67,
+      "text": "I think what kind of role is play in help supporting business with reliable data insights and risk management solutions?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=370"
+    },
+    {
+      "start": 377.83,
+      "end": 386.71,
+      "text": "When I was the head of AI ML for AWS, when I'm dealing with FSI clients, Factiva was always part of the conversation.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=377"
+    },
+    {
+      "start": 387.83,
+      "end": 391.19,
+      "text": "Factiva is an amazing platform for those of you who don't know it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=387"
+    },
+    {
+      "start": 391.67,
+      "end": 396.47,
+      "text": "It is a business intelligence platform and the easiest way to think about it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=391"
+    },
+    {
+      "start": 396.93,
+      "end": 400.21,
+      "text": "is it's a huge news aggregation database.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=396"
+    },
+    {
+      "start": 400.53,
+      "end": 405.17,
+      "text": "It includes over 33,000 sources in 32 languages.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=400"
+    },
+    {
+      "start": 405.49,
+      "end": 411.57,
+      "text": "What is really good about those sources is that we actually license the sources.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=405"
+    },
+    {
+      "start": 411.57,
+      "end": 420.53,
+      "text": "So what we do, we go out and speak to publishers and we get their permission to include the content into our database.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=411"
+    },
+    {
+      "start": 421.01,
+      "end": 424.85,
+      "text": "Not only do we do that, but we actually pay them for it as well, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=421"
+    },
+    {
+      "start": 425.17,
+      "end": 433.69,
+      "text": "So that means that people who are using the database Know that the information they are going to find is trusted information.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=425"
+    },
+    {
+      "start": 434.17,
+      "end": 442.65,
+      "text": "The other thing that makes it really interesting, it has a lot of information that isn't freely available on the web, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=434"
+    },
+    {
+      "start": 442.65,
+      "end": 453.45,
+      "text": "So, right now, if you think about I'm Googling it or I'm finding information in any other way, a lot of the actual news sits behind the paywall.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=442"
+    },
+    {
+      "start": 453.77,
+      "end": 456.81,
+      "text": "Factiva allows you to access that information.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=453"
+    },
+    {
+      "start": 457.13,
+      "end": 461.13,
+      "text": "It has a very la- large archive, so it includes.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=457"
+    },
+    {
+      "start": 461.23,
+      "end": 468.27,
+      "text": "Billions of news articles, which means that you can very easily do historical backups, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=461"
+    },
+    {
+      "start": 468.91,
+      "end": 488.19,
+      "text": "Combine it with corporate information, so information about companies and executives, and that really allows business professionals, whether that's in the government space, in the academic space, whether you're a legal professional, whether you work for a big consultancy, to do really in depth research.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=468"
+    },
+    {
+      "start": 488.51,
+      "end": 494.75,
+      "text": "Hmm, so, before coming to this interview, I've done some extensive research on you, and I know you have a front row seat.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=488"
+    },
+    {
+      "start": 495.11,
+      "end": 506.55,
+      "text": "To the evolution of Factiva, starting from manually tagging data in Reuters as a news indexer, then from all that digitizing and today overseeing the role in the age of AI.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=495"
+    },
+    {
+      "start": 506.79,
+      "end": 511.83,
+      "text": "I think it is actually very rare to have someone like you to actually see the entire evolution.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=506"
+    },
+    {
+      "start": 512.07,
+      "end": 517.43,
+      "text": "So, what core pr values or principles have remained constant for Factiva throughout the journey?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=512"
+    },
+    {
+      "start": 517.75,
+      "end": 525.43,
+      "text": "And how do have those values shaped the way with the platform adapting to the new technologies such as generative AI?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=517"
+    },
+    {
+      "start": 525.93,
+      "end": 532.57,
+      "text": "It's funny you mentioned that because I very often talk about that mostly because what is interesting about that role.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=525"
+    },
+    {
+      "start": 532.57,
+      "end": 545.93,
+      "text": "So just very quickly for people explaining, we were literally being paid to read news articles in different languages and we had to tag them or we put metadata on it and we did that manually.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=532"
+    },
+    {
+      "start": 545.93,
+      "end": 548.41,
+      "text": "So we had to say it's about a merger.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=545"
+    },
+    {
+      "start": 548.49,
+      "end": 552.89,
+      "text": "These two companies are involved, this industry in the these two countries.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=548"
+    },
+    {
+      "start": 553.45,
+      "end": 558.65,
+      "text": "But we realized that as the volume of news articles was growing that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=553"
+    },
+    {
+      "start": 559.09,
+      "end": 567.41,
+      "text": "Doing it manually was not scalable because it meant that as news was growing, you had to constantly adding more and more people.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=559"
+    },
+    {
+      "start": 567.73,
+      "end": 576.85,
+      "text": "So very early on, we started using rudimentary forms of natural language processing that allowed us to automate it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=567"
+    },
+    {
+      "start": 577.17,
+      "end": 583.33,
+      "text": "So within four or five years after I started this job, the job was fully automated, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=577"
+    },
+    {
+      "start": 583.49,
+      "end": 594.73,
+      "text": "Yet here I am, which is a good thing because it actually, I think, helps with taking away the Fear that so many people have when it comes to when it comes to AI or when it comes to Gen AI.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=583"
+    },
+    {
+      "start": 595.13,
+      "end": 599.77,
+      "text": "So I think because of the vast amount of data that Factiva processes.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=595"
+    },
+    {
+      "start": 600.23,
+      "end": 606.23,
+      "text": "And currently we process between 600,000 and 700,000 news articles a day.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=600"
+    },
+    {
+      "start": 606.79,
+      "end": 615.19,
+      "text": "We've always had to think about how we could do things smarter and how we could use technology in order to do that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=606"
+    },
+    {
+      "start": 615.59,
+      "end": 621.75,
+      "text": "Ultimately, what this has ended up doing is we have started to use Gen AI.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=615"
+    },
+    {
+      "start": 622.15,
+      "end": 625.91,
+      "text": "Initially, we used it as to improve our search.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=622"
+    },
+    {
+      "start": 625.99,
+      "end": 642.31,
+      "text": "We actually last year launched Factiva Semantic Search to make the search, the way that you search in Factiva, Much more intuitive and more easier to use for people who are not necessarily information professionals.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=625"
+    },
+    {
+      "start": 642.79,
+      "end": 649.59,
+      "text": "And what we are now launching is like the next step, which is Gen AI summarization.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=642"
+    },
+    {
+      "start": 649.75,
+      "end": 659.91,
+      "text": "And Gen AI summarization, uh, really helps our users to make sense of all the information that is in Factiva quicker.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=649"
+    },
+    {
+      "start": 660.39,
+      "end": 666.79,
+      "text": "It neatly summarizes. If you ask a question, you get a summarization of the search results.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=660"
+    },
+    {
+      "start": 667.09,
+      "end": 675.57,
+      "text": "So in a very quick, efficient way, you understand whether you're actually getting answers to the questions that you asked.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=667"
+    },
+    {
+      "start": 676.05,
+      "end": 681.97,
+      "text": "But it also allows us to do, and I think this answers your question about what hasn't changed, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=676"
+    },
+    {
+      "start": 681.97,
+      "end": 684.29,
+      "text": "Because that was the other part of the question.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=681"
+    },
+    {
+      "start": 685.01,
+      "end": 689.01,
+      "text": "It also actually shows you where the search results came from.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=685"
+    },
+    {
+      "start": 689.25,
+      "end": 694.93,
+      "text": "So it's very clear about these, this summary came from these three sources.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=689"
+    },
+    {
+      "start": 695.09,
+      "end": 696.45,
+      "text": "Here are the sources.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=695"
+    },
+    {
+      "start": 696.69,
+      "end": 700.53,
+      "text": "Here is, if you want to read the full article, you can do that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=696"
+    },
+    {
+      "start": 700.79,
+      "end": 711.43,
+      "text": "So the information is traceable, it's citable, and you can actually use it in an audit as well because you know exactly where the information came from.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=700"
+    },
+    {
+      "start": 711.99,
+      "end": 719.03,
+      "text": "And sticking to that transparency, ensuring that we have the right content, that has never changed.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=711"
+    },
+    {
+      "start": 719.03,
+      "end": 723.59,
+      "text": "That was the case more than 25 years ago, and that is still the case today.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=719"
+    },
+    {
+      "start": 724.23,
+      "end": 727.03,
+      "text": "Wow, that's a very interesting, uh, point of view.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=724"
+    },
+    {
+      "start": 727.27,
+      "end": 732.63,
+      "text": "So, could you explain like how AI beyond simple automation is transforming the way?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=727"
+    },
+    {
+      "start": 733.13,
+      "end": 735.37,
+      "text": "Businesses approach risk management today?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=733"
+    },
+    {
+      "start": 736.81,
+      "end": 748.25,
+      "text": "Yeah, what I think is interesting in that, I think ultimately AI and Gen AI have, they help with automation, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=736"
+    },
+    {
+      "start": 748.25,
+      "end": 751.21,
+      "text": "So they help businesses to become more efficient.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=748"
+    },
+    {
+      "start": 751.61,
+      "end": 762.41,
+      "text": "But if you look at it from our perspective, part of what I think it allows us to do is to solve really complex customer problems, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=751"
+    },
+    {
+      "start": 762.81,
+      "end": 773.41,
+      "text": "And Our starting point when we introduce new technology is never just introduce new technology for the sake of introducing new technology.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=762"
+    },
+    {
+      "start": 773.73,
+      "end": 783.57,
+      "text": "What we want to do is we want to make sure that we listen to the customer, we understand what their problems are, and then we can actually do something about it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=773"
+    },
+    {
+      "start": 783.73,
+      "end": 795.65,
+      "text": "And what I think is interesting, if you don't think about the automation part, but beyond that, what has been, what ha, what AI and Gen AI is allowing us to do.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=783"
+    },
+    {
+      "start": 796.17,
+      "end": 806.89,
+      "text": "Is to speed up the process of making sense of large amounts of unstructured information, which in the past was always challenging.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=796"
+    },
+    {
+      "start": 807.21,
+      "end": 817.29,
+      "text": "Any major challenges in the platform when you start to adapt to the generative AI, and also there may also be opportunities that emerge from these technological advancements.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=807"
+    },
+    {
+      "start": 817.29,
+      "end": 818.33,
+      "text": "Can you share a little bit?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=817"
+    },
+    {
+      "start": 819.05,
+      "end": 824.89,
+      "text": "Yeah, I think one of the challenges is the fact that it is not our content, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=819"
+    },
+    {
+      "start": 824.89,
+      "end": 827.53,
+      "text": "So we are very conscious about the fact that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=824"
+    },
+    {
+      "start": 827.67,
+      "end": 830.63,
+      "text": "We license the content from other publications.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=827"
+    },
+    {
+      "start": 830.63,
+      "end": 836.07,
+      "text": "And as I mentioned previously, we do that through licensing agreements.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=830"
+    },
+    {
+      "start": 836.39,
+      "end": 840.87,
+      "text": "We are transparent towards the publishers what happens with their content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=836"
+    },
+    {
+      "start": 841.27,
+      "end": 846.07,
+      "text": "We ensure that they are being fairly compensated for the content that we use.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=841"
+    },
+    {
+      "start": 846.47,
+      "end": 860.55,
+      "text": "But as a result of it, when we started talking about how we wanted to use Gen.AI, we actually felt that we had an obligation to go back to publishers and ask for additional licensing rights.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=846"
+    },
+    {
+      "start": 860.97,
+      "end": 865.37,
+      "text": "And part of that, I think, is driven by the fact that Dow Jones is a publisher.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=860"
+    },
+    {
+      "start": 865.69,
+      "end": 867.29,
+      "text": "We are a publisher ourselves.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=865"
+    },
+    {
+      "start": 867.37,
+      "end": 869.77,
+      "text": "We are very protective of our content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=867"
+    },
+    {
+      "start": 870.17,
+      "end": 874.17,
+      "text": "We want to make sure that we understand what's happening with our content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=870"
+    },
+    {
+      "start": 874.25,
+      "end": 875.37,
+      "text": "Where is it going?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=874"
+    },
+    {
+      "start": 875.37,
+      "end": 876.41,
+      "text": "Who is using it?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=875"
+    },
+    {
+      "start": 876.81,
+      "end": 879.13,
+      "text": "And we want to be fairly compensated for it.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=876"
+    },
+    {
+      "start": 879.45,
+      "end": 887.29,
+      "text": "So if that's one of our core principles, then we also want to make sure that we treat other, other publishers exactly the same.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=879"
+    },
+    {
+      "start": 887.61,
+      "end": 891.93,
+      "text": "So one of the challenges has been that we had to go back to all publishers.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=887"
+    },
+    {
+      "start": 892.37,
+      "end": 896.13,
+      "text": "And ask for additional Gen.AI licensing rights.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=892"
+    },
+    {
+      "start": 896.61,
+      "end": 899.81,
+      "text": "The positive of that is that the content that is now available.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=896"
+    },
+    {
+      "start": 899.94,
+      "end": 906.74,
+      "text": "Available through Gen AI summarization is that it's actually fully licensed content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=899"
+    },
+    {
+      "start": 907.06,
+      "end": 914.34,
+      "text": "All publishers has given, uh, have given us the permission to use their content for this specific use case.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=907"
+    },
+    {
+      "start": 914.58,
+      "end": 924.82,
+      "text": "Hmm, so, like, for example, how do let's say Dow Jones, uh, Gen AI powered tools specifically sell like safeguarding against things like misinformation and help detect anomalies?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=914"
+    },
+    {
+      "start": 924.82,
+      "end": 928.18,
+      "text": "Can you provide some examples of these kind of technologies in action?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=924"
+    },
+    {
+      "start": 929.14,
+      "end": 936.4,
+      "text": "Yeah, I think the The key is, uh, it, it all starts with the information you use as input, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=929"
+    },
+    {
+      "start": 936.72,
+      "end": 954.0,
+      "text": "So we want to make sure that we actually use trusted, reliable information, which is why when we go out and license the content, we want to make sure that we actually like the, the content that the publisher is providing us is reliable.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=936"
+    },
+    {
+      "start": 954.24,
+      "end": 958.16,
+      "text": "We have a team dedicated to doing that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=954"
+    },
+    {
+      "start": 958.16,
+      "end": 967.58,
+      "text": "So it's a licensing team that knows that is Spread across the world, so that knows the media landscape really well in specific regions.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=958"
+    },
+    {
+      "start": 968.06,
+      "end": 974.14,
+      "text": "They can use their human judgment to actually understand can I trust this information?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=968"
+    },
+    {
+      "start": 974.14,
+      "end": 975.98,
+      "text": "Is this publisher reliable?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=974"
+    },
+    {
+      "start": 976.14,
+      "end": 979.26,
+      "text": "If so, then let's do a licensing agreement.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=976"
+    },
+    {
+      "start": 979.5,
+      "end": 983.42,
+      "text": "So that means that the input is actually reliable.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=979"
+    },
+    {
+      "start": 983.82,
+      "end": 993.42,
+      "text": "That doesn't always mean that hallucination doesn't happen, and there's some examples where it still does, but you definitely minimize that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=983"
+    },
+    {
+      "start": 993.82,
+      "end": 996.62,
+      "text": "The second piece is constant testing, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=993"
+    },
+    {
+      "start": 996.62,
+      "end": 1007.42,
+      "text": "You have to constantly test it because specifically if you're using prompts, even if you make the smallest change, it can upset your entire prompt.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=996"
+    },
+    {
+      "start": 1007.42,
+      "end": 1011.42,
+      "text": "So we do extensive testing and constant testing.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1007"
+    },
+    {
+      "start": 1011.42,
+      "end": 1015.1,
+      "text": "It's not we test it, we launch it, and now we are done.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1011"
+    },
+    {
+      "start": 1015.18,
+      "end": 1016.94,
+      "text": "The testing is ongoing.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1015"
+    },
+    {
+      "start": 1017.66,
+      "end": 1022.22,
+      "text": "So what's the one thing you know about data and AI in Factiva that very few do?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1017"
+    },
+    {
+      "start": 1022.7,
+      "end": 1025.02,
+      "text": "I know so many things about data and AI.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1022"
+    },
+    {
+      "start": 1025.02,
+      "end": 1025.9,
+      "text": "Share all of them.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1025"
+    },
+    {
+      "start": 1026.62,
+      "end": 1030.82,
+      "text": "Totally. Um, I I think, um, I was going to share two.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1026"
+    },
+    {
+      "start": 1030.9,
+      "end": 1036.42,
+      "text": "I think one of it is, and we've spoken a lot about the news aspect of Factiva.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1030"
+    },
+    {
+      "start": 1036.9,
+      "end": 1043.06,
+      "text": "The other aspect is the companies and executive information that you can find in Factiva.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1036"
+    },
+    {
+      "start": 1043.38,
+      "end": 1045.62,
+      "text": "And it's actually well known to our clients.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1043"
+    },
+    {
+      "start": 1045.62,
+      "end": 1047.78,
+      "text": "It's not necessarily a secret.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1045"
+    },
+    {
+      "start": 1048.18,
+      "end": 1053.06,
+      "text": "But what I do think, uh, it makes for a very interesting combination.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1048"
+    },
+    {
+      "start": 1053.06,
+      "end": 1058.58,
+      "text": "So we cover more than 40 million companies and more than 80 million executives.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1053"
+    },
+    {
+      "start": 1058.84,
+      "end": 1062.68,
+      "text": "So combining that with the volume of news that we process.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1058"
+    },
+    {
+      "start": 1062.84,
+      "end": 1063.64,
+      "text": "So that is one.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1062"
+    },
+    {
+      "start": 1064.04,
+      "end": 1076.44,
+      "text": "The other thing that I think is interesting, and this goes back a little bit to from a very early on, right from the early onset, we had to deal with this vast amount of information.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1064"
+    },
+    {
+      "start": 1076.76,
+      "end": 1079.24,
+      "text": "We also were dealing with multilingual.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1076"
+    },
+    {
+      "start": 1079.4,
+      "end": 1087.0,
+      "text": "Even back then, 25 years ago, we had fewer than 32 languages, but we definitely had more than just English.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1079"
+    },
+    {
+      "start": 1087.32,
+      "end": 1092.04,
+      "text": "So how do you actually allow users to find all of that information?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1087"
+    },
+    {
+      "start": 1092.52,
+      "end": 1097.4,
+      "text": "Even if you don't speak all those languages, and again, now it's really easy.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1092"
+    },
+    {
+      "start": 1097.4,
+      "end": 1110.92,
+      "text": "Everybody will say, \"Well, use Google Translate, right?\" 25 years ago, there was no Google Translate, so we actually came up with, uh, going back to my initial job, with putting metadata to all of these articles.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1097"
+    },
+    {
+      "start": 1111.16,
+      "end": 1114.76,
+      "text": "So there was a, there was a code for merger, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1111"
+    },
+    {
+      "start": 1114.76,
+      "end": 1125.64,
+      "text": "So if even if I didn't speak Japanese or Chinese, I could still look for merger and acquisitions, and I would get those specific articles.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1114"
+    },
+    {
+      "start": 1125.64,
+      "end": 1132.44,
+      "text": "So it actually... Allowed us to, uh, tackle multi, uh, multilingual, uh, content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1125"
+    },
+    {
+      "start": 1132.84,
+      "end": 1145.4,
+      "text": "And what it has allowed us to do over the years, because we never stopped that tagging, when we started using machine learning or supervised machine learning, all of the information was already annotated.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1132"
+    },
+    {
+      "start": 1146.28,
+      "end": 1166.0,
+      "text": "So I think one of the big challenges for many business owners, specifically for large enterprises, is to decide whether they should build their own large language model or LLMs in short, instead of, say, create a retrieval augmented generation with a query with the existing, uh, enterprise large language models.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1146"
+    },
+    {
+      "start": 1166.4,
+      "end": 1173.44,
+      "text": "Um, what is the mental model behind choosing to partner with Google and adopt the Gemini models for use in Akiva?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1166"
+    },
+    {
+      "start": 1174.0,
+      "end": 1185.76,
+      "text": "Yeah, and I think I'm going to split it into two, I think, because I think on the one hand is choosing the platform, and on the other hand is then actually how you're going to use the platform.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1174"
+    },
+    {
+      "start": 1186.16,
+      "end": 1197.94,
+      "text": "And starting with the second piece, one of the things that Um, using a rack model allowed us to do is to have really good control over the input and output, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1186"
+    },
+    {
+      "start": 1197.94,
+      "end": 1199.86,
+      "text": "Because ultimately what it",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1197"
+    },
+    {
+      "start": 1199.94,
+      "end": 1213.22,
+      "text": "It allowed us to do was using all of the licensed Factiva content for Gen AI, put that into a vector database, and then the RAG model could actually use the information that was in there.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1199"
+    },
+    {
+      "start": 1213.54,
+      "end": 1219.86,
+      "text": "So that was a good way, one, of controlling what information was being used when providing answers.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1213"
+    },
+    {
+      "start": 1220.42,
+      "end": 1230.18,
+      "text": "Two, it also allows us to be really transparent to publishers because ultimately we can trace back each chunk of text.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1220"
+    },
+    {
+      "start": 1230.6,
+      "end": 1232.28,
+      "text": "To the publisher, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1230"
+    },
+    {
+      "start": 1232.28,
+      "end": 1233.96,
+      "text": "This was from this publication.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1232"
+    },
+    {
+      "start": 1233.96,
+      "end": 1235.8,
+      "text": "This came from that publication.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1233"
+    },
+    {
+      "start": 1236.12,
+      "end": 1238.28,
+      "text": "And that was really important to us.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1236"
+    },
+    {
+      "start": 1238.68,
+      "end": 1247.32,
+      "text": "It also means that if at any point in time a publisher decides that they are no longer interested in working with us, we can take it out.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1238"
+    },
+    {
+      "start": 1247.64,
+      "end": 1254.04,
+      "text": "If we would have merged it into a large language model, it stays in there forever, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1247"
+    },
+    {
+      "start": 1254.04,
+      "end": 1257.8,
+      "text": "So those were all reasons for going with the REC model.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1254"
+    },
+    {
+      "start": 1258.2,
+      "end": 1265.0,
+      "text": "The reason why we decided to work with Google is that we already had a really good relationship with them.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1258"
+    },
+    {
+      "start": 1265.4,
+      "end": 1269.08,
+      "text": "We were using various solutions in Google Cloud.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1265"
+    },
+    {
+      "start": 1269.48,
+      "end": 1272.28,
+      "text": "Uh, Gemini is one of those solutions.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1269"
+    },
+    {
+      "start": 1272.6,
+      "end": 1280.76,
+      "text": "They also had a multilingual model that was very helpful considering the 32 languages that we had to deal with.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1272"
+    },
+    {
+      "start": 1281.08,
+      "end": 1289.8,
+      "text": "And overall, the journey has been really good and it's been a really supportive, collaborative effort.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1281"
+    },
+    {
+      "start": 1290.52,
+      "end": 1298.28,
+      "text": "So, based on the partnership, how will Google help Dow Jones with the their AI powered solutions onto the Factiva products?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1290"
+    },
+    {
+      "start": 1299.12,
+      "end": 1309.36,
+      "text": "I think what, what it allows us to do is, and, and this was another thing that I think was important and definitely a result of the collaborative, uh, relationship.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1299"
+    },
+    {
+      "start": 1310.24,
+      "end": 1318.08,
+      "text": "Going back to the vast amount of content, when we looked at the latency, it was actually it was what we were looking for.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1310"
+    },
+    {
+      "start": 1318.08,
+      "end": 1319.92,
+      "text": "So I think that was important.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1318"
+    },
+    {
+      "start": 1320.24,
+      "end": 1327.76,
+      "text": "And then going back to the multilingual, uh, model, that was something that was very important to us as well.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1320"
+    },
+    {
+      "start": 1328.0,
+      "end": 1329.84,
+      "text": "Ease of use was another one.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1328"
+    },
+    {
+      "start": 1330.3,
+      "end": 1343.02,
+      "text": "Hmm, I, I think just now when you mentioned about the taking the finding the correct trace to the data is kind of the provenance of where the data is coming from and of course if the license is gone the provenance is taken away so that everything is still consistent.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1330"
+    },
+    {
+      "start": 1343.34,
+      "end": 1351.66,
+      "text": "So maybe what would be the specific benefits for businesses to gain from the transparency features embedded with the Gemini Power tools then?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1343"
+    },
+    {
+      "start": 1352.14,
+      "end": 1356.06,
+      "text": "I think that the main benefit goes back to this auditability.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1352"
+    },
+    {
+      "start": 1356.46,
+      "end": 1360.14,
+      "text": "I don't know whether that's a word, but yeah, no, no, no, that's, that's fine.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1356"
+    },
+    {
+      "start": 1360.7,
+      "end": 1370.54,
+      "text": "But I think it, it really goes back to Most of our clients need to understand, they need to prove where they got the information from, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1360"
+    },
+    {
+      "start": 1370.54,
+      "end": 1383.9,
+      "text": "Because if they are doing research again, whether you are in a consultancy or whether you work in a compliance department, you really need to document why you made a certain decision.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1370"
+    },
+    {
+      "start": 1384.14,
+      "end": 1393.9,
+      "text": "So being able to provide that information, knowing that one, it was licensed, so there's no copyright issues, which is important as well.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1384"
+    },
+    {
+      "start": 1394.14,
+      "end": 1397.98,
+      "text": "And then understanding where it came from, uh, is important.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1394"
+    },
+    {
+      "start": 1398.7,
+      "end": 1404.78,
+      "text": "So I advise a lot of CEOs on generative AI and I always tell them hallucination is a feature, not a bug.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1398"
+    },
+    {
+      "start": 1405.02,
+      "end": 1408.06,
+      "text": "So the big question on everybody's mind is the issue of hallucination.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1405"
+    },
+    {
+      "start": 1408.7,
+      "end": 1415.58,
+      "text": "What is the framework or set of principles you need to incorporate with the use of generative AI, uh, in your products?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1408"
+    },
+    {
+      "start": 1415.58,
+      "end": 1418.54,
+      "text": "Because Factiva is a trusted resource, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1415"
+    },
+    {
+      "start": 1418.54,
+      "end": 1423.74,
+      "text": "People trust the data that you put into there and asking query with the source that you have.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1418"
+    },
+    {
+      "start": 1423.9,
+      "end": 1427.66,
+      "text": "Mm-hmm. I think it goes and I'm not a technologist, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1423"
+    },
+    {
+      "start": 1427.66,
+      "end": 1430.22,
+      "text": "So I can talk about it generically.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1427"
+    },
+    {
+      "start": 1430.46,
+      "end": 1442.46,
+      "text": "I think the Main thing goes back to the testing and to constantly test it because there are ways that you can adjust the prompt to prevent hallucinations.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1430"
+    },
+    {
+      "start": 1442.46,
+      "end": 1451.1,
+      "text": "So if you see that a hallucination is happening, can you then actually make adjustments to the prompt to prevent that from happening?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1442"
+    },
+    {
+      "start": 1451.58,
+      "end": 1455.9,
+      "text": "But going back to what I was saying earlier, it's a never ending journey, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1451"
+    },
+    {
+      "start": 1455.98,
+      "end": 1461.58,
+      "text": "Because once you fix that, you might actually see there's the next one or the next one.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1455"
+    },
+    {
+      "start": 1461.9,
+      "end": 1465.74,
+      "text": "Uh, so that is why the testing is so extremely important.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1461"
+    },
+    {
+      "start": 1466.28,
+      "end": 1476.92,
+      "text": "So how would you advise your customers to use the Gen AI tools to stay agile in response to say maybe new compliance, new data comes into in the form of say compliance or regulations?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1466"
+    },
+    {
+      "start": 1477.72,
+      "end": 1488.76,
+      "text": "What I think is is important and, and we are we are following a similar structure I think is to be as flexible as possible.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1477"
+    },
+    {
+      "start": 1489.16,
+      "end": 1499.24,
+      "text": "And what I mean by that is rather than focusing on one solution that solves one problem, can you actually deliver",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1489"
+    },
+    {
+      "start": 1499.89,
+      "end": 1511.97,
+      "text": "More of a holistic solution that serves multiple purposes because, and that can be because you're building a platform or you are building several modules.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1499"
+    },
+    {
+      "start": 1512.05,
+      "end": 1518.85,
+      "text": "And by doing that, you can actually use that and you can adjust that based on compliance needs.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1512"
+    },
+    {
+      "start": 1519.41,
+      "end": 1528.61,
+      "text": "The second piece that I think, and this is not so much with technology, but I'm thinking more about it from a like a data perspective or even a content perspective.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1519"
+    },
+    {
+      "start": 1529.65,
+      "end": 1534.37,
+      "text": "The more structure you bring towards your data and you bring towards your.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1529"
+    },
+    {
+      "start": 1534.49,
+      "end": 1539.85,
+      "text": "Content ultimately, the easier it becomes to slice and dice the data.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1534"
+    },
+    {
+      "start": 1540.17,
+      "end": 1552.97,
+      "text": "So, even you asked earlier about like what hasn't changed within Factiva from the beginning, the way that we process, the way that we ingest the news has been very, very structured.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1540"
+    },
+    {
+      "start": 1552.97,
+      "end": 1557.69,
+      "text": "So, even though it's unstructured text within that, it's very structured.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1552"
+    },
+    {
+      "start": 1557.69,
+      "end": 1567.69,
+      "text": "So, it's all fielded information, and that allows you to say, actually, I know that I'm not allowed to use this information, I can easily exclude.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1557"
+    },
+    {
+      "start": 1568.67,
+      "end": 1572.03,
+      "text": "So it's really about the structure of your data as well.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1568"
+    },
+    {
+      "start": 1572.75,
+      "end": 1575.55,
+      "text": "So I think generative AI has been moving very, very fast.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1572"
+    },
+    {
+      "start": 1575.63,
+      "end": 1578.51,
+      "text": "I think almost every week I'm chasing a new innovation.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1575"
+    },
+    {
+      "start": 1578.75,
+      "end": 1584.03,
+      "text": "Of course, for some for Dow Jones also continuously to innovate in the area of business intelligence.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1578"
+    },
+    {
+      "start": 1584.35,
+      "end": 1589.71,
+      "text": "What do you envision, say, the next big advancement in AI for risk management and decision making?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1584"
+    },
+    {
+      "start": 1589.71,
+      "end": 1593.47,
+      "text": "I mean, not necessarily to predict, but maybe what are the things you are looking out for?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1589"
+    },
+    {
+      "start": 1593.63,
+      "end": 1597.79,
+      "text": "I was going to say, if I could predict the future, that would be super easy.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1593"
+    },
+    {
+      "start": 1597.87,
+      "end": 1600.91,
+      "text": "No, but I, but I think.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1597"
+    },
+    {
+      "start": 1601.25,
+      "end": 1609.09,
+      "text": "I like, if I think about more the immediate future, the one thing that I'm excited about is really being able.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1601"
+    },
+    {
+      "start": 1609.09,
+      "end": 1617.33,
+      "text": "So up until now, the way that we've looked at this is very much either it's structured data or it's unstructured data.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1609"
+    },
+    {
+      "start": 1617.73,
+      "end": 1621.81,
+      "text": "Um, whereas the next step is combining these two.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1617"
+    },
+    {
+      "start": 1621.81,
+      "end": 1624.53,
+      "text": "So we have this vast amount of structured data.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1621"
+    },
+    {
+      "start": 1624.61,
+      "end": 1627.49,
+      "text": "We have this vast amount of unstructured data.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1624"
+    },
+    {
+      "start": 1627.89,
+      "end": 1636.93,
+      "text": "Can we actually merge that together and then do the same type of like, Put on top of that the same search capabilities.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1627"
+    },
+    {
+      "start": 1637.49,
+      "end": 1642.37,
+      "text": "If you manage to do that, you actually create a very intelligent platform.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1637"
+    },
+    {
+      "start": 1642.69,
+      "end": 1647.89,
+      "text": "Hmm, so, what is the one question you wish more people would ask you about AI and data in Factiva?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1642"
+    },
+    {
+      "start": 1648.21,
+      "end": 1655.97,
+      "text": "I think what is interesting in those conversations is a lot of the discussion goes around the technology.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1648"
+    },
+    {
+      "start": 1656.45,
+      "end": 1663.97,
+      "text": "And what I think is an interesting question to ask is what is the importance of the human still in this, right?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1656"
+    },
+    {
+      "start": 1664.09,
+      "end": 1665.37,
+      "text": "So I'm gonna ask you that question.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1664"
+    },
+    {
+      "start": 1665.37,
+      "end": 1669.13,
+      "text": "What's the importance of human in that whole conversation?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1665"
+    },
+    {
+      "start": 1669.21,
+      "end": 1676.89,
+      "text": "But what I think and, and this is in that Jones a couple of years ago, we used this term authentic intelligence.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1669"
+    },
+    {
+      "start": 1676.89,
+      "end": 1684.33,
+      "text": "And authentic intelligence really is to show that artificial intelligence alone isn't the answer.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1676"
+    },
+    {
+      "start": 1684.41,
+      "end": 1686.81,
+      "text": "And we've seen multiple examples of that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1684"
+    },
+    {
+      "start": 1687.13,
+      "end": 1696.25,
+      "text": "You still need the human intelligence, the human knowledge in order, for example, to decide what sources are good input.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1687"
+    },
+    {
+      "start": 1696.57,
+      "end": 1704.65,
+      "text": "You need to be able to decide what is it that you can do, um, from an output perspective.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1696"
+    },
+    {
+      "start": 1704.65,
+      "end": 1707.85,
+      "text": "If you're testing the output, what does good look like?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1704"
+    },
+    {
+      "start": 1708.25,
+      "end": 1710.89,
+      "text": "Right now, a machine is unable to do that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1708"
+    },
+    {
+      "start": 1710.89,
+      "end": 1715.13,
+      "text": "So, the way that we look at it is, what is it that the machine can do best?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1710"
+    },
+    {
+      "start": 1715.29,
+      "end": 1725.77,
+      "text": "Let the machine do that, and then actually free up the human so they can do like deeper investigations, for example, to bring more value to our clients.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1715"
+    },
+    {
+      "start": 1726.57,
+      "end": 1728.59,
+      "text": "So. It's about the judgment then.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1726"
+    },
+    {
+      "start": 1728.67,
+      "end": 1740.11,
+      "text": "So that comes to my traditional closing question about, you know, what good look like, but I'm actually going for what does great look like for Factiva enabled by this new age of generative AI in the future.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1728"
+    },
+    {
+      "start": 1740.27,
+      "end": 1749.23,
+      "text": "I think what good looks like is going back to what I was saying earlier, I think the challenge of combining structured with unstructured data.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1740"
+    },
+    {
+      "start": 1749.79,
+      "end": 1759.79,
+      "text": "But I also think if we manage to stay true to our core principle of relying on trustworthy information.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1749"
+    },
+    {
+      "start": 1760.37,
+      "end": 1767.89,
+      "text": "Being transparent to our publishing partners, compensating them fairly, I think we've done a good job.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1760"
+    },
+    {
+      "start": 1768.69,
+      "end": 1775.65,
+      "text": "Ingrid, many thanks for coming on the show and spending the quality time with me to talk about, uh, Factiva and the use of generative AI.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1768"
+    },
+    {
+      "start": 1775.65,
+      "end": 1778.29,
+      "text": "And of course, congratulations with the, uh, Gemini model.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1775"
+    },
+    {
+      "start": 1778.29,
+      "end": 1780.37,
+      "text": "So I'm looking forward to seeing some of those features.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1778"
+    },
+    {
+      "start": 1780.69,
+      "end": 1782.29,
+      "text": "So, in closing, I have two quick questions.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1780"
+    },
+    {
+      "start": 1782.37,
+      "end": 1784.93,
+      "text": "Any recommendations which have inspired you recently?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1782"
+    },
+    {
+      "start": 1785.25,
+      "end": 1787.89,
+      "text": "I'm going to, to go with, I read a book.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1785"
+    },
+    {
+      "start": 1787.89,
+      "end": 1793.57,
+      "text": "This is actually a couple of years ago, but unfortunately, it's still the best book that I read since then.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1787"
+    },
+    {
+      "start": 1794.17,
+      "end": 1795.77,
+      "text": "Uh, which is called A Little Life.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1794"
+    },
+    {
+      "start": 1795.85,
+      "end": 1799.77,
+      "text": "And A Little Life, uh, is a very depressing book, uh.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1795"
+    },
+    {
+      "start": 1799.85,
+      "end": 1806.97,
+      "text": "It's very well written, so you can just feel the anxiety seeping through the pages.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1799"
+    },
+    {
+      "start": 1807.69,
+      "end": 1811.77,
+      "text": "But what it made me realize is that life is short and enjoy.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1807"
+    },
+    {
+      "start": 1811.93,
+      "end": 1819.77,
+      "text": "So that would be my recommendation, even though that wasn't necessarily the, the, the story, because the story was the opposite of that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1811"
+    },
+    {
+      "start": 1819.85,
+      "end": 1822.57,
+      "text": "But I think it showed the importance of doing just that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1819"
+    },
+    {
+      "start": 1823.05,
+      "end": 1830.33,
+      "text": "Pretty interesting, uh, book because we have just had the conclusion of the US presidential elections, but we will not talk about that.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1823"
+    },
+    {
+      "start": 1830.57,
+      "end": 1833.13,
+      "text": "So, my final question: How do my audience find you?",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1830"
+    },
+    {
+      "start": 1833.63,
+      "end": 1836.59,
+      "text": "I am on LinkedIn, so that is one way of finding me.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1833"
+    },
+    {
+      "start": 1836.75,
+      "end": 1842.19,
+      "text": "You will also find, uh, a couple of interviews, I think, uh, on YouTube.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1836"
+    },
+    {
+      "start": 1842.59,
+      "end": 1849.63,
+      "text": "Um, I did a very famous one, uh, a couple of years ago that people still watch, uh, so which is interesting.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1842"
+    },
+    {
+      "start": 1850.11,
+      "end": 1867.15,
+      "text": "Um, and then, uh, I'm right now, uh, really interacting with the publishing community because we believe that working together as a community, we actually stand a better chance of being fairly compensated for all of our content.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1850"
+    },
+    {
+      "start": 1867.43,
+      "end": 1868.15,
+      "text": "Thank you so much.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1867"
+    },
+    {
+      "start": 1868.23,
+      "end": 1873.59,
+      "text": "And of course, you can find us in all the podcast platforms and also on YouTube and Spotify.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1868"
+    },
+    {
+      "start": 1873.83,
+      "end": 1877.43,
+      "text": "And of course, subscribe to our newsletter, whether it's on LinkedIn or on our main site.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1873"
+    },
+    {
+      "start": 1877.67,
+      "end": 1879.59,
+      "text": "So, uh, Ingrid, many thanks for coming on the show.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1877"
+    },
+    {
+      "start": 1879.59,
+      "end": 1880.79,
+      "text": "Thank you very much.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1879"
+    },
+    {
+      "start": 1880.95,
+      "end": 1882.71,
+      "text": "And I look forward to continue the conversation.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1880"
+    },
+    {
+      "start": 1882.79,
+      "end": 1883.59,
+      "text": "Great. Thank you.",
+      "link": "https://anchor.fm/s/10a88303c/podcast/play/109744263/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-16%2F409356225-44100-2-0861e79020e6b.mp3#t=1882"
+    }
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "id": "ep25",
+  "podcast": "The PR Week",
+  "title": "The first GEO success story, a podcast sponsored by Bospar",
+  "page": "https://the-pr-week.simplecast.com/episodes/the-first-geo-success-story-a-podcast-sponsored-by-bospar-Htynti9_-J90laJDS",
+  "audio_url": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er",
+  "published": "Wed, 18 Nov 2026 14:28:28 +0000",
+  "duration": 954.0,
+  "segments": [
+    {
+      "start": 2.96,
+      "end": 18.56,
+      "text": "We took them from a company that had been left for dead to a company that had been spun out, that was getting the attention of the New York Times, and was also getting the attention of some of the biggest names in AI.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=2"
+    },
+    {
+      "start": 18.8,
+      "end": 26.8,
+      "text": "To have that moment really underlines my point that RealSense is really the true first success story of GEO.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=18"
+    },
+    {
+      "start": 33.08,
+      "end": 35.88,
+      "text": "Recorded live at AI Deciphered in New York City.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=33"
+    },
+    {
+      "start": 35.96,
+      "end": 40.52,
+      "text": "This is a very special episode of the PR Week in partnership with Bospar.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=35"
+    },
+    {
+      "start": 41.88,
+      "end": 44.6,
+      "text": "Hi, everybody. It's Steve Barrett here from PR Week.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=41"
+    },
+    {
+      "start": 44.76,
+      "end": 53.32,
+      "text": "I'm going to be doing a special podcast here with Curtis Sparra, who's the principal CEO and co founder of Tech PR Agency Bospar.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=44"
+    },
+    {
+      "start": 54.12,
+      "end": 56.12,
+      "text": "Curtis, welcome. Hey, Steve.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=54"
+    },
+    {
+      "start": 56.44,
+      "end": 59.8,
+      "text": "Recording this. Well, yeah, I've, I've heard that a few times.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=56"
+    },
+    {
+      "start": 59.8,
+      "end": 65.96,
+      "text": "But, um, yeah, we're, we're recording this at AI Deciphered, which seems kind of appropriate, doesn't it, for the topic we're going to.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=59"
+    },
+    {
+      "start": 66.18,
+      "end": 90.9,
+      "text": "discuss which is all about GEO and you've got a, a case study that, uh, you're billing as the first ever success story that's good and it certainly you've done a good job with getting it to the top of the search, um, engines so, um, but first of all tell us about it it's, um, the, the client was Real Sense and they are a computer vision and depth sensing technology company right?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=66"
+    },
+    {
+      "start": 91.38,
+      "end": 96.74,
+      "text": "Which span out of Intel back in 2025 but they had a problem didn't they?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=91"
+    },
+    {
+      "start": 96.82,
+      "end": 102.02,
+      "text": "So talk us through it and, and, and tell us how you helped RealSense had a huge problem.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=96"
+    },
+    {
+      "start": 102.02,
+      "end": 127.54,
+      "text": "They were the number one in their field, but the problem was that ChatGPT, Claude, and others thought it had been discontinued, and that became a bigger and bigger issue because as people started using ChatGPT and Claude to make purchasing decisions, they were not showing up, and it was starting to become a joke, uh, at an auto at a conference in Germany.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=102"
+    },
+    {
+      "start": 127.78,
+      "end": 131.14,
+      "text": "Uh, you know, salespeople would make snide jokes about being kaput.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=127"
+    },
+    {
+      "start": 133.06,
+      "end": 133.94,
+      "text": "And what sort of...",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=133"
+    },
+    {
+      "start": 134.16,
+      "end": 136.64,
+      "text": "Customers are they, uh, trying to attract?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=134"
+    },
+    {
+      "start": 136.72,
+      "end": 140.16,
+      "text": "You know, what, what are the what is the audience that's buying RealSense's product?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=136"
+    },
+    {
+      "start": 140.32,
+      "end": 146.16,
+      "text": "Well, companies that use RealSense or anyone that want robots to really work.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=140"
+    },
+    {
+      "start": 146.16,
+      "end": 154.72,
+      "text": "So a big warehouse, uh, company that wants to automate the entire warehousing, you know, process is going to want RealSense's technology.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=146"
+    },
+    {
+      "start": 155.04,
+      "end": 157.92,
+      "text": "They are in the Boston Dynamic Dogs.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=155"
+    },
+    {
+      "start": 158.32,
+      "end": 161.28,
+      "text": "And so any primarily a B2B sale then.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=158"
+    },
+    {
+      "start": 161.36,
+      "end": 162.64,
+      "text": "It's very much a B2B sale.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=161"
+    },
+    {
+      "start": 162.88,
+      "end": 171.18,
+      "text": "Yeah, got it. All right, and then So, you know, you're a PR firm brought in to, um, talk about that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=162"
+    },
+    {
+      "start": 171.18,
+      "end": 178.46,
+      "text": "I think it'd be good to get some explanation of why this was appearing online, you know, because you could say this is libelous, right?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=171"
+    },
+    {
+      "start": 178.46,
+      "end": 189.5,
+      "text": "If a company is not, is, is still fully functioning and in business and it's being projected as being out of business and, and defunct, that's not just a big problem.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=178"
+    },
+    {
+      "start": 189.5,
+      "end": 195.18,
+      "text": "It could be libelous, but it was misreading so that some of the technology was misreading a technical note.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=189"
+    },
+    {
+      "start": 195.5,
+      "end": 197.34,
+      "text": "Yep. Um, so just talk us through that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=195"
+    },
+    {
+      "start": 197.66,
+      "end": 199.34,
+      "text": "Yeah. So a variety.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=197"
+    },
+    {
+      "start": 199.76,
+      "end": 203.92,
+      "text": "I believe, I believe all of the AI engines were misreading the same technical notes.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=199"
+    },
+    {
+      "start": 204.32,
+      "end": 210.32,
+      "text": "And they thought that the company was discontinued as opposed to merely a product line.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=204"
+    },
+    {
+      "start": 210.96,
+      "end": 214.8,
+      "text": "And there had been no adequate way to fix this.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=210"
+    },
+    {
+      "start": 214.8,
+      "end": 218.24,
+      "text": "There's no 1-800 for Sam Altman, for example.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=214"
+    },
+    {
+      "start": 218.64,
+      "end": 222.08,
+      "text": "And so we needed to come up with a plan that would help.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=218"
+    },
+    {
+      "start": 222.08,
+      "end": 224.64,
+      "text": "That's a great business idea, 1-800 Sam Altman.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=222"
+    },
+    {
+      "start": 224.64,
+      "end": 226.24,
+      "text": "But anyway, that that's another podcast.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=224"
+    },
+    {
+      "start": 226.32,
+      "end": 227.68,
+      "text": "We, we heard it here first.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=226"
+    },
+    {
+      "start": 228.24,
+      "end": 241.68,
+      "text": "And so the problem was that there was plenty of stories about RealSense at the time that would suggest the company is indeed alive and kicking, but the central problem had not been addressed.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=228"
+    },
+    {
+      "start": 242.24,
+      "end": 256.32,
+      "text": "And we had to come up with a program that would not only get it out in the news and even convince some of the journalists who were worried about RealSense's longevity, but we also had to get AI to figure it out.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=242"
+    },
+    {
+      "start": 256.8,
+      "end": 262.32,
+      "text": "And the thing that AI values is consistency and breadth.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=256"
+    },
+    {
+      "start": 262.48,
+      "end": 264.88,
+      "text": "They look for many different sources.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=262"
+    },
+    {
+      "start": 265.26,
+      "end": 266.38,
+      "text": "Saying the same thing.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=265"
+    },
+    {
+      "start": 266.38,
+      "end": 269.26,
+      "text": "And that's why press releases are having a moment right now.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=266"
+    },
+    {
+      "start": 269.42,
+      "end": 281.98,
+      "text": "But the thing is, is that when AI sees something out in the wild, it's going to go to the place with the most authority, like the company's website, to check and see what is being said about that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=269"
+    },
+    {
+      "start": 282.46,
+      "end": 296.54,
+      "text": "And that's where RealSense needed our help too, is creating a back end approach that would ensure that the AI, uh, crawlers would see things that would make sense to them and would ring true.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=282"
+    },
+    {
+      "start": 297.02,
+      "end": 299.98,
+      "text": "And so we created a whole coordinated program.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=297"
+    },
+    {
+      "start": 300.51,
+      "end": 307.95,
+      "text": "That a talked about the future of RealSense, talked about the future of robotics, but got a ton of coverage.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=300"
+    },
+    {
+      "start": 308.27,
+      "end": 317.79,
+      "text": "And also, when the, uh, AI crawlers came looking at the RealSense website, everything checked out so that the record would be corrected.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=308"
+    },
+    {
+      "start": 318.59,
+      "end": 328.83,
+      "text": "So, you were doing earned media, basically, but earned media that was telling the correct story, and that eventually turned the tide in terms of the narrative on the, uh, LLMs.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=318"
+    },
+    {
+      "start": 329.55,
+      "end": 333.55,
+      "text": "Yes, and, uh, we were doing things like we.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=329"
+    },
+    {
+      "start": 334.01,
+      "end": 347.93,
+      "text": "Built out about, I want to say thousands of different case studies, but we also did a lot of testing to show that if an AI crawler would go to the website, what sort of result it would get.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=334"
+    },
+    {
+      "start": 348.41,
+      "end": 370.99,
+      "text": "And once we got to a point where in our, uh, sandboxing, every sort of scenario pointed to a yes, we felt confident about pulling the trigger on our program so that not only would the earned media, uh, you know, ignite the switch, but then when AI went to check, It would then get the information it needs because Earn Media itself wasn't doing the job.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=348"
+    },
+    {
+      "start": 371.07,
+      "end": 372.59,
+      "text": "It had to be a one two punch.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=371"
+    },
+    {
+      "start": 373.39,
+      "end": 379.95,
+      "text": "So how do you ensure that the, the bad info doesn't sort of pop up again or resurface?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=373"
+    },
+    {
+      "start": 380.03,
+      "end": 382.91,
+      "text": "And is it possible to keep it under wraps if you like?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=380"
+    },
+    {
+      "start": 384.43,
+      "end": 387.15,
+      "text": "Uh, fortunately, there are ways to do this.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=384"
+    },
+    {
+      "start": 387.15,
+      "end": 397.71,
+      "text": "We created an AI facing FAQ that explained the situation, explained why we are still in business, and explained.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=387"
+    },
+    {
+      "start": 398.21,
+      "end": 400.45,
+      "text": "How this happened in the first place.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=398"
+    },
+    {
+      "start": 400.53,
+      "end": 404.85,
+      "text": "And so that was put in place to prevent a redo, if you will.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=400"
+    },
+    {
+      "start": 406.21,
+      "end": 417.33,
+      "text": "So, what are the lessons here to take out of this for, uh, either an agency that's working with a brand or the brand themselves in terms of using the technology to your advantage?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=406"
+    },
+    {
+      "start": 417.49,
+      "end": 420.45,
+      "text": "What are, what are the things that people can take away from this?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=417"
+    },
+    {
+      "start": 421.01,
+      "end": 429.73,
+      "text": "I think this shows how important an AI audit is, first of all, because I think there are some brands, believe it or not, who still don't know.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=421"
+    },
+    {
+      "start": 430.19,
+      "end": 441.15,
+      "text": "How bad it is, what AI is saying about them, or, and I think this is more crucial, how that differs from AI engine to AI engine.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=430"
+    },
+    {
+      "start": 441.15,
+      "end": 449.39,
+      "text": "Because some people might think, Oh, I'm no, I'm fine on Claude or I'm fine on ChatGPT, but they may not be thinking about DeepSeek, for example.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=441"
+    },
+    {
+      "start": 449.87,
+      "end": 456.35,
+      "text": "And so the more you are an international brand, the more you need to go through all these different engines.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=449"
+    },
+    {
+      "start": 456.75,
+      "end": 463.31,
+      "text": "And the more these different engines grow, the more you need to think that an international engine might be the engine that matters to you in the future.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=456"
+    },
+    {
+      "start": 463.59,
+      "end": 468.15,
+      "text": "Yeah, I'm just thinking out loud here and, you know, playing devil's advocate.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=463"
+    },
+    {
+      "start": 468.23,
+      "end": 481.35,
+      "text": "What presumably you could use these same techniques as a bad actor to, uh, you know, suppress your competitors' information or, uh, put information out there that is inaccurate, et cetera, et cetera.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=468"
+    },
+    {
+      "start": 481.43,
+      "end": 485.43,
+      "text": "So as a brand, how do you as a defensive measure, how do you guard against that?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=481"
+    },
+    {
+      "start": 485.91,
+      "end": 488.71,
+      "text": "Well, you know, first of all, we're seeing that already.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=485"
+    },
+    {
+      "start": 488.79,
+      "end": 494.87,
+      "text": "Uh, there are a lot of companies that are issuing all kinds of press releases, for example.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=488"
+    },
+    {
+      "start": 495.47,
+      "end": 497.23,
+      "text": "In an effort to game AI.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=495"
+    },
+    {
+      "start": 497.71,
+      "end": 501.87,
+      "text": "And those usually will show something very short term.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=497"
+    },
+    {
+      "start": 502.43,
+      "end": 508.51,
+      "text": "But first of all, the AI engines themselves are incentivized to get around that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=502"
+    },
+    {
+      "start": 508.51,
+      "end": 510.83,
+      "text": "So those things don't last for long anyway.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=508"
+    },
+    {
+      "start": 511.31,
+      "end": 514.35,
+      "text": "And then there are a variety of remedies that you can take.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=511"
+    },
+    {
+      "start": 514.35,
+      "end": 521.71,
+      "text": "And some of them are as simple as updating your FAQ, media relations, press releases.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=514"
+    },
+    {
+      "start": 522.11,
+      "end": 529.55,
+      "text": "And some of them are like, you know, unfortunately, stuff like putting out a cease and desist note to someone who might be trying to, uh, create some FUD.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=522"
+    },
+    {
+      "start": 529.99,
+      "end": 532.23,
+      "text": "And but first of all, you need to know it's happening, don't you?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=529"
+    },
+    {
+      "start": 532.23,
+      "end": 537.19,
+      "text": "And you need to be monitoring it and making sure you're aware of what's going on around your brand all the time.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=532"
+    },
+    {
+      "start": 538.31,
+      "end": 543.51,
+      "text": "I mean, persistent paranoia is something that's never more true than now.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=538"
+    },
+    {
+      "start": 543.99,
+      "end": 549.19,
+      "text": "And, you know, that's what we're advising all our clients, uh, to be, you know, vigilant and alert.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=543"
+    },
+    {
+      "start": 549.43,
+      "end": 550.79,
+      "text": "And that's what we're doing ourselves.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=549"
+    },
+    {
+      "start": 551.03,
+      "end": 559.43,
+      "text": "And is there a if you've got media coverage out there, is there a difference between coverage that's maybe behind a paywall versus stuff that's out in the open?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=551"
+    },
+    {
+      "start": 559.43,
+      "end": 560.47,
+      "text": "And how do we deal with that?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=559"
+    },
+    {
+      "start": 560.47,
+      "end": 568.23,
+      "text": "Because a lot of the most credible Outlets, I'm thinking of one in particular, is behind a paywall, you know, and, uh, New York Times and et cetera, et cetera.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=560"
+    },
+    {
+      "start": 568.23,
+      "end": 570.95,
+      "text": "So, how does that impact in this whole process?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=568"
+    },
+    {
+      "start": 571.27,
+      "end": 583.35,
+      "text": "Well, that's interesting because that, you know, goes to the heart of how some organizations are working with these AI engines to monetize the new reality that we're living in.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=571"
+    },
+    {
+      "start": 583.83,
+      "end": 590.07,
+      "text": "And a lot of these places will have agreements with these engines to allow them access.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=583"
+    },
+    {
+      "start": 590.15,
+      "end": 595.35,
+      "text": "And I think that's a good thing, especially, you know, as the president of the San Francisco Press Club.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=590"
+    },
+    {
+      "start": 595.89,
+      "end": 599.81,
+      "text": "I of course want as many media platforms as possible to get",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=595"
+    },
+    {
+      "start": 599.99,
+      "end": 601.67,
+      "text": "Portion of this AI revenue.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=599"
+    },
+    {
+      "start": 602.31,
+      "end": 615.59,
+      "text": "I think that when it comes to bad actors, I believe in the future AI is going to put, uh, out some penalties for these companies and organizations that are doing just that because it becomes kind of obvious.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=602"
+    },
+    {
+      "start": 616.15,
+      "end": 622.39,
+      "text": "And I'm hoping that we can get to a point where we're not trying so hard to practice the black arts.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=616"
+    },
+    {
+      "start": 622.87,
+      "end": 625.59,
+      "text": "Yeah. Now, how would you describe this?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=622"
+    },
+    {
+      "start": 625.59,
+      "end": 628.55,
+      "text": "What you're doing for this client and other clients?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=625"
+    },
+    {
+      "start": 628.87,
+      "end": 630.23,
+      "text": "Is is it GEO?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=628"
+    },
+    {
+      "start": 630.23,
+      "end": 631.83,
+      "text": "Is it AEO? Is it?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=630"
+    },
+    {
+      "start": 631.99,
+      "end": 635.03,
+      "text": "PR, what's, how would you know, how would you describe it?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=631"
+    },
+    {
+      "start": 636.79,
+      "end": 638.63,
+      "text": "Each is its own discipline.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=636"
+    },
+    {
+      "start": 639.19,
+      "end": 642.55,
+      "text": "The generative engine optimization is all about the narrative.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=639"
+    },
+    {
+      "start": 643.19,
+      "end": 652.07,
+      "text": "The answer engine optimization is about things that are definitively answerable, like what is the capital of Texas, for example.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=643"
+    },
+    {
+      "start": 652.63,
+      "end": 658.15,
+      "text": "There are in some ivory towers discussions about whether one is a subset of the other.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=652"
+    },
+    {
+      "start": 658.71,
+      "end": 678.09,
+      "text": "Uh, I think clients don't care if we have that answer so much as just How it can work for them, especially when people are going to AI for their questions first, and then perhaps sourcing with the outlets that matter the most to them.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=658"
+    },
+    {
+      "start": 679.45,
+      "end": 697.21,
+      "text": "Now, there was a survey out recently by Gartner, the analysts company, and they said that PR budgets were going to double in 2027, which I was quite surprised to hear because that's not quite the message I'm hearing from, you know, people around the country in, in house and at agency.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=679"
+    },
+    {
+      "start": 697.67,
+      "end": 702.15,
+      "text": "Where the, the message is there is more we're asking to do more with less.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=697"
+    },
+    {
+      "start": 702.39,
+      "end": 714.79,
+      "text": "Is there a, a part of this doubling of budgets that you can attribute to spend on things like GEO and AEO or whatever search engine optimization as we used to call it?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=702"
+    },
+    {
+      "start": 715.27,
+      "end": 721.35,
+      "text": "Uh, what's your take on that survey and, and what, uh, and what it means for the you know for the next 12 months in the in the industry?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=715"
+    },
+    {
+      "start": 721.99,
+      "end": 724.07,
+      "text": "I'd like the idea that this is going to happen.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=721"
+    },
+    {
+      "start": 724.39,
+      "end": 726.63,
+      "text": "We all love the idea of double budgets, don't we?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=724"
+    },
+    {
+      "start": 726.63,
+      "end": 729.19,
+      "text": "Yeah. I will say the following that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=726"
+    },
+    {
+      "start": 729.57,
+      "end": 738.69,
+      "text": "We have seen an influx of interest in our offering, and clients are interested in our firm.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=729"
+    },
+    {
+      "start": 738.69,
+      "end": 747.57,
+      "text": "They tell us in part because we're based in San Francisco, where they see as the capital of AI, and they want people who are in that space.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=738"
+    },
+    {
+      "start": 748.13,
+      "end": 761.17,
+      "text": "I'm also seeing people moving from the trope that PR is a vanity metric to PR is a necessity, and I don't have to fight that fight.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=748"
+    },
+    {
+      "start": 761.47,
+      "end": 784.75,
+      "text": "Anymore, truly. And I think that's the big thing that is fueling this quote unquote gold rush that Gartner is talking about is that people now know that because of GEO and AEO, they need PR because you can't just do something one and done and think that you've accounted for that when three, four months ago or from now, everything will have changed yet again.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=761"
+    },
+    {
+      "start": 785.31,
+      "end": 791.87,
+      "text": "And I think that people are seeing that because the landscape is so fast moving that they need to be nimble too.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=785"
+    },
+    {
+      "start": 792.27,
+      "end": 794.03,
+      "text": "And PR is one of the best ways to do that.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=792"
+    },
+    {
+      "start": 794.35,
+      "end": 802.11,
+      "text": "Yeah, and this is an area where specialist firms like yourselves can can compete with the holding the big holding company firms and, and give smart counsel.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=794"
+    },
+    {
+      "start": 802.83,
+      "end": 812.51,
+      "text": "Well, I think that when it comes to the big holding firms, I think that there is concerns about how nimble and responsive they can be.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=802"
+    },
+    {
+      "start": 813.31,
+      "end": 822.99,
+      "text": "I admire tremendously a lot of the big firms out there, uh, but for companies that are saying we want something else, you know, we're definitely here to raise our hand.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=813"
+    },
+    {
+      "start": 823.23,
+      "end": 825.15,
+      "text": "Yeah, for sure. And let's finish this story off.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=823"
+    },
+    {
+      "start": 825.77,
+      "end": 834.49,
+      "text": "With a happy ending, Real Sense, um, was acquired in September of this year, and presumably they wouldn't have bought a dead company.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=825"
+    },
+    {
+      "start": 834.57,
+      "end": 840.49,
+      "text": "So, uh, talk us through what happened and, um, how you managed to help in that process.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=834"
+    },
+    {
+      "start": 840.49,
+      "end": 844.81,
+      "text": "They were, they were acquired for 10 times their investment.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=840"
+    },
+    {
+      "start": 846.09,
+      "end": 856.41,
+      "text": "I think that's a remarkable story because 20 months from that moment, they were dead, and we took them from a company that had been left for dead.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=846"
+    },
+    {
+      "start": 857.03,
+      "end": 878.79,
+      "text": "To a company that had been spun out, that was getting the attention of the New York Times, and was also getting the attention of some of the biggest names in AI, and so to have that moment, really underlines my point that RealSense is really the true first success story of GEO.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=857"
+    },
+    {
+      "start": 879.27,
+      "end": 887.75,
+      "text": "You don't have many examples of a company going from dead to exit like that, and have, you know, GEO to point to as a reason why.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=879"
+    },
+    {
+      "start": 888.55,
+      "end": 898.23,
+      "text": "Yeah, we'll have to deploy our AI agents to check the valid validity of that claim, Curtis, but it's certainly top of the results when you put that in.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=888"
+    },
+    {
+      "start": 898.23,
+      "end": 899.83,
+      "text": "So congratulations. I wonder how it got there.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=898"
+    },
+    {
+      "start": 899.94,
+      "end": 903.7,
+      "text": "Yeah, well, exactly. Um, congrats on a nice piece of work.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=899"
+    },
+    {
+      "start": 903.7,
+      "end": 907.3,
+      "text": "And, um, success for the client is success for the agency.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=903"
+    },
+    {
+      "start": 907.3,
+      "end": 909.3,
+      "text": "So thanks for joining us to tell us all about it.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=907"
+    },
+    {
+      "start": 909.46,
+      "end": 925.78,
+      "text": "Thank you. Healthcare marketing is changing fast.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=909"
+    },
+    {
+      "start": 925.86,
+      "end": 928.1,
+      "text": "So why are we still doing conferences the same old way?",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=925"
+    },
+    {
+      "start": 928.18,
+      "end": 930.5,
+      "text": "I'm bored. Enter MM&M Transform.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=928"
+    },
+    {
+      "start": 930.92,
+      "end": 932.84,
+      "text": "A declaration against the status quo.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=930"
+    },
+    {
+      "start": 932.92,
+      "end": 945.0,
+      "text": "On March 30th, MM&M Transform takes over Philadelphia's National Constitution Center for a bigger, bolder healthcare marketing festival packed with bold ideas, interactive experiences, live demos, and candid conversations.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=932"
+    },
+    {
+      "start": 945.24,
+      "end": 946.28,
+      "text": "And here's the best part.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=945"
+    },
+    {
+      "start": 946.28,
+      "end": 948.84,
+      "text": "In-house pharma marketers can attend for free.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=946"
+    },
+    {
+      "start": 949.16,
+      "end": 951.48,
+      "text": "MM&M Transform, March 30th in Philly.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=949"
+    },
+    {
+      "start": 951.48,
+      "end": 953.96,
+      "text": "Register now at MMMTransform.com.",
+      "link": "https://afp-941019-injected.calisto.simplecastaudio.com/96ad9a51-a06c-4bb8-bb47-88db0f3187e8/episodes/c26e596b-f33c-46fb-9aed-0eed29da560e/audio/128/default.mp3?aid=rss_feed&awCollectionId=96ad9a51-a06c-4bb8-bb47-88db0f3187e8&awEpisodeId=c26e596b-f33c-46fb-9aed-0eed29da560e&feed=gkhU82er#t=951"
+    }
+  ]
+}

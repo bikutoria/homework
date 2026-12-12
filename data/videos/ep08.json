@@ -1,0 +1,2795 @@
+{
+  "id": "ep08",
+  "podcast": "Decoder with Nilay Patel",
+  "title": "How AI copyright lawsuits could make the whole industry go extinct",
+  "page": "https://open.spotify.com/episode/47V9ewtsV3uEZabRSJ6Eac",
+  "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809",
+  "published": "Thu, 15 Feb 2024 10:00:00 -0000",
+  "duration": 2393.0,
+  "segments": [
+    {
+      "start": 1.12,
+      "end": 4.48,
+      "text": "Running a business shouldn't feel like surviving a software group project.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1"
+    },
+    {
+      "start": 4.72,
+      "end": 9.92,
+      "text": "One app for accounting, another for inventory, another for sales, and somehow none of them talk to each other.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=4"
+    },
+    {
+      "start": 10.24,
+      "end": 15.44,
+      "text": "That's where Odoo comes in an all in one business management software that brings every part of your business together.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=10"
+    },
+    {
+      "start": 15.68,
+      "end": 19.36,
+      "text": "From sales and accounting to inventory and marketing, all in one powerful platform.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=15"
+    },
+    {
+      "start": 19.6,
+      "end": 23.92,
+      "text": "No messy integrations, no bouncing between tabs, and best of all, no spreadsheets.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=19"
+    },
+    {
+      "start": 24.24,
+      "end": 28.08,
+      "text": "Stop managing software and start managing your business with one unified system.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=24"
+    },
+    {
+      "start": 28.4,
+      "end": 30.96,
+      "text": "Try for free today at odoo.com/vox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=28"
+    },
+    {
+      "start": 31.8,
+      "end": 39.8,
+      "text": "ODOO.com/vox. Hello and welcome to Decoder.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=31"
+    },
+    {
+      "start": 39.8,
+      "end": 44.44,
+      "text": "I'm Neil Patel, editor in chief of The Verge, and Decoder is my show about big ideas and other problems.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=39"
+    },
+    {
+      "start": 45.08,
+      "end": 46.84,
+      "text": "We're doing two Decoders a week now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=45"
+    },
+    {
+      "start": 46.92,
+      "end": 54.6,
+      "text": "On Mondays, we're going to have our regular interviews, but our new Thursday episodes, like this one, are all about deep dives into big topics in the news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=46"
+    },
+    {
+      "start": 55.0,
+      "end": 60.2,
+      "text": "And for the next few weeks, we're going to stay focused on one of the biggest topics of all generative AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=55"
+    },
+    {
+      "start": 60.84,
+      "end": 63.16,
+      "text": "There's a lot going on in the world of generative AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=60"
+    },
+    {
+      "start": 63.44,
+      "end": 71.2,
+      "text": "And maybe the biggest thing going is the increasing number of copyright lawsuits being filed against AI companies like OpenAI and Stability AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=63"
+    },
+    {
+      "start": 71.52,
+      "end": 76.4,
+      "text": "So for this episode, we brought on Verge Features editor Sarah Jong, who is a former lawyer just like me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=71"
+    },
+    {
+      "start": 76.64,
+      "end": 82.64,
+      "text": "And we're going to talk about those cases and the main defense that AI companies are relying on, an idea called fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=76"
+    },
+    {
+      "start": 83.36,
+      "end": 84.0,
+      "text": "Let's back up a sec.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=83"
+    },
+    {
+      "start": 84.16,
+      "end": 91.12,
+      "text": "All the big generative AI models from every company are trained on huge swaths of data that are scraped from the entire internet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=84"
+    },
+    {
+      "start": 91.68,
+      "end": 97.28,
+      "text": "And big media companies like the New York Times and Getty Images have filed copyright lawsuits against those AI companies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=91"
+    },
+    {
+      "start": 97.56,
+      "end": 101.08,
+      "text": "Saying that basically, they've stolen their work and are profiting from it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=97"
+    },
+    {
+      "start": 101.48,
+      "end": 104.2,
+      "text": "A claim that amounts to straightforward copyright infringement.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=101"
+    },
+    {
+      "start": 104.44,
+      "end": 107.88,
+      "text": "I made something, you made a copy without my permission, that's copyright infringement.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=104"
+    },
+    {
+      "start": 108.44,
+      "end": 118.76,
+      "text": "If there's one thing to know about copyright law, it's that it's still very much rooted in the idea of making copies, and regulating which copies are legal and which aren't.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=108"
+    },
+    {
+      "start": 119.4,
+      "end": 133.1,
+      "text": "And since computers can't do anything at all without making copies, copyright law shows up again and again in the history of computing, and especially the history of the internet, Which allows anyone to make and distribute perfect copies faster than ever before.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=119"
+    },
+    {
+      "start": 133.58,
+      "end": 138.14,
+      "text": "But there's a check on all of the control that copyright law provides fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=133"
+    },
+    {
+      "start": 138.7,
+      "end": 143.74,
+      "text": "Fair use is written right into the Copyright Act, and it says that certain kinds of copies are okay.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=138"
+    },
+    {
+      "start": 144.06,
+      "end": 145.26,
+      "text": "You can quote things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=144"
+    },
+    {
+      "start": 145.42,
+      "end": 147.98,
+      "text": "You can quote books in commentary about books.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=145"
+    },
+    {
+      "start": 148.22,
+      "end": 151.74,
+      "text": "You can run clips of movies in video criticism of movies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=148"
+    },
+    {
+      "start": 151.98,
+      "end": 154.46,
+      "text": "And you can make copies of articles to share in a classroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=151"
+    },
+    {
+      "start": 154.54,
+      "end": 157.02,
+      "text": "There's a long list of these things in the Copyright Act.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=154"
+    },
+    {
+      "start": 157.18,
+      "end": 168.2,
+      "text": "But since the law can't list or predict everything that people might want to do, It also has a four factor test written into it that courts can use to determine if a copy is fair use or not.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=157"
+    },
+    {
+      "start": 168.76,
+      "end": 175.88,
+      "text": "But here's the thing about the legal system in general and fair use specifically it is not deterministic or predictable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=168"
+    },
+    {
+      "start": 176.44,
+      "end": 185.88,
+      "text": "I know we have a lot of engineers and product managers in the decoder audience, and it's tempting to think about the legal system like a computer that you put in some inputs and you can predictably get some outputs.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=176"
+    },
+    {
+      "start": 186.44,
+      "end": 187.64,
+      "text": "But that's not how it works at all.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=186"
+    },
+    {
+      "start": 187.64,
+      "end": 190.92,
+      "text": "And it is especially not how fair use works.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=187"
+    },
+    {
+      "start": 191.24,
+      "end": 195.0,
+      "text": "Every court gets to run that four factor fair use test any way they want.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=191"
+    },
+    {
+      "start": 195.36,
+      "end": 200.24,
+      "text": "And one court's fair use determination isn't actually precedent for the next court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=195"
+    },
+    {
+      "start": 200.8,
+      "end": 204.0,
+      "text": "That means fair use is a very vibes based situation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=200"
+    },
+    {
+      "start": 204.16,
+      "end": 207.36,
+      "text": "It's anyone's guess how a lot of copyright lawsuits are going to go.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=204"
+    },
+    {
+      "start": 207.68,
+      "end": 209.6,
+      "text": "Many of them feel like a coin flip.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=207"
+    },
+    {
+      "start": 210.08,
+      "end": 216.32,
+      "text": "And when you add in the amount of hype, uncertainty, and money that comes with AI, it gets even more complicated.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=210"
+    },
+    {
+      "start": 216.8,
+      "end": 220.16,
+      "text": "So I wanted Sarah to come on and help me explain what's going on to everyone.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=216"
+    },
+    {
+      "start": 220.64,
+      "end": 223.84,
+      "text": "Sarah is one of my very favorite people to talk to about copyright law.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=220"
+    },
+    {
+      "start": 224.08,
+      "end": 226.56,
+      "text": "I promise you, we didn't get totally off the rails nerding out about it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=224"
+    },
+    {
+      "start": 227.18,
+      "end": 228.22,
+      "text": "But we went a little off the rails.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=227"
+    },
+    {
+      "start": 228.86,
+      "end": 229.82,
+      "text": "But we had to start at the start.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=228"
+    },
+    {
+      "start": 230.14,
+      "end": 235.02,
+      "text": "The first thing we had to figure out was how big a deal are these AI copyright lawsuits?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=230"
+    },
+    {
+      "start": 235.9,
+      "end": 240.54,
+      "text": "It feels like there's sort of a potential extinction level event on the horizon.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=235"
+    },
+    {
+      "start": 240.78,
+      "end": 243.42,
+      "text": "It's pretty weird because all the lawyers seem to think so.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=240"
+    },
+    {
+      "start": 243.5,
+      "end": 246.3,
+      "text": "And for whatever reason, like the CEOs don't seem to think so.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=243"
+    },
+    {
+      "start": 246.7,
+      "end": 259.82,
+      "text": "My read when I talk to the CEOs is that they think this is a money problem, that something's going to happen and their general counsels and their policy people are going to walk through some court cases and maybe get some policy changes passed in Congress.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=246"
+    },
+    {
+      "start": 260.44,
+      "end": 262.84,
+      "text": "And they'll have to pay some money, but it will be fine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=260"
+    },
+    {
+      "start": 262.84,
+      "end": 264.36,
+      "text": "And in the end, the money is always fine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=262"
+    },
+    {
+      "start": 264.92,
+      "end": 266.76,
+      "text": "You are at extinction level event.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=264"
+    },
+    {
+      "start": 266.92,
+      "end": 272.04,
+      "text": "I'm feeling like the noise I'm hearing indicates extinction level event.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=266"
+    },
+    {
+      "start": 272.84,
+      "end": 274.12,
+      "text": "Why do you think it's that bad?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=272"
+    },
+    {
+      "start": 275.56,
+      "end": 278.52,
+      "text": "I mean, like we lived through Napster, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=275"
+    },
+    {
+      "start": 278.6,
+      "end": 285.08,
+      "text": "Like we, like it's it, which is weird because these CEOs also lived through Napster, but maybe they didn't.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=278"
+    },
+    {
+      "start": 285.24,
+      "end": 286.76,
+      "text": "Like maybe they're from another universe.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=285"
+    },
+    {
+      "start": 286.92,
+      "end": 291.16,
+      "text": "But yeah, like it's the level of copyright direness in these cases.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=286"
+    },
+    {
+      "start": 291.54,
+      "end": 297.06,
+      "text": "The effects on existing industries plus how applicable law is lining up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=291"
+    },
+    {
+      "start": 297.14,
+      "end": 299.3,
+      "text": "It's got Napster vibes to it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=297"
+    },
+    {
+      "start": 300.03,
+      "end": 305.23,
+      "text": "And when Napster happened to the law, entire companies went bust, entire industries went bust.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=300"
+    },
+    {
+      "start": 305.31,
+      "end": 307.79,
+      "text": "Copyright changed forever in a way that was not great.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=305"
+    },
+    {
+      "start": 308.27,
+      "end": 313.63,
+      "text": "It was an extinction level event and AI has a similar thing going on there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=308"
+    },
+    {
+      "start": 314.27,
+      "end": 316.27,
+      "text": "They got sued. That went all the way to the Supreme Court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=314"
+    },
+    {
+      "start": 316.27,
+      "end": 320.11,
+      "text": "The Supreme Court made some changes to copyright law in that case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=316"
+    },
+    {
+      "start": 320.59,
+      "end": 326.35,
+      "text": "When most people think about Napster, I'm pretty sure they think about Justin Timberlake playing Sean Parker in the movie The Social Network.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=320"
+    },
+    {
+      "start": 327.07,
+      "end": 333.69,
+      "text": "And they might think about the idea that a company that just \"Quote unquote\" facilitates piracy is a bad idea.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=327"
+    },
+    {
+      "start": 333.77,
+      "end": 340.97,
+      "text": "They do not think about the Supreme Court eventually issuing changes to copyright law wholesale that we now live inside.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=333"
+    },
+    {
+      "start": 341.21,
+      "end": 342.25,
+      "text": "So, explain what you mean there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=341"
+    },
+    {
+      "start": 342.41,
+      "end": 346.89,
+      "text": "Quickly give people the capsule summary of Napster and Grokster and what happened to the law in those cases.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=342"
+    },
+    {
+      "start": 347.13,
+      "end": 356.81,
+      "text": "Yeah, we exit one era where we had just sort of softened fair use so that it was okay for people to use their VCR setups to like record off the television.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=347"
+    },
+    {
+      "start": 357.21,
+      "end": 367.21,
+      "text": "So that was the era we were exiting, where it was like, \"Oh, okay, so like there's there are these new technologies and people are going to use them for themselves in these.\" Like, you know, pretty benign ways, and that's okay.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=357"
+    },
+    {
+      "start": 367.21,
+      "end": 369.61,
+      "text": "And copyright doesn't have to restrict that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=367"
+    },
+    {
+      "start": 370.17,
+      "end": 375.85,
+      "text": "And then we enter into sort of the Napster era where they go, everyone can be a pirate now, and that's not good.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=370"
+    },
+    {
+      "start": 376.17,
+      "end": 377.93,
+      "text": "It could destroy this industry.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=376"
+    },
+    {
+      "start": 378.25,
+      "end": 383.37,
+      "text": "So now we have to change copyright law in a way that we've never seen before.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=378"
+    },
+    {
+      "start": 385.93,
+      "end": 390.01,
+      "text": "That's a really good example of something I want to hammer on as we cover the AI companies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=385"
+    },
+    {
+      "start": 390.25,
+      "end": 395.29,
+      "text": "The concept of fair use was enshrined into federal law in the Copyright Act of 1976.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=390"
+    },
+    {
+      "start": 395.61,
+      "end": 398.65,
+      "text": "It's almost 20 years before the consumer internet came along.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=395"
+    },
+    {
+      "start": 399.17,
+      "end": 404.29,
+      "text": "So, when digital culture hit and companies like Napster arrived on the scene, we had no idea what was going to happen.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=399"
+    },
+    {
+      "start": 404.53,
+      "end": 411.73,
+      "text": "No one in 1976 could predict Napster, and the record labels and Napster had to go to court to figure out if Napster was legal at all.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=404"
+    },
+    {
+      "start": 411.97,
+      "end": 412.69,
+      "text": "Turns out it wasn't.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=411"
+    },
+    {
+      "start": 412.69,
+      "end": 424.13,
+      "text": "Napster basically met its end in 2001 when a federal appeals court upheld a ruling that determined Napster, by facilitating the copyright infringement of its users, was also liable for copyright infringement.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=412"
+    },
+    {
+      "start": 424.77,
+      "end": 431.57,
+      "text": "A few years later, another peer to peer file sharing network called Grokster went all the way to the Supreme Court with a very similar lawsuit.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=424"
+    },
+    {
+      "start": 432.05,
+      "end": 439.33,
+      "text": "Grokster was a different company, and the same federal court that had shut down Napster said Grokster was not infringing copyright law.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=432"
+    },
+    {
+      "start": 439.73,
+      "end": 447.17,
+      "text": "But because Napster was the forerunner of a whole bunch of file swapping platforms ending in STIR, Grokster ended up being painted with the same brush.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=439"
+    },
+    {
+      "start": 447.49,
+      "end": 454.45,
+      "text": "And that left the Supreme Court to make a big decision that had major ramifications on everything that's happened online in the last 20 years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=447"
+    },
+    {
+      "start": 455.09,
+      "end": 464.05,
+      "text": "Ultimately, the court said if you market a tool for people specifically to do copyright infringement with, you are liable for the copyright infringement that happens as a result.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=455"
+    },
+    {
+      "start": 464.71,
+      "end": 466.15,
+      "text": "That is a judicial construction.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=464"
+    },
+    {
+      "start": 466.15,
+      "end": 470.07,
+      "text": "That idea had to be invented, and there was a lot of disagreement about it at the time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=466"
+    },
+    {
+      "start": 470.47,
+      "end": 478.95,
+      "text": "You can go into the history and drama of that case, the cases that came before it, and the cases that came after it, but the point I want to make is that no one knew what was going to happen.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=470"
+    },
+    {
+      "start": 479.43,
+      "end": 488.55,
+      "text": "The Supreme Court had the power to effectively create or destroy a company and an entire industry based on its understanding of copyright law at that time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=479"
+    },
+    {
+      "start": 489.11,
+      "end": 493.51,
+      "text": "And at that moment, they said, this is illegal, and those companies basically disappeared.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=489"
+    },
+    {
+      "start": 493.83,
+      "end": 496.39,
+      "text": "And that is the extinction level event that Sarah is describing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=493"
+    },
+    {
+      "start": 496.51,
+      "end": 502.67,
+      "text": "The justices might say, \"Well, actually, all this is illegal,\" and then the entire AI industry might disappear.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=496"
+    },
+    {
+      "start": 507.87,
+      "end": 516.67,
+      "text": "So now we come to the AI companies, which are also making a bunch of copies, and the argument that is getting made everywhere is this is something called fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=507"
+    },
+    {
+      "start": 516.83,
+      "end": 523.31,
+      "text": "Yep, we, we acknowledge that we've made the copies, but we've done them in a way that makes it okay because of something called fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=516"
+    },
+    {
+      "start": 523.31,
+      "end": 524.59,
+      "text": "Can you quickly explain what fair use is?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=523"
+    },
+    {
+      "start": 525.07,
+      "end": 527.71,
+      "text": "So fair use is the escape valve for copyright.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=525"
+    },
+    {
+      "start": 528.01,
+      "end": 537.69,
+      "text": "Because it is wild for the law to restrict other people's speech based on whether or not you've published it in a book or said it on a tape or whatever.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=528"
+    },
+    {
+      "start": 538.25,
+      "end": 541.29,
+      "text": "And so you have these four factors in the law.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=538"
+    },
+    {
+      "start": 541.37,
+      "end": 543.61,
+      "text": "You can look them up 17 USC 107.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=541"
+    },
+    {
+      "start": 544.01,
+      "end": 549.61,
+      "text": "They're like intertwined. There's not really like a clear logic behind how the four are like lined up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=544"
+    },
+    {
+      "start": 549.93,
+      "end": 556.49,
+      "text": "And in fact, if you go and look at the cases where fair use is implicated, you can see the factors being weighed very differently per case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=549"
+    },
+    {
+      "start": 556.73,
+      "end": 559.77,
+      "text": "You don't even need to meet all four depending on the use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=556"
+    },
+    {
+      "start": 560.57,
+      "end": 561.93,
+      "text": "It's not super clear.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=560"
+    },
+    {
+      "start": 562.31,
+      "end": 569.27,
+      "text": "It is meant to be very flexible because speech is important and you want to have a really flexible escape valve.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=562"
+    },
+    {
+      "start": 569.75,
+      "end": 575.35,
+      "text": "But that also means it's not super predictive in cases of new technologies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=569"
+    },
+    {
+      "start": 576.07,
+      "end": 577.43,
+      "text": "So AI companies are getting sued.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=576"
+    },
+    {
+      "start": 577.83,
+      "end": 579.83,
+      "text": "The New York Times, for example, has sued OpenAI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=577"
+    },
+    {
+      "start": 579.83,
+      "end": 589.03,
+      "text": "And the New York Times' complaint is very compelling because it has all of these examples where OpenAI will just spit out word for word recitations of New York Times articles.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=579"
+    },
+    {
+      "start": 589.35,
+      "end": 591.03,
+      "text": "They've obviously copied the information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=589"
+    },
+    {
+      "start": 591.75,
+      "end": 594.39,
+      "text": "OpenAI's response is Yep, we've acknowledged.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=591"
+    },
+    {
+      "start": 594.53,
+      "end": 597.73,
+      "text": "That we've made these copies, but that copying is fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=594"
+    },
+    {
+      "start": 597.73,
+      "end": 599.97,
+      "text": "We're allowed to do it, and we're going to show it to you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=597"
+    },
+    {
+      "start": 599.99,
+      "end": 601.27,
+      "text": "By going through the four factors.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=599"
+    },
+    {
+      "start": 601.51,
+      "end": 604.87,
+      "text": "So the first factor is purpose and character of the use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=601"
+    },
+    {
+      "start": 605.27,
+      "end": 606.95,
+      "text": "What does that mean and how do you think it applies in this case?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=605"
+    },
+    {
+      "start": 607.35,
+      "end": 618.07,
+      "text": "So what's the difference between, for instance, a middle schooler opening up the New York Times and like quoting the New York Times in their book report about soybeans?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=607"
+    },
+    {
+      "start": 618.63,
+      "end": 621.67,
+      "text": "Like, right? Like it's just like you, you, it's a source.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=618"
+    },
+    {
+      "start": 621.67,
+      "end": 627.11,
+      "text": "So why not go to the New York Times to like get the definitive information on some news story?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=621"
+    },
+    {
+      "start": 627.43,
+      "end": 631.27,
+      "text": "People are also going to open AI against the advice of their teachers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=627"
+    },
+    {
+      "start": 631.77,
+      "end": 635.77,
+      "text": "To like copy paste a paragraph about soybeans for their book report, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=631"
+    },
+    {
+      "start": 635.77,
+      "end": 643.29,
+      "text": "It's like the purpose and character of the use, including whether such use is of commercial nature or for nonprofit educational purposes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=635"
+    },
+    {
+      "start": 643.77,
+      "end": 647.13,
+      "text": "Yes, OpenAI is ultimately going to make money off of this thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=643"
+    },
+    {
+      "start": 647.37,
+      "end": 649.69,
+      "text": "I mean, they, they charge you for GPT-4 right now, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=647"
+    },
+    {
+      "start": 649.77,
+      "end": 654.17,
+      "text": "So you pay them a subscription and you get access to someone else's information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=649"
+    },
+    {
+      "start": 655.05,
+      "end": 656.49,
+      "text": "That seems tough. Right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=655"
+    },
+    {
+      "start": 656.57,
+      "end": 662.17,
+      "text": "It is tough. The big missing word in this that's sort of been added over time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=656"
+    },
+    {
+      "start": 662.47,
+      "end": 667.83,
+      "text": "Through the courts actually is that they're looking for transformative use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=662"
+    },
+    {
+      "start": 668.39,
+      "end": 671.19,
+      "text": "That's just something that's evolved over the years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=668"
+    },
+    {
+      "start": 672.07,
+      "end": 681.03,
+      "text": "If a work is transformed by the copying, there's like a stronger argument to be made that it was a fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=672"
+    },
+    {
+      "start": 681.35,
+      "end": 684.71,
+      "text": "So you've got like, you know, a parody, you've got mashups.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=681"
+    },
+    {
+      "start": 684.79,
+      "end": 685.91,
+      "text": "That's like a classic one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=684"
+    },
+    {
+      "start": 686.31,
+      "end": 696.07,
+      "text": "If you're like doing a YouTube like clap back and you like have a little clip of the person you're clapping back, like that's a transformative use, but.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=686"
+    },
+    {
+      "start": 697.01,
+      "end": 705.73,
+      "text": "You can kind of tell from all of those easy examples I used, you can definitely think of a time someone got in trouble with copyright law for doing exactly that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=697"
+    },
+    {
+      "start": 706.13,
+      "end": 715.81,
+      "text": "Which goes again to like fair use is is kind of a funky thing where like because it's case by case, even if it seems like it's easy, you can still get in trouble.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=706"
+    },
+    {
+      "start": 716.45,
+      "end": 718.21,
+      "text": "Might win in the end, but you'll still get in trouble.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=716"
+    },
+    {
+      "start": 718.45,
+      "end": 742.55,
+      "text": "If you get into like a much more difficult scenario like open AI, something that has never been to court, period, you're up leveling the difficulty to Another place, and I feel like in the case of OpenAI, whether or not copying all the information on the internet so that a robot can spit it back out at you in slightly different formats, whether or not that's transformative, is wildly up in the air.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=718"
+    },
+    {
+      "start": 743.11,
+      "end": 751.27,
+      "text": "In some cases, it clearly is transforming, but the New York Times has all those examples where the, the robot just spits it back verbatim.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=743"
+    },
+    {
+      "start": 751.59,
+      "end": 757.75,
+      "text": "It's not transforming, and so you can sort of see like the New York Times is trying to preempt that transformativeness.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=751"
+    },
+    {
+      "start": 758.25,
+      "end": 764.17,
+      "text": "Debate. They're like, yeah, like you, like if it's spitting it out verbatim, how much transforming is actually going on in here?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=758"
+    },
+    {
+      "start": 764.73,
+      "end": 786.01,
+      "text": "You get kind of like an almost circular argument there where it's like, if it's not doing it verbatim in some cases, then when it is doing it verbatim, it's still transformative because that like whatever internal guts are happening in there, like it's like clearly changing things just because we got like a, a one off like verbatim quote.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=764"
+    },
+    {
+      "start": 786.17,
+      "end": 789.45,
+      "text": "Surely that means it's like, it's still okay.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=786"
+    },
+    {
+      "start": 789.61,
+      "end": 790.41,
+      "text": "It's a weird one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=789"
+    },
+    {
+      "start": 791.05,
+      "end": 801.93,
+      "text": "Yeah, I will just point out to the audience, we're already in the middle of like a deeply existential debate on the very nature of how AI systems work and whether they are transforming the source text.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=791"
+    },
+    {
+      "start": 802.25,
+      "end": 803.53,
+      "text": "We're at the first factor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=802"
+    },
+    {
+      "start": 804.09,
+      "end": 805.69,
+      "text": "We haven't even made it out of the first one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=804"
+    },
+    {
+      "start": 805.77,
+      "end": 809.13,
+      "text": "There's three more to go and they're all they're all like this and some of them are even wonkier.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=805"
+    },
+    {
+      "start": 809.85,
+      "end": 812.41,
+      "text": "This is when I say it's a coin flip, like this is what I mean.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=809"
+    },
+    {
+      "start": 812.41,
+      "end": 819.45,
+      "text": "Like I, I feel like Sarah and I could just sit here debating whether or not AI is transformative for the rest of the show and not reach a conclusion.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=812"
+    },
+    {
+      "start": 819.69,
+      "end": 821.85,
+      "text": "And it's not us who's deciding it in the end.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=819"
+    },
+    {
+      "start": 822.09,
+      "end": 823.21,
+      "text": "It's a bunch of judges.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=822"
+    },
+    {
+      "start": 823.93,
+      "end": 825.05,
+      "text": "And I don't know what they're going to think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=823"
+    },
+    {
+      "start": 827.29,
+      "end": 828.25,
+      "text": "We have to take a quick break.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=827"
+    },
+    {
+      "start": 828.25,
+      "end": 832.41,
+      "text": "When we come back, Sarah and I will start diving into the other three factors in a fair use case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=828"
+    },
+    {
+      "start": 838.25,
+      "end": 840.01,
+      "text": "Support for the show comes from Quo.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=838"
+    },
+    {
+      "start": 840.49,
+      "end": 844.25,
+      "text": "The holidays are here, which means your calendar might be a little intimidating to look at.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=840"
+    },
+    {
+      "start": 844.49,
+      "end": 850.33,
+      "text": "And with all that busyness, it's easier than ever for your business to miss a call and potentially miss a big opportunity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=844"
+    },
+    {
+      "start": 850.57,
+      "end": 857.93,
+      "text": "That's why today's episode is brought to you by Quo, spelled Q U O, the business phone system built so you never miss a call.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=850"
+    },
+    {
+      "start": 858.17,
+      "end": 866.33,
+      "text": "All your calls, texts, and voicemails live in one place, so anyone on your team can pick up a conversation, see the full history, and respond fast.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=858"
+    },
+    {
+      "start": 866.57,
+      "end": 870.89,
+      "text": "Setup takes minutes, and you can keep your existing number and add teammates as you grow.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=866"
+    },
+    {
+      "start": 871.21,
+      "end": 878.97,
+      "text": "Quo's optional built-in AI agent handles after-hours calls, answers questions, and even books appointments, even when your team is offline.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=871"
+    },
+    {
+      "start": 879.29,
+      "end": 885.53,
+      "text": "Quo integrates with the tools your team already uses, such as HubSpot, Zapier, Claude, and more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=879"
+    },
+    {
+      "start": 885.93,
+      "end": 891.29,
+      "text": "It helps you save time, stay organized, and spend less time chasing information between systems.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=885"
+    },
+    {
+      "start": 891.57,
+      "end": 892.45,
+      "text": "Money is on the line.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=891"
+    },
+    {
+      "start": 892.77,
+      "end": 894.29,
+      "text": "Always say hello with Quo.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=892"
+    },
+    {
+      "start": 894.69,
+      "end": 899.89,
+      "text": "Try Quo for free plus get 20% off your first six months when you go to Quo.com.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=894"
+    },
+    {
+      "start": 910.82,
+      "end": 916.1,
+      "text": "Welcome back. We were just talking about factor one of the fair use test, which is purpose and character of the use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=910"
+    },
+    {
+      "start": 916.34,
+      "end": 918.82,
+      "text": "And we've talked about the idea that some copies are transformative.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=916"
+    },
+    {
+      "start": 918.82,
+      "end": 921.46,
+      "text": "They take the original work and they turn them into something else.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=918"
+    },
+    {
+      "start": 921.86,
+      "end": 926.42,
+      "text": "That is majorly up for debate in the case of a generative AI system like ChatGPT.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=921"
+    },
+    {
+      "start": 928.5,
+      "end": 931.46,
+      "text": "The second fair use factor is the nature of the work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=928"
+    },
+    {
+      "start": 932.02,
+      "end": 933.06,
+      "text": "Is it widely available?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=932"
+    },
+    {
+      "start": 933.06,
+      "end": 936.82,
+      "text": "Is it a Secret is stashed away and you've copied it and you've given it to everyone else.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=933"
+    },
+    {
+      "start": 937.62,
+      "end": 940.02,
+      "text": "How does nature of the work play out in these cases?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=937"
+    },
+    {
+      "start": 940.58,
+      "end": 945.38,
+      "text": "Some things are considered like a little more in the purview of copyright than others.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=940"
+    },
+    {
+      "start": 945.38,
+      "end": 961.22,
+      "text": "So like, you know, art, plays, that kind of thing, you know, creative works, that's much more like valuable than say the, the sequence structure and organization of Java, the language, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=945"
+    },
+    {
+      "start": 961.22,
+      "end": 971.56,
+      "text": "Like, which is by the way, copyrightable, but it's like, Kind of a little bit less copyrightable, like on the down low, than the other stuff, because it's weird.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=961"
+    },
+    {
+      "start": 971.56,
+      "end": 985.88,
+      "text": "It's just a weird thing that you don't really want to be like, \"Oh yeah, this is clearly what the founding fathers wanted us to protect with, uh, copyright to the law.\" I always think of nature of the work as how the judge feels about it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=971"
+    },
+    {
+      "start": 986.6,
+      "end": 988.44,
+      "text": "Like it it's just up, whatever it is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=986"
+    },
+    {
+      "start": 988.44,
+      "end": 990.68,
+      "text": "It's like, how, how do I feel about the song \"Pretty Woman\"?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=988"
+    },
+    {
+      "start": 990.76,
+      "end": 996.28,
+      "text": "Is it important? Then I'm gonna, I'm gonna, I'm gonna turn up the dial on this one and say you've got to overcome it a lot.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=990"
+    },
+    {
+      "start": 996.28,
+      "end": 1000.02,
+      "text": "Is it? Is it a list of APIs in a spreadsheet in order?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=996"
+    },
+    {
+      "start": 1000.26,
+      "end": 1002.66,
+      "text": "I'll turn the dial down a little bit because that seems pretty silly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1000"
+    },
+    {
+      "start": 1003.06,
+      "end": 1007.06,
+      "text": "And that, as far as I can tell, is how this one gets assessed.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1003"
+    },
+    {
+      "start": 1007.7,
+      "end": 1014.9,
+      "text": "It feels like the entire contents of the New York Times archive might get the, I, I feel like this is pretty important weighting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1007"
+    },
+    {
+      "start": 1015.14,
+      "end": 1015.7,
+      "text": "It's hard to know.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1015"
+    },
+    {
+      "start": 1016.02,
+      "end": 1022.42,
+      "text": "I think the dial's kind of in the middle on this one because on the one hand, it's, you know, the kind of creativity that you want to incentivize.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1016"
+    },
+    {
+      "start": 1022.42,
+      "end": 1024.18,
+      "text": "But on the other hand, it's like full of facts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1022"
+    },
+    {
+      "start": 1024.42,
+      "end": 1029.38,
+      "text": "And when it comes to like facts and history, like you don't, like facts themselves aren't copyrightable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1024"
+    },
+    {
+      "start": 1029.82,
+      "end": 1034.7,
+      "text": "Right. And like you don't want to like put a big fence around the first draft of history, essentially.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1029"
+    },
+    {
+      "start": 1034.78,
+      "end": 1037.58,
+      "text": "So I think it does end up sort of in the middle there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1034"
+    },
+    {
+      "start": 1038.14,
+      "end": 1045.18,
+      "text": "The part of the nature of the work factor that I think is also a bit of a coin flip here is how widely available something is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1038"
+    },
+    {
+      "start": 1045.42,
+      "end": 1049.34,
+      "text": "So the New York Times thinks of itself as the news, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1045"
+    },
+    {
+      "start": 1049.34,
+      "end": 1056.3,
+      "text": "It has a very high self regard and it thinks of itself as pervasive and it, it is the first draft of history in all the ways the Times thinks about itself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1049"
+    },
+    {
+      "start": 1056.62,
+      "end": 1058.86,
+      "text": "It is also famously behind a paywall.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1056"
+    },
+    {
+      "start": 1059.1,
+      "end": 1061.58,
+      "text": "It's a thing you have to pay for, you have to pay a lot of money for it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1059"
+    },
+    {
+      "start": 1061.74,
+      "end": 1065.34,
+      "text": "They can mail you pieces of paper, which is a very interesting way of receiving the news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1061"
+    },
+    {
+      "start": 1065.74,
+      "end": 1067.02,
+      "text": "There's a tension there, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1065"
+    },
+    {
+      "start": 1067.02,
+      "end": 1068.62,
+      "text": "And the tension is in the complaint.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1067"
+    },
+    {
+      "start": 1069.02,
+      "end": 1071.58,
+      "text": "They're saying, Look, ChatGPT lets people get past the paywall.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1069"
+    },
+    {
+      "start": 1072.3,
+      "end": 1075.42,
+      "text": "It's this thing you have to pay for, and you can pay someone else to get it for free.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1072"
+    },
+    {
+      "start": 1076.06,
+      "end": 1078.06,
+      "text": "The argument is you're reducing the market for the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1076"
+    },
+    {
+      "start": 1078.06,
+      "end": 1079.26,
+      "text": "How do you think those two things square?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1078"
+    },
+    {
+      "start": 1079.42,
+      "end": 1095.18,
+      "text": "Yeah, like ChatGPT letting you get around the New York Times paywall and the New York Times being paywalled in the first place, that does seem to, to run in the favor of the New York Times and against OpenAI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1079"
+    },
+    {
+      "start": 1095.72,
+      "end": 1100.36,
+      "text": "Yeah. Um, and again, I will tell the audience, you can see how complicated this is from the jump.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1095"
+    },
+    {
+      "start": 1100.36,
+      "end": 1104.52,
+      "text": "This is not, there's nothing deterministic about this analysis.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1100"
+    },
+    {
+      "start": 1104.52,
+      "end": 1107.16,
+      "text": "At every point, you can have a pretty existential argument.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1104"
+    },
+    {
+      "start": 1107.72,
+      "end": 1119.48,
+      "text": "But to me, the nature of the work, it is the least deterministic because if the judge decides that they don't like the New York Times that day, they can just turn the knob down and say something like, The news is the news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1107"
+    },
+    {
+      "start": 1120.04,
+      "end": 1121.8,
+      "text": "It's not a, it's not a poem.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1120"
+    },
+    {
+      "start": 1122.12,
+      "end": 1123.88,
+      "text": "Like you, everyone has the news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1122"
+    },
+    {
+      "start": 1124.28,
+      "end": 1127.48,
+      "text": "If OpenAI didn't steal it from the New York Times, they would take it from the AP and it's the same news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1124"
+    },
+    {
+      "start": 1127.48,
+      "end": 1132.62,
+      "text": "And like, That is the thing that they could logically say here to devalue this factor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1127"
+    },
+    {
+      "start": 1132.86,
+      "end": 1134.86,
+      "text": "Yes, they, they could say that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1132"
+    },
+    {
+      "start": 1136.78,
+      "end": 1142.62,
+      "text": "We're about to get into the third and fourth fair use factors, and one thing we're going to talk a lot about is Google, specifically Google Books.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1136"
+    },
+    {
+      "start": 1143.02,
+      "end": 1149.26,
+      "text": "20 years ago, in 2004, Google said it wanted to scan and make searchable all of the books in some research libraries.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1143"
+    },
+    {
+      "start": 1149.82,
+      "end": 1155.02,
+      "text": "The copyright holders, authors, and publishers said, \"No, you can't do that,\" and they filed copyright lawsuits.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1149"
+    },
+    {
+      "start": 1155.5,
+      "end": 1161.18,
+      "text": "It took nearly a decade, but the case was finally resolved in Google's favor in 2015.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1155"
+    },
+    {
+      "start": 1161.64,
+      "end": 1167.48,
+      "text": "The federal appeals court held that turning books into search snippets was fundamentally transformative of the original work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1161"
+    },
+    {
+      "start": 1167.64,
+      "end": 1177.72,
+      "text": "There's factor one and said that even though Google had scraped the entirety of the books and made a profit from offering its services, it was not hurting the market for the original books.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1167"
+    },
+    {
+      "start": 1178.2,
+      "end": 1180.52,
+      "text": "That's where factors three and four come in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1178"
+    },
+    {
+      "start": 1182.84,
+      "end": 1186.28,
+      "text": "Factor three in the analysis is how much of the work was used.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1182"
+    },
+    {
+      "start": 1187.08,
+      "end": 1192.52,
+      "text": "This one might be the most obvious one on its face, which is if it's all of it, it's bad.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1187"
+    },
+    {
+      "start": 1192.6,
+      "end": 1194.52,
+      "text": "If it's as little as possible, it's good.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1192"
+    },
+    {
+      "start": 1194.84,
+      "end": 1196.12,
+      "text": "Is there any nuance to this one?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1194"
+    },
+    {
+      "start": 1196.32,
+      "end": 1198.08,
+      "text": "I actually do think there's a little bit of nuance to this one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1196"
+    },
+    {
+      "start": 1198.08,
+      "end": 1199.84,
+      "text": "This is where the Google Books cases, I think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1198"
+    },
+    {
+      "start": 1200.02,
+      "end": 1209.3,
+      "text": "Sort of cut in, in favor of OpenAI, where like yes, they're taking 100% of the New York Times, like as much of the New York Times as they can get, yes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1200"
+    },
+    {
+      "start": 1209.38,
+      "end": 1232.64,
+      "text": "But like, what's spitting out is small in comparison to what they're taking, and so like, the fact that they've taken everything is sort of minimized in the Google Books cases, for instance, where they're like, yeah, they had to read everything, but because a robot was doing all of the reading That means a lot less.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1209"
+    },
+    {
+      "start": 1233.84,
+      "end": 1234.72,
+      "text": "If that makes sense.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1233"
+    },
+    {
+      "start": 1234.8,
+      "end": 1244.64,
+      "text": "Like the human literate part of the copying is what's important here is sort of, I think the upshot of like those cases.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1234"
+    },
+    {
+      "start": 1245.2,
+      "end": 1250.24,
+      "text": "And so here I think it's a little bit more mitigated for, uh, OpenAI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1245"
+    },
+    {
+      "start": 1251.04,
+      "end": 1260.16,
+      "text": "So even though OpenAI has taken everything, the fact that it's not literally everything, literally everything, the fact that it's not sort of immediately available kind of diminishes this factor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1251"
+    },
+    {
+      "start": 1260.8,
+      "end": 1273.22,
+      "text": "Yes. That's fascinating. I, I honestly wonder if that argument will be made well and if the judges will accept it well, given that the main thing the AI companies have to do using this data is train on it, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1260"
+    },
+    {
+      "start": 1273.46,
+      "end": 1280.02,
+      "text": "Google Books is like we made an index of all the books and we can show you parts of the index and then kick you out to buying a book.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1273"
+    },
+    {
+      "start": 1280.5,
+      "end": 1290.5,
+      "text": "OpenAI is like we copied everything, we trained a model on it, and we, we might have even thrown away the, the database of copies that we made, and now the model can just go converse.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1280"
+    },
+    {
+      "start": 1291.38,
+      "end": 1294.9,
+      "text": "And it's like you had to take all of the stuff to train the model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1291"
+    },
+    {
+      "start": 1296.1,
+      "end": 1310.42,
+      "text": "And that that just seems like very complicated to me because there is a little bit of technical nuance to how a AI models work that requires all the stuff, even if all the stuff isn't out in the world or exposed to the user.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1296"
+    },
+    {
+      "start": 1310.82,
+      "end": 1312.82,
+      "text": "I mean, that's also how search engines work, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1310"
+    },
+    {
+      "start": 1312.82,
+      "end": 1315.78,
+      "text": "Like it's like you have to have all the stuff in order to be able to search it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1312"
+    },
+    {
+      "start": 1316.18,
+      "end": 1317.62,
+      "text": "I mean, the technology is subtly different.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1316"
+    },
+    {
+      "start": 1318.02,
+      "end": 1320.1,
+      "text": "How the technology is being used is subtly different.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1318"
+    },
+    {
+      "start": 1320.74,
+      "end": 1330.18,
+      "text": "The other part of it that no one wants to like really even think about or hear about is that the Google Books cases we don't have a Supreme Court decision out of them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1320"
+    },
+    {
+      "start": 1330.42,
+      "end": 1333.38,
+      "text": "Like the important bits come out of the appellate courts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1330"
+    },
+    {
+      "start": 1333.78,
+      "end": 1335.06,
+      "text": "And it's been 10 years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1333"
+    },
+    {
+      "start": 1335.14,
+      "end": 1336.66,
+      "text": "So it's like, well, almost 10 years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1335"
+    },
+    {
+      "start": 1336.66,
+      "end": 1343.3,
+      "text": "So it's like you're, we've seen a shift in how copyright, especially fair use, is being addressed by the Supreme Court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1336"
+    },
+    {
+      "start": 1343.46,
+      "end": 1344.58,
+      "text": "It's a completely different court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1343"
+    },
+    {
+      "start": 1345.14,
+      "end": 1350.1,
+      "text": "And like we could get something very strange out of this that is unexpected.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1345"
+    },
+    {
+      "start": 1350.9,
+      "end": 1363.14,
+      "text": "Let's talk about the fourth factor here, which feels like the most important one in this case and often feels like the most important one in any fair use case the effect of your copy on the market for the original work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1350"
+    },
+    {
+      "start": 1363.42,
+      "end": 1365.5,
+      "text": "I make a song, it samples your song.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1363"
+    },
+    {
+      "start": 1366.06,
+      "end": 1370.38,
+      "text": "The sample is de minimis in some way, it's just like background noise.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1366"
+    },
+    {
+      "start": 1370.54,
+      "end": 1371.82,
+      "text": "My song is really popular.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1370"
+    },
+    {
+      "start": 1372.38,
+      "end": 1375.66,
+      "text": "That doesn't mean people are going to listen to my song instead of listening to the original.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1372"
+    },
+    {
+      "start": 1375.66,
+      "end": 1381.26,
+      "text": "And in fact, it might mean that people love the sample so much that that sales of the original song go up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1375"
+    },
+    {
+      "start": 1381.74,
+      "end": 1383.1,
+      "text": "So you've had some impact on the market.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1381"
+    },
+    {
+      "start": 1383.1,
+      "end": 1385.34,
+      "text": "It could be positive or negative or nothing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1383"
+    },
+    {
+      "start": 1385.66,
+      "end": 1387.02,
+      "text": "And we're going to try to figure that out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1385"
+    },
+    {
+      "start": 1387.42,
+      "end": 1391.02,
+      "text": "And if it's positive or nothing, maybe that use is fair.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1387"
+    },
+    {
+      "start": 1391.42,
+      "end": 1398.28,
+      "text": "If I have taken so much of your stuff, And replaced your work with it, and your market goes down, and your sales go down.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1391"
+    },
+    {
+      "start": 1398.44,
+      "end": 1400.52,
+      "text": "That's negative, and that's going to cut against fair use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1398"
+    },
+    {
+      "start": 1401.48,
+      "end": 1404.28,
+      "text": "I don't know how to evaluate that in the case of AI at all.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1401"
+    },
+    {
+      "start": 1404.92,
+      "end": 1409.88,
+      "text": "It feels like they're erasing the market for all human-generated content in the world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1404"
+    },
+    {
+      "start": 1410.6,
+      "end": 1415.16,
+      "text": "But then I use the tools, and I'm like, I, I think I, I think I still have something to say here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1410"
+    },
+    {
+      "start": 1416.52,
+      "end": 1425.16,
+      "text": "I, I mean, I actually think that the fourth factor is really, really against OpenAI, and I think that it's because of the Warhol case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1416"
+    },
+    {
+      "start": 1425.48,
+      "end": 1427.4,
+      "text": "So we have this case where.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1425"
+    },
+    {
+      "start": 1428.08,
+      "end": 1439.6,
+      "text": "Get like an Andy Warhol style portrait of Prince, where, you know, you've got the famous like Marilyn Monroe like thing where it's like the cutouts and the, the choppy like print thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1428"
+    },
+    {
+      "start": 1440.0,
+      "end": 1450.48,
+      "text": "So a magazine thinks about putting a picture like a photo of Prince on their cover, and they're like, no, everyone's going to put a photo of Prince on their cover after he died.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1440"
+    },
+    {
+      "start": 1451.36,
+      "end": 1455.76,
+      "text": "Let's get an Andy Warhol style thing instead from the Andy Warhol Foundation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1451"
+    },
+    {
+      "start": 1456.32,
+      "end": 1459.52,
+      "text": "So they like make a portrait of, of Prince.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1456"
+    },
+    {
+      "start": 1460.48,
+      "end": 1466.88,
+      "text": "In the style of Andy Warhol and the base that they use is a photograph that someone else took.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1460"
+    },
+    {
+      "start": 1467.84,
+      "end": 1478.72,
+      "text": "They do not license the photograph and the person who took the photograph is the kind of person whose photographs get licensed to be put on the cover of magazines.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1467"
+    },
+    {
+      "start": 1479.44,
+      "end": 1485.2,
+      "text": "And the court basically just goes, Look, you like snapped up an opportunity that this person theoretically had.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1479"
+    },
+    {
+      "start": 1485.52,
+      "end": 1488.08,
+      "text": "Andy Warhol Foundation is like, No, this is like, it's not the thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1485"
+    },
+    {
+      "start": 1488.08,
+      "end": 1489.2,
+      "text": "They didn't want a photograph.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1488"
+    },
+    {
+      "start": 1489.2,
+      "end": 1490.4,
+      "text": "They wanted Andy Warhol.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1489"
+    },
+    {
+      "start": 1490.74,
+      "end": 1492.18,
+      "text": "They're like, Yeah, but it's like the same market.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1490"
+    },
+    {
+      "start": 1492.42,
+      "end": 1493.78,
+      "text": "It's about the same, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1492"
+    },
+    {
+      "start": 1494.42,
+      "end": 1499.54,
+      "text": "I don't think that there's been a Supreme Court case that emphasized factor four that heavily before.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1494"
+    },
+    {
+      "start": 1500.29,
+      "end": 1507.17,
+      "text": "And it's, I think, like sort of a warning shot actually for these new technologies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1500"
+    },
+    {
+      "start": 1507.65,
+      "end": 1513.57,
+      "text": "I don't know if they had the new technologies in mind, but like definitely this is not something we've seen out of courts before.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1507"
+    },
+    {
+      "start": 1513.73,
+      "end": 1516.13,
+      "text": "Is is that heavy of an emphasis on factor four?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1513"
+    },
+    {
+      "start": 1516.61,
+      "end": 1530.77,
+      "text": "One thing that's interesting about that note on factor four, which is the economic factor, you could call it, is that in the time since you and I graduated from law school and now, there is a movement called law and economics in the law that really emphasizes these ideas.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1516"
+    },
+    {
+      "start": 1530.77,
+      "end": 1532.63,
+      "text": "Like, The law should be measurable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1530"
+    },
+    {
+      "start": 1532.63,
+      "end": 1534.39,
+      "text": "We can apply economic thinking to it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1532"
+    },
+    {
+      "start": 1534.95,
+      "end": 1540.63,
+      "text": "That was not so much in vogue when the Napster cases were getting decided or the Grokster cases were getting decided.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1534"
+    },
+    {
+      "start": 1540.95,
+      "end": 1545.59,
+      "text": "And so now you have this other fair use thing where it's like, is a painting replacing the market for a photo?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1540"
+    },
+    {
+      "start": 1545.91,
+      "end": 1559.91,
+      "text": "And the judges are like, we can do some economic thinking here and we're going to prove it by saying, yes, there is a market for, for depictions of prints and this painting can serve that market as well as the photograph, which sounds ridiculous.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1545"
+    },
+    {
+      "start": 1560.95,
+      "end": 1567.47,
+      "text": "But I think in the case of OpenAI, becomes like the economics of it actually become pretty direct, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1560"
+    },
+    {
+      "start": 1567.47,
+      "end": 1571.23,
+      "text": "Like there is a market for information or writing or what books.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1567"
+    },
+    {
+      "start": 1571.87,
+      "end": 1580.35,
+      "text": "And this robot for 20 bucks a month can just substitute for users all of the other kinds of products that they might otherwise buy.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1571"
+    },
+    {
+      "start": 1581.71,
+      "end": 1591.71,
+      "text": "Again, I, I think there's, there's complexity here because I actually don't think the GPTs right now, like GPT-4, can't actually do the work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1581"
+    },
+    {
+      "start": 1591.71,
+      "end": 1593.47,
+      "text": "Like it's not quite good enough.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1591"
+    },
+    {
+      "start": 1594.27,
+      "end": 1598.43,
+      "text": "So you have to pull your mind ahead to where it obviously will be good enough in the future.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1594"
+    },
+    {
+      "start": 1599.31,
+      "end": 1606.35,
+      "text": "But right now, it it's I wonder if the difference between what it can do right now and what it might do will weigh into this analysis.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1599"
+    },
+    {
+      "start": 1607.07,
+      "end": 1609.87,
+      "text": "You're putting OpenAI in the position of going like, our shit's not that good.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1607"
+    },
+    {
+      "start": 1610.59,
+      "end": 1617.39,
+      "text": "So you can't sue us because our I mean, any big company will will argue that it is a piece of crap if that is legally advantageous.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1610"
+    },
+    {
+      "start": 1618.27,
+      "end": 1624.83,
+      "text": "I mean, like, yeah, but it's, it's it that's where they're going to have to go in order to, to make Factor Four work with them, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1618"
+    },
+    {
+      "start": 1624.91,
+      "end": 1626.59,
+      "text": "It's just like, oh yeah, we're not that great.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1624"
+    },
+    {
+      "start": 1626.67,
+      "end": 1629.31,
+      "text": "We actually suck. And we're always going to suck.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1626"
+    },
+    {
+      "start": 1629.79,
+      "end": 1634.19,
+      "text": "Like, therefore, we will never impact the, the commercial value of this work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1629"
+    },
+    {
+      "start": 1634.59,
+      "end": 1638.19,
+      "text": "I actually don't know if they're going to be willing to go go that far because it's a bit much.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1634"
+    },
+    {
+      "start": 1638.59,
+      "end": 1647.55,
+      "text": "I straight up think that they are going to have to really minimize factor four as much as they can and just like talk around it and like try to really push their case on on the other factors.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1638"
+    },
+    {
+      "start": 1647.63,
+      "end": 1650.83,
+      "text": "I think factor four is like, that's a rough one for them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1647"
+    },
+    {
+      "start": 1651.23,
+      "end": 1657.55,
+      "text": "I think it's especially rough given that like the most recent fair use case we have out of SCOTUS is a factor four case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1651"
+    },
+    {
+      "start": 1657.97,
+      "end": 1663.25,
+      "text": "Like, I think that might be the biggest sign to me that we're headed towards an extinction level event.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1657"
+    },
+    {
+      "start": 1665.41,
+      "end": 1666.53,
+      "text": "We have to take another quick break.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1665"
+    },
+    {
+      "start": 1666.69,
+      "end": 1667.25,
+      "text": "We'll be right back.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1666"
+    },
+    {
+      "start": 1678.21,
+      "end": 1683.73,
+      "text": "Everyone's talking about it right now, but it's not just breaking encryption and making billionaires.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1678"
+    },
+    {
+      "start": 1683.97,
+      "end": 1686.13,
+      "text": "AI is changing what's for dinner, too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1683"
+    },
+    {
+      "start": 1686.21,
+      "end": 1691.89,
+      "text": "And that's why we here at Gastropod have the answers to the AI and food questions you didn't even know you had.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1686"
+    },
+    {
+      "start": 1692.07,
+      "end": 1695.67,
+      "text": "First of all, AI is writing recipes and restaurant reviews.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1692"
+    },
+    {
+      "start": 1695.67,
+      "end": 1699.75,
+      "text": "So, should you make that AI generated ultimate mac and cheese for dinner?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1695"
+    },
+    {
+      "start": 1699.99,
+      "end": 1703.83,
+      "text": "Or trust ChatGPT to pick the best spot for a meal with your in laws?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1699"
+    },
+    {
+      "start": 1703.91,
+      "end": 1710.15,
+      "text": "AI is also being used to set grocery prices for people individually based on their online shopping habits.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1703"
+    },
+    {
+      "start": 1710.23,
+      "end": 1711.27,
+      "text": "Is this even legal?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1710"
+    },
+    {
+      "start": 1711.35,
+      "end": 1714.47,
+      "text": "And finally, AI is being used to grow food, too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1711"
+    },
+    {
+      "start": 1714.47,
+      "end": 1718.31,
+      "text": "So, is this going to make farming more sustainable and food more affordable?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1714"
+    },
+    {
+      "start": 1718.39,
+      "end": 1720.79,
+      "text": "Find out on this new episode of Gastropod.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1718"
+    },
+    {
+      "start": 1720.79,
+      "end": 1723.83,
+      "text": "Listen to Gastropod and subscribe wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1720"
+    },
+    {
+      "start": 1728.55,
+      "end": 1731.83,
+      "text": "We're back. I'm talking about fair use with Verge Features editor Sarah Chong.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1728"
+    },
+    {
+      "start": 1732.47,
+      "end": 1737.11,
+      "text": "We've talked about what the four factors in a fair use case are, but that leaves us with a really big question.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1732"
+    },
+    {
+      "start": 1737.35,
+      "end": 1739.75,
+      "text": "How is this all going to play out for the AI companies?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1737"
+    },
+    {
+      "start": 1741.51,
+      "end": 1747.91,
+      "text": "I often use the Blurred Lines case as an example of how much of a coin flip all of this is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1741"
+    },
+    {
+      "start": 1748.31,
+      "end": 1753.11,
+      "text": "The estate of Marvin Gaye and Pharrell Williams get into a dispute.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1748"
+    },
+    {
+      "start": 1753.59,
+      "end": 1758.71,
+      "text": "The estate of Marvin Gaye wins, even though there's no copying in that song at all, which is still crazy to me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1753"
+    },
+    {
+      "start": 1759.53,
+      "end": 1762.25,
+      "text": "Later on, the estate of Marvin Gaye goes after Ed Sheeran.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1759"
+    },
+    {
+      "start": 1762.65,
+      "end": 1769.61,
+      "text": "There is actual musical similarity in the two songs there, but Ed Sheeran takes a stand.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1762"
+    },
+    {
+      "start": 1769.61,
+      "end": 1772.57,
+      "text": "He's very sympathetic. He says, This is the death of all music.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1769"
+    },
+    {
+      "start": 1772.57,
+      "end": 1773.85,
+      "text": "And the jury agrees with him and he wins.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1772"
+    },
+    {
+      "start": 1774.81,
+      "end": 1781.21,
+      "text": "Total coin flip. Like the facts actually in both cases were the opposite of what they needed to be for the outcomes, in my opinion.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1774"
+    },
+    {
+      "start": 1781.93,
+      "end": 1784.17,
+      "text": "But they are straightforward fair use analyses.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1781"
+    },
+    {
+      "start": 1784.49,
+      "end": 1787.37,
+      "text": "Why do you think that's applicable or not applicable in the case of OpenAI?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1784"
+    },
+    {
+      "start": 1787.61,
+      "end": 1788.81,
+      "text": "I don't think it's applicable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1787"
+    },
+    {
+      "start": 1789.53,
+      "end": 1792.41,
+      "text": "The thing about the Blurred Lines case, it's like, it's a case about vibes, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1789"
+    },
+    {
+      "start": 1792.41,
+      "end": 1794.57,
+      "text": "Yeah. Does this song vibe with Marvin Gaye?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1792"
+    },
+    {
+      "start": 1794.81,
+      "end": 1796.25,
+      "text": "And is that infringement?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1794"
+    },
+    {
+      "start": 1796.73,
+      "end": 1798.65,
+      "text": "It's just such a terrible case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1796"
+    },
+    {
+      "start": 1798.81,
+      "end": 1799.69,
+      "text": "Yeah, it's like it is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1798"
+    },
+    {
+      "start": 1799.85,
+      "end": 1801.21,
+      "text": "Kind of, yeah, it's a really terrible.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1799"
+    },
+    {
+      "start": 1801.29,
+      "end": 1807.29,
+      "text": "I mean, it's a good example of the fact of like, this is why you never want to go to trial for literally anything.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1801"
+    },
+    {
+      "start": 1807.53,
+      "end": 1808.57,
+      "text": "The court is random, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1807"
+    },
+    {
+      "start": 1808.57,
+      "end": 1810.33,
+      "text": "The jury is random and the decision is random.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1808"
+    },
+    {
+      "start": 1810.33,
+      "end": 1815.53,
+      "text": "And then eventually you end up in an appellate court with a bunch of unelected weirdos and they're extraordinarily random lately.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1810"
+    },
+    {
+      "start": 1816.09,
+      "end": 1819.53,
+      "text": "This is why the CEOs think it's just going to be some money, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1816"
+    },
+    {
+      "start": 1819.61,
+      "end": 1821.69,
+      "text": "Because they're going to say, Look, I don't want to go to trial.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1819"
+    },
+    {
+      "start": 1821.69,
+      "end": 1823.45,
+      "text": "I doubt the New York Times wants to go to trial.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1821"
+    },
+    {
+      "start": 1823.45,
+      "end": 1828.73,
+      "text": "Like, we'll just pay you a bunch of money and you'll go away and we'll build our businesses under a legal regime that exists now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1823"
+    },
+    {
+      "start": 1828.89,
+      "end": 1831.29,
+      "text": "Yeah. Getty, The Times, the media.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1828"
+    },
+    {
+      "start": 1831.93,
+      "end": 1838.81,
+      "text": "Authors, basically, everyone who works in a creative industry is very mad and very concerned.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1831"
+    },
+    {
+      "start": 1839.29,
+      "end": 1842.89,
+      "text": "And they've seen sort of their bottom line eaten away by big tech.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1839"
+    },
+    {
+      "start": 1843.45,
+      "end": 1851.53,
+      "text": "And this is like no longer an era where you go, Oh, well, we can form these partnerships with these companies and it it'll work out for us in the long run.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1843"
+    },
+    {
+      "start": 1851.53,
+      "end": 1855.61,
+      "text": "Like people are tired of having getting their backs stabbed essentially.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1851"
+    },
+    {
+      "start": 1855.61,
+      "end": 1857.45,
+      "text": "Like that's sort of the perception, I think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1855"
+    },
+    {
+      "start": 1857.93,
+      "end": 1862.73,
+      "text": "I think that like there is an appetite to take this all the way to the end rather than.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1857"
+    },
+    {
+      "start": 1863.49,
+      "end": 1872.93,
+      "text": "Give in and let things blow up the future, and like whether or not that's like a warranted feeling, I don't know, maybe.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1863"
+    },
+    {
+      "start": 1873.65,
+      "end": 1876.61,
+      "text": "But it's like there's the, the feeling is just different.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1873"
+    },
+    {
+      "start": 1876.85,
+      "end": 1878.37,
+      "text": "So you you don't think there are settlements here?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1876"
+    },
+    {
+      "start": 1878.85,
+      "end": 1881.73,
+      "text": "If you have nothing to lose, then of course go to trial, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1878"
+    },
+    {
+      "start": 1881.73,
+      "end": 1893.25,
+      "text": "If you have literally nothing to lose, and I think like we've sort of hit the wall where you go, oh, either we go to court and we destroy copyright law forever, maybe, yeah, or we lose everything.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1881"
+    },
+    {
+      "start": 1893.61,
+      "end": 1903.53,
+      "text": "Right, like it's, I think that we're like running up against the wall where people are sort sort of like, Oh, it's not just that the robots are going to take our jobs, the robots are going to take like the future literacy of humanity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1893"
+    },
+    {
+      "start": 1903.69,
+      "end": 1909.77,
+      "text": "Like it's like people are starting to spin up these visions of the future that are increasingly apocalyptic.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1903"
+    },
+    {
+      "start": 1910.33,
+      "end": 1913.77,
+      "text": "And I think that there's like an appetite to take this to the end.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1910"
+    },
+    {
+      "start": 1914.25,
+      "end": 1916.41,
+      "text": "So I want to end there on kind of a big think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1914"
+    },
+    {
+      "start": 1917.05,
+      "end": 1919.93,
+      "text": "This is an idea that I have ruthlessly stolen from you over the years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1917"
+    },
+    {
+      "start": 1920.49,
+      "end": 1923.77,
+      "text": "It's the idea that copyright law is the only real limiting regulation on the internet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1920"
+    },
+    {
+      "start": 1924.43,
+      "end": 1927.31,
+      "text": "Because it's the only thing that can consistently get things taken down.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1924"
+    },
+    {
+      "start": 1927.95,
+      "end": 1936.83,
+      "text": "Like everything else aside from child pornography and sex trafficking to some degree even, it's those two things and copyright law.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1927"
+    },
+    {
+      "start": 1937.31,
+      "end": 1939.63,
+      "text": "And those are the regulating factors on the internet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1937"
+    },
+    {
+      "start": 1939.71,
+      "end": 1943.87,
+      "text": "Those are the things that you can send a letter and something you can down if you claim it's copyright infringement.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1939"
+    },
+    {
+      "start": 1944.51,
+      "end": 1948.03,
+      "text": "And then you have this chaotic fair use argument happening in the background.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1944"
+    },
+    {
+      "start": 1948.11,
+      "end": 1958.19,
+      "text": "Like the exit ramp is supposed to be really flexible and, you know, uh, lend itself to these kinds of existential arguments that might go either way in front of a court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1948"
+    },
+    {
+      "start": 1958.83,
+      "end": 1964.75,
+      "text": "Entire industries might live or die depending on how people are feeling that day about the nature of the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1958"
+    },
+    {
+      "start": 1965.47,
+      "end": 1969.15,
+      "text": "Is this working? Like, I, is this the right way to go about it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1965"
+    },
+    {
+      "start": 1969.15,
+      "end": 1979.31,
+      "text": "Because it's, it's what we've been doing for a long time, and I, I still don't know if we've made any of the correct policy choices using copyright laws, our only real tool.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1969"
+    },
+    {
+      "start": 1979.79,
+      "end": 1984.35,
+      "text": "I think it's a terrible tool to regulate speech.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1979"
+    },
+    {
+      "start": 1984.83,
+      "end": 1986.67,
+      "text": "It it's clearly not working out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1984"
+    },
+    {
+      "start": 1986.67,
+      "end": 1991.79,
+      "text": "I think, in the context of like, you know, individual creators, like we we've set up just.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1986"
+    },
+    {
+      "start": 1992.03,
+      "end": 1996.75,
+      "text": "A very bizarre kangaroo court system, essentially, through platforms.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1992"
+    },
+    {
+      "start": 1996.99,
+      "end": 2008.67,
+      "text": "Everyone is familiar with the idea of copyright strikes and DMCA, and everyone sort of knows that it like it's a lot of BS and doesn't work super well, doesn't make a ton of sense, and it's weaponized.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=1996"
+    },
+    {
+      "start": 2009.47,
+      "end": 2027.45,
+      "text": "That said, it's like when you're looking at sort of the changes that are coming to the culture through generative AI and what that poses for society and for the way we live and You know, all kinds of things like, how do we learn in schools, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2009"
+    },
+    {
+      "start": 2027.53,
+      "end": 2031.93,
+      "text": "The nature of creativity itself, the value of literature and art.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2027"
+    },
+    {
+      "start": 2032.49,
+      "end": 2038.73,
+      "text": "I like don't even know what, how to quantify the changes that are coming down the pipeline or what to do to address them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2032"
+    },
+    {
+      "start": 2039.29,
+      "end": 2049.13,
+      "text": "And historically, when you're looking at a technology that's about to blow up culture itself, bring in the copyright actually, like right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2039"
+    },
+    {
+      "start": 2049.13,
+      "end": 2054.81,
+      "text": "Like it's like the printing press shows up, you bring in sort of proto copyright, like the, the stationer's monopoly, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2049"
+    },
+    {
+      "start": 2054.81,
+      "end": 2057.05,
+      "text": "Like you, you bring in something like copyright.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2054"
+    },
+    {
+      "start": 2057.55,
+      "end": 2058.67,
+      "text": "Does it work super well?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2057"
+    },
+    {
+      "start": 2058.67,
+      "end": 2059.71,
+      "text": "Is it a good thing?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2058"
+    },
+    {
+      "start": 2059.87,
+      "end": 2061.71,
+      "text": "I don't know. Kind of.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2059"
+    },
+    {
+      "start": 2061.95,
+      "end": 2072.27,
+      "text": "Not, not totally. I'm not 100% on board, but like, yeah, like traditionally what we do when technology is about to blow up culture is we bring on something like copyright.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2061"
+    },
+    {
+      "start": 2072.75,
+      "end": 2081.15,
+      "text": "And so like, I, I don't know if that's the right tool for this because I don't even know if we really understand what generative AI is about to do to us.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2072"
+    },
+    {
+      "start": 2081.55,
+      "end": 2087.79,
+      "text": "But I think it does make sense to me that it's shown up at this time as sort of the front line.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2081"
+    },
+    {
+      "start": 2088.21,
+      "end": 2091.65,
+      "text": "Does it make sense that it's shown up to you as sort of an extinction level event for these companies?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2088"
+    },
+    {
+      "start": 2092.29,
+      "end": 2097.41,
+      "text": "It makes sense to me in like a, oh yes, this is Chekhov's gun, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2092"
+    },
+    {
+      "start": 2097.41,
+      "end": 2099.73,
+      "text": "Moment, right? Like it makes sense in like, oh yeah.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2097"
+    },
+    {
+      "start": 2099.84,
+      "end": 2104.56,
+      "text": "This was, this was the destiny of copyright law and the destiny of generative AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2099"
+    },
+    {
+      "start": 2105.36,
+      "end": 2107.2,
+      "text": "But will it be a good tool?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2105"
+    },
+    {
+      "start": 2107.92,
+      "end": 2109.52,
+      "text": "About as good as anything else, I think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2107"
+    },
+    {
+      "start": 2109.92,
+      "end": 2110.8,
+      "text": "It's like not great.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2109"
+    },
+    {
+      "start": 2111.04,
+      "end": 2112.4,
+      "text": "It's not super good.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2111"
+    },
+    {
+      "start": 2112.56,
+      "end": 2121.92,
+      "text": "But like if I run my head through anything else that we've got on the books, I don't think that there's like something where I'm like, oh yeah, this isn't a copyright thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2112"
+    },
+    {
+      "start": 2121.92,
+      "end": 2123.2,
+      "text": "This is a something else thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2121"
+    },
+    {
+      "start": 2123.44,
+      "end": 2125.52,
+      "text": "There's one I can there's one I can think of actually.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2123"
+    },
+    {
+      "start": 2125.52,
+      "end": 2127.76,
+      "text": "Yeah. And this is a, this is a hint towards our next episode.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2125"
+    },
+    {
+      "start": 2128.08,
+      "end": 2130.72,
+      "text": "Yeah. Uh, deepfakes, there's no copies.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2128"
+    },
+    {
+      "start": 2131.12,
+      "end": 2133.36,
+      "text": "There's some there's a copy somewhere in the, the model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2131"
+    },
+    {
+      "start": 2134.38,
+      "end": 2140.06,
+      "text": "But then you you're looking at the deepfake of Taylor Swift or Joe Biden or Donald Trump or whoever, and it it's not a copy of anything.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2134"
+    },
+    {
+      "start": 2140.78,
+      "end": 2150.86,
+      "text": "So if those characters want to show up and say, Take this down, they have to use some other tool because they can't just go to copyright law and say that you're not authorized to use that photo of me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2140"
+    },
+    {
+      "start": 2151.58,
+      "end": 2157.82,
+      "text": "The way that, I don't know, even celebrity revenge porn gets taken down because they own the copyrights, the underlying images that get stolen.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2151"
+    },
+    {
+      "start": 2157.82,
+      "end": 2165.02,
+      "text": "Like there's something else that needs to happen for in particular deepfakes that I don't think that we have an answer to yet either.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2157"
+    },
+    {
+      "start": 2165.1,
+      "end": 2166.52,
+      "text": "It's like I don't know.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2165"
+    },
+    {
+      "start": 2166.76,
+      "end": 2174.12,
+      "text": "We've had senators on the show proposing new causes of action around around likenesses, which just gets to it gets to other weird places.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2166"
+    },
+    {
+      "start": 2174.6,
+      "end": 2180.76,
+      "text": "But it's like everyone will have the same rights as any celebrity to endorse or not endorse Twitter, and it's like that is really weird.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2174"
+    },
+    {
+      "start": 2181.48,
+      "end": 2183.8,
+      "text": "But it feels like we're going to need that for the deepfake problem.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2181"
+    },
+    {
+      "start": 2184.36,
+      "end": 2189.4,
+      "text": "Yeah, that problem is just another rat's nest because it makes copyright look easy.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2184"
+    },
+    {
+      "start": 2190.36,
+      "end": 2197.4,
+      "text": "Because like once you get into sort of the deepfake problem and likenesses, oh man, like you think copyright sucks?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2190"
+    },
+    {
+      "start": 2197.56,
+      "end": 2198.52,
+      "text": "Wait until you get to.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2197"
+    },
+    {
+      "start": 2198.92,
+      "end": 2204.04,
+      "text": "The right of publicity slash the right of privacy, which is the same thing depending on which state you're in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2198"
+    },
+    {
+      "start": 2204.44,
+      "end": 2206.68,
+      "text": "Amazing. Well, that's a big hint towards our next episode.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2204"
+    },
+    {
+      "start": 2206.68,
+      "end": 2211.48,
+      "text": "I got to ask you though, just to wrap this one up, how do you think New York Times versus OpenAI is going to play out?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2206"
+    },
+    {
+      "start": 2212.04,
+      "end": 2213.16,
+      "text": "Oh, why would you ask me that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2212"
+    },
+    {
+      "start": 2213.4,
+      "end": 2219.24,
+      "text": "Like it's you're, you're basically just setting me up for like whatever I answer is the wrong thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2213"
+    },
+    {
+      "start": 2219.64,
+      "end": 2231.08,
+      "text": "I think that this is one of those things where I think the most you can really hope for is that whatever comes out doesn't damage copyright law in a way that makes it unworkable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2219"
+    },
+    {
+      "start": 2231.54,
+      "end": 2233.06,
+      "text": "Like that is like the worst case scenario.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2231"
+    },
+    {
+      "start": 2233.06,
+      "end": 2240.9,
+      "text": "The worst case scenario isn't actually that generative AI gets banned forever or that it gets a green light forever.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2233"
+    },
+    {
+      "start": 2240.9,
+      "end": 2245.06,
+      "text": "The worst case is that copyright law changes in a way that's unworkable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2240"
+    },
+    {
+      "start": 2245.62,
+      "end": 2258.58,
+      "text": "I really do feel like the, the tension you've identified with the CEOs of these companies continuing to make huge investments is that they feel they can solve the problem with money, and I think the tension is you you actually have to solve the problem.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2245"
+    },
+    {
+      "start": 2259.22,
+      "end": 2264.38,
+      "text": "My prediction is that if The Times notches a big early victory.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2259"
+    },
+    {
+      "start": 2264.62,
+      "end": 2268.14,
+      "text": "OpenAI will just throw money at the Times and make it go away, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2264"
+    },
+    {
+      "start": 2268.14,
+      "end": 2271.98,
+      "text": "They will just throw money until the Times says, Fine, we'll do a 10 year deal.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2268"
+    },
+    {
+      "start": 2272.22,
+      "end": 2275.5,
+      "text": "But that doesn't stop the Authors Guild and that doesn't stop Getty.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2272"
+    },
+    {
+      "start": 2276.06,
+      "end": 2278.3,
+      "text": "And then suddenly it becomes too costly to run.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2276"
+    },
+    {
+      "start": 2278.78,
+      "end": 2283.9,
+      "text": "I think that first case, the trial case actually determines a lot of what happens next.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2278"
+    },
+    {
+      "start": 2284.54,
+      "end": 2292.22,
+      "text": "Because if the authors win there or the creators win in any of those early cases, the entire AI industry is going to light up with settlement offers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2284"
+    },
+    {
+      "start": 2292.82,
+      "end": 2296.42,
+      "text": "And then the prices are just going to rise, and maybe that will determine what happens next.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2292"
+    },
+    {
+      "start": 2296.9,
+      "end": 2307.38,
+      "text": "But if the AI companies win first, I do think it's existential for all these creative companies, and they are going to fight tooth and nail until they do get in front of a Supreme Court, and then all bets are off.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2296"
+    },
+    {
+      "start": 2307.86,
+      "end": 2312.98,
+      "text": "And there's also the sort of thing where some of these companies have a worse case than the others.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2307"
+    },
+    {
+      "start": 2313.46,
+      "end": 2317.62,
+      "text": "So whichever ends up in front of a court first is also going to be interesting, I think.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2313"
+    },
+    {
+      "start": 2318.1,
+      "end": 2322.42,
+      "text": "Some of these companies have, have played fast and loose with copyright a little more than others.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2318"
+    },
+    {
+      "start": 2323.14,
+      "end": 2330.18,
+      "text": "And you're right that the first test balloon, like the first trial balloon, is going to determine a lot of what happens next.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2323"
+    },
+    {
+      "start": 2333.38,
+      "end": 2336.66,
+      "text": "Thanks again to Verge Features Editor Sarah Zhang for joining us on the show.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2333"
+    },
+    {
+      "start": 2336.82,
+      "end": 2338.9,
+      "text": "I hope you can tell Sarah and I love talking about this stuff.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2336"
+    },
+    {
+      "start": 2339.06,
+      "end": 2339.86,
+      "text": "That was a lot of fun.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2339"
+    },
+    {
+      "start": 2340.34,
+      "end": 2351.54,
+      "text": "From now on, we're going to keep bringing you second episodes of Decoder every Thursday to deliver more analysis and storytelling like this, in addition to our classic regular weekly interviews with CEOs, lawmakers, and other troublemakers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2340"
+    },
+    {
+      "start": 2352.02,
+      "end": 2355.7,
+      "text": "Stay tuned for parts two and three of our AI series over the coming weeks.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2352"
+    },
+    {
+      "start": 2356.1,
+      "end": 2361.14,
+      "text": "If you have thoughts about this episode or what you'd like to hear us talk about more, you can email us at decoder at theverge.com.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2356"
+    },
+    {
+      "start": 2361.22,
+      "end": 2362.42,
+      "text": "We really do read every email.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2361"
+    },
+    {
+      "start": 2362.74,
+      "end": 2364.34,
+      "text": "You can also hit me up directly on Threads.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2362"
+    },
+    {
+      "start": 2364.34,
+      "end": 2366.42,
+      "text": "I'm at Reckless1280. We also have a TikTok.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2364"
+    },
+    {
+      "start": 2366.42,
+      "end": 2366.98,
+      "text": "You can check it out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2366"
+    },
+    {
+      "start": 2366.98,
+      "end": 2370.5,
+      "text": "It's at DecoderPod. If you like Decoder, please share it with your friends.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2366"
+    },
+    {
+      "start": 2370.5,
+      "end": 2372.34,
+      "text": "Subscribe wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2370"
+    },
+    {
+      "start": 2372.34,
+      "end": 2374.9,
+      "text": "And if you really like the show, hit us with that five star review.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2372"
+    },
+    {
+      "start": 2375.06,
+      "end": 2377.62,
+      "text": "I would love a five star review for these second episodes, by the way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2375"
+    },
+    {
+      "start": 2377.62,
+      "end": 2378.58,
+      "text": "I'm just saying that out loud.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2377"
+    },
+    {
+      "start": 2378.9,
+      "end": 2381.7,
+      "text": "Decoder is a production of The Verge and part of the Vox Media Podcast Network.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2378"
+    },
+    {
+      "start": 2381.86,
+      "end": 2384.02,
+      "text": "Today's episode was produced by Kate Cox and Nick Statt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2381"
+    },
+    {
+      "start": 2384.02,
+      "end": 2385.22,
+      "text": "It was edited by Callie Wright.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2384"
+    },
+    {
+      "start": 2385.54,
+      "end": 2387.3,
+      "text": "Decoder music is by Breakmaster Cylinder.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2385"
+    },
+    {
+      "start": 2387.54,
+      "end": 2388.1,
+      "text": "We'll see you next time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8227343508.mp3?updated=1707949809#t=2387"
+    }
+  ]
+}

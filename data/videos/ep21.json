@@ -1,0 +1,2357 @@
+{
+  "id": "ep21",
+  "podcast": "OxyCast — Oxylabs",
+  "title": "Scaling: Overcoming Your Limits | Episode 4",
+  "page": "https://podcasters.spotify.com/pod/show/oxylabs/episodes/Scaling-Overcoming-Your-Limits--Episode-4-e1hnre9",
+  "audio_url": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3",
+  "published": "Wed, 27 Apr 2022 06:46:57 GMT",
+  "duration": 3402.8,
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 7.92,
+      "text": "The way that I was imagining things were going to be is that I'm just going to slap another load balancer between, between the microservices.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=0"
+    },
+    {
+      "start": 8.0,
+      "end": 9.28,
+      "text": "That's a very good approach.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=8"
+    },
+    {
+      "start": 9.6,
+      "end": 12.0,
+      "text": "Yeah. What other approaches do you happen to know of?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=9"
+    },
+    {
+      "start": 13.04,
+      "end": 33.76,
+      "text": "You could also think of, uh, asynchronous approaches like, uh, message queues, messaging protocols, where you have, uh, some kind of broker that receives the, uh, scraped HTML data inside it, and there's the parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=13"
+    },
+    {
+      "start": 34.14,
+      "end": 45.42,
+      "text": "Consume the data from the queues and then put the results somewhere, uh, where the web server then can provide the data.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=34"
+    },
+    {
+      "start": 51.5,
+      "end": 56.7,
+      "text": "Hello guys and welcome to the Oxycast, the podcast where we talk about everything web scraping related.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=51"
+    },
+    {
+      "start": 57.5,
+      "end": 61.34,
+      "text": "Today, on the other side of this table, I have my colleague Avidus.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=57"
+    },
+    {
+      "start": 61.9,
+      "end": 65.28,
+      "text": "He's been here with us at Oxylabs for Around five years now?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=61"
+    },
+    {
+      "start": 65.44,
+      "end": 74.0,
+      "text": "Yes. And that particular reason, those five years, is the reason why he's the perfect person to talk about today's topic, which is scalability.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=65"
+    },
+    {
+      "start": 75.2,
+      "end": 83.52,
+      "text": "The thing about scalability is that you, you turn out to like really get to know the topic when you start doing it yourself.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=75"
+    },
+    {
+      "start": 83.6,
+      "end": 91.2,
+      "text": "And from what I understand, you've been here since the very beginning, since the times when we were handling like what 10 requests per second?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=83"
+    },
+    {
+      "start": 91.52,
+      "end": 98.3,
+      "text": "Exactly. Alright. And, um Yeah, why don't you tell us about your journey a little bit?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=91"
+    },
+    {
+      "start": 99.26,
+      "end": 114.3,
+      "text": "So, when I joined the company, I have joined straight directly to this, uh, web scraping related project that we are currently still developing, and I joined in the very beginning of it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=99"
+    },
+    {
+      "start": 114.54,
+      "end": 121.82,
+      "text": "So, then there were a couple of people only, a handful.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=114"
+    },
+    {
+      "start": 121.9,
+      "end": 129.16,
+      "text": "So, it was me as a backend developer, it was a systems administrator that, uh, handled Our service.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=121"
+    },
+    {
+      "start": 129.56,
+      "end": 136.36,
+      "text": "We had a product owner that defined what we are going to do, and we had a front-end developer.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=129"
+    },
+    {
+      "start": 136.84,
+      "end": 158.36,
+      "text": "So, those four, four, five, four people, was all that it took for us to begin the project, and we developed it from the very initial stages where we had to choose our architecture and development direction.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=136"
+    },
+    {
+      "start": 159.28,
+      "end": 168.88,
+      "text": "Which led us from the beginnings of tens of requests per second to hundreds, and then to thousands of requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=159"
+    },
+    {
+      "start": 170.24,
+      "end": 188.32,
+      "text": "How do you go from a small little service that only is supposed to, um, scrape a website and then parse a website 10 times per second into something that can?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=170"
+    },
+    {
+      "start": 188.96,
+      "end": 197.2,
+      "text": "Do the same thing, but at this incredible scale of, you know, thousands, tens of thousands, hundreds of thousands per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=188"
+    },
+    {
+      "start": 197.68,
+      "end": 209.12,
+      "text": "Well, let's not go all the way to the hundreds of thousands because that scale is, uh, reachable after many more years than just five.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=197"
+    },
+    {
+      "start": 209.36,
+      "end": 215.52,
+      "text": "And we are talking about the scale of the likes of Google and Facebook.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=209"
+    },
+    {
+      "start": 216.16,
+      "end": 223.52,
+      "text": "I believe those, uh, um, companies are the only ones that are operating at, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=216"
+    },
+    {
+      "start": 223.92,
+      "end": 241.68,
+      "text": "Such a high scale, so that the, the, the scalability problems that they experience are very different when we're talking and comparing about the scraping and parsing solutions that start from a very small tens of requests per second scale.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=223"
+    },
+    {
+      "start": 242.88,
+      "end": 254.08,
+      "text": "And I think that it is possible for us to talk about scaling that infrastructure up until tens of thousands, not hundreds of thousands of requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=242"
+    },
+    {
+      "start": 254.16,
+      "end": 255.92,
+      "text": "That already sounds pretty good to me.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=254"
+    },
+    {
+      "start": 256.56,
+      "end": 270.94,
+      "text": "So, basically Sorry if I'm going to use this word a lot, but, uh, we have to understand the underlying concepts, uh, before we go into the details of the scalability.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=256"
+    },
+    {
+      "start": 271.18,
+      "end": 294.48,
+      "text": "Mm-hmm. So, uh, to begin with, scalability, as I personally understand it, is a process of getting enough resources to satisfy the needs of the clients while also Having the capability to manage those resources on your backend side.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=271"
+    },
+    {
+      "start": 295.2,
+      "end": 300.0,
+      "text": "That involves both the infrastructure and the software part.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=295"
+    },
+    {
+      "start": 301.15,
+      "end": 306.91,
+      "text": "In its most basic sense, the way that I understand scalability is to just make something bigger.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=301"
+    },
+    {
+      "start": 307.23,
+      "end": 313.15,
+      "text": "It doesn't necessarily have to do anything with requests or outputs.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=307"
+    },
+    {
+      "start": 313.31,
+      "end": 316.19,
+      "text": "It's just a matter of doing something more.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=313"
+    },
+    {
+      "start": 316.91,
+      "end": 330.43,
+      "text": "Yes, and the scalability concept comes up when you have some process that you that you do, and you have some initial.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=316"
+    },
+    {
+      "start": 331.25,
+      "end": 349.81,
+      "text": "Data inputs, uh, materials, you process them, and then you have your output, your product, your, um, pans, your frying pans, for example, or your scraping output that is a JSON, that is a structured dataset.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=331"
+    },
+    {
+      "start": 349.97,
+      "end": 358.85,
+      "text": "Let's use that. Um, I've had this particular example that I thought would be really good to think about, um, scalability in general.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=349"
+    },
+    {
+      "start": 359.73,
+      "end": 363.97,
+      "text": "Let's say we have a little application that's, um, a web scraper, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=359"
+    },
+    {
+      "start": 364.21,
+      "end": 365.49,
+      "text": "It scrapes a website.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=364"
+    },
+    {
+      "start": 365.73,
+      "end": 371.49,
+      "text": "I used a an example in one of the previous episodes here at, uh, the Oxycast.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=365"
+    },
+    {
+      "start": 372.45,
+      "end": 376.45,
+      "text": "And, um, the website that we are going to scrape today is potato marketplace.com.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=372"
+    },
+    {
+      "start": 377.01,
+      "end": 382.77,
+      "text": "Oh. Yeah. Uh, let's say that particular website has lots of kind of potato potatoes, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=377"
+    },
+    {
+      "start": 382.77,
+      "end": 386.69,
+      "text": "And lots of, uh, sellers that are trying to sell kinds of potatoes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=382"
+    },
+    {
+      "start": 388.61,
+      "end": 409.01,
+      "text": "And the idea is that we have this, this web scraper application that, uh, given a link, can scrape a particular web page from Uh, potato marketplace.com and re- result the result would be a JSON output that the client would just see as an HTTP response.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=388"
+    },
+    {
+      "start": 409.97,
+      "end": 416.61,
+      "text": "So I was thinking maybe we could use that particular application to think about, um, just scalability, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=409"
+    },
+    {
+      "start": 417.33,
+      "end": 428.05,
+      "text": "I have an application, but I can see that it only handles, let's use the previous example, um, or the previously mentioned 10 requests per second, I believe.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=417"
+    },
+    {
+      "start": 430.25,
+      "end": 435.53,
+      "text": "But potato marketplace.com seems to be such a popular service that a lot of people want to use it more.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=430"
+    },
+    {
+      "start": 436.01,
+      "end": 444.65,
+      "text": "And, um, suddenly we're, we're seeing, you know, more clients coming in, more clients wanting to use our, uh, little application for one reason or another.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=436"
+    },
+    {
+      "start": 445.61,
+      "end": 449.45,
+      "text": "And now we need 50 requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=445"
+    },
+    {
+      "start": 450.57,
+      "end": 455.53,
+      "text": "That's a huge jump, I know, but, um, let's go with that for now.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=450"
+    },
+    {
+      "start": 455.61,
+      "end": 459.45,
+      "text": "How do I make my application?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=455"
+    },
+    {
+      "start": 460.49,
+      "end": 463.13,
+      "text": "Work for 50 people per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=460"
+    },
+    {
+      "start": 464.17,
+      "end": 469.29,
+      "text": "Okay, so let's start with the requirements of your application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=464"
+    },
+    {
+      "start": 470.17,
+      "end": 486.33,
+      "text": "So, when you are starting to think about scalability, you have to begin from your bottlenecks because scalability is making something bigger, uh, faster, better.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=470"
+    },
+    {
+      "start": 487.05,
+      "end": 497.77,
+      "text": "Well, bigger and faster rather than better, but, uh When scaling, you are trying to address a particular problem that is called bottlenecks.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=487"
+    },
+    {
+      "start": 498.49,
+      "end": 511.69,
+      "text": "And your application that can provide you with enough resources to handle 10 requests per second has some kind of bottleneck that you're trying to resolve.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=498"
+    },
+    {
+      "start": 512.65,
+      "end": 517.69,
+      "text": "When it comes to web scrapers, I know that they use a lot of CPU power.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=512"
+    },
+    {
+      "start": 517.77,
+      "end": 519.61,
+      "text": "So we could start from that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=517"
+    },
+    {
+      "start": 520.01,
+      "end": 522.17,
+      "text": "Let's say that, um.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=520"
+    },
+    {
+      "start": 522.51,
+      "end": 533.71,
+      "text": "I went into my server, I wrote HTOP, which is this application that would show me how much RAM usage there is and how much, uh, CPU usage my applications are using up.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=522"
+    },
+    {
+      "start": 535.71,
+      "end": 539.87,
+      "text": "Let's say I'm noticing that my web scrapers are on the very top of CPU usage.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=535"
+    },
+    {
+      "start": 540.67,
+      "end": 547.63,
+      "text": "And that would be a particularly strong hint for me that something's wrong with the CPU, I guess.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=540"
+    },
+    {
+      "start": 548.35,
+      "end": 552.03,
+      "text": "Or rather than something's wrong with it, maybe it's just not enough, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=548"
+    },
+    {
+      "start": 552.11,
+      "end": 553.31,
+      "text": "Maybe I need a better one.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=552"
+    },
+    {
+      "start": 555.23,
+      "end": 558.37,
+      "text": "Yes. So it depends.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=555"
+    },
+    {
+      "start": 559.33,
+      "end": 560.53,
+      "text": "Well, I have only.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=559"
+    },
+    {
+      "start": 567.81,
+      "end": 576.53,
+      "text": "I can only guess, uh, what your application is doing, but from your words, you scrape the website and then you parse it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=567"
+    },
+    {
+      "start": 577.41,
+      "end": 588.45,
+      "text": "In these two processes, uh, the scraping part should be quite CPU, um, heavy, not heavy.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=577"
+    },
+    {
+      "start": 588.77,
+      "end": 594.53,
+      "text": "How is it? CPU intensive is the, the opposite of CPU intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=588"
+    },
+    {
+      "start": 595.17,
+      "end": 599.89,
+      "text": "It should, uh, be idle, almost when you are scraping your websites.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=595"
+    },
+    {
+      "start": 599.99,
+      "end": 620.79,
+      "text": "Okay, because the scraping process involves you making, uh, HTTP requests, which involves network, and that network, um, takes a lot of time, and those requests take a lot of time, but they do not take a lot of CPU power to initiate or handle those, uh, connections.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=599"
+    },
+    {
+      "start": 621.03,
+      "end": 625.43,
+      "text": "Mm-hmm. So, your scraping part is very easy for the CPU to handle.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=621"
+    },
+    {
+      "start": 625.67,
+      "end": 632.75,
+      "text": "Okay, the only thing that can take a lot of CPU power on your application is the parsing part Okay.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=625"
+    },
+    {
+      "start": 633.07,
+      "end": 637.87,
+      "text": "It is very CPU intensive because you have a lot of data to sift through.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=633"
+    },
+    {
+      "start": 638.27,
+      "end": 654.35,
+      "text": "You have, well, depending on how heavy your potato market.com is, it can contain from a couple of tens of kilobytes of data to all the way to tens of megabytes of data.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=638"
+    },
+    {
+      "start": 654.67,
+      "end": 665.87,
+      "text": "And you have to parse it, understand it, find the particular points in that huge amount of data that you need, and extract it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=654"
+    },
+    {
+      "start": 666.99,
+      "end": 670.43,
+      "text": "Uh, that extraction process is very CPU intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=666"
+    },
+    {
+      "start": 671.07,
+      "end": 682.35,
+      "text": "So, this is the part you are actually scaling for because that is the bottleneck that imposes on you that you have a resource deficiency.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=671"
+    },
+    {
+      "start": 684.03,
+      "end": 685.15,
+      "text": "How do I even?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=684"
+    },
+    {
+      "start": 686.35,
+      "end": 694.67,
+      "text": "Well, I obviously didn't know that, um, scraping was the, um, CPU light part of, of my application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=686"
+    },
+    {
+      "start": 695.39,
+      "end": 700.29,
+      "text": "I guess. In order to understand my bottlenecks, I would also need some kind of monitoring.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=695"
+    },
+    {
+      "start": 700.45,
+      "end": 711.89,
+      "text": "I would need to, um, be able to analyze the parts that are actually, um, heavy, I guess, in my application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=700"
+    },
+    {
+      "start": 712.93,
+      "end": 720.93,
+      "text": "Um, would it be correct to say that before even thinking about scaling, I should be able to monitor my particular application?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=712"
+    },
+    {
+      "start": 722.77,
+      "end": 726.21,
+      "text": "It depends, as, uh, again, because, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=722"
+    },
+    {
+      "start": 726.49,
+      "end": 731.93,
+      "text": "You had a tool that you used to monitor your CPU usage, the HTOP.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=726"
+    },
+    {
+      "start": 732.65,
+      "end": 737.77,
+      "text": "It already, uh, qualifies to be as a monitoring tool.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=732"
+    },
+    {
+      "start": 738.01,
+      "end": 747.29,
+      "text": "It is not a particularly well, uh, chosen tool for this particular case because, uh, you have to do it manually.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=738"
+    },
+    {
+      "start": 747.53,
+      "end": 756.49,
+      "text": "You do not have any notification that would inform you that your CPU load is going to the ceiling.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=747"
+    },
+    {
+      "start": 757.77,
+      "end": 759.29,
+      "text": "Uh, and you have to do it manually.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=757"
+    },
+    {
+      "start": 759.29,
+      "end": 774.97,
+      "text": "So, uh, this manual process detaches you from the real-time situation that might be happening when you are asleep, and, uh, that is not would not be enough if you want to provide a good service for the clients.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=759"
+    },
+    {
+      "start": 776.41,
+      "end": 778.09,
+      "text": "Uh, for that, yes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=776"
+    },
+    {
+      "start": 779.29,
+      "end": 790.41,
+      "text": "For the, for the automated responses, for the automated notifications and alerts, and the morning call that you are so happy to take, uh, would.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=779"
+    },
+    {
+      "start": 791.25,
+      "end": 794.85,
+      "text": "Require additional tools. Any tools that come to your mind?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=791"
+    },
+    {
+      "start": 794.85,
+      "end": 803.17,
+      "text": "Something basic enough that would, uh, suit for like my particular small use case where I'm only getting started.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=794"
+    },
+    {
+      "start": 803.17,
+      "end": 804.37,
+      "text": "I have this little service.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=803"
+    },
+    {
+      "start": 804.37,
+      "end": 807.97,
+      "text": "It's just doing, um, ten requests per second, tops.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=804"
+    },
+    {
+      "start": 808.77,
+      "end": 812.29,
+      "text": "There is a particular specialized tool for that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=808"
+    },
+    {
+      "start": 812.77,
+      "end": 816.29,
+      "text": "It is quite simple to set up and it scrapes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=812"
+    },
+    {
+      "start": 816.53,
+      "end": 821.25,
+      "text": "Well, it again scrapes, but it scrapes the data from your, uh, machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=816"
+    },
+    {
+      "start": 822.17,
+      "end": 832.57,
+      "text": "It handles and monitors your CPU usage, your hard drive disk space, network load, and other system component resources.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=822"
+    },
+    {
+      "start": 833.45,
+      "end": 834.89,
+      "text": "It is called a Prometheus.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=833"
+    },
+    {
+      "start": 836.25,
+      "end": 845.61,
+      "text": "Combined with a node exporter and alert manager, those are all in, in the ecosystem of the Prometheus.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=836"
+    },
+    {
+      "start": 846.41,
+      "end": 852.33,
+      "text": "You can ask the alert manager to send you an email, for example.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=846"
+    },
+    {
+      "start": 852.65,
+      "end": 861.61,
+      "text": "Cool. So that would be enough for your use case, and it scales very well up to the quite a large scale.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=852"
+    },
+    {
+      "start": 861.77,
+      "end": 868.25,
+      "text": "Mm-hmm, um, and we are using it in our production as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=861"
+    },
+    {
+      "start": 868.65,
+      "end": 873.13,
+      "text": "So, it's not just for small applications; it works for big ones as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=868"
+    },
+    {
+      "start": 873.37,
+      "end": 887.77,
+      "text": "Yes. Um, there is a limit of how much data one Prometheus instance can handle, but it can also be federated so that it, uh, could be comprised of multiple servers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=873"
+    },
+    {
+      "start": 888.59,
+      "end": 891.15,
+      "text": "And, uh, that way you can scale even more.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=888"
+    },
+    {
+      "start": 892.75,
+      "end": 899.47,
+      "text": "Um, but your suggestion that, uh, monitoring would be the first thing that you would need before scaling.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=892"
+    },
+    {
+      "start": 899.94,
+      "end": 906.34,
+      "text": "Is a good one, but, uh, not necessarily the requirement for the scaling.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=899"
+    },
+    {
+      "start": 906.74,
+      "end": 927.54,
+      "text": "Because in the first instance, you had only one process, only one machine that you are currently monitoring, which you can do by setting up some monitor on your screen, on your, on your wall in the office, and then react to the changes in the, in the graphs there.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=906"
+    },
+    {
+      "start": 927.7,
+      "end": 930.34,
+      "text": "And HTOP would be enough for that use case.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=927"
+    },
+    {
+      "start": 931.14,
+      "end": 952.54,
+      "text": "But once you start scaling, Meaning that you are putting more resources into this, you might be able to manage all the amount of work and the resource management parts only through automated tools.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=931"
+    },
+    {
+      "start": 952.94,
+      "end": 965.1,
+      "text": "Okay. Well, before we get, um, deep into the monitoring parts of this particular conversation, I want to go back a little bit and I want to think once again about how do we actually scale our application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=952"
+    },
+    {
+      "start": 965.32,
+      "end": 971.64,
+      "text": "In this particular sense, uh, let's say that, okay, we've established that CPU is the bottleneck.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=965"
+    },
+    {
+      "start": 971.64,
+      "end": 978.36,
+      "text": "Um, you would say that the easiest way to scale an application at this point would be to just add a better CPU, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=971"
+    },
+    {
+      "start": 980.2,
+      "end": 984.04,
+      "text": "That would be a very respectable choice.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=980"
+    },
+    {
+      "start": 984.12,
+      "end": 991.08,
+      "text": "Mm-hmm. And there is, it is one of a few couple, a few possible choices.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=984"
+    },
+    {
+      "start": 991.96,
+      "end": 996.92,
+      "text": "Um, the first one being a better CPU means that you can handle.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=991"
+    },
+    {
+      "start": 997.12,
+      "end": 1000.0,
+      "text": "More CPU intensive tasks on the same process.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=997"
+    },
+    {
+      "start": 1001.76,
+      "end": 1020.88,
+      "text": "Um, the other solution would be to spawn more processes, more applications that would divide the work between themselves and would take use of multiple CPU cores or even multiple CPUs on multiple machines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1001"
+    },
+    {
+      "start": 1021.68,
+      "end": 1027.84,
+      "text": "And this concept of whether you scale one resource to be better.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1021"
+    },
+    {
+      "start": 1028.52,
+      "end": 1042.52,
+      "text": "Uh, more capable versus the you have the same resource that is multiplied multiple times is called vertical versus horizontal scaling.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1028"
+    },
+    {
+      "start": 1042.68,
+      "end": 1050.44,
+      "text": "Where vertical is just adding more resources into a machine and horizontal scaling is, um, spawning new processes, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1042"
+    },
+    {
+      "start": 1051.48,
+      "end": 1064.12,
+      "text": "Correct. Okay. So in when you are vertically scaling, you're trying to Do more work on the same resource that is limited to one particular use case.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1051"
+    },
+    {
+      "start": 1064.84,
+      "end": 1072.52,
+      "text": "Um, in this instance, you have a single process that can be single threaded or multi threaded.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1064"
+    },
+    {
+      "start": 1072.84,
+      "end": 1081.96,
+      "text": "So, if you have a single threaded application, you would have to get a better CPU that has a better single threaded performance.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1072"
+    },
+    {
+      "start": 1083.0,
+      "end": 1100.34,
+      "text": "If your application is multi threaded, so in that case, you have an option of getting a better CPU that Handles single threaded loads better so your, uh, thread count does not increase but your capacity of a single thread increases.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1083"
+    },
+    {
+      "start": 1101.3,
+      "end": 1107.86,
+      "text": "Or you get a CPU that has more cores so you can have more threads.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1101"
+    },
+    {
+      "start": 1108.42,
+      "end": 1123.06,
+      "text": "This is still a vertical approach because you have a constraint of one particular process and you give access to more resources to that single.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1108"
+    },
+    {
+      "start": 1123.82,
+      "end": 1134.3,
+      "text": "Process. In the horizont horizontal approach, you would have to make more processes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1123"
+    },
+    {
+      "start": 1134.7,
+      "end": 1151.74,
+      "text": "So, more processes does not necessarily require more CPUs because you can have a single-threaded application that uses a single core, but you can scale the number of applications so that they can make use of multiple cores.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1134"
+    },
+    {
+      "start": 1152.86,
+      "end": 1155.42,
+      "text": "You are scaling the application horizontally.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1152"
+    },
+    {
+      "start": 1156.84,
+      "end": 1159.96,
+      "text": "But you are scaling the machine vertically still.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1156"
+    },
+    {
+      "start": 1160.36,
+      "end": 1163.08,
+      "text": "So you are still confined in a single machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1160"
+    },
+    {
+      "start": 1165.0,
+      "end": 1179.48,
+      "text": "Uh, that concept can go beyond a single machine and go to the multiple machine parts where you have, uh, one application per machine or multiple applications per machine, but you have multiple machines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1165"
+    },
+    {
+      "start": 1180.12,
+      "end": 1186.6,
+      "text": "This is, uh, easier to do in a sense when you.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1180"
+    },
+    {
+      "start": 1187.1,
+      "end": 1199.9,
+      "text": "Need a lot of resources, the horizontal scaling, because you can understand in this day and age that we have physical limitations, how much core.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1187"
+    },
+    {
+      "start": 1200.9,
+      "end": 1203.3,
+      "text": "We can have in a single machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1200"
+    },
+    {
+      "start": 1203.54,
+      "end": 1205.94,
+      "text": "Those Ryzen CPUs sure are expensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1203"
+    },
+    {
+      "start": 1206.5,
+      "end": 1211.06,
+      "text": "Exactly, and there is a limit, hard limit of how many cores we have.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1206"
+    },
+    {
+      "start": 1212.02,
+      "end": 1231.62,
+      "text": "So, uh, when you have a simple application and you have very small loads that you want to scale, it makes sense to scale your virtual CPU that has one to two cores up to four, eight, sixteen, thirty-two.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1212"
+    },
+    {
+      "start": 1232.16,
+      "end": 1237.04,
+      "text": "64 cores would still make sense economically for you.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1232"
+    },
+    {
+      "start": 1237.2,
+      "end": 1242.56,
+      "text": "That's assuming I'm not, um, I'm running my service on a VPS or something.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1237"
+    },
+    {
+      "start": 1243.04,
+      "end": 1260.32,
+      "text": "Yes. Uh, if you put your service on a hardware service, so you would have to balance the change of the service with, uh, how many benefits you get from that new server because the setup fees is a thing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1243"
+    },
+    {
+      "start": 1261.36,
+      "end": 1264.16,
+      "text": "And the server cost is a bit higher.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1261"
+    },
+    {
+      "start": 1264.62,
+      "end": 1271.5,
+      "text": "For hardware servers. Now, when it comes to scalability, it's definitely about, about a, um, price to time ratio.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1264"
+    },
+    {
+      "start": 1272.06,
+      "end": 1278.7,
+      "text": "You always have to consider, um, how much money is it going to cost you to scale your particular service because nothing is free really.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1272"
+    },
+    {
+      "start": 1279.34,
+      "end": 1295.9,
+      "text": "Um, that is, uh, the reason why I said that when you have low initial requirements and you are scaling to a moderate level, well at least in the scope of one service or one machine, it makes sense that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1279"
+    },
+    {
+      "start": 1296.4,
+      "end": 1310.48,
+      "text": "Putting more money into a scaling one machine vertically makes more sense rather than you having to redesign your application to be able to handle the horizontal loads.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1296"
+    },
+    {
+      "start": 1310.48,
+      "end": 1311.6,
+      "text": "It's a lot of work, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1310"
+    },
+    {
+      "start": 1311.68,
+      "end": 1328.4,
+      "text": "It is a lot of work, and that work, uh, comes from the developers whose time is usually much more expensive than a monthly bill difference between a two core CPU, virtual CPU machine, and 32 core CPU.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1311"
+    },
+    {
+      "start": 1329.1,
+      "end": 1339.9,
+      "text": "Right. Um, how much, how many more requests do you think we would get from a better CPU for this particular, uh, imaginary application of ours?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1329"
+    },
+    {
+      "start": 1340.7,
+      "end": 1358.86,
+      "text": "Um, in this case, when we have a parsing task that is the CPU bottleneck, I would, I would guess that we can scale linearly with the amount of cores that we have.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1340"
+    },
+    {
+      "start": 1360.34,
+      "end": 1367.46,
+      "text": "You mentioned that we can also have single threaded applications for our, um, parsing, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1360"
+    },
+    {
+      "start": 1370.98,
+      "end": 1376.58,
+      "text": "So I can just, uh, basically tell my single threaded application to run on one CPU core, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1370"
+    },
+    {
+      "start": 1378.18,
+      "end": 1379.54,
+      "text": "You have no other choice.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1378"
+    },
+    {
+      "start": 1379.7,
+      "end": 1391.54,
+      "text": "Okay. Um, how do I tell my server to route my requests to one of those particular applications?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1379"
+    },
+    {
+      "start": 1391.98,
+      "end": 1398.94,
+      "text": "Because usually, right, the default is that, let's say I'm very new into like web application development, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1391"
+    },
+    {
+      "start": 1399.66,
+      "end": 1404.22,
+      "text": "I spawn a new application that's just listening on port 8000, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1399"
+    },
+    {
+      "start": 1404.78,
+      "end": 1415.98,
+      "text": "I go to my router and I create something called port forwarding, which means that any traffic that comes through port 80 is going to be routed to my particular server at port 8000.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1404"
+    },
+    {
+      "start": 1416.54,
+      "end": 1423.02,
+      "text": "So that's just one, you know, little, uh, route of how the internet can reach my particular service.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1416"
+    },
+    {
+      "start": 1423.8,
+      "end": 1436.76,
+      "text": "How do I make it so that, um, my requests from the outside would be able to reach any one of those like server instances, um, application instances?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1423"
+    },
+    {
+      "start": 1436.84,
+      "end": 1442.12,
+      "text": "I bet. So you are talking about the horizontal scaling already, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1436"
+    },
+    {
+      "start": 1442.2,
+      "end": 1447.16,
+      "text": "Mm-hmm. Because we already went there, so we might as well, you know, get that out of the way.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1442"
+    },
+    {
+      "start": 1447.16,
+      "end": 1454.2,
+      "text": "And sure. So when you are horizontally scaling, you have multiple processes, and those processes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1447"
+    },
+    {
+      "start": 1455.64,
+      "end": 1463.64,
+      "text": "If we assume that those processes are HTTP servers as well, uh, they it's the same application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1455"
+    },
+    {
+      "start": 1463.64,
+      "end": 1464.6,
+      "text": "It's the same application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1463"
+    },
+    {
+      "start": 1464.6,
+      "end": 1480.36,
+      "text": "Okay, so they receive the requests through a single port on that machine, because, uh, the operation systems, operating systems, those limit the applications' access, uh, to them.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1464"
+    },
+    {
+      "start": 1480.84,
+      "end": 1488.52,
+      "text": "They require that the applications have only a single or more one or more ports open, and, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1480"
+    },
+    {
+      "start": 1489.0,
+      "end": 1491.48,
+      "text": "The request has to reach that port.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1489"
+    },
+    {
+      "start": 1491.96,
+      "end": 1495.48,
+      "text": "So that port is limited to one single application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1491"
+    },
+    {
+      "start": 1496.52,
+      "end": 1499.4,
+      "text": "It is exclusive. And, uh",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1496"
+    },
+    {
+      "start": 1500.29,
+      "end": 1505.41,
+      "text": "You said that you have a router that points to that particular port on your machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1500"
+    },
+    {
+      "start": 1505.97,
+      "end": 1511.89,
+      "text": "So, that application which listens on that port receives that that request.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1505"
+    },
+    {
+      "start": 1512.21,
+      "end": 1519.33,
+      "text": "And you have if you have multiple applications, they have to use different ports to work.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1512"
+    },
+    {
+      "start": 1519.89,
+      "end": 1525.73,
+      "text": "Otherwise, the, the operating system does not allow them to, to use the port.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1519"
+    },
+    {
+      "start": 1528.93,
+      "end": 1531.91,
+      "text": "There are Two different approaches here.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1528"
+    },
+    {
+      "start": 1532.71,
+      "end": 1551.11,
+      "text": "The first one, and the easier one, at least at in the beginning, is to have someone who listens on a single port but, uh, is capable of routing those requests to other ports.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1532"
+    },
+    {
+      "start": 1552.07,
+      "end": 1558.15,
+      "text": "Those applications are called load balancers, and one of them is called HAProxy.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1552"
+    },
+    {
+      "start": 1558.95,
+      "end": 1563.03,
+      "text": "So it listens on that same 8000 port.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1558"
+    },
+    {
+      "start": 1564.11,
+      "end": 1573.63,
+      "text": "Takes the request and it knows, uh, what ports are available for it and what ports the services are running on.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1564"
+    },
+    {
+      "start": 1573.63,
+      "end": 1589.55,
+      "text": "Yes, okay, yes, which ports the services are running and then routes that request to that particular port in, in a round robin or a randomized, uh, way.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1573"
+    },
+    {
+      "start": 1589.71,
+      "end": 1596.19,
+      "text": "So, round robin is, uh, you go one by one and then start from the beginning again.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1589"
+    },
+    {
+      "start": 1596.19,
+      "end": 1603.73,
+      "text": "Okay. Just to make sure, uh, my traffic would go to the router, first of all.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1596"
+    },
+    {
+      "start": 1604.21,
+      "end": 1611.65,
+      "text": "Then the router would redirect all of the traffic to HAProxy, for example.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1604"
+    },
+    {
+      "start": 1612.53,
+      "end": 1617.81,
+      "text": "Uh, and HAProxy would just route the traffic to one of my applications, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1612"
+    },
+    {
+      "start": 1618.13,
+      "end": 1619.97,
+      "text": "Yes, it would distribute the load.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1618"
+    },
+    {
+      "start": 1620.29,
+      "end": 1627.09,
+      "text": "Okay. And the application HAProxy would understand that it needs to route the responses back to the client.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1620"
+    },
+    {
+      "start": 1627.65,
+      "end": 1642.69,
+      "text": "Yes, because, uh, the connection that comes through the router to the application directly is still open and the router knows how to return the response and the same is applicable to the HTTP proxy as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1627"
+    },
+    {
+      "start": 1643.25,
+      "end": 1651.25,
+      "text": "So, I think that this particular change in how we're like running our application, it's not just one application now, it's 10.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1643"
+    },
+    {
+      "start": 1651.41,
+      "end": 1655.73,
+      "text": "This should be like a huge jump in how many requests per second we can handle, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1651"
+    },
+    {
+      "start": 1656.05,
+      "end": 1661.91,
+      "text": "Not, not linear any linear anymore, uh, it's probably going to be, uh Times 10?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1656"
+    },
+    {
+      "start": 1662.07,
+      "end": 1663.19,
+      "text": "Would that be realistic?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1662"
+    },
+    {
+      "start": 1663.91,
+      "end": 1668.07,
+      "text": "Um, it would have to be linear.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1663"
+    },
+    {
+      "start": 1668.55,
+      "end": 1676.31,
+      "text": "Well, it is definitely not times 10 because I do not ha do not know how many applications you are going to run additionally.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1668"
+    },
+    {
+      "start": 1676.47,
+      "end": 1679.59,
+      "text": "So let's say we just went from one application to 10.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1676"
+    },
+    {
+      "start": 1679.99,
+      "end": 1687.67,
+      "text": "Yes. So if the scaling is linear, you should expect a 10x improvement.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1679"
+    },
+    {
+      "start": 1688.87,
+      "end": 1711.09,
+      "text": "It, uh, it all boils down to the bottleneck that you're Currently solving, and the CPU and the parsing in particular usually tends to very easily scale linearly with the amount of resources available on the CPU.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1688"
+    },
+    {
+      "start": 1711.33,
+      "end": 1719.89,
+      "text": "If you increased the CPU capability by 10 times, it is likely that you're going to see a 10 times improvement as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1711"
+    },
+    {
+      "start": 1720.13,
+      "end": 1728.37,
+      "text": "Okay, so, this for most use cases, this like little jump in how many requests per second we can handle would already be enough.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1720"
+    },
+    {
+      "start": 1728.49,
+      "end": 1730.81,
+      "text": "for a lot of applications out there.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1728"
+    },
+    {
+      "start": 1730.97,
+      "end": 1737.37,
+      "text": "If I was developing a web scraper today, um, going from 10 to 100 is huge, really.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1730"
+    },
+    {
+      "start": 1738.41,
+      "end": 1740.89,
+      "text": "Um, but I want to go even further.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1738"
+    },
+    {
+      "start": 1741.21,
+      "end": 1753.29,
+      "text": "Um, is it even possible without like simply, um, just running more applications or, or is that like the best we can do as far as like scalability goes?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1741"
+    },
+    {
+      "start": 1754.65,
+      "end": 1771.73,
+      "text": "This approach can be scaled even more because, uh Well, we have to start, uh, in, uh, this current state where we have one single machine which can, uh, house 10 of your applications.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1754"
+    },
+    {
+      "start": 1772.05,
+      "end": 1777.89,
+      "text": "Let's say that you have 10 B cores and you have all the, uh, CPU used by the parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1772"
+    },
+    {
+      "start": 1778.61,
+      "end": 1787.49,
+      "text": "And you have a router that points to that single machine that contains the load balancer which distributes the load to those 10 applications.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1778"
+    },
+    {
+      "start": 1787.57,
+      "end": 1790.93,
+      "text": "What if we had a load balancer before even that machine that?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1787"
+    },
+    {
+      "start": 1791.17,
+      "end": 1793.97,
+      "text": "Distribute the traffic to different machines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1791"
+    },
+    {
+      "start": 1793.97,
+      "end": 1799.81,
+      "text": "Exactly. Which would then have load balancers inside those machines that would distribute the traffic, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1793"
+    },
+    {
+      "start": 1799.93,
+      "end": 1802.01,
+      "text": "Into various applications running on one.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1799"
+    },
+    {
+      "start": 1802.01,
+      "end": 1808.01,
+      "text": "Now you're thinking. Now that's the, the big meat of the scalability, I suppose.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1802"
+    },
+    {
+      "start": 1808.01,
+      "end": 1810.01,
+      "text": "That's where the whole thing is at.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1808"
+    },
+    {
+      "start": 1810.25,
+      "end": 1821.53,
+      "text": "It's that like we can use this particular strategy as much as we want, really, or as for as long as we have the resources to do it, we can just basically keep scaling that way.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1810"
+    },
+    {
+      "start": 1821.53,
+      "end": 1828.33,
+      "text": "Exactly. And that particular point that you made, as long as we have enough resources, stands.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1821"
+    },
+    {
+      "start": 1828.49,
+      "end": 1832.49,
+      "text": "Because currently we had a bottleneck in CPU power, mm-hmm.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1828"
+    },
+    {
+      "start": 1832.93,
+      "end": 1845.33,
+      "text": "And scaling the CPU count and application count, and then scaling the machines, their count, it, it also scales linearly, uh, the performance gains.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1832"
+    },
+    {
+      "start": 1846.29,
+      "end": 1854.45,
+      "text": "But, uh, now we have to start thinking about the other components of, uh, our resources that we have.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1846"
+    },
+    {
+      "start": 1854.85,
+      "end": 1871.33,
+      "text": "Because we only talked about the CPU, but we have other resources like hard disk drive space, the amount of read and writes it can contain, the Uh, memory constraints and the network throughput.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1854"
+    },
+    {
+      "start": 1873.41,
+      "end": 1880.69,
+      "text": "The most realistic scenario right now sounds like network throughput, uh, for our particular application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1873"
+    },
+    {
+      "start": 1880.85,
+      "end": 1885.81,
+      "text": "It most likely is going to be the next bottleneck.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1880"
+    },
+    {
+      "start": 1886.05,
+      "end": 1900.69,
+      "text": "So, when we are starting to scale those multiple machines, uh, each of those machines contains a load balancer, so we can be sure that we have enough resources, um, to handle the requests that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1886"
+    },
+    {
+      "start": 1901.09,
+      "end": 1901.97,
+      "text": "Come to that machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1901"
+    },
+    {
+      "start": 1902.85,
+      "end": 1915.41,
+      "text": "Once we have an additional load balancer before multiple machines instead of applications, we now have to look at that load balancer's resources.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1902"
+    },
+    {
+      "start": 1915.73,
+      "end": 1931.41,
+      "text": "So if we take that the request processing has very low CPU requirements, it is possible that, uh, one load balancer is capable of.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1915"
+    },
+    {
+      "start": 1931.81,
+      "end": 1941.25,
+      "text": "Managing a lot of machines from the CPU standpoint, but the network, uh, use can be limited.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1931"
+    },
+    {
+      "start": 1942.21,
+      "end": 1972.99,
+      "text": "The bottleneck is is going to be there because, well, at the beginning we established that your potato market dot com is going to have some data that you have to scrape, and it can range from couple of kilobytes to tens of megabytes, and that's Is enough when you scale enough of, uh, your scraping operations per second to",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1942"
+    },
+    {
+      "start": 1972.99,
+      "end": 1977.39,
+      "text": "saturate a network interface on that load balancer server.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1972"
+    },
+    {
+      "start": 1978.11,
+      "end": 1986.51,
+      "text": "Not necessarily the machine that houses your applications, because 100 requests per second is not really a lot.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1978"
+    },
+    {
+      "start": 1986.99,
+      "end": 2001.49,
+      "text": "And 100 requests per second, and if you have, uh, one megabyte per scrape, And if we assume that one scrape takes one second, you are looking at 100 megabytes per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=1986"
+    },
+    {
+      "start": 2001.65,
+      "end": 2003.65,
+      "text": "Yeah, but that's the thing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2001"
+    },
+    {
+      "start": 2003.65,
+      "end": 2011.65,
+      "text": "A lot of, um, well, at the very least here in Lithuania, a lot of the standard internet connections are 100 MB per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2003"
+    },
+    {
+      "start": 2012.13,
+      "end": 2015.57,
+      "text": "Yeah, if you are talking, and that's megabits, not megabytes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2012"
+    },
+    {
+      "start": 2015.57,
+      "end": 2018.05,
+      "text": "So we would probably already cap that out.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2015"
+    },
+    {
+      "start": 2018.45,
+      "end": 2028.37,
+      "text": "Um, exactly, exactly. So you are, you are now thinking correctly about your resources and your, uh, requirements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2018"
+    },
+    {
+      "start": 2028.95,
+      "end": 2033.91,
+      "text": "You have multiple bottlenecks ever present in your system design.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2028"
+    },
+    {
+      "start": 2034.55,
+      "end": 2041.35,
+      "text": "So, uh, the CPU is usually the application that is very heavily processing something.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2034"
+    },
+    {
+      "start": 2041.67,
+      "end": 2045.83,
+      "text": "You have, uh, input and output requirements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2041"
+    },
+    {
+      "start": 2046.07,
+      "end": 2055.59,
+      "text": "Uh, your network is going to be the main link that connects your devices and your applications with everything else.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2046"
+    },
+    {
+      "start": 2055.83,
+      "end": 2059.43,
+      "text": "Your internal network capacity could be much higher.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2055"
+    },
+    {
+      "start": 2059.99,
+      "end": 2064.71,
+      "text": "Than what you have, uh, when connecting to the external internet.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2059"
+    },
+    {
+      "start": 2065.11,
+      "end": 2089.03,
+      "text": "So, for this, ex for the example right now, if you had a 100 megabit download and upload to the external network, your router internally should still be able to process one gigabit, mm-hmm, and in some cases, maybe even 10 gigabit.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2065"
+    },
+    {
+      "start": 2089.99,
+      "end": 2098.63,
+      "text": "Well, not necessarily, but, uh, usually our, uh, routers in this day and age, uh, are strong enough for one gigabit.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2089"
+    },
+    {
+      "start": 2098.87,
+      "end": 2099.75,
+      "text": "That's not necessary.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2098"
+    },
+    {
+      "start": 2100.56,
+      "end": 2131.2,
+      "text": "That is not necessarily true, but your internal network where you can have multiple machines, and if you had one machine capable of 100 megabits each machine, and we have an external link of 100 megabits, so you would have a match of your resources between your, uh, available resources and what you have, uh, available on your machine.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2100"
+    },
+    {
+      "start": 2131.5,
+      "end": 2135.26,
+      "text": "So you have a bottleneck in both places that are matched.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2131"
+    },
+    {
+      "start": 2135.74,
+      "end": 2142.06,
+      "text": "If you wanted to scale any of those, you would have to scale the other part as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2135"
+    },
+    {
+      "start": 2142.62,
+      "end": 2146.78,
+      "text": "Okay. So 100 requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2142"
+    },
+    {
+      "start": 2147.1,
+      "end": 2149.34,
+      "text": "I had a hundred megabit connection.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2147"
+    },
+    {
+      "start": 2149.98,
+      "end": 2152.38,
+      "text": "Gonna probably need a better one at this point.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2149"
+    },
+    {
+      "start": 2152.62,
+      "end": 2156.86,
+      "text": "Yes. So, this is again, this is scaling vertically.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2152"
+    },
+    {
+      "start": 2156.94,
+      "end": 2162.3,
+      "text": "Mm-hmm. You have to have enough resources in one of your points.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2156"
+    },
+    {
+      "start": 2163.0,
+      "end": 2164.84,
+      "text": "For it to handle the load.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2163"
+    },
+    {
+      "start": 2165.96,
+      "end": 2169.4,
+      "text": "How do you horizontally scale a network connection?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2165"
+    },
+    {
+      "start": 2170.52,
+      "end": 2171.8,
+      "text": "You get more lines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2170"
+    },
+    {
+      "start": 2172.52,
+      "end": 2173.24,
+      "text": "How would that work?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2172"
+    },
+    {
+      "start": 2174.92,
+      "end": 2190.76,
+      "text": "Uh, if you're talking residential, that means your house internet, you can ask for the provider to get you multiple lines, or you can ask for multiple providers to provide you lines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2174"
+    },
+    {
+      "start": 2191.8,
+      "end": 2204.72,
+      "text": "And then, uh Each of those lines would go into their separate router or a router that is capable of managing multiple incoming external networks.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2191"
+    },
+    {
+      "start": 2205.12,
+      "end": 2208.64,
+      "text": "Those are more expensive than getting more multiple routers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2205"
+    },
+    {
+      "start": 2210.0,
+      "end": 2213.52,
+      "text": "And those then would route to your machines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2210"
+    },
+    {
+      "start": 2213.92,
+      "end": 2225.6,
+      "text": "But I can anticipate your next question, which is so, how would the clients reach your machines through multiple lines?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2213"
+    },
+    {
+      "start": 2225.6,
+      "end": 2227.28,
+      "text": "Because each of those lines.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2225"
+    },
+    {
+      "start": 2228.16,
+      "end": 2230.08,
+      "text": "Would have a different IP address?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2228"
+    },
+    {
+      "start": 2230.96,
+      "end": 2234.72,
+      "text": "I am going to guess the answer is somehow related to DNS.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2230"
+    },
+    {
+      "start": 2236.32,
+      "end": 2240.24,
+      "text": "It would be related to DNS and/or load balancing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2236"
+    },
+    {
+      "start": 2240.64,
+      "end": 2252.0,
+      "text": "So, internet and all of those services on the internet is basically a very large, load balanced network.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2240"
+    },
+    {
+      "start": 2252.56,
+      "end": 2259.92,
+      "text": "So, each of the entry points anywhere is likely to have something underneath it, mm-hmm.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2252"
+    },
+    {
+      "start": 2260.42,
+      "end": 2266.98,
+      "text": "And, uh, in this particular case, we can use something, uh, called DNS.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2260"
+    },
+    {
+      "start": 2267.94,
+      "end": 2281.94,
+      "text": "Um, I'm sure you know what DNS stands for, Domain Name Service, uh, which, um, resolves your host name into a single or multiple IP addresses.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2267"
+    },
+    {
+      "start": 2282.74,
+      "end": 2291.78,
+      "text": "So, using those DNS addresses, uh, services, you can use it as a kind of load balancer.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2282"
+    },
+    {
+      "start": 2293.38,
+      "end": 2306.82,
+      "text": "Uh, DNS load balancing makes sure that a client, when it connects to a hostname, gets a an IP address to use.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2293"
+    },
+    {
+      "start": 2307.22,
+      "end": 2317.38,
+      "text": "So the client chooses which, which IP address it uses, or the DNS sends him a single IP address from the multiple that is available.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2307"
+    },
+    {
+      "start": 2318.9,
+      "end": 2322.98,
+      "text": "An alternative would be to use a load balancer.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2318"
+    },
+    {
+      "start": 2323.32,
+      "end": 2337.4,
+      "text": "That is outside of your residential area, outside of your providers, and then it would load balance it to your lines like your router does to your applications.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2323"
+    },
+    {
+      "start": 2338.2,
+      "end": 2343.0,
+      "text": "And for example, Cloudflare provides such a service.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2338"
+    },
+    {
+      "start": 2343.32,
+      "end": 2355.24,
+      "text": "Okay. So you can point, uh, you could have a single hostname, and Cloudflare would have your lines separate.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2343"
+    },
+    {
+      "start": 2355.92,
+      "end": 2385.12,
+      "text": "Just like HAProxy does for your applications, and then the request would be routed to your applications through that network of your load balancer in Cloudflare, through those multiple lines, each of those having their own router, which load balances to the your single machine, which has another load balancer, which then points to the applications.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2355"
+    },
+    {
+      "start": 2386.96,
+      "end": 2389.84,
+      "text": "Right, and that approach.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2386"
+    },
+    {
+      "start": 2390.6,
+      "end": 2393.0,
+      "text": "Is applicable all the way to the top.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2390"
+    },
+    {
+      "start": 2393.72,
+      "end": 2399.72,
+      "text": "Well, Cloudflare, um, load balancers are usually enough of.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2393"
+    },
+    {
+      "start": 2399.79,
+      "end": 2416.59,
+      "text": "The layer stacking for most of the use cases, because through that, uh, cloud provider provided, uh, load balancing solutions, you can use hundreds of gigabytes per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2399"
+    },
+    {
+      "start": 2416.99,
+      "end": 2424.43,
+      "text": "I would suppose, given enough money for them, but, uh, the solution is always some kind of load balancing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2416"
+    },
+    {
+      "start": 2424.59,
+      "end": 2433.39,
+      "text": "It's just that while you've been telling me this, you know, whole approach, I've been thinking that this is a really good experiment for people wanting to get into multi-cloud solutions.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2424"
+    },
+    {
+      "start": 2434.27,
+      "end": 2445.47,
+      "text": "If you ever wanted to, you know, uh, make a multi-cloud or learn how multi-cloud solutions are managed, really, maybe you should get yourself a cheap internet connection at home and, uh, see.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2434"
+    },
+    {
+      "start": 2445.55,
+      "end": 2447.47,
+      "text": "Yes, that is very, very good.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2445"
+    },
+    {
+      "start": 2448.91,
+      "end": 2450.11,
+      "text": "Right, that's a good idea.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2448"
+    },
+    {
+      "start": 2451.23,
+      "end": 2465.95,
+      "text": "And but I would have to backtrack a little bit and, uh, put a disclaimer here, mm-hmm, because this approach of multiple low balancing solutions, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2451"
+    },
+    {
+      "start": 2466.79,
+      "end": 2487.03,
+      "text": "Is for us to scale a particular bottleneck, which is a network capacity, which is, uh, possibility to route to multiple points underneath the, the load balancer, and we can use it only because we have a pretty simple application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2466"
+    },
+    {
+      "start": 2487.59,
+      "end": 2491.19,
+      "text": "Okay. It only requires an incoming signal.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2487"
+    },
+    {
+      "start": 2492.07,
+      "end": 2497.51,
+      "text": "It does whatever it has to do, meaning scrape and parse, and then returns the data.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2492"
+    },
+    {
+      "start": 2498.21,
+      "end": 2500.21,
+      "text": "Through those links back to the client.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2498"
+    },
+    {
+      "start": 2500.85,
+      "end": 2504.21,
+      "text": "Would you say it's time to make our application a little bit more difficult?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2500"
+    },
+    {
+      "start": 2506.05,
+      "end": 2514.69,
+      "text": "It could be possible to make sure that your scaling efforts are more efficient.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2506"
+    },
+    {
+      "start": 2514.85,
+      "end": 2523.49,
+      "text": "Mm-hmm. So, in this particular case, as I said, we have two very different processes that have different CPU requirements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2514"
+    },
+    {
+      "start": 2524.13,
+      "end": 2528.93,
+      "text": "Well, in this case, we can add the network requirements as well, mm-hmm.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2524"
+    },
+    {
+      "start": 2529.17,
+      "end": 2533.97,
+      "text": "Because we started talking about that, we have scraping and we have parsing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2529"
+    },
+    {
+      "start": 2534.13,
+      "end": 2537.73,
+      "text": "Scraping is CPU light and network intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2534"
+    },
+    {
+      "start": 2538.77,
+      "end": 2549.17,
+      "text": "On the other hand, parsing is CPU intensive and usually not very network intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2538"
+    },
+    {
+      "start": 2549.17,
+      "end": 2560.21,
+      "text": "But as long as we have those right next to each other, we can ignore network requirements for the parser for the time being, and.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2549"
+    },
+    {
+      "start": 2561.03,
+      "end": 2566.87,
+      "text": "It only matters that we have a CPU-heavy task and CPU-light task.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2561"
+    },
+    {
+      "start": 2567.43,
+      "end": 2587.19,
+      "text": "So, if we separated those two parts, we could look at requiring only a small number of scrapers and a lot of number of parsers to satisfy our needs.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2567"
+    },
+    {
+      "start": 2587.59,
+      "end": 2606.41,
+      "text": "Mm-hmm. Because, uh, if we were to separate those two parts, the scraping part The application, it could possibly handle much more requests per second than it does when combined with parsing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2587"
+    },
+    {
+      "start": 2607.21,
+      "end": 2611.53,
+      "text": "So the point is that, um, parsers are very CPU intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2607"
+    },
+    {
+      "start": 2611.85,
+      "end": 2622.89,
+      "text": "They can only handle what one particular instance of that application can only handle 10 HTML files or 10 HTML inputs per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2611"
+    },
+    {
+      "start": 2623.05,
+      "end": 2627.77,
+      "text": "Yes. It makes sense to split them because.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2623"
+    },
+    {
+      "start": 2627.97,
+      "end": 2632.37,
+      "text": "You can then horizontally scale, uh, the parsers, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2627"
+    },
+    {
+      "start": 2632.93,
+      "end": 2641.73,
+      "text": "And then, you know, one scraper that can handle 100 requests per second can just split its work, uh, to the parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2632"
+    },
+    {
+      "start": 2642.93,
+      "end": 2663.27,
+      "text": "Yes. So we have so by doing this, we observe our bottleneck and then scale the bottleneck to handle more requests per second and, uh If we are to split those two parts, we have two different bottlenecks.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2642"
+    },
+    {
+      "start": 2664.95,
+      "end": 2670.71,
+      "text": "The scraper and parser together have a bottleneck in the parsing part, which is 10 requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2664"
+    },
+    {
+      "start": 2671.35,
+      "end": 2687.75,
+      "text": "If we separate them, we have a parser that still does 10 requests per second, and we have a scraping part that currently has no such limit of CPU requests, CPU power.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2671"
+    },
+    {
+      "start": 2688.95,
+      "end": 2699.67,
+      "text": "And as we talked, that handling HTTP requests is CPU light, we can cram a lot of requests through that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2688"
+    },
+    {
+      "start": 2700.07,
+      "end": 2701.91,
+      "text": "One single scraper instance.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2700"
+    },
+    {
+      "start": 2702.55,
+      "end": 2713.91,
+      "text": "So, for example, it would not be an exaggeration, as you said, to handle hundred requests, hundred requests per second through the scraper.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2702"
+    },
+    {
+      "start": 2714.31,
+      "end": 2731.27,
+      "text": "So, you would be able to have one scraper and 10 instances of parsers doing the same, um, job, just like if you had 10 instances of the combined effort.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2714"
+    },
+    {
+      "start": 2731.35,
+      "end": 2737.29,
+      "text": "But you would not require To have those additional nine scraper instances.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2731"
+    },
+    {
+      "start": 2737.93,
+      "end": 2746.01,
+      "text": "So, this is more about, um, utilizing your resources rather than scaling the application, or at the very least, that's what it sounds to me.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2737"
+    },
+    {
+      "start": 2746.25,
+      "end": 2764.01,
+      "text": "Yes, because, uh, once you're getting to the much larger scale, well, at least at the scale where you are starting to get, uh, price conscious and your economics start to matter a lot more, you are looking into optimizing your processes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2746"
+    },
+    {
+      "start": 2764.89,
+      "end": 2775.59,
+      "text": "And this optimization, where you Scale only the particular bottleneck to match your requirements is the more efficient approach.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2764"
+    },
+    {
+      "start": 2776.63,
+      "end": 2790.63,
+      "text": "Okay. One question that I've had, uh, while you were explaining this thing, uh, this concept, was that how are these, uh, separated, well, now separated parts going to communicate?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2776"
+    },
+    {
+      "start": 2791.91,
+      "end": 2797.67,
+      "text": "Um, you know, are they also going to do this just like HTTP requests and responses?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2791"
+    },
+    {
+      "start": 2798.31,
+      "end": 2802.47,
+      "text": "Um, but, you know, if that was the case, then suddenly you're just...",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2798"
+    },
+    {
+      "start": 2805.27,
+      "end": 2810.23,
+      "text": "All I'm thinking is that, um, the communication is also going to be a CPU-intensive part, or it could be.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2805"
+    },
+    {
+      "start": 2810.47,
+      "end": 2815.19,
+      "text": "Um, the communication is not CPU-intensive.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2810"
+    },
+    {
+      "start": 2815.43,
+      "end": 2826.31,
+      "text": "If we were to compare the load balancing, which only does the, the communication part, it can handle thousands and tens of thousands of requests per second.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2815"
+    },
+    {
+      "start": 2827.43,
+      "end": 2830.07,
+      "text": "So internal communication is not the issue here.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2827"
+    },
+    {
+      "start": 2831.11,
+      "end": 2831.99,
+      "text": "Uh, it is not.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2831"
+    },
+    {
+      "start": 2832.87,
+      "end": 2843.67,
+      "text": "Going to provide enough of a communication and CPU overhead for us to bother, uh, including into our calculations.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2832"
+    },
+    {
+      "start": 2844.47,
+      "end": 2859.35,
+      "text": "What is going to pose a bigger problem is that at first we had a single application, and now we have two applications that have to communicate between themselves.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2844"
+    },
+    {
+      "start": 2859.75,
+      "end": 2865.51,
+      "text": "So, this is a difference between a monolith and a multi service.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2859"
+    },
+    {
+      "start": 2866.13,
+      "end": 2874.85,
+      "text": "Approach and those two approaches have very different, uh, advantages and disadvantages.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2866"
+    },
+    {
+      "start": 2876.53,
+      "end": 2897.49,
+      "text": "This, uh, splitting of, uh, your monolith should not be taken lightly because by introducing a multi service, uh, architecture, yes, of course, you have the ability to deploy, uh, test, uh, scale.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2876"
+    },
+    {
+      "start": 2898.79,
+      "end": 2904.23,
+      "text": "And develop your applications and microservices separately from each other.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2898"
+    },
+    {
+      "start": 2904.95,
+      "end": 2923.35,
+      "text": "But you have to start thinking about communication between the services, how you are going to manage the state between them, because at first, monolith can have a singular state in the memory, and now you have different states between the microservices.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2904"
+    },
+    {
+      "start": 2924.07,
+      "end": 2929.35,
+      "text": "You have to think about deploying them, about versioning, about, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2924"
+    },
+    {
+      "start": 2931.01,
+      "end": 2940.05,
+      "text": "Uh, having multiple services where it has been one only.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2931"
+    },
+    {
+      "start": 2941.49,
+      "end": 2952.61,
+      "text": "But, uh, the, uh, advantages are also heavily skewed into microservices once you reach a, a particular scale.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2941"
+    },
+    {
+      "start": 2952.77,
+      "end": 2962.87,
+      "text": "We're in when it comes to scalability, we're optimizing for resource consumption usually when we are splitting services into like Micro microservices, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2952"
+    },
+    {
+      "start": 2963.43,
+      "end": 2978.39,
+      "text": "Yes, because, uh, additionally, when you're, when you have a monolithic approach, it is, uh, quite simple for us to talk on, uh, in the sense when we have only two parts.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2963"
+    },
+    {
+      "start": 2978.47,
+      "end": 2984.95,
+      "text": "Mm-hmm. But, uh, with time, it is very likely that your application is going to grow in feature set.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2978"
+    },
+    {
+      "start": 2985.51,
+      "end": 2993.59,
+      "text": "So, instead of two parts, you're going to, th to have three, five, ten, twenty parts that do different things, have different resource.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2985"
+    },
+    {
+      "start": 2994.05,
+      "end": 2998.13,
+      "text": "Requirements and different different scaling, uh, requirements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2994"
+    },
+    {
+      "start": 2998.21,
+      "end": 2999.65,
+      "text": "Is that how you should always look?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2998"
+    },
+    {
+      "start": 2999.74,
+      "end": 3006.3,
+      "text": "Microservices, like, uh, basically, the only thing that you should be thinking about is, um, resource consumption.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=2999"
+    },
+    {
+      "start": 3006.46,
+      "end": 3010.62,
+      "text": "That you're always just scaling or optimizing for bottlenecks.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3006"
+    },
+    {
+      "start": 3012.06,
+      "end": 3028.62,
+      "text": "So, in the very beginning, I said that there are couple of, uh, guidelines, splits that we have to look at.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3012"
+    },
+    {
+      "start": 3028.94,
+      "end": 3031.18,
+      "text": "The first one is being your infrastructure.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3028"
+    },
+    {
+      "start": 3031.82,
+      "end": 3036.3,
+      "text": "And this resources allocation is the infrastructure part.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3031"
+    },
+    {
+      "start": 3038.14,
+      "end": 3040.06,
+      "text": "The other is the software part.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3038"
+    },
+    {
+      "start": 3040.86,
+      "end": 3052.7,
+      "text": "And managing software is also a part of the discussion between which is better the microservices or the monolith.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3040"
+    },
+    {
+      "start": 3054.7,
+      "end": 3061.58,
+      "text": "Uh, in this case, the bigger the monolith, the bigger.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3054"
+    },
+    {
+      "start": 3062.2,
+      "end": 3066.76,
+      "text": "The coupling of the software parts inside it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3062"
+    },
+    {
+      "start": 3067.56,
+      "end": 3075.4,
+      "text": "It, uh, might be very difficult to develop a singular monolithic application once it gets to a certain size.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3067"
+    },
+    {
+      "start": 3075.56,
+      "end": 3087.8,
+      "text": "Mm-hmm. And, uh, then you should ask yourself whether the split and multi service approach starts to make sense for you.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3075"
+    },
+    {
+      "start": 3088.04,
+      "end": 3092.68,
+      "text": "Because, well, multiple development teams could handle multiple services.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3088"
+    },
+    {
+      "start": 3093.52,
+      "end": 3102.64,
+      "text": "But, uh, those multiple teams working on a sim single monolith could pose some additional challenges as well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3093"
+    },
+    {
+      "start": 3103.44,
+      "end": 3106.32,
+      "text": "Mm-hmm. Okay, so I want to backtrack a little bit.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3103"
+    },
+    {
+      "start": 3106.4,
+      "end": 3110.48,
+      "text": "My question was how should like these microservices communicate with each other?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3106"
+    },
+    {
+      "start": 3111.2,
+      "end": 3119.84,
+      "text": "Um, the way that I was imagining things were going to be is that I'm just gonna slap another load balancer between, between the microservices.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3111"
+    },
+    {
+      "start": 3119.92,
+      "end": 3121.2,
+      "text": "That's a very good approach.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3119"
+    },
+    {
+      "start": 3121.52,
+      "end": 3123.92,
+      "text": "Yeah. What other approaches do you happen to know of?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3121"
+    },
+    {
+      "start": 3124.96,
+      "end": 3155.16,
+      "text": "You could also Think of, uh, asynchronous approaches like, uh, message queues, messaging protocols, where you have, uh, some kind of broker that receives the scraped HTML data inside it, and the, the parsers consume the data from the queues and then put the result somewhere, uh, where the web server",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3124"
+    },
+    {
+      "start": 3155.72,
+      "end": 3158.68,
+      "text": "then can provide the data for the client.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3155"
+    },
+    {
+      "start": 3160.3,
+      "end": 3161.26,
+      "text": "How would that look then?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3160"
+    },
+    {
+      "start": 3161.42,
+      "end": 3173.82,
+      "text": "Um, so, um, my service would put some sort of like message into a queue, uh, that would, uh, the scraper would put HTML content into the queue.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3161"
+    },
+    {
+      "start": 3174.86,
+      "end": 3181.42,
+      "text": "The parser would then take that message, uh, it would parse the whole thing, it would spit out a JSON output.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3174"
+    },
+    {
+      "start": 3182.22,
+      "end": 3191.42,
+      "text": "Does that mean that, um, I would need a third microservice in order to like, um, keep the connection alive between, uh, the person that requested?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3182"
+    },
+    {
+      "start": 3191.72,
+      "end": 3207.48,
+      "text": "Uh, the website to be scraped in the first place and then, um, take the result from the, um, parsed result queue and then just return it into that, that sounds difficult.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3191"
+    },
+    {
+      "start": 3207.56,
+      "end": 3216.92,
+      "text": "Uh, yes. So that is one part of the decision of how you are going to split your, um, application.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3207"
+    },
+    {
+      "start": 3217.24,
+      "end": 3229.1,
+      "text": "No, but at the point where you're already introducing some sort of like microservice, you already need some sort of like, uh Service that would, uh, just, uh, basically regulate everything, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3217"
+    },
+    {
+      "start": 3229.66,
+      "end": 3238.94,
+      "text": "Because, you know, scrapers are supposed to be just doing the scraping part of the whole thing, and then parsers are supposed to be parsing the website.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3229"
+    },
+    {
+      "start": 3239.18,
+      "end": 3249.42,
+      "text": "Um, how do I make sure that, um, well, at the point where I already have like microservices, how do I make sure that my client gets the end result?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3239"
+    },
+    {
+      "start": 3250.86,
+      "end": 3253.66,
+      "text": "Where do I put my entry point into the whole application?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3250"
+    },
+    {
+      "start": 3254.3,
+      "end": 3263.26,
+      "text": "You would have to redesign your approach to this, uh, in the beginning, simple solution.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3254"
+    },
+    {
+      "start": 3264.06,
+      "end": 3270.46,
+      "text": "You would have, as you say, have to introduce a lot of parts in between.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3264"
+    },
+    {
+      "start": 3272.46,
+      "end": 3287.1,
+      "text": "And, uh, that decision would not come lightly because, as we currently say, talk, and discuss, introducing microservices into your architecture.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3272"
+    },
+    {
+      "start": 3287.34,
+      "end": 3299.5,
+      "text": "Requires you to rethink your approach, but it additionally provides you with additional features because with, uh, that, that asynchronous approach and additional.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3287"
+    },
+    {
+      "start": 3299.69,
+      "end": 3311.85,
+      "text": "Layers of who gets what job, when it does it, you have a sep- separation of concerns, and you have different timeframes when the results happen.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3299"
+    },
+    {
+      "start": 3313.37,
+      "end": 3316.65,
+      "text": "You can start implementing delayed queues.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3313"
+    },
+    {
+      "start": 3317.13,
+      "end": 3329.69,
+      "text": "You can start providing, uh, the data after the fact because you are no longer limited to a synchronized single request data and timeframe.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3317"
+    },
+    {
+      "start": 3331.03,
+      "end": 3338.23,
+      "text": "Mm-hmm, those features come with additional, um, architectural improvements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3331"
+    },
+    {
+      "start": 3339.03,
+      "end": 3345.91,
+      "text": "As long as your application is simple, I would suggest you stick to the monolithic approach.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3339"
+    },
+    {
+      "start": 3347.27,
+      "end": 3351.67,
+      "text": "Otherwise, you have to think about microservices.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3347"
+    },
+    {
+      "start": 3352.71,
+      "end": 3355.27,
+      "text": "Avidly, thank you so much for coming.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3352"
+    },
+    {
+      "start": 3355.43,
+      "end": 3359.59,
+      "text": "Um, this is an incredibly broad topic.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3355"
+    },
+    {
+      "start": 3359.67,
+      "end": 3362.63,
+      "text": "It sounds to me like we could keep going and just.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3359"
+    },
+    {
+      "start": 3362.69,
+      "end": 3368.61,
+      "text": "Talk about this whole thing for hours and hours, and oh, that's a lot to unpack.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3362"
+    },
+    {
+      "start": 3368.61,
+      "end": 3370.85,
+      "text": "And, you know, just today, I've learned so much.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3368"
+    },
+    {
+      "start": 3373.65,
+      "end": 3377.89,
+      "text": "Guys, if you're watching us on YouTube, um, feel free to leave any comments.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3373"
+    },
+    {
+      "start": 3377.89,
+      "end": 3379.49,
+      "text": "I'm sure you have many questions.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3377"
+    },
+    {
+      "start": 3379.65,
+      "end": 3392.29,
+      "text": "Um, as always, I would like to thank you for being with us here, and I like to, I like to remind you that you can also find us on Spotify, YouTube, SoundCloud, uh, Apple Podcasts.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3379"
+    },
+    {
+      "start": 3392.53,
+      "end": 3395.41,
+      "text": "Um, I'm pretty sure I'm not forgetting anything this time.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3392"
+    },
+    {
+      "start": 3396.87,
+      "end": 3400.39,
+      "text": "And guys, remember, scrape responsibly and parse safely.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/51161993/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-3-27%2Fae744fab-2253-f393-293b-8525d9864239.mp3#t=3396"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+google-adk[mcp]==2.14.0
+litellm>=1.84,<1.106.3
+mcp>=2.2,<3
+requests
+python-dotenv
+arize-phoenix-otel
+openinference-instrumentation-google-adk
+# Added for this project: vector store, PDF text, article extraction (prep/fetch_docs.py)
+chromadb==1.5.9
+pypdf==7.3.1
+trafilatura==2.4.0

@@ -1,0 +1,2027 @@
+{
+  "id": "ep18",
+  "podcast": "Search Off the Record — Google",
+  "title": "Analysing Robots.txt at scale with HTTP Archive and BigQuery",
+  "page": "https://search-off-the-record.libsyn.com/analysing-robotstxt-at-scale-with-http-archive-and-bigquery",
+  "audio_url": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951",
+  "published": "Thu, 23 Apr 2026 14:01:00 +0000",
+  "duration": 1658.8,
+  "segments": [
+    {
+      "start": 11.2,
+      "end": 15.84,
+      "text": "Hello, it is I, Gary, from Google Search.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=11"
+    },
+    {
+      "start": 16.72,
+      "end": 23.6,
+      "text": "And you're hearing me today because we have yet another episode of Search Off the Record.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=16"
+    },
+    {
+      "start": 24.64,
+      "end": 32.64,
+      "text": "You know, the podcast from the Google Search team discussing all things digital and shedding some light on how Google Search works sometimes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=24"
+    },
+    {
+      "start": 33.26,
+      "end": 34.7,
+      "text": "Or how the internet works sometimes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=33"
+    },
+    {
+      "start": 35.5,
+      "end": 39.34,
+      "text": "Lots of things. Um, let's see.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=35"
+    },
+    {
+      "start": 40.14,
+      "end": 41.42,
+      "text": "Am I alone to...",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=40"
+    },
+    {
+      "start": 41.58,
+      "end": 43.58,
+      "text": "I'm not alone. Martin.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=41"
+    },
+    {
+      "start": 43.9,
+      "end": 47.18,
+      "text": "Hello. Hello. Did you almost forget about me?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=43"
+    },
+    {
+      "start": 47.18,
+      "end": 48.78,
+      "text": "Am I that forgettable to you?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=47"
+    },
+    {
+      "start": 49.18,
+      "end": 56.06,
+      "text": "Yes. Ouch. Wow. Well, don't ask questions if you're not prepared to be hurt by the answers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=49"
+    },
+    {
+      "start": 56.38,
+      "end": 59.5,
+      "text": "Okay, fine. Hello. Hello.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=56"
+    },
+    {
+      "start": 60.3,
+      "end": 61.74,
+      "text": "It's been a while I've seen you.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=60"
+    },
+    {
+      "start": 62.54,
+      "end": 64.86,
+      "text": "Like, less than 24 hours.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=62"
+    },
+    {
+      "start": 65.26,
+      "end": 67.5,
+      "text": "Oh true, yeah, we've, we've seen each other yesterday.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=65"
+    },
+    {
+      "start": 67.5,
+      "end": 70.38,
+      "text": "That's true. Yeah. Do you have anything exciting coming up?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=67"
+    },
+    {
+      "start": 70.78,
+      "end": 73.98,
+      "text": "Uh, Search Central Lives are coming up.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=70"
+    },
+    {
+      "start": 74.14,
+      "end": 77.66,
+      "text": "Uh, we are visiting the world once again, yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=74"
+    },
+    {
+      "start": 77.98,
+      "end": 78.7,
+      "text": "Where are you going first?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=77"
+    },
+    {
+      "start": 79.34,
+      "end": 82.22,
+      "text": "Um, my first one is going to be Brazil.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=79"
+    },
+    {
+      "start": 82.7,
+      "end": 85.66,
+      "text": "Oh. Please eat some acai for me.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=82"
+    },
+    {
+      "start": 86.06,
+      "end": 87.66,
+      "text": "Oh I will. Oh God, yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=86"
+    },
+    {
+      "start": 87.66,
+      "end": 88.78,
+      "text": "Thank you. Oh yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=87"
+    },
+    {
+      "start": 88.94,
+      "end": 90.94,
+      "text": "I so good. Very much appreciate that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=88"
+    },
+    {
+      "start": 91.18,
+      "end": 94.38,
+      "text": "It's so good. But I guess you don't want to talk about acai today.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=91"
+    },
+    {
+      "start": 94.78,
+      "end": 96.22,
+      "text": "Oh I could talk about acai.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=94"
+    },
+    {
+      "start": 96.78,
+      "end": 127.18,
+      "text": "I read so much about acai, the past few years the first time i went to Brazil for a conference it was an external conference someone introduced me to acai i never had that before and it was basically just from the hotel like walking one block i think it was with Pedro Diaz former Googler now i think he's developer something or he has a company where they are developing stuff and also some SEO anyway and he just took me to this very small",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=96"
+    },
+    {
+      "start": 127.18,
+      "end": 133.98,
+      "text": "corner shop and, uh, he was like You have to try acai and I'm like Oh no, leave me alone.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=127"
+    },
+    {
+      "start": 134.06,
+      "end": 136.54,
+      "text": "No, no, no, you have to try it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=134"
+    },
+    {
+      "start": 136.86,
+      "end": 137.66,
+      "text": "And then I tried it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=136"
+    },
+    {
+      "start": 137.98,
+      "end": 139.42,
+      "text": "And then I kept eating acai.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=137"
+    },
+    {
+      "start": 139.98,
+      "end": 141.34,
+      "text": "And then I kept eating acai.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=139"
+    },
+    {
+      "start": 141.66,
+      "end": 143.02,
+      "text": "And then I kept eating acai.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=141"
+    },
+    {
+      "start": 143.26,
+      "end": 147.74,
+      "text": "On one day, I had like five bowls of acai because it was so good.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=143"
+    },
+    {
+      "start": 148.7,
+      "end": 151.34,
+      "text": "And I kept ordering via room service.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=148"
+    },
+    {
+      "start": 151.34,
+      "end": 156.06,
+      "text": "And at one point, the room service person was like, Yeah, we think you should stop.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=151"
+    },
+    {
+      "start": 158.06,
+      "end": 159.98,
+      "text": "And, uh, I'm like, No, it's a...",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=158"
+    },
+    {
+      "start": 160.38,
+      "end": 163.5,
+      "text": "And the person was like, Yeah, it's already like 7 p.m.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=160"
+    },
+    {
+      "start": 163.5,
+      "end": 166.38,
+      "text": "or something. Like, you should really stop because you're not going to sleep.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=163"
+    },
+    {
+      "start": 166.94,
+      "end": 169.1,
+      "text": "Then I'm like, what do you mean you you're not going to sleep?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=166"
+    },
+    {
+      "start": 169.58,
+      "end": 176.94,
+      "text": "Like it's full of not caffeine, but like some other one of those components that just make you not sleep.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=169"
+    },
+    {
+      "start": 177.42,
+      "end": 179.82,
+      "text": "Great. I haven't slept for two days.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=177"
+    },
+    {
+      "start": 181.34,
+      "end": 183.9,
+      "text": "But you're right. I I'm not here to talk about SI today.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=181"
+    },
+    {
+      "start": 184.46,
+      "end": 188.38,
+      "text": "I had a saga and you helped me a little bit with that saga.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=184"
+    },
+    {
+      "start": 188.78,
+      "end": 192.54,
+      "text": "And I thought that we talk about that saga.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=188"
+    },
+    {
+      "start": 193.02,
+      "end": 195.26,
+      "text": "Oh the what I'm talking about?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=193"
+    },
+    {
+      "start": 195.42,
+      "end": 199.5,
+      "text": "I think the sequel stuff we did for Web Almanac.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=195"
+    },
+    {
+      "start": 200.06,
+      "end": 201.74,
+      "text": "Well, yeah, but the project was bigger.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=200"
+    },
+    {
+      "start": 201.98,
+      "end": 216.3,
+      "text": "Um, so to give some background, we received a pull request on the official Robots.exe repository to add two new rules slash directives to the, the unsupported tags list.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=201"
+    },
+    {
+      "start": 216.94,
+      "end": 225.18,
+      "text": "Basically, Search Console would report that it recognizes these tags, but Google doesn't support them.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=216"
+    },
+    {
+      "start": 225.82,
+      "end": 228.54,
+      "text": "And the pull request was great.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=225"
+    },
+    {
+      "start": 229.02,
+      "end": 230.38,
+      "text": "Like, it was a very good idea.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=229"
+    },
+    {
+      "start": 230.62,
+      "end": 236.1,
+      "text": "The person who sent it Well, the username is 3x10 raised to 8.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=230"
+    },
+    {
+      "start": 237.78,
+      "end": 241.62,
+      "text": "I don't know who that is, but the pull request was great and it was a good idea.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=237"
+    },
+    {
+      "start": 242.18,
+      "end": 253.86,
+      "text": "But I don't know about other companies, but at Google, we try to not do things arbitrarily, but rather like collect data and then say that, yes, this makes sense based on the data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=242"
+    },
+    {
+      "start": 254.66,
+      "end": 264.26,
+      "text": "And John Mueller, our manager, had this idea that how about we don't just add this one tag, but look through the, let's say, top.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=254"
+    },
+    {
+      "start": 264.36,
+      "end": 269.72,
+      "text": "10 or top 15 tags and add the ones that we don't have in that list yet.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=264"
+    },
+    {
+      "start": 270.6,
+      "end": 283.72,
+      "text": "Because that would give us a, a decent starting point, a decent baseline, and be able to say that, okay, we are documenting the top 10 of these tags that we don't support, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=270"
+    },
+    {
+      "start": 284.44,
+      "end": 296.12,
+      "text": "And fast forward two days, I'm struggling finding a public repository of robots.txt files that we could use to identify these tags.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=284"
+    },
+    {
+      "start": 296.2,
+      "end": 298.44,
+      "text": "And he suggests the HTTP archive.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=296"
+    },
+    {
+      "start": 300.03,
+      "end": 305.79,
+      "text": "I have never used the HTTP Archive before, other than looking at the reports that they do.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=300"
+    },
+    {
+      "start": 306.43,
+      "end": 308.11,
+      "text": "I think it's called the Almanac or something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=306"
+    },
+    {
+      "start": 308.59,
+      "end": 309.71,
+      "text": "Yeah, the Web Almanac.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=308"
+    },
+    {
+      "start": 309.79,
+      "end": 311.55,
+      "text": "So I don't know how it works.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=309"
+    },
+    {
+      "start": 311.63,
+      "end": 313.15,
+      "text": "I don't know where the data lives.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=311"
+    },
+    {
+      "start": 313.23,
+      "end": 315.23,
+      "text": "I don't know anything about it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=313"
+    },
+    {
+      "start": 315.95,
+      "end": 317.15,
+      "text": "In fact, I still don't.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=315"
+    },
+    {
+      "start": 318.27,
+      "end": 320.03,
+      "text": "Do you? Yeah, I do.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=318"
+    },
+    {
+      "start": 320.27,
+      "end": 323.79,
+      "text": "I, I used to contribute to the SEO chapter a few times.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=320"
+    },
+    {
+      "start": 323.79,
+      "end": 327.47,
+      "text": "Mm-hmm. Okay. Wanna teach me how it works?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=323"
+    },
+    {
+      "start": 327.79,
+      "end": 332.03,
+      "text": "Okay. Yeah, sure. So you you know nothing about it, I'm assuming.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=327"
+    },
+    {
+      "start": 332.21,
+      "end": 334.13,
+      "text": "I honestly have like literally nothing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=332"
+    },
+    {
+      "start": 334.13,
+      "end": 339.73,
+      "text": "Like we did some code for it the past few days, but I don't know how it's used or why it's used.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=334"
+    },
+    {
+      "start": 339.73,
+      "end": 341.01,
+      "text": "I don't know the datasets.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=339"
+    },
+    {
+      "start": 341.01,
+      "end": 342.69,
+      "text": "I don't literally nothing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=341"
+    },
+    {
+      "start": 343.09,
+      "end": 347.57,
+      "text": "Okay. So it has been running for the last I don't know how many years.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=343"
+    },
+    {
+      "start": 348.13,
+      "end": 356.85,
+      "text": "It's definitely been around since 2019, it must have been, because I think I was involved in the 2019 edition.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=348"
+    },
+    {
+      "start": 356.85,
+      "end": 360.93,
+      "text": "I believe that it, it has been running before that as well, but I'm, I'm not sure about that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=356"
+    },
+    {
+      "start": 360.93,
+      "end": 377.39,
+      "text": "But the idea is that you basically look at A large number of websites or web pages, more specifically, and look at how the web changes or like things that you can learn from looking at large quantities of websites.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=360"
+    },
+    {
+      "start": 377.39,
+      "end": 380.27,
+      "text": "For instance, what language are they in?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=377"
+    },
+    {
+      "start": 380.51,
+      "end": 381.87,
+      "text": "Are they mobile friendly?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=380"
+    },
+    {
+      "start": 381.95,
+      "end": 383.63,
+      "text": "Are they using HTTPS?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=381"
+    },
+    {
+      "start": 383.71,
+      "end": 386.27,
+      "text": "Are they, I don't know, using canonicals?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=383"
+    },
+    {
+      "start": 386.27,
+      "end": 395.63,
+      "text": "These kind of things, like all sorts of stuff that you can basically infer from looking at the source code of a website or from things that you can infer from the behavior of a website.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=386"
+    },
+    {
+      "start": 395.63,
+      "end": 399.31,
+      "text": "So, It has to do so, it has to do a crawl.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=395"
+    },
+    {
+      "start": 399.47,
+      "end": 402.03,
+      "text": "So it has to basically like know all these things.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=399"
+    },
+    {
+      "start": 402.59,
+      "end": 406.51,
+      "text": "And then it also has to kind of quote unquote render them.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=402"
+    },
+    {
+      "start": 406.51,
+      "end": 410.51,
+      "text": "So it has to do some sort of analysis on them, uh, to get some additional data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=406"
+    },
+    {
+      "start": 410.51,
+      "end": 413.47,
+      "text": "For instance, performance, uh, like how fast is this loading?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=410"
+    },
+    {
+      "start": 413.47,
+      "end": 415.95,
+      "text": "How do the core web vitals look like?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=413"
+    },
+    {
+      "start": 415.95,
+      "end": 416.83,
+      "text": "And so on and so forth.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=415"
+    },
+    {
+      "start": 417.15,
+      "end": 419.63,
+      "text": "You can't get that from just a crawl.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=417"
+    },
+    {
+      "start": 419.63,
+      "end": 424.27,
+      "text": "You have to actually sort of run the website in a browser to get this kind of data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=419"
+    },
+    {
+      "start": 424.27,
+      "end": 427.23,
+      "text": "And, and these two things can be combined.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=424"
+    },
+    {
+      "start": 427.39,
+      "end": 430.35,
+      "text": "And then, uh, a bunch of people set out every year.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=427"
+    },
+    {
+      "start": 430.81,
+      "end": 434.17,
+      "text": "To ask questions about the big dataset of information they have.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=430"
+    },
+    {
+      "start": 434.17,
+      "end": 435.53,
+      "text": "So that's like two stages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=434"
+    },
+    {
+      "start": 435.93,
+      "end": 447.29,
+      "text": "In stage one, they're like, Hmm, I wonder, I don't know, for instance, uh, I wonder how many words per page there are for all the websites that we will look at.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=435"
+    },
+    {
+      "start": 447.45,
+      "end": 452.49,
+      "text": "And then they write some script that gets this data from either the crawl.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=447"
+    },
+    {
+      "start": 452.49,
+      "end": 457.45,
+      "text": "So with words from a page, you probably can get some of that information from a crawl.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=452"
+    },
+    {
+      "start": 457.45,
+      "end": 462.01,
+      "text": "But if it uses JavaScript, you would have to get that also from the rendered version.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=457"
+    },
+    {
+      "start": 462.17,
+      "end": 464.73,
+      "text": "So when you say a crawl, is that what?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=462"
+    },
+    {
+      "start": 465.23,
+      "end": 466.43,
+      "text": "Like who's scrolling what?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=465"
+    },
+    {
+      "start": 466.67,
+      "end": 477.15,
+      "text": "Okay, so we start with a bunch of URLs that we know exist, and I believe that these URLs are coming from the Chrome UX report if I remember correctly.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=466"
+    },
+    {
+      "start": 477.31,
+      "end": 494.27,
+      "text": "Okay. So if you opt into it, your Chrome browser sends data to an aggregate report, basically, that says like, hey, here is what we've seen in terms of performance data, for instance, from real users opening this website.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=477"
+    },
+    {
+      "start": 494.27,
+      "end": 498.75,
+      "text": "It doesn't say like Martin or Gary have seen these numbers, but it basically aggregates it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=494"
+    },
+    {
+      "start": 498.75,
+      "end": 518.43,
+      "text": "So on average, across all the people who have visited this website until now or in, in the last year, I'm actually not exactly sure how Chrome UX Report segments the data, but basically, all these URLs, all these websites have been visited by someone who sends the data into the Chrome UX Report, and then you can query the Chrome UX Report.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=498"
+    },
+    {
+      "start": 518.43,
+      "end": 525.95,
+      "text": "So it's a public dataset of aggregated user experience metrics for websites.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=518"
+    },
+    {
+      "start": 526.43,
+      "end": 530.15,
+      "text": "Interesting. And in this set are millions of URLs.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=526"
+    },
+    {
+      "start": 530.31,
+      "end": 534.07,
+      "text": "I believe it's like 16 point something million.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=530"
+    },
+    {
+      "start": 534.63,
+      "end": 535.91,
+      "text": "That's a huge dataset.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=534"
+    },
+    {
+      "start": 536.63,
+      "end": 541.35,
+      "text": "Okay. Historically, that have mostly been homepages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=536"
+    },
+    {
+      "start": 541.59,
+      "end": 552.39,
+      "text": "So they kind of filtered it out to only get like homepage data, kind of arguing like, oh, you know, it's probably the more popular part of every website to go to the homepage.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=541"
+    },
+    {
+      "start": 552.39,
+      "end": 559.29,
+      "text": "Like you go to eBay.com or to Amazon.com or to Google.com rather than to like, google.com/how search works.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=552"
+    },
+    {
+      "start": 559.29,
+      "end": 564.01,
+      "text": "That is a page on this website, but it's probably not one that we have a lot of data on.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=559"
+    },
+    {
+      "start": 564.01,
+      "end": 567.21,
+      "text": "So historically, it has been focusing on the home pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=564"
+    },
+    {
+      "start": 567.77,
+      "end": 576.33,
+      "text": "But in the recent couple of years, and I'm not sure when they started this, but at some point, they expanded to what they call secondary pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=567"
+    },
+    {
+      "start": 577.21,
+      "end": 589.53,
+      "text": "So you can kind of say, like, oh, we are only interested in home pages, or we are also interested in how do home pages perform or look like compared to quote unquote secondary pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=577"
+    },
+    {
+      "start": 590.39,
+      "end": 599.83,
+      "text": "Right. Okay. Because usually we have this kind of stuff in the Chrome UX reports, and for some websites, they might also be much more popular than the homepage, for instance, and then the homepage gets a.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=590"
+    },
+    {
+      "start": 599.99,
+      "end": 604.39,
+      "text": "neglected and then whatever secondary page you have is is more popular so you put more effort into it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=599"
+    },
+    {
+      "start": 605.43,
+      "end": 609.67,
+      "text": "And then they basically run a crawler.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=605"
+    },
+    {
+      "start": 609.67,
+      "end": 615.19,
+      "text": "I'm not exactly sure how they're crawling it, but they're basically doing a bigger run.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=609"
+    },
+    {
+      "start": 615.27,
+      "end": 619.03,
+      "text": "I think what they do is they run through, uh, web page test.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=615"
+    },
+    {
+      "start": 619.11,
+      "end": 621.27,
+      "text": "I'm not sure. Are you familiar with web page test?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=619"
+    },
+    {
+      "start": 621.59,
+      "end": 622.95,
+      "text": "Uh, that's some service.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=621"
+    },
+    {
+      "start": 623.03,
+      "end": 625.19,
+      "text": "Uh, yes. Okay. Yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=623"
+    },
+    {
+      "start": 625.19,
+      "end": 630.95,
+      "text": "Uh, webpagetest.org. You can go there, you can type in a URL and it runs your website in an actual browser.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=625"
+    },
+    {
+      "start": 631.91,
+      "end": 634.23,
+      "text": "And I believe what they do is they do that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=631"
+    },
+    {
+      "start": 634.23,
+      "end": 635.67,
+      "text": "They have like their own instance.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=634"
+    },
+    {
+      "start": 635.91,
+      "end": 637.27,
+      "text": "They're probably paying for that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=635"
+    },
+    {
+      "start": 637.27,
+      "end": 641.27,
+      "text": "I'm not sure. Or have some sort of collaboration with webpagetest.org.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=637"
+    },
+    {
+      "start": 642.15,
+      "end": 649.11,
+      "text": "And then they put these URLs that they got from the list from URLs or the list of URLs from Chrome UX report.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=642"
+    },
+    {
+      "start": 649.67,
+      "end": 657.03,
+      "text": "And they basically run these through a browser instance on a server hosted by Webpage Test.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=649"
+    },
+    {
+      "start": 657.27,
+      "end": 659.75,
+      "text": "Okay. And that's what they do to crawl, I believe.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=657"
+    },
+    {
+      "start": 660.31,
+      "end": 673.65,
+      "text": "Cool. But as you run it in a browser, You get a bunch of information that you don't get if we were basically using curl or wget or whatever on the command line to kind of just download the HTML.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=660"
+    },
+    {
+      "start": 674.77,
+      "end": 680.21,
+      "text": "Like, for instance, you can tell what amount of CSS has been actually used and how much is unused.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=674"
+    },
+    {
+      "start": 680.21,
+      "end": 686.05,
+      "text": "You can run a Lighthouse test on it and you can run some JavaScript that you can control.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=680"
+    },
+    {
+      "start": 686.05,
+      "end": 687.01,
+      "text": "And that's what we wrote.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=686"
+    },
+    {
+      "start": 687.73,
+      "end": 689.97,
+      "text": "Remember? That's the JavaScript that we created.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=687"
+    },
+    {
+      "start": 690.13,
+      "end": 692.05,
+      "text": "Oh, I remember. Yes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=690"
+    },
+    {
+      "start": 692.05,
+      "end": 695.97,
+      "text": "I remember. Yes, of course you do because you love JavaScript so much.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=692"
+    },
+    {
+      "start": 695.97,
+      "end": 698.85,
+      "text": "I love JavaScript. So that was also weird.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=695"
+    },
+    {
+      "start": 699.17,
+      "end": 704.45,
+      "text": "to me because I didn't realize that you can use JavaScript for this kind of stuff.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=699"
+    },
+    {
+      "start": 704.69,
+      "end": 712.05,
+      "text": "But anyway, the, the way I discovered this whole thing works, well not how it works, but how the data is stored.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=704"
+    },
+    {
+      "start": 712.53,
+      "end": 718.45,
+      "text": "I don't know if you can download it or not, but there's, uh, also a BigQuery dataset or datasets.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=712"
+    },
+    {
+      "start": 718.69,
+      "end": 726.05,
+      "text": "Yes. And then you can query write basically SQL queries to query those datasets.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=718"
+    },
+    {
+      "start": 726.21,
+      "end": 727.57,
+      "text": "Yeah. That's the second step.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=726"
+    },
+    {
+      "start": 727.81,
+      "end": 734.37,
+      "text": "Yeah. Which, um, can be very harsh on your Wallet, as I learned.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=727"
+    },
+    {
+      "start": 735.89,
+      "end": 739.25,
+      "text": "That is true because the data is relatively large, I guess.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=735"
+    },
+    {
+      "start": 739.25,
+      "end": 756.13,
+      "text": "I literally remember that Daniel Weisberg, uh, our teammate, he wrote a blog post about how to avoid large charges on BigQuery when, when you are digging into Search Console data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=739"
+    },
+    {
+      "start": 756.85,
+      "end": 761.09,
+      "text": "And when I got the charge, I ran one query, like one large query.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=756"
+    },
+    {
+      "start": 762.77,
+      "end": 769.57,
+      "text": "And like I got like hundreds of dollars worth of charge for that one particular query.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=762"
+    },
+    {
+      "start": 769.57,
+      "end": 773.57,
+      "text": "And yes, it was running for quite a while, but still it's like hundreds of dollars for it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=769"
+    },
+    {
+      "start": 773.89,
+      "end": 779.17,
+      "text": "So yeah, yay. It happens.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=773"
+    },
+    {
+      "start": 779.65,
+      "end": 783.25,
+      "text": "And it's an open source project, so yeah, I will just absorb it, I guess.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=779"
+    },
+    {
+      "start": 783.25,
+      "end": 784.61,
+      "text": "But it was painful.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=783"
+    },
+    {
+      "start": 784.93,
+      "end": 791.01,
+      "text": "Anyway, what, what me, uh, reminds me of the what can a banana cost, Michael?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=784"
+    },
+    {
+      "start": 791.01,
+      "end": 793.65,
+      "text": "$10? Oh yeah, yeah, yeah, I love that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=791"
+    },
+    {
+      "start": 793.65,
+      "end": 794.37,
+      "text": "It's, it's so good.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=793"
+    },
+    {
+      "start": 794.37,
+      "end": 795.49,
+      "text": "It's a great show as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=794"
+    },
+    {
+      "start": 795.65,
+      "end": 796.93,
+      "text": "Yeah, that was a coffee, no?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=795"
+    },
+    {
+      "start": 797.57,
+      "end": 799.97,
+      "text": "From, uh, Mean Girls or something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=797"
+    },
+    {
+      "start": 800.13,
+      "end": 804.13,
+      "text": "Anyway, Arrested Development. It was, uh, yeah, yeah, yeah, Arrested Development.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=800"
+    },
+    {
+      "start": 804.13,
+      "end": 820.53,
+      "text": "Yeah, anyway, and we quickly figured out that no one is actually requesting robots.txt files, so the datasets don't typically have robots.txt files in it, which was also very painful because I already paid like hundreds of dollars for, for that one particular query.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=804"
+    },
+    {
+      "start": 822.05,
+      "end": 825.59,
+      "text": "It's great, great. But don't stop laughing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=822"
+    },
+    {
+      "start": 826.07,
+      "end": 827.35,
+      "text": "I'm so, I'm so sorry.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=826"
+    },
+    {
+      "start": 828.07,
+      "end": 839.75,
+      "text": "You're not. No. And then more internal discussions, and then we realized that why don't we just put this in the custom metrics dataset, which again is not something that I knew of.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=828"
+    },
+    {
+      "start": 840.15,
+      "end": 845.75,
+      "text": "Mm-hmm. If I knew of that thing, then probably I wouldn't have run that initial query that cost me so much.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=840"
+    },
+    {
+      "start": 847.35,
+      "end": 849.27,
+      "text": "Do you know about the custom metrics?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=847"
+    },
+    {
+      "start": 849.51,
+      "end": 855.19,
+      "text": "Yeah. So step number one is kind of exactly what you then did the custom, uh, metrics bit.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=849"
+    },
+    {
+      "start": 855.93,
+      "end": 859.69,
+      "text": "Where we take the URLs and we run them through web page test.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=855"
+    },
+    {
+      "start": 860.09,
+      "end": 862.97,
+      "text": "And as web page test says, okay, this page is now done.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=860"
+    },
+    {
+      "start": 862.97,
+      "end": 866.17,
+      "text": "There's nothing happening anymore in this test browser.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=862"
+    },
+    {
+      "start": 866.57,
+      "end": 868.65,
+      "text": "You can run some JavaScript on whatever you got.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=866"
+    },
+    {
+      "start": 868.73,
+      "end": 880.25,
+      "text": "And I believe that there are some URLs in there that are robots.txt URLs, because I think in the SEO chapter, there is a robots.txt analysis.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=868"
+    },
+    {
+      "start": 880.25,
+      "end": 887.85,
+      "text": "I'm not exactly sure how you can filter for robots.txt specifically from all the URLs that we have, but basically, that's step one.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=880"
+    },
+    {
+      "start": 887.85,
+      "end": 889.37,
+      "text": "Like you gather these metrics.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=887"
+    },
+    {
+      "start": 890.07,
+      "end": 892.87,
+      "text": "And they are custom metrics because they are not by default exposed.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=890"
+    },
+    {
+      "start": 892.87,
+      "end": 899.83,
+      "text": "For instance, if you run a Lighthouse test, you have certain things like, I don't know, uh, I think Lighthouse tests for.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=892"
+    },
+    {
+      "start": 899.94,
+      "end": 920.66,
+      "text": "Or the Core Web Vitals, so you can basically say like, hey, from this database that is created from all the things that we run through Web Page Test, I want to see from each of the pages the lighthouse dot core Web Vitals dot I don't know, uh, largest contentful paint, and then you get the numbers, and then you can do things like you can tell like, hey, so what's the average?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=899"
+    },
+    {
+      "start": 920.98,
+      "end": 922.9,
+      "text": "What's the maximum? What's the minimum?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=920"
+    },
+    {
+      "start": 923.14,
+      "end": 925.7,
+      "text": "Blah, blah, blah, what's the ninetieth percentile?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=923"
+    },
+    {
+      "start": 925.7,
+      "end": 931.14,
+      "text": "You can do these kind of things, but that's not a custom metric because these metrics are kind of like default and you can get them.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=925"
+    },
+    {
+      "start": 931.52,
+      "end": 951.52,
+      "text": "Just by running the page through the browser, but then you can run these extra JavaScripts that are looking at the content, and you can do things like, for instance, you can say, \"Hey, give me all the children elements that are in the head,\" and then later on in the queries part, like you get a list of all the things that are in the head.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=931"
+    },
+    {
+      "start": 952.24,
+      "end": 966.54,
+      "text": "Let's say like you call it custom dot head dash invalid dash elements or something, and then you can say like, \"Okay, so for all of the things that we have in this database of these head elements, which are ones that don't belong there.\" Or which is the most likely head element that we are seeing?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=952"
+    },
+    {
+      "start": 966.54,
+      "end": 972.78,
+      "text": "Or I don't know, what's the char set that people are setting in their meta char set element that they have in the head?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=966"
+    },
+    {
+      "start": 973.34,
+      "end": 981.26,
+      "text": "And to have any sort of metric that isn't by default available to a browser or Lighthouse or whatever other tools we are running.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=973"
+    },
+    {
+      "start": 981.58,
+      "end": 991.5,
+      "text": "I think there's another one, Web App Analyzer or something like that, that gives you, uh, information like is what framework is this been built with or what content management system is this using?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=981"
+    },
+    {
+      "start": 992.46,
+      "end": 997.9,
+      "text": "So if it's not in these kind of default tools that are running, then you can add custom code.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=992"
+    },
+    {
+      "start": 998.24,
+      "end": 1001.28,
+      "text": "To get out what you need, and that's what you did, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=998"
+    },
+    {
+      "start": 1001.68,
+      "end": 1003.52,
+      "text": "Yeah, I mean, we did it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1001"
+    },
+    {
+      "start": 1003.68,
+      "end": 1006.24,
+      "text": "Okay, fair enough. Like we did, yeah, you, you wrote the code.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1003"
+    },
+    {
+      "start": 1006.24,
+      "end": 1009.28,
+      "text": "I, I looked at it and cried only a little.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1006"
+    },
+    {
+      "start": 1009.68,
+      "end": 1013.28,
+      "text": "So that's the suggestion that we got from, uh, Barry Pollard.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1009"
+    },
+    {
+      "start": 1013.92,
+      "end": 1025.28,
+      "text": "So he pointed us to their GitHub repository for custom metrics, and then there we found this, um, weirdo JavaScript function or class.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1013"
+    },
+    {
+      "start": 1025.28,
+      "end": 1026.16,
+      "text": "I don't remember what it is.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1025"
+    },
+    {
+      "start": 1026.4,
+      "end": 1028.08,
+      "text": "Anyway, that is actually.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1026"
+    },
+    {
+      "start": 1028.62,
+      "end": 1033.98,
+      "text": "Extracting some limited number of rules, but they were hard coded, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1028"
+    },
+    {
+      "start": 1034.3,
+      "end": 1038.62,
+      "text": "So basically, it was a no index, a no archive, I don't know, crawl delay, whatever.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1034"
+    },
+    {
+      "start": 1039.1,
+      "end": 1042.78,
+      "text": "Basically, just counting those that they knew of already.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1039"
+    },
+    {
+      "start": 1043.26,
+      "end": 1045.1,
+      "text": "And we needed the exact opposite.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1043"
+    },
+    {
+      "start": 1046.06,
+      "end": 1054.78,
+      "text": "We wanted to learn of all the rules that people are using, not just the ones that we know about.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1046"
+    },
+    {
+      "start": 1055.18,
+      "end": 1061.98,
+      "text": "Mm-hmm. So we twisted it around and we got some really good comments from Barry and some other folk.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1055"
+    },
+    {
+      "start": 1062.42,
+      "end": 1067.78,
+      "text": "In the GitHub community, and then we started collecting data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1062"
+    },
+    {
+      "start": 1067.94,
+      "end": 1073.7,
+      "text": "I think we submitted it February third or something like that, and then it was merged a, a bit later.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1067"
+    },
+    {
+      "start": 1074.1,
+      "end": 1077.3,
+      "text": "But it was submitted right before the next run.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1074"
+    },
+    {
+      "start": 1077.38,
+      "end": 1079.14,
+      "text": "So basically, the next crawl.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1077"
+    },
+    {
+      "start": 1079.22,
+      "end": 1081.54,
+      "text": "I don't know. Yeah, the next run, basically.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1079"
+    },
+    {
+      "start": 1081.86,
+      "end": 1091.46,
+      "text": "Probably using the wrong terminology, but basically, we managed to get in data for the Febru February first dataset.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1081"
+    },
+    {
+      "start": 1091.78,
+      "end": 1094.02,
+      "text": "Ah, nice. Okay, that's really nice.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1091"
+    },
+    {
+      "start": 1094.38,
+      "end": 1100.3,
+      "text": "Yeah, and then again, go back to BigQuery or wait for the run to complete.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1094"
+    },
+    {
+      "start": 1100.3,
+      "end": 1107.34,
+      "text": "Go back to BigQuery and then run the query again, get a heart attack, and then just use that data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1100"
+    },
+    {
+      "start": 1107.58,
+      "end": 1109.66,
+      "text": "And yeah, that's the story.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1107"
+    },
+    {
+      "start": 1110.22,
+      "end": 1112.06,
+      "text": "Do you want to talk about our JavaScript or not?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1110"
+    },
+    {
+      "start": 1112.54,
+      "end": 1119.42,
+      "text": "We can talk about a little bit about the JavaScript because I basically start to remember things, which is I think generally good.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1112"
+    },
+    {
+      "start": 1119.82,
+      "end": 1123.42,
+      "text": "Great. So, you know what would have helped a lot?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1119"
+    },
+    {
+      "start": 1123.74,
+      "end": 1127.66,
+      "text": "What Martin? What if we had a JavaScript parser?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1123"
+    },
+    {
+      "start": 1129.9,
+      "end": 1134.94,
+      "text": "You were less than enthusiastic and interested, and now is like the most important thing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1129"
+    },
+    {
+      "start": 1134.94,
+      "end": 1143.74,
+      "text": "Okay, fine, fine. No, I told you a bunch of times that there are people who actually need it, and finally it was me who needed it, and I was very disappointed that I didn't.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1134"
+    },
+    {
+      "start": 1144.14,
+      "end": 1145.66,
+      "text": "I'm so sorry, sweetie.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1144"
+    },
+    {
+      "start": 1145.9,
+      "end": 1147.58,
+      "text": "Are you? I apologize.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1145"
+    },
+    {
+      "start": 1147.82,
+      "end": 1149.98,
+      "text": "Do you? Yes, I actually do.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1147"
+    },
+    {
+      "start": 1149.98,
+      "end": 1157.26,
+      "text": "We are going to include a link to that, uh, JavaScript function, and I'm going to ping you this so you can also see it because you probably don't have it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1149"
+    },
+    {
+      "start": 1157.26,
+      "end": 1158.14,
+      "text": "I have it open.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1157"
+    },
+    {
+      "start": 1158.14,
+      "end": 1159.1,
+      "text": "Oh, you do? Mm-hmm.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1158"
+    },
+    {
+      "start": 1159.26,
+      "end": 1160.06,
+      "text": "How did you find it?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1159"
+    },
+    {
+      "start": 1160.06,
+      "end": 1161.86,
+      "text": "It's very secret. No, it's not.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1160"
+    },
+    {
+      "start": 1162.02,
+      "end": 1172.1,
+      "text": "So, some discoveries. Basically, what I was trying to do, and then you confirmed that we can do that, is to roughly imitate what the C parser is doing.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1162"
+    },
+    {
+      "start": 1172.34,
+      "end": 1175.3,
+      "text": "Mm-hmm. And that is basically going line by line.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1172"
+    },
+    {
+      "start": 1175.3,
+      "end": 1188.34,
+      "text": "And then I thought about going character by character, but it doesn't make sense when you are doing this kind of stuff because you are not looking for one specific tag or rule.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1175"
+    },
+    {
+      "start": 1188.66,
+      "end": 1191.94,
+      "text": "You are looking for anything that looks like a rule.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1188"
+    },
+    {
+      "start": 1192.5,
+      "end": 1194.74,
+      "text": "Yes. Right? Yes. So.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1192"
+    },
+    {
+      "start": 1195.22,
+      "end": 1199.86,
+      "text": "I am really, really, really bad at writing reggae.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1195"
+    },
+    {
+      "start": 1200.34,
+      "end": 1213.7,
+      "text": "Or regex. So I asked the toaster or the AI chatbot to write me a regex because it is really good at writing regexes for some reason.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1200"
+    },
+    {
+      "start": 1213.78,
+      "end": 1214.66,
+      "text": "I don't know why.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1213"
+    },
+    {
+      "start": 1214.82,
+      "end": 1216.66,
+      "text": "Maybe there's lots of training data for it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1214"
+    },
+    {
+      "start": 1217.7,
+      "end": 1223.22,
+      "text": "But it came up with this monstrosity of a regex on line 58.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1217"
+    },
+    {
+      "start": 1223.54,
+      "end": 1225.54,
+      "text": "Yeah, that one, that one is scary.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1223"
+    },
+    {
+      "start": 1225.54,
+      "end": 1229.7,
+      "text": "I mean, regex in general, difficult, difficult, but like this one, please.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1225"
+    },
+    {
+      "start": 1230.02,
+      "end": 1232.9,
+      "text": "Yeah. And basically just came up with that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1230"
+    },
+    {
+      "start": 1232.9,
+      "end": 1236.0,
+      "text": "I tested it. Over and over and over again.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1232"
+    },
+    {
+      "start": 1236.08,
+      "end": 1238.0,
+      "text": "I actually ran it through a fuzzer.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1236"
+    },
+    {
+      "start": 1238.64,
+      "end": 1242.72,
+      "text": "So basically, just to try to break it, basically test its limits.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1238"
+    },
+    {
+      "start": 1243.2,
+      "end": 1244.16,
+      "text": "And it didn't break.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1243"
+    },
+    {
+      "start": 1244.16,
+      "end": 1245.52,
+      "text": "So I was happy with it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1244"
+    },
+    {
+      "start": 1246.32,
+      "end": 1254.8,
+      "text": "And then we are just matching each line that we extracted that starts with something that resembles a key value pair.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1246"
+    },
+    {
+      "start": 1255.28,
+      "end": 1256.96,
+      "text": "Mm-hmm. Separated by a colon.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1255"
+    },
+    {
+      "start": 1257.44,
+      "end": 1258.56,
+      "text": "Separated by a colon.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1257"
+    },
+    {
+      "start": 1258.96,
+      "end": 1260.56,
+      "text": "And then we are just extracting that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1258"
+    },
+    {
+      "start": 1260.56,
+      "end": 1263.6,
+      "text": "And that will produce lots of weird stuff.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1260"
+    },
+    {
+      "start": 1264.08,
+      "end": 1267.98,
+      "text": "Like if you look at the distribution, Maybe I will put this on LinkedIn or something.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1264"
+    },
+    {
+      "start": 1268.54,
+      "end": 1272.3,
+      "text": "Well, maybe not LinkedIn, but what's the bird, the new bird thing?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1268"
+    },
+    {
+      "start": 1272.78,
+      "end": 1274.22,
+      "text": "Blue Sky. Blue Sky.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1272"
+    },
+    {
+      "start": 1274.7,
+      "end": 1281.34,
+      "text": "If you look at the distribution of rules that it extracted, it is.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1274"
+    },
+    {
+      "start": 1282.22,
+      "end": 1283.02,
+      "text": "How do I show it to you?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1282"
+    },
+    {
+      "start": 1283.34,
+      "end": 1284.7,
+      "text": "I don't know. Send me a link.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1283"
+    },
+    {
+      "start": 1285.02,
+      "end": 1287.18,
+      "text": "Okay. Where's Martin? I'm here.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1285"
+    },
+    {
+      "start": 1287.74,
+      "end": 1290.38,
+      "text": "Martin. Okay. Link. Mortimer.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1287"
+    },
+    {
+      "start": 1291.26,
+      "end": 1293.34,
+      "text": "Mortimer. So if you look at the distribution.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1291"
+    },
+    {
+      "start": 1293.5,
+      "end": 1298.94,
+      "text": "Oh, yeah. Ooh. It's basically an extremely sharp drop off after.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1293"
+    },
+    {
+      "start": 1299.58,
+      "end": 1300.94,
+      "text": "The really popular ones.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1299"
+    },
+    {
+      "start": 1301.42,
+      "end": 1309.98,
+      "text": "Mm-hmm. So basically, you can see that like we have the other bucket, which is basically all the lines that had a colon in them or something like that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1301"
+    },
+    {
+      "start": 1310.38,
+      "end": 1315.82,
+      "text": "But after allow and disallow and user agent, the drop is extremely drastic.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1310"
+    },
+    {
+      "start": 1315.98,
+      "end": 1322.7,
+      "text": "Like even if you put it in log scale, I, I have one in log scale as well because that's showing it better.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1315"
+    },
+    {
+      "start": 1323.1,
+      "end": 1327.42,
+      "text": "And also people can extract this from, um, BigQuery as well from the HTTPR.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1323"
+    },
+    {
+      "start": 1327.5,
+      "end": 1329.34,
+      "text": "Yeah, from BigQuery. This is now in the.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1327"
+    },
+    {
+      "start": 1329.82,
+      "end": 1331.1,
+      "text": "In the latest crawl data.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1329"
+    },
+    {
+      "start": 1331.5,
+      "end": 1332.46,
+      "text": "It's in the custom records.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1331"
+    },
+    {
+      "start": 1332.86,
+      "end": 1337.98,
+      "text": "If you look at this one, you can see that like even on a log scale, the drop-off is extremely sharp.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1332"
+    },
+    {
+      "start": 1338.54,
+      "end": 1344.94,
+      "text": "So basically, there is a large chunk of robots.txt files that contain these tags.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1338"
+    },
+    {
+      "start": 1345.66,
+      "end": 1357.5,
+      "text": "And then there's broken files like johnmoo.com/robots.txt, uh, or garish.com/robots.txt, which contain just fun stuff, so to say.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1345"
+    },
+    {
+      "start": 1357.66,
+      "end": 1363.5,
+      "text": "Actually, there's a bunch of pages that probably don't have a robots.txt and give us some sort of error page here.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1357"
+    },
+    {
+      "start": 1363.58,
+      "end": 1367.74,
+      "text": "Yeah, yeah. Like lots of HTML pages with, uh, CSS in it, yeah.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1363"
+    },
+    {
+      "start": 1368.06,
+      "end": 1369.34,
+      "text": "With CSS in it, yeah, exactly.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1368"
+    },
+    {
+      "start": 1369.82,
+      "end": 1376.3,
+      "text": "That's why you see all those, uh, padding and IMG and IMG A color with Yeah.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1369"
+    },
+    {
+      "start": 1377.18,
+      "end": 1380.86,
+      "text": "We can also use this to identify the typos of the disallows.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1377"
+    },
+    {
+      "start": 1381.34,
+      "end": 1385.18,
+      "text": "So I'm probably going to expand the typos that we accept.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1381"
+    },
+    {
+      "start": 1385.34,
+      "end": 1390.78,
+      "text": "I just realized we might be able to filter these out in the query in the custom metric.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1385"
+    },
+    {
+      "start": 1391.02,
+      "end": 1395.58,
+      "text": "Okay. If you have ideas, I'm happy to review it because I'm so good at JavaScript, as you know.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1391"
+    },
+    {
+      "start": 1395.66,
+      "end": 1403.78,
+      "text": "Yeah. I mean, logically speaking, we have to check that we get a 200 status back, so we will avoid all the 404 pages.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1395"
+    },
+    {
+      "start": 1403.94,
+      "end": 1410.42,
+      "text": "Sure. We can probably tell if its content type is text HTML and then just not deal with it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1403"
+    },
+    {
+      "start": 1410.74,
+      "end": 1413.94,
+      "text": "Well, if you are strict with it, then it's fine.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1410"
+    },
+    {
+      "start": 1414.74,
+      "end": 1416.9,
+      "text": "Strict with the parsing, then it's fine to ignore those.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1414"
+    },
+    {
+      "start": 1416.9,
+      "end": 1423.46,
+      "text": "But technically, Google does want to parse out rules from normal HTML files as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1416"
+    },
+    {
+      "start": 1423.46,
+      "end": 1428.1,
+      "text": "Okay. But we are not doing that if the HTTP status is not 200, right?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1423"
+    },
+    {
+      "start": 1428.26,
+      "end": 1452.22,
+      "text": "That's correct. Yeah. Anyway, and then all these things that it extracted, plus some additional data that was always there, like the size of the, the raw byte size of the thing, the thing being the robots.txt file, those are put in a JSON file and then basically put in the dataset, custom metrics dataset.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1428"
+    },
+    {
+      "start": 1452.3,
+      "end": 1453.1,
+      "text": "Is it a dataset?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1452"
+    },
+    {
+      "start": 1453.1,
+      "end": 1455.82,
+      "text": "What is it? Dataset, I would say.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1453"
+    },
+    {
+      "start": 1456.3,
+      "end": 1463.1,
+      "text": "Okay. Yeah. And that's how we expanded our understanding of robots.txt rules.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1456"
+    },
+    {
+      "start": 1463.98,
+      "end": 1466.06,
+      "text": "With data, that's really cool.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1463"
+    },
+    {
+      "start": 1466.62,
+      "end": 1477.82,
+      "text": "Wow, and, uh, I think it's, it's really nice because that might make its way into the SEO chapter for this year's Web Almanac because they just have more information available.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1466"
+    },
+    {
+      "start": 1478.3,
+      "end": 1481.34,
+      "text": "Oh, oh, yeah, I did not know that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1478"
+    },
+    {
+      "start": 1481.74,
+      "end": 1483.66,
+      "text": "Yeah, I think they have.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1481"
+    },
+    {
+      "start": 1483.66,
+      "end": 1484.54,
+      "text": "Let me, let me check.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1483"
+    },
+    {
+      "start": 1484.62,
+      "end": 1488.62,
+      "text": "Uh, I think the Web Almanac in the SEO chapter it's, it's brilliant.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1484"
+    },
+    {
+      "start": 1488.62,
+      "end": 1491.42,
+      "text": "I definitely highly recommend reading it.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1488"
+    },
+    {
+      "start": 1491.66,
+      "end": 1493.5,
+      "text": "Uh, I think they do discuss.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1491"
+    },
+    {
+      "start": 1493.74,
+      "end": 1499.22,
+      "text": "Yeah, here. So, robots.txt is discussed, for instance, the status codes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1493"
+    },
+    {
+      "start": 1499.89,
+      "end": 1519.49,
+      "text": "Like 84.9% of the, uh, URLs that they had looked at from the crawl set basically have a 200, 13% have a 404, and then others are weird like timeouts four three five hundred are like negligible, basically, less than a percent each.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1499"
+    },
+    {
+      "start": 1519.97,
+      "end": 1525.33,
+      "text": "Uh, robots.txt size and kilobytes, most of them are between zero and 100 kilobytes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1519"
+    },
+    {
+      "start": 1525.65,
+      "end": 1527.49,
+      "text": "Huh, yeah, I mean, that makes sense.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1525"
+    },
+    {
+      "start": 1527.89,
+      "end": 1529.33,
+      "text": "You can put that much stuff in there.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1527"
+    },
+    {
+      "start": 1529.65,
+      "end": 1533.01,
+      "text": "A lot of them contain asterisk as the user agent.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1529"
+    },
+    {
+      "start": 1533.25,
+      "end": 1537.73,
+      "text": "Makes sense AdSpot Google is the more often mentioned.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1533"
+    },
+    {
+      "start": 1537.73,
+      "end": 1546.85,
+      "text": "Googlebot only appears in 6.2% of the robots.txt files they looked at, but AdSpot Google in 9.8% last year.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1537"
+    },
+    {
+      "start": 1547.17,
+      "end": 1549.89,
+      "text": "Oh. Interesting. Yeah. Huh.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1547"
+    },
+    {
+      "start": 1552.13,
+      "end": 1554.85,
+      "text": "Interesting. So yeah, they, they have a bunch of stuff here.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1552"
+    },
+    {
+      "start": 1555.33,
+      "end": 1558.05,
+      "text": "Cool. Nice. Has been fun, huh?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1555"
+    },
+    {
+      "start": 1558.21,
+      "end": 1559.81,
+      "text": "Well, Martin, guess what?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1558"
+    },
+    {
+      "start": 1560.05,
+      "end": 1561.49,
+      "text": "Do you want to talk about something else?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1560"
+    },
+    {
+      "start": 1561.81,
+      "end": 1562.93,
+      "text": "Well, yes, but we cannot.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1561"
+    },
+    {
+      "start": 1563.41,
+      "end": 1565.89,
+      "text": "Oh. So you leave me?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1563"
+    },
+    {
+      "start": 1566.29,
+      "end": 1567.33,
+      "text": "Well, you are leaving me.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1566"
+    },
+    {
+      "start": 1567.81,
+      "end": 1571.01,
+      "text": "Uh, quite literally, you are moving to a different country.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1567"
+    },
+    {
+      "start": 1571.81,
+      "end": 1573.97,
+      "text": "Temporarily, I'll be back.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1571"
+    },
+    {
+      "start": 1574.13,
+      "end": 1575.09,
+      "text": "You don't have to worry about that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1574"
+    },
+    {
+      "start": 1575.09,
+      "end": 1577.49,
+      "text": "Will you? Yes. Will you?",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1575"
+    },
+    {
+      "start": 1577.73,
+      "end": 1584.05,
+      "text": "Yes, of course. And we will be back to all of you out there as well with a new episode soon as well.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1577"
+    },
+    {
+      "start": 1584.37,
+      "end": 1585.17,
+      "text": "You are saying my line.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1584"
+    },
+    {
+      "start": 1585.57,
+      "end": 1587.49,
+      "text": "Yeah, because I'm a sweetheart like that.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1585"
+    },
+    {
+      "start": 1587.49,
+      "end": 1589.01,
+      "text": "I, I reduce your work.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1587"
+    },
+    {
+      "start": 1589.33,
+      "end": 1592.29,
+      "text": "Oh, fantastic. Now I don't have to deal with AI anymore.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1589"
+    },
+    {
+      "start": 1592.29,
+      "end": 1593.65,
+      "text": "I have to deal with you taking...",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1592"
+    },
+    {
+      "start": 1594.69,
+      "end": 1597.57,
+      "text": "That's worse. Less predictable.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1594"
+    },
+    {
+      "start": 1598.05,
+      "end": 1602.15,
+      "text": "More unstable. Well, Martin, thank you so much for chatting with me.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1598"
+    },
+    {
+      "start": 1602.47,
+      "end": 1604.47,
+      "text": "You are the only one who's still chatting with me.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1602"
+    },
+    {
+      "start": 1605.11,
+      "end": 1609.03,
+      "text": "And for the listeners, thank you also for listening to us.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1605"
+    },
+    {
+      "start": 1609.27,
+      "end": 1613.59,
+      "text": "Please like and subscribe wherever you get your podcast.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1609"
+    },
+    {
+      "start": 1614.23,
+      "end": 1618.47,
+      "text": "And please do, because if you want to listen to more episodes, then we need numbers.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1614"
+    },
+    {
+      "start": 1618.71,
+      "end": 1622.39,
+      "text": "True. Because we are a data driven Martin and Gary.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1618"
+    },
+    {
+      "start": 1623.43,
+      "end": 1625.59,
+      "text": "Well, Martin, again, nice chatting with you.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1623"
+    },
+    {
+      "start": 1625.99,
+      "end": 1627.19,
+      "text": "Goodbye. Nice talking to you.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1625"
+    },
+    {
+      "start": 1627.35,
+      "end": 1634.47,
+      "text": "Bye bye. We've been having fun with these podcast episodes.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1627"
+    },
+    {
+      "start": 1634.47,
+      "end": 1638.79,
+      "text": "I hope you, the listener, have found them both entertaining and insightful too.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1634"
+    },
+    {
+      "start": 1639.35,
+      "end": 1646.71,
+      "text": "Feel free to drop us a note on LinkedIn or chat with us at one of the next events that we go to if you have any thoughts.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1639"
+    },
+    {
+      "start": 1647.11,
+      "end": 1650.31,
+      "text": "And of course, don't forget to like and subscribe.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1647"
+    },
+    {
+      "start": 1650.63,
+      "end": 1652.55,
+      "text": "Thank you and goodbye.",
+      "link": "https://traffic.libsyn.com/secure/search-off-the-record/SOTR108_final.mp3?dest-id=2027951#t=1650"
+    }
+  ]
+}

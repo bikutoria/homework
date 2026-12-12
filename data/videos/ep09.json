@@ -1,0 +1,3383 @@
+{
+  "id": "ep09",
+  "podcast": "Decoder with Nilay Patel",
+  "title": "Perplexity CEO on why the browser is AI's killer app",
+  "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel/708256/perplexity-ceo-decoder-aravind-srinivas-comet-browser-ai-search",
+  "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765",
+  "published": "Thu, 17 Jul 2025 09:00:00 -0000",
+  "duration": 3145.6,
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 2.8,
+      "text": "Support for the show comes from CrowdStrike.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=0"
+    },
+    {
+      "start": 3.12,
+      "end": 9.04,
+      "text": "Here in Decoder, we're peering beyond the traditional tech realm and into all the places AI is shaking things up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3"
+    },
+    {
+      "start": 9.76,
+      "end": 11.92,
+      "text": "Cybersecurity is key to that conversation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=9"
+    },
+    {
+      "start": 12.4,
+      "end": 21.84,
+      "text": "CrowdStrike gets that. That's why AI detection and response or AIDR is emerging as a new category of cybersecurity for the AI era.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=12"
+    },
+    {
+      "start": 22.48,
+      "end": 27.04,
+      "text": "It helps organizations see, monitor and secure AI across the enterprise.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=22"
+    },
+    {
+      "start": 27.44,
+      "end": 29.28,
+      "text": "CrowdStrike, we secure AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=27"
+    },
+    {
+      "start": 29.68,
+      "end": 34.54,
+      "text": "We stop breaches. Go to CrowdStrike.com/Decoder to learn more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=29"
+    },
+    {
+      "start": 38.14,
+      "end": 41.58,
+      "text": "Running a business shouldn't feel like surviving a software group project.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=38"
+    },
+    {
+      "start": 41.74,
+      "end": 46.94,
+      "text": "One app for accounting, another for inventory, another for sales, and somehow none of them talk to each other.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=41"
+    },
+    {
+      "start": 47.34,
+      "end": 52.54,
+      "text": "That's where Odo comes in an all in one business management software that brings every part of your business together.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=47"
+    },
+    {
+      "start": 52.7,
+      "end": 56.38,
+      "text": "From sales and accounting to inventory and marketing, all in one powerful platform.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=52"
+    },
+    {
+      "start": 56.7,
+      "end": 60.94,
+      "text": "No messy integrations, no bouncing between tabs, and best of all, no spreadsheets.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=56"
+    },
+    {
+      "start": 61.26,
+      "end": 65.1,
+      "text": "Stop managing software and start managing your business with one unified system.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=61"
+    },
+    {
+      "start": 65.42,
+      "end": 67.98,
+      "text": "Try for free today at odoo.com/vox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=65"
+    },
+    {
+      "start": 68.3,
+      "end": 71.02,
+      "text": "That's O D O O dot com slash vox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=68"
+    },
+    {
+      "start": 73.98,
+      "end": 76.54,
+      "text": "Which band had the best five-year run?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=73"
+    },
+    {
+      "start": 77.02,
+      "end": 89.1,
+      "text": "I'm Will Anderson, and this week on my podcast, The Monday Music Club, we're talking about the five years that turned the Rolling Stones from a tiny bar band playing London dive bars to the greatest rock band in the world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=77"
+    },
+    {
+      "start": 89.26,
+      "end": 95.58,
+      "text": "It's an amazing story with all the hit songs, all the controversies, and one all too obvious FBI informant.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=89"
+    },
+    {
+      "start": 95.94,
+      "end": 102.1,
+      "text": "You can listen to our speed run through the stones right now by searching for the Monday Music Club wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=95"
+    },
+    {
+      "start": 105.62,
+      "end": 110.98,
+      "text": "Welcome to Decoder. I'm Alex Heath, deputy editor at The Verge and author of the Command Line Newsletter.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=105"
+    },
+    {
+      "start": 111.14,
+      "end": 114.42,
+      "text": "I'm hosting our Thursday episodes while Neelai is out on parental leave.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=111"
+    },
+    {
+      "start": 115.46,
+      "end": 119.06,
+      "text": "Today, we're talking about how AI is changing the way we use the web.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=115"
+    },
+    {
+      "start": 119.54,
+      "end": 128.34,
+      "text": "If you're like me, you're probably already using apps like ChatGPT to search for things, but lately, I've become very interested in the future of the web browser itself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=119"
+    },
+    {
+      "start": 129.22,
+      "end": 130.58,
+      "text": "That brings me to my guest today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=129"
+    },
+    {
+      "start": 130.98,
+      "end": 136.9,
+      "text": "Perplexity CEO Aravind Srinivas is betting that the browser is where more useful AI will get built.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=130"
+    },
+    {
+      "start": 137.78,
+      "end": 143.54,
+      "text": "He just released Comet, an AI web browser for the Mac and Windows that's still in an invite only beta.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=137"
+    },
+    {
+      "start": 143.94,
+      "end": 146.34,
+      "text": "I've been using it and it's pretty interesting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=143"
+    },
+    {
+      "start": 147.7,
+      "end": 148.98,
+      "text": "Aravind's not alone here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=147"
+    },
+    {
+      "start": 149.14,
+      "end": 156.42,
+      "text": "OpenAI is also working on its own web browser, and then there are other AI native web browsers out there like Dia from the browser company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=149"
+    },
+    {
+      "start": 157.38,
+      "end": 160.02,
+      "text": "Then there's Google, which may be forced to spin off.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=157"
+    },
+    {
+      "start": 160.08,
+      "end": 164.48,
+      "text": "Chrome, if the US Department of Justice prevails in its big antitrust case.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=160"
+    },
+    {
+      "start": 165.76,
+      "end": 174.24,
+      "text": "If that happens, it could provide an opening for startups like Perplexity to win market share and fundamentally change how more people interact with the web.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=165"
+    },
+    {
+      "start": 175.28,
+      "end": 185.68,
+      "text": "In this conversation, Aravind and I also discussed the future of Perplexity, the AI talent wars, and why he thinks people will eventually pay thousands of dollars for a single AI prompt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=175"
+    },
+    {
+      "start": 186.48,
+      "end": 188.56,
+      "text": "I hope you enjoy this conversation as much as I did.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=186"
+    },
+    {
+      "start": 188.8,
+      "end": 214.66,
+      "text": "Here we go. Aravin, before we get into Comet and how it works, I actually want to go back to our last conversation in April for my newsletter command line.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=188"
+    },
+    {
+      "start": 214.66,
+      "end": 224.3,
+      "text": "We were talking about why you were doing this, and you told me at the time that the reason we're doing the browser is, quote, It might be the best way to build agents.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=214"
+    },
+    {
+      "start": 225.02,
+      "end": 227.66,
+      "text": "And that idea stu has stuck with me since then.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=225"
+    },
+    {
+      "start": 227.66,
+      "end": 231.74,
+      "text": "And I think it's been validated by others and some other recent launches.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=227"
+    },
+    {
+      "start": 231.98,
+      "end": 241.18,
+      "text": "But before we get into things, can you just expand on that idea why you think the browser is actually the route to an AI agent?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=231"
+    },
+    {
+      "start": 242.06,
+      "end": 244.54,
+      "text": "Sure. I mean, what is an AI agent?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=242"
+    },
+    {
+      "start": 244.78,
+      "end": 245.66,
+      "text": "Let's start from there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=244"
+    },
+    {
+      "start": 246.06,
+      "end": 251.74,
+      "text": "A rough description of what people want out of an AI agent is something that can actually go and do stuff for you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=246"
+    },
+    {
+      "start": 252.44,
+      "end": 257.16,
+      "text": "It's very vague, obviously, just like how an AI chatbot is vague by definition.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=252"
+    },
+    {
+      "start": 257.88,
+      "end": 261.0,
+      "text": "People just want it to do, like respond to anything.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=257"
+    },
+    {
+      "start": 261.56,
+      "end": 263.0,
+      "text": "The same thing is true for agents.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=261"
+    },
+    {
+      "start": 263.4,
+      "end": 269.0,
+      "text": "It should be able to carry out any workflow end to end from instruction to actually completion of the task.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=263"
+    },
+    {
+      "start": 269.48,
+      "end": 273.24,
+      "text": "Okay, then you boil that down to what does it actually need to do it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=269"
+    },
+    {
+      "start": 273.48,
+      "end": 275.16,
+      "text": "It needs context, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=273"
+    },
+    {
+      "start": 275.16,
+      "end": 277.8,
+      "text": "It needs to pull in context from your third party apps.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=275"
+    },
+    {
+      "start": 278.36,
+      "end": 282.76,
+      "text": "It needs to go and like take actions on those third party apps on your behalf.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=278"
+    },
+    {
+      "start": 283.46,
+      "end": 287.14,
+      "text": "So you need, uh, logged in versions of your third party apps.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=283"
+    },
+    {
+      "start": 287.54,
+      "end": 295.14,
+      "text": "You need to access your, your data from those third party apps, but do it in a way where it doesn't actually constantly ask you to auth again and again.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=287"
+    },
+    {
+      "start": 295.54,
+      "end": 298.82,
+      "text": "It doesn't actually need your permission to do a lot of the things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=295"
+    },
+    {
+      "start": 299.22,
+      "end": 299.94,
+      "text": "At the same time",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=299"
+    },
+    {
+      "start": 300.03,
+      "end": 310.99,
+      "text": "You can take over it and do complete the things when it's not able to do it because no AI agent is foolproof, especially when we are at a time when reasoning models are still like far from perfection, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=300"
+    },
+    {
+      "start": 311.55,
+      "end": 325.23,
+      "text": "So you want this one interface that the agent and the human can both operate in, in the same manner where logins are actually seamless, client side data is easy to use and controlling it is pretty natural.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=311"
+    },
+    {
+      "start": 325.79,
+      "end": 330.43,
+      "text": "Nothing is going to like truly, uh, be damaging if something doesn't work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=325"
+    },
+    {
+      "start": 330.71,
+      "end": 334.79,
+      "text": "You can still take over from the agent and like, like complete it when, uh, you feel like it's not able to do it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=330"
+    },
+    {
+      "start": 335.43,
+      "end": 345.51,
+      "text": "What is that environment in which this can be done in the most straightforward way without creating virtual servers with all your logins and like having users worry about privacy and stuff like that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=335"
+    },
+    {
+      "start": 345.51,
+      "end": 348.15,
+      "text": "It's the browser. Everything can live on the client side.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=345"
+    },
+    {
+      "start": 348.15,
+      "end": 349.35,
+      "text": "Everything can stay secure.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=348"
+    },
+    {
+      "start": 349.83,
+      "end": 357.03,
+      "text": "It only accesses information that it needs to complete the task in the literal same way you access those websites yourself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=349"
+    },
+    {
+      "start": 357.59,
+      "end": 359.59,
+      "text": "That way you get to understand what the agent is doing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=357"
+    },
+    {
+      "start": 359.59,
+      "end": 360.87,
+      "text": "It's not like a black box.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=359"
+    },
+    {
+      "start": 361.19,
+      "end": 363.11,
+      "text": "You get full transparency and visibility.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=361"
+    },
+    {
+      "start": 363.63,
+      "end": 368.91,
+      "text": "And you can just stop the agent when you, when you feel like it's going off the rails and just complete the task yourself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=363"
+    },
+    {
+      "start": 369.39,
+      "end": 372.75,
+      "text": "And you can also like have the agent ask for your permission to do anything.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=369"
+    },
+    {
+      "start": 373.23,
+      "end": 388.43,
+      "text": "So that level of control, transparency, trust in an environment that we are used to for like multiple decades, which is the browser, such a familiar front end to introduce some a new concept of AI is going and doing things for you, makes perfect sense for us to reimagine the browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=373"
+    },
+    {
+      "start": 388.91,
+      "end": 390.83,
+      "text": "How did you go about building Comet?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=388"
+    },
+    {
+      "start": 390.99,
+      "end": 398.11,
+      "text": "When I first opened it, it felt familiar, it felt like Chrome, and my understanding it's built on Chromium, the open source.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=390"
+    },
+    {
+      "start": 398.41,
+      "end": 405.85,
+      "text": "Kind of substrate of Chrome that Google maintains, and that allows you to have a lot of easy data importing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=398"
+    },
+    {
+      "start": 405.93,
+      "end": 413.21,
+      "text": "I was struck when I first opened it that it only took one click to basically bring all my context from Chrome over to Comet, even my extensions.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=405"
+    },
+    {
+      "start": 413.77,
+      "end": 418.73,
+      "text": "So why decide to go that route, build it on Chromium versus doing something fully from scratch?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=413"
+    },
+    {
+      "start": 419.37,
+      "end": 422.49,
+      "text": "First of all, Chromium is a great contribution to the world, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=419"
+    },
+    {
+      "start": 422.65,
+      "end": 430.01,
+      "text": "Most of the things they did on reimagining tabs as processes, the way they've gone about like security, encryption.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=422"
+    },
+    {
+      "start": 430.57,
+      "end": 438.17,
+      "text": "And, and like just the performance, the core backend performance of Chromium as an engine, rendering engines that they have is all like really good.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=430"
+    },
+    {
+      "start": 438.17,
+      "end": 439.93,
+      "text": "Like there's no need to reinvent that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=438"
+    },
+    {
+      "start": 440.41,
+      "end": 442.65,
+      "text": "And at the same time, it's an open source project.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=440"
+    },
+    {
+      "start": 442.65,
+      "end": 446.65,
+      "text": "So it's easy to de hire developers for Perplexity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=442"
+    },
+    {
+      "start": 447.13,
+      "end": 452.41,
+      "text": "They can come work on the Comet browser, especially if it's something that, uh, has open standards.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=447"
+    },
+    {
+      "start": 452.73,
+      "end": 455.45,
+      "text": "And we want to continue contributing to Chromium ourselves too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=452"
+    },
+    {
+      "start": 455.45,
+      "end": 461.77,
+      "text": "We don't want to just consume Chromium and build a product out of it, but we actually want to give give back to the ecosystem.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=455"
+    },
+    {
+      "start": 462.33,
+      "end": 475.55,
+      "text": "So that's natural. And the second thing is like, it's a dominant browser right now, like Chrome, and, and almost if you actually include Edge, which is also a Chromium fork, DuckDuckGo, Brave, they're all like Chromium forks.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=462"
+    },
+    {
+      "start": 475.55,
+      "end": 477.15,
+      "text": "Only Safari is based on WebKit.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=475"
+    },
+    {
+      "start": 477.63,
+      "end": 482.75,
+      "text": "So it's actually the dominant browser, and, and there's no need to like reinvent the wheel here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=477"
+    },
+    {
+      "start": 483.31,
+      "end": 491.87,
+      "text": "In terms of UI, we felt like it would be better to make, uh, retain the most familiar UI people already are used to, which honestly is the Chrome UI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=483"
+    },
+    {
+      "start": 492.43,
+      "end": 496.35,
+      "text": "Safari is a sl slightly different UI, and some people like it, some people do not.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=492"
+    },
+    {
+      "start": 496.91,
+      "end": 499.63,
+      "text": "And it's still like a much smaller, uh, share of the market.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=496"
+    },
+    {
+      "start": 500.27,
+      "end": 502.03,
+      "text": "And imports need to work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=500"
+    },
+    {
+      "start": 502.03,
+      "end": 504.51,
+      "text": "Otherwise, like you're going to be like, Oh, this is not working.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=502"
+    },
+    {
+      "start": 504.51,
+      "end": 506.99,
+      "text": "Oh, that thing has all my personal context.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=504"
+    },
+    {
+      "start": 506.99,
+      "end": 507.95,
+      "text": "I'm missing out on it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=506"
+    },
+    {
+      "start": 508.27,
+      "end": 511.63,
+      "text": "I don't want to go through the friction of logging into all the apps again.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=508"
+    },
+    {
+      "start": 511.95,
+      "end": 519.55,
+      "text": "I think that that was very important for us for the onboarding step, which is not only onboarding you as a human, but also onboarding the AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=511"
+    },
+    {
+      "start": 520.27,
+      "end": 527.71,
+      "text": "Because the moment you're already logged into all the third party apps that you are logged in on Chrome in the exact same security standards.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=520"
+    },
+    {
+      "start": 528.31,
+      "end": 533.51,
+      "text": "The agent gets access to that on your client and can immediately show you the magic of the product.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=528"
+    },
+    {
+      "start": 533.67,
+      "end": 537.75,
+      "text": "And the agent is seeing it, but you, Perplexity, are not.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=533"
+    },
+    {
+      "start": 537.83,
+      "end": 543.43,
+      "text": "You're not using all of the Chrome data I instantly bring over to train on me or anything like that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=537"
+    },
+    {
+      "start": 543.59,
+      "end": 546.39,
+      "text": "No, the agent only sees it when you ask a prompt relevant.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=543"
+    },
+    {
+      "start": 546.39,
+      "end": 556.71,
+      "text": "For example, based on what I've ordered on Amazon in the last month, recommend me some new supplements or like go and order the magnesium supplement that I've already ordered frequently on Amazon.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=546"
+    },
+    {
+      "start": 557.19,
+      "end": 560.07,
+      "text": "The agent only sees that for that one singular prompt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=557"
+    },
+    {
+      "start": 560.41,
+      "end": 564.17,
+      "text": "And doesn't actually store your entire Amazon history on our servers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=560"
+    },
+    {
+      "start": 564.73,
+      "end": 570.65,
+      "text": "And you can always like, um, ensure that like your prompts get deleted from our servers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=564"
+    },
+    {
+      "start": 570.73,
+      "end": 576.17,
+      "text": "So even the prompts we can choose not to look at, even for like, you know, let's say fine tuning purposes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=570"
+    },
+    {
+      "start": 576.65,
+      "end": 583.29,
+      "text": "Let's say we want to like, uh, make our agents good for like, so ag at an aggregate, oh, like users have done Amazon shopping queries.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=576"
+    },
+    {
+      "start": 583.37,
+      "end": 585.37,
+      "text": "Let's go and like, um, make it better on that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=583"
+    },
+    {
+      "start": 585.77,
+      "end": 588.89,
+      "text": "We don't even need to look at that if you choose to like not retain your prompt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=585"
+    },
+    {
+      "start": 589.29,
+      "end": 591.85,
+      "text": "So that's the level of privacy and security we want to offer.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=589"
+    },
+    {
+      "start": 592.31,
+      "end": 595.11,
+      "text": "At the same time, the frontier intelligence is all on the server side.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=592"
+    },
+    {
+      "start": 595.11,
+      "end": 599.91,
+      "text": "Like this is one of the main reasons why Apple is struggling to ship all, uh, like Apple Intelligence VM.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=595"
+    },
+    {
+      "start": 599.99,
+      "end": 602.15,
+      "text": "iOS or macOS or whatever, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=599"
+    },
+    {
+      "start": 602.15,
+      "end": 607.19,
+      "text": "Because I think there's generally like an expectation that everything needs to live on the client side.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=602"
+    },
+    {
+      "start": 607.67,
+      "end": 609.43,
+      "text": "That's not necessary to be private.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=607"
+    },
+    {
+      "start": 609.67,
+      "end": 614.23,
+      "text": "You can still be pretty secure and private with frontier intelligence on the server.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=609"
+    },
+    {
+      "start": 614.39,
+      "end": 616.55,
+      "text": "So that's the architecture we brought in on Comet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=614"
+    },
+    {
+      "start": 617.19,
+      "end": 628.47,
+      "text": "We're talking now a couple of weeks or so after Comet came out, and it's still invite only, or I think it's also restricted to your, your premium tier, your 200 a month tier.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=617"
+    },
+    {
+      "start": 629.03,
+      "end": 632.23,
+      "text": "But you've been tweeting a lot of examples of how people have been using it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=629"
+    },
+    {
+      "start": 632.23,
+      "end": 643.75,
+      "text": "They've been using it to Uh, make Facebook ads, do FedEx customer support chat, run their smart home accessories, make Facebook Marketplace listings, schedule calendar meetings.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=632"
+    },
+    {
+      "start": 643.75,
+      "end": 645.27,
+      "text": "There's been a lot of stuff that you've shown.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=643"
+    },
+    {
+      "start": 645.83,
+      "end": 651.67,
+      "text": "Um, I'm curious what unsubscribe unsubscribing from spam emails, which is a favorite use case of a lot of people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=645"
+    },
+    {
+      "start": 651.75,
+      "end": 658.95,
+      "text": "Um, so maybe that's the one, but I was going to say, what has been the, the main use case you've seen so far that people are finding with Comet?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=651"
+    },
+    {
+      "start": 659.75,
+      "end": 671.73,
+      "text": "Actually, while these are the more glamorous use cases, I would say the boring Dominant one is always like invoking the sidecar and having it do stuff for you on the webpage you're on.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=659"
+    },
+    {
+      "start": 672.29,
+      "end": 677.17,
+      "text": "Uh, not necessarily just simple summarization, but more complex questions.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=672"
+    },
+    {
+      "start": 677.17,
+      "end": 684.37,
+      "text": "Like you're on a, let's say I'm watching Alex Hill's podcast with, uh, Zuckerberg or something, and I want to know specifically what he said about a topic.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=677"
+    },
+    {
+      "start": 684.85,
+      "end": 688.85,
+      "text": "And I want to take that and send it as a, a message to my teammates on Slack.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=684"
+    },
+    {
+      "start": 689.49,
+      "end": 694.53,
+      "text": "I, I think that like, like that that's the thing you can just invoke the assistant on the side and do it instantly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=689"
+    },
+    {
+      "start": 695.01,
+      "end": 696.61,
+      "text": "It's connected to your Gmail, your calendar.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=695"
+    },
+    {
+      "start": 696.61,
+      "end": 699.01,
+      "text": "It's also like able to pull the transcript from the YouTube video.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=696"
+    },
+    {
+      "start": 699.37,
+      "end": 700.89,
+      "text": "Uh, it has fine-grained access.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=699"
+    },
+    {
+      "start": 700.89,
+      "end": 703.77,
+      "text": "It's not, uh, and it's immediately able to retrieve the relevant snippet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=700"
+    },
+    {
+      "start": 704.25,
+      "end": 712.25,
+      "text": "I can even ask it to play it from that exact time step instead of like, uh, going through the entire transcript and like, like, you know, control effing like whatever I want.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=704"
+    },
+    {
+      "start": 712.73,
+      "end": 715.45,
+      "text": "That is the level of advantage you have.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=712"
+    },
+    {
+      "start": 715.45,
+      "end": 721.29,
+      "text": "Like it, it almost feels like you should never watch a YouTube video standalone anymore unless you have a lot of time on your hands.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=715"
+    },
+    {
+      "start": 721.69,
+      "end": 722.89,
+      "text": "And it's fantastic, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=721"
+    },
+    {
+      "start": 722.97,
+      "end": 725.37,
+      "text": "And, and, uh, people use it for LinkedIn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=722"
+    },
+    {
+      "start": 725.37,
+      "end": 728.01,
+      "text": "Like honestly, searching over LinkedIn is very hard.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=725"
+    },
+    {
+      "start": 728.33,
+      "end": 730.09,
+      "text": "They don't have a working search engine, basically.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=728"
+    },
+    {
+      "start": 730.49,
+      "end": 733.45,
+      "text": "So the agent figures out all these shortcuts like how we figure out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=730"
+    },
+    {
+      "start": 733.97,
+      "end": 740.61,
+      "text": "Using these filters, people search, a connection search, and it's able to give, uh, recruiting power that was never possible before.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=733"
+    },
+    {
+      "start": 740.61,
+      "end": 742.69,
+      "text": "I, I would say it's better than using LinkedIn Premium.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=740"
+    },
+    {
+      "start": 743.89,
+      "end": 759.17,
+      "text": "Yeah, and I'm glad you brought up the sidebar because for people who haven't tried it or seen it, that is the main way Comet diverts from Chrome is that you've got this AI assistant orchestration layer that sits on the side of a web page that you can use to interact with the web page and also just go off and do things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=743"
+    },
+    {
+      "start": 759.65,
+      "end": 765.49,
+      "text": "That interface suggests that you see the web as being less about actually.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=759"
+    },
+    {
+      "start": 765.87,
+      "end": 769.31,
+      "text": "Browsing. I mean, you just said no one really has time to watch a YouTube video.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=765"
+    },
+    {
+      "start": 769.55,
+      "end": 775.71,
+      "text": "Is the browsing part of the browser becoming less meaningful in the world of AI?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=769"
+    },
+    {
+      "start": 777.07,
+      "end": 785.23,
+      "text": "I think people are still gonna watch YouTube videos for fun or exploration, but not when, when I'm actually like landing at a video.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=777"
+    },
+    {
+      "start": 785.23,
+      "end": 790.59,
+      "text": "Like, I mean, you do a lot of intellectual stuff, so it's not, it's not always fun to watch the entire thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=785"
+    },
+    {
+      "start": 790.99,
+      "end": 794.19,
+      "text": "But I, I like watching specific things in a video.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=790"
+    },
+    {
+      "start": 794.51,
+      "end": 799.85,
+      "text": "And also, by the way, like when I'm in the middle of work I can't be watching the Verge podcast, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=794"
+    },
+    {
+      "start": 800.25,
+      "end": 803.45,
+      "text": "But I still don't want to wait till the entire weekend to fully watch it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=800"
+    },
+    {
+      "start": 803.93,
+      "end": 809.45,
+      "text": "I want to instantly know like what, uh, Zuckerberg might have said in your video about like, uh, their cluster or something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=803"
+    },
+    {
+      "start": 810.09,
+      "end": 813.13,
+      "text": "And then like, you know, in the weekend I can go back and watch the entire thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=810"
+    },
+    {
+      "start": 813.13,
+      "end": 815.13,
+      "text": "Like, you know, I might have a lot more time on my hands.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=813"
+    },
+    {
+      "start": 815.61,
+      "end": 820.17,
+      "text": "So it's not actually going to like stop the regular browsing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=815"
+    },
+    {
+      "start": 820.17,
+      "end": 827.13,
+      "text": "I actually think people are going to like scroll through social platforms or like watch Netflix or YouTube even more, I would say.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=820"
+    },
+    {
+      "start": 827.67,
+      "end": 831.03,
+      "text": "Because they have more time on their hands, the AI is going to do a lot of their work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=827"
+    },
+    {
+      "start": 831.59,
+      "end": 835.83,
+      "text": "It's just that they would, they would choose to spend it on entertainment more than like intellectual work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=831"
+    },
+    {
+      "start": 836.15,
+      "end": 837.59,
+      "text": "Uh, in so intellectual browsing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=836"
+    },
+    {
+      "start": 838.07,
+      "end": 843.67,
+      "text": "Or if people derive entertainment from intellectual stuff, like intellectual entertainment, I think that's fine too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=838"
+    },
+    {
+      "start": 844.15,
+      "end": 846.39,
+      "text": "Like reading books, uh, all these things are fine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=844"
+    },
+    {
+      "start": 846.47,
+      "end": 850.55,
+      "text": "Like reading blog posts that you otherwise wouldn't get time to read when you're in the middle of work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=846"
+    },
+    {
+      "start": 851.11,
+      "end": 859.03,
+      "text": "I think these are the kind of ways in which we want the browser to evolve, where people launch a bunch of Comet assistant jobs, like, like tasks.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=851"
+    },
+    {
+      "start": 859.37,
+      "end": 867.05,
+      "text": "That would take like a few minutes to complete on the background, and they're like chilling and like scrolling through X or, you know, whatever other social they like.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=859"
+    },
+    {
+      "start": 869.69,
+      "end": 870.73,
+      "text": "We need to take a quick break.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=869"
+    },
+    {
+      "start": 870.81,
+      "end": 871.53,
+      "text": "We'll be right back.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=870"
+    },
+    {
+      "start": 880.65,
+      "end": 882.65,
+      "text": "Support for the show comes from CrowdStrike.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=880"
+    },
+    {
+      "start": 883.21,
+      "end": 888.97,
+      "text": "If you're listening to our special series, you know we're exploring the potential of AI and how it could reshape our world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=883"
+    },
+    {
+      "start": 889.69,
+      "end": 891.93,
+      "text": "It might be able to transform the very nature of.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=889"
+    },
+    {
+      "start": 891.99,
+      "end": 894.55,
+      "text": "Business and disrupt almost every industry.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=891"
+    },
+    {
+      "start": 895.11,
+      "end": 899.75,
+      "text": "And you know what happens every time there's a major shift in computing: new attack surfaces are created.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=895"
+    },
+    {
+      "start": 899.94,
+      "end": 906.58,
+      "text": "That's right. A conversation about AI in enterprise is incomplete without considering how cybersecurity comes into play.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=899"
+    },
+    {
+      "start": 907.14,
+      "end": 911.62,
+      "text": "If you're a security decision maker at enterprise level, I don't need to tell you about that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=907"
+    },
+    {
+      "start": 911.86,
+      "end": 913.46,
+      "text": "You know all about it firsthand.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=911"
+    },
+    {
+      "start": 913.78,
+      "end": 915.06,
+      "text": "CrowdStrike knows it too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=913"
+    },
+    {
+      "start": 915.78,
+      "end": 922.98,
+      "text": "That's why AI detection and response or AIDR is emerging as a new category of cybersecurity for the AI era.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=915"
+    },
+    {
+      "start": 923.3,
+      "end": 929.06,
+      "text": "It helps organizations see, monitor, and secure AI across the enterprise wherever it executes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=923"
+    },
+    {
+      "start": 929.46,
+      "end": 937.94,
+      "text": "With AIDR, Your organization can accelerate secure AI adoption and development, and in turn, drive innovation at speed and scale.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=929"
+    },
+    {
+      "start": 938.58,
+      "end": 944.74,
+      "text": "According to their data, more than 70% of the Fortune 100 trust CrowdStrike to protect their businesses.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=938"
+    },
+    {
+      "start": 945.22,
+      "end": 948.34,
+      "text": "CrowdStrike, we secure AI, we stop breaches.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=945"
+    },
+    {
+      "start": 948.74,
+      "end": 952.42,
+      "text": "Go to CrowdStrike.com/Decoder to learn more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=948"
+    },
+    {
+      "start": 952.82,
+      "end": 964.66,
+      "text": "That's CrowdStrike.com/Decoder. I'm Seth Matlins, and on this week's episode of Creator Destroy Reimagining Marketing, my guest is Andrew Zimmer.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=952"
+    },
+    {
+      "start": 964.92,
+      "end": 980.12,
+      "text": "Emmy Award winning chef, restaurateur, host of the Bizarre Foods franchise, Andrew tells me this show is a Trojan horse, sold deliberately to a TV network to get people to see value in something they'd already decided had none, which wasn't just the food, but the people who made it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=964"
+    },
+    {
+      "start": 980.44,
+      "end": 996.76,
+      "text": "We get into why being different's better than being best, what 35 years of sobriety's taught him about how meaning's rebuilt after you've destroyed everything, and what businesses of any size can learn from restaurants about the emotional transactions that happen long before a customer ever sees a bill.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=980"
+    },
+    {
+      "start": 997.18,
+      "end": 1003.1,
+      "text": "Create or Destroy. It's a business show, a marketing show, and it's the show that argues they've always been the same thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=997"
+    },
+    {
+      "start": 1003.34,
+      "end": 1006.3,
+      "text": "From The Wisdomist Company and the Vox Media Podcast Network.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1003"
+    },
+    {
+      "start": 1007.98,
+      "end": 1011.82,
+      "text": "Did you know that some of your money has an expiration date and it's December 31st?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1007"
+    },
+    {
+      "start": 1011.9,
+      "end": 1021.66,
+      "text": "Every year we tell ourselves we'll get our finances together in January, but by the time the ball drops, the 401k contributions, the FSA dollars, and the tax breaks with your name on them are already gone.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1011"
+    },
+    {
+      "start": 1021.74,
+      "end": 1028.46,
+      "text": "So this week on Net Worth and Chill, I'm walking you through the must do things you need to do before the new year in the order you should actually do them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1021"
+    },
+    {
+      "start": 1028.62,
+      "end": 1041.26,
+      "text": "We're talking about doing your money wrapped, canceling the Black Friday free trials that are about to start charging you, the brand new 2026 tax break nobody's talking about, and how to put 2027 you on autopilot so next year is your richest one yet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1028"
+    },
+    {
+      "start": 1041.42,
+      "end": 1046.86,
+      "text": "Listen to Net Worth and Chill wherever you get your podcasts or watch on YouTube.com/your rich BFF.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1041"
+    },
+    {
+      "start": 1051.1,
+      "end": 1053.98,
+      "text": "We're back with Perplexity CEO Aravind Srinivas.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1051"
+    },
+    {
+      "start": 1056.38,
+      "end": 1061.26,
+      "text": "Your tagline for Comet is enabling people to quote browse at the speed of thought.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1056"
+    },
+    {
+      "start": 1062.0,
+      "end": 1067.52,
+      "text": "I find that there's actually a very steep learning curve to understanding what it can do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1062"
+    },
+    {
+      "start": 1067.92,
+      "end": 1071.04,
+      "text": "By the way, Alex, I, I want to make I want to make one point.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1067"
+    },
+    {
+      "start": 1071.52,
+      "end": 1084.0,
+      "text": "There was some article either from Verge or somewhere else that Google was trying to use Gemini to predict maximal engagement time on a YouTube video and show the ad around that timestamp.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1071"
+    },
+    {
+      "start": 1084.64,
+      "end": 1095.12,
+      "text": "Mm-hmm. Perplexity on the common browser, I mean, was using AI to exactly save your time to get you the exact timestamp you want in a fine-grained basis and not waste your time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1084"
+    },
+    {
+      "start": 1096.18,
+      "end": 1100.82,
+      "text": "You know, so often people ask, like, why would Google not do this and that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1096"
+    },
+    {
+      "start": 1101.46,
+      "end": 1103.14,
+      "text": "The incentives are completely different here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1101"
+    },
+    {
+      "start": 1104.18,
+      "end": 1113.06,
+      "text": "Yeah, and I want to get into that and have a lot of business model questions about Comet because it is also very compute intensive for you and expensive to run, which you've talked about.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1104"
+    },
+    {
+      "start": 1113.14,
+      "end": 1119.22,
+      "text": "But to my point about the learning curve and making it approachable, how do you do that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1113"
+    },
+    {
+      "start": 1119.3,
+      "end": 1123.94,
+      "text": "Because when I first opened it, it's kind of like, I, I don't know what I can do with this thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1119"
+    },
+    {
+      "start": 1123.94,
+      "end": 1126.58,
+      "text": "I mean, I go to your X account and I see all the things you're sharing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1123"
+    },
+    {
+      "start": 1127.14,
+      "end": 1133.22,
+      "text": "But I do think there's going to be a learning curve that the people building these products don't necessarily appreciate.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1127"
+    },
+    {
+      "start": 1134.34,
+      "end": 1155.14,
+      "text": "No, no, I, I, I, I appreciate that, and I it's been the thing for me myself as a user, is that like even though it's fun to build all these agent use cases, it takes a while to stop doing things, uh, uh, the usual way and start using the AIs more, which includes even basic things like what reply you type onto an email thread.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1134"
+    },
+    {
+      "start": 1155.54,
+      "end": 1160.02,
+      "text": "Even though Google has these automatic suggested replies, I, I, I don't actually usually like it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1155"
+    },
+    {
+      "start": 1160.62,
+      "end": 1164.94,
+      "text": "And it doesn't often pull context from outside Gmail to like, uh, help me do that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1160"
+    },
+    {
+      "start": 1165.42,
+      "end": 1168.7,
+      "text": "Or, or like Slack, checking on like unread Slack messages.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1165"
+    },
+    {
+      "start": 1169.1,
+      "end": 1178.78,
+      "text": "I usually just go open Slack as a tab and try to like scroll through those, you know, 50 or 100 channels I'm on, clicking each of those channels, like reading all the messages that are unread.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1169"
+    },
+    {
+      "start": 1179.26,
+      "end": 1181.74,
+      "text": "It takes time to actually train myself to use Comet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1179"
+    },
+    {
+      "start": 1182.14,
+      "end": 1190.62,
+      "text": "So what we plan to do is actually publish a lot of the, um, early use cases on an educational material and have it be widely accessible.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1182"
+    },
+    {
+      "start": 1191.1,
+      "end": 1199.88,
+      "text": "I think it's gonna go through the same trajectory that Chatbots had, like, I think the beginning when ChatGPT was launched, I'm sure, like, not a lot of people knew.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1191"
+    },
+    {
+      "start": 1199.94,
+      "end": 1200.66,
+      "text": "How to use it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1199"
+    },
+    {
+      "start": 1201.06,
+      "end": 1203.62,
+      "text": "What are all the ways in which you could take advantage of it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1201"
+    },
+    {
+      "start": 1204.1,
+      "end": 1208.02,
+      "text": "In fact, I still don't think people really-it's-it's not really a widespread thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1204"
+    },
+    {
+      "start": 1208.18,
+      "end": 1218.66,
+      "text": "There, there are some people who really know how to use these AI tools very well, and most people have at least used it once or twice a week, and they don't actually are like-they don't actually use it in their day-to-day workflows.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1208"
+    },
+    {
+      "start": 1219.06,
+      "end": 1222.02,
+      "text": "The browser is going to go through a similar trajectory.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1219"
+    },
+    {
+      "start": 1222.5,
+      "end": 1229.22,
+      "text": "On the other hand, the one use case that's been very natural, very intuitive, that you don't even have to teach people how to use this is a sidecar.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1222"
+    },
+    {
+      "start": 1229.78,
+      "end": 1234.5,
+      "text": "It it's, it's just Picked up so much that, um, I feel like it'll be so intuitive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1229"
+    },
+    {
+      "start": 1234.82,
+      "end": 1237.94,
+      "text": "It'll almost be like, without the sidecar, why am I using the browser anymore?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1234"
+    },
+    {
+      "start": 1238.1,
+      "end": 1239.3,
+      "text": "That that's how it's going to feel.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1238"
+    },
+    {
+      "start": 1239.86,
+      "end": 1248.02,
+      "text": "It does quickly make the traditional chatbot, perplexity, chat GPT interface feel a little arcane when you have the sidebar with the web page.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1239"
+    },
+    {
+      "start": 1248.34,
+      "end": 1254.9,
+      "text": "Exactly. A lot of people are using chat GPT for, um, like, you're on an email and you know, you want to know how to respond.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1248"
+    },
+    {
+      "start": 1255.62,
+      "end": 1258.26,
+      "text": "So you, you, you copy paste a bunch of context.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1255"
+    },
+    {
+      "start": 1258.5,
+      "end": 1261.62,
+      "text": "You go there, you ask it to do something, and then you copy paste it back.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1258"
+    },
+    {
+      "start": 1262.24,
+      "end": 1266.72,
+      "text": "Uh, you edit it finally in, in your Gmail box or you do it in your Google Sheets or Google Docs.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1262"
+    },
+    {
+      "start": 1267.28,
+      "end": 1271.92,
+      "text": "All this is gonna, like, like, the comment is just gonna feel much more intuitive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1267"
+    },
+    {
+      "start": 1272.64,
+      "end": 1282.32,
+      "text": "You have it right there on the side and you can, you can do your edits or you're using it to draft a tweet or like, you know, Elon Musk posts something and you wanna like post a funny response to that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1272"
+    },
+    {
+      "start": 1282.64,
+      "end": 1288.0,
+      "text": "You can literally ask Comet, hey, like, draft me a funny reply tweet to that and it'll, it'll automatically have it ready for you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1282"
+    },
+    {
+      "start": 1288.08,
+      "end": 1289.6,
+      "text": "You literally have to click the post button.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1288"
+    },
+    {
+      "start": 1290.24,
+      "end": 1308.88,
+      "text": "That, all that stuff is gonna, Re definitely reduce the amount of times you literally open another tab and like, like keep asking the AI and, um, firing up jobs right from your current website to go pull up relevant context for you and, and having it just like come back and push notify you when it's ready.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1290"
+    },
+    {
+      "start": 1308.88,
+      "end": 1311.36,
+      "text": "That's, that's feeling like another level of delegation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1308"
+    },
+    {
+      "start": 1312.64,
+      "end": 1315.6,
+      "text": "Where is Comet struggling based on the early data you've seen?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1312"
+    },
+    {
+      "start": 1316.48,
+      "end": 1322.8,
+      "text": "Definitely not perfect yet for long horizon tasks, like something that, that might take 15 minutes or something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1316"
+    },
+    {
+      "start": 1322.8,
+      "end": 1325.68,
+      "text": "Like, uh, I'll give you some examples like go.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1322"
+    },
+    {
+      "start": 1326.22,
+      "end": 1331.02,
+      "text": "I want a list of engineers who have studied at Stanford and also worked at Anthropic.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1326"
+    },
+    {
+      "start": 1331.74,
+      "end": 1336.22,
+      "text": "And they don't have to be currently working at Anthropic, but they, they must have worked at Anthropic at least once.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1331"
+    },
+    {
+      "start": 1337.34,
+      "end": 1344.46,
+      "text": "I want you to like, uh, give, uh, give me an exhaustive list of people like that, port it over to a Google Sheets with their LinkedIn URLs.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1337"
+    },
+    {
+      "start": 1345.26,
+      "end": 1351.18,
+      "text": "And I want you to go to Zoom Info and like try to get their get me their email so that I can reach out to them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1345"
+    },
+    {
+      "start": 1351.26,
+      "end": 1358.3,
+      "text": "And I also want you to bulk draft a personalized cold email to each of them to reach out to for a coffee chat.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1351"
+    },
+    {
+      "start": 1359.02,
+      "end": 1360.22,
+      "text": "I don't think it can do this today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1359"
+    },
+    {
+      "start": 1360.54,
+      "end": 1362.3,
+      "text": "It can do parts of it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1360"
+    },
+    {
+      "start": 1362.78,
+      "end": 1366.38,
+      "text": "So you still have to be the orchestrator stitching to them stitching them together.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1362"
+    },
+    {
+      "start": 1367.18,
+      "end": 1370.14,
+      "text": "I'm pretty sure six months to a year from now it can do the entire thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1367"
+    },
+    {
+      "start": 1370.38,
+      "end": 1374.54,
+      "text": "I'm betting on progress in, uh, reasoning models to, to, to get us there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1370"
+    },
+    {
+      "start": 1375.18,
+      "end": 1386.78,
+      "text": "Just like how in 2022 we bet on models like GPT-4 and Claude 3.5 Sonnet to arrive to make the hallucination problem perplexity basically non-existent when you have a good index and a good model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1375"
+    },
+    {
+      "start": 1387.5,
+      "end": 1405.22,
+      "text": "I'm betting on the fact that in the right environment of a browser, With access to all these tabs and tools, a sufficiently good reasoning model, like slightly better, maybe GPT-5, maybe like, um, Claude 4.5, I don't know, could, could, could get us right over the edge where all these things are like suddenly possible.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1387"
+    },
+    {
+      "start": 1405.94,
+      "end": 1410.98,
+      "text": "And then like, uh, a recruiter's work, uh, worth one week is just like one prompt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1405"
+    },
+    {
+      "start": 1412.26,
+      "end": 1415.22,
+      "text": "Uh, right? Sourcing and, and, and reach outs.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1412"
+    },
+    {
+      "start": 1415.46,
+      "end": 1418.02,
+      "text": "And then you got to do state tracking.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1415"
+    },
+    {
+      "start": 1418.1,
+      "end": 1421.94,
+      "text": "Okay, it's not just about doing this one task, but you wanted to keep following up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1418"
+    },
+    {
+      "start": 1422.6,
+      "end": 1424.6,
+      "text": "Uh, keep a track of like their responses.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1422"
+    },
+    {
+      "start": 1424.6,
+      "end": 1442.76,
+      "text": "If maybe some people respond, go and update the Google Sheets, mark the status as like responded or like pr in progress, and, and like follow up with those candidates, sync with my, uh, Google Calendar, and then resolve conflicts and schedule a chat, and then push me a, a brief ahead of the meeting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1424"
+    },
+    {
+      "start": 1443.48,
+      "end": 1444.92,
+      "text": "Some of these things should be proactive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1443"
+    },
+    {
+      "start": 1444.92,
+      "end": 1446.2,
+      "text": "It doesn't even have to be a prompt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1444"
+    },
+    {
+      "start": 1446.84,
+      "end": 1455.88,
+      "text": "That's the extent to which we have an ambition to make the browser into like something that feels more like an OS, where these are processes that are like running all the time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1446"
+    },
+    {
+      "start": 1456.92,
+      "end": 1474.68,
+      "text": "It's not going to be easy to do all this today, but in general, we have been successful at identifying the sweet spots where things that are currently on the edge of working and we nail those use cases, get the early adopters to love the product and then ride the wave of progress in reasoning models.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1456"
+    },
+    {
+      "start": 1475.08,
+      "end": 1476.2,
+      "text": "That's, that's been the strategy.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1475"
+    },
+    {
+      "start": 1477.0,
+      "end": 1482.6,
+      "text": "And I'm not sure if it's just the reasoning models or it's just the products early or I haven't figured out how to use it correctly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1477"
+    },
+    {
+      "start": 1482.6,
+      "end": 1483.56,
+      "text": "My experience so far.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1482"
+    },
+    {
+      "start": 1483.64,
+      "end": 1487.0,
+      "text": "It's not like I'm saying everything will work out of the box with a new model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1483"
+    },
+    {
+      "start": 1487.52,
+      "end": 1499.84,
+      "text": "Yeah, you, you really have to know how to harness the capabilities, and, you know, like have the right evals, and like version control the prompts, and like do any post training of auxiliary models, which, which is basically, uh.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1487"
+    },
+    {
+      "start": 1499.89,
+      "end": 1502.37,
+      "text": "Our expertise, like we are very good at these things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1499"
+    },
+    {
+      "start": 1503.17,
+      "end": 1514.85,
+      "text": "I would say that based on, and I'll caveat that I haven't spent, you know, weeks yet with it, but, uh, based on my early experience with it, I would describe it as a little brittle or unpredictable in terms of the success rate.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1503"
+    },
+    {
+      "start": 1514.85,
+      "end": 1529.33,
+      "text": "I asked it to book a very, or take me to the booking page for a very specific flight that I wanted, and it did it, and it took me to the, to the page where, and it filled in some stuff, whereas, you know, the normal Perplexity or ChatGPT interface would just take me to the web page.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1514"
+    },
+    {
+      "start": 1529.33,
+      "end": 1531.41,
+      "text": "It actually took me a little bit further.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1529"
+    },
+    {
+      "start": 1531.49,
+      "end": 1532.93,
+      "text": "It didn't book it, but it took me further.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1531"
+    },
+    {
+      "start": 1533.49,
+      "end": 1540.51,
+      "text": "But then I asked it like Create a list of everyone who follows me on X that works at Meta, and it gave me one person, and I know for a fact there's many more than that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1533"
+    },
+    {
+      "start": 1540.83,
+      "end": 1548.83,
+      "text": "Or, for example, I said, Find my last interview with the CEO of Perplexity, and it said it couldn't, but then it showed a source link to the interview.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1540"
+    },
+    {
+      "start": 1548.91,
+      "end": 1551.87,
+      "text": "So the, the answer said it couldn't, but the source didn't.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1548"
+    },
+    {
+      "start": 1552.35,
+      "end": 1563.23,
+      "text": "I see some brittleness in the product, and I know it's early, but I'm just wondering, like, is is all of that just bugs, or is that anything inherent in the models or the way you've architected it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1552"
+    },
+    {
+      "start": 1563.95,
+      "end": 1576.75,
+      "text": "I, I can take a look at it if you you can share the link with me, but I would say, um Majority of the advertised use cases that we, we ourselves advertise are are things that are expected to work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1563"
+    },
+    {
+      "start": 1577.39,
+      "end": 1581.47,
+      "text": "Uh, now, will it always like 100% of the time work in a deterministic way?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1577"
+    },
+    {
+      "start": 1581.47,
+      "end": 1584.99,
+      "text": "No. Are we going to get there in like a matter of months?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1581"
+    },
+    {
+      "start": 1584.99,
+      "end": 1591.87,
+      "text": "I think so. You you kind of have to be timing yourself where you're not exactly waiting for the moment where everything works reliably.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1584"
+    },
+    {
+      "start": 1592.43,
+      "end": 1593.79,
+      "text": "You want to be a little early.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1592"
+    },
+    {
+      "start": 1593.79,
+      "end": 1594.91,
+      "text": "You want to be a little edgy.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1593"
+    },
+    {
+      "start": 1595.39,
+      "end": 1600.03,
+      "text": "I think there are some people who just love feeling the being part of the ride too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1595"
+    },
+    {
+      "start": 1600.27,
+      "end": 1607.07,
+      "text": "Like, you know, there may be, there are more, majority of the, uh, users are gonna wait until everything works stable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1600"
+    },
+    {
+      "start": 1607.55,
+      "end": 1614.43,
+      "text": "So that's why we think the sidecar is already a value add for those kind of people where, okay, they don't have to use the agents that much.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1607"
+    },
+    {
+      "start": 1615.07,
+      "end": 1625.07,
+      "text": "They can use the sidecar, they can use Gmail, they can use calendar connectors, they can use like all those LinkedIn search features, YouTube, or just basic stuff like searching over your own history.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1615"
+    },
+    {
+      "start": 1625.71,
+      "end": 1627.07,
+      "text": "These are things that already work well.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1625"
+    },
+    {
+      "start": 1627.15,
+      "end": 1629.39,
+      "text": "And this is already a massive value add over Chrome.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1627"
+    },
+    {
+      "start": 1629.79,
+      "end": 1634.59,
+      "text": "And, and, um, once they, like, like, you know, several minutes worth long horizon tasks.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1629"
+    },
+    {
+      "start": 1634.87,
+      "end": 1638.71,
+      "text": "Start working reliably, that's going to make it feel more than just a browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1634"
+    },
+    {
+      "start": 1638.87,
+      "end": 1641.11,
+      "text": "That that's when you'll make it make it feel like an OS.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1638"
+    },
+    {
+      "start": 1641.19,
+      "end": 1646.39,
+      "text": "Like you want everything in that one container, and you'll feel like the rest of the computer doesn't even matter.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1641"
+    },
+    {
+      "start": 1647.11,
+      "end": 1653.91,
+      "text": "We started this conversation talking about how you think the browser gives you this context to be able to create an actually useful agent.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1647"
+    },
+    {
+      "start": 1654.23,
+      "end": 1661.35,
+      "text": "And there's this other technical path that the industry is looking at and getting excited about, which is MCP, Model Context Protocol.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1654"
+    },
+    {
+      "start": 1661.67,
+      "end": 1666.95,
+      "text": "And at a high level, it's just this orchestration layer that lets an LLM talk to Airtable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1661"
+    },
+    {
+      "start": 1667.47,
+      "end": 1672.75,
+      "text": "Google Docs, whatever, and do things on your behalf in the same way that Comet is doing that in the sidebar.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1667"
+    },
+    {
+      "start": 1673.23,
+      "end": 1679.55,
+      "text": "You're going at this problem through the browser and through the logged in state of the browser that you talked about and that shortcut.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1673"
+    },
+    {
+      "start": 1680.11,
+      "end": 1686.91,
+      "text": "While a lot of people, Anthropic and others, OpenAI, are looking at MCP as maybe the way that agents actually get built at scale.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1680"
+    },
+    {
+      "start": 1687.39,
+      "end": 1690.11,
+      "text": "I'm curious what you think of those two paths.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1687"
+    },
+    {
+      "start": 1690.19,
+      "end": 1696.27,
+      "text": "And are you just very bearish on MCP or do you think MCP is for other kinds of companies?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1690"
+    },
+    {
+      "start": 1696.99,
+      "end": 1699.95,
+      "text": "I'm not like extremely bearish on MCP.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1696"
+    },
+    {
+      "start": 1700.57,
+      "end": 1703.93,
+      "text": "I just wanted to mature more and I don't want to wait.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1700"
+    },
+    {
+      "start": 1704.01,
+      "end": 1705.93,
+      "text": "I want to ship agents right now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1704"
+    },
+    {
+      "start": 1706.33,
+      "end": 1714.97,
+      "text": "Mm-hmm. I feel like AI as a community, as an industry has just been talking about agents for like last two years and no one has actually shipped anything that worked.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1706"
+    },
+    {
+      "start": 1715.37,
+      "end": 1720.49,
+      "text": "Yeah. And I, I got tired of that and like, uh, we felt like the browser is a great way to do that today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1715"
+    },
+    {
+      "start": 1721.45,
+      "end": 1728.17,
+      "text": "MCP is going to definitely play a contributing factor to agents like in, in to the field like in the next five years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1721"
+    },
+    {
+      "start": 1728.81,
+      "end": 1731.29,
+      "text": "There's still a lot of security issues they need to figure out there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1728"
+    },
+    {
+      "start": 1731.85,
+      "end": 1734.73,
+      "text": "Having your, uh, you know, authentication tokens.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1731"
+    },
+    {
+      "start": 1735.45,
+      "end": 1741.21,
+      "text": "communicated from your client to an MCP server or from remote MCP server to another client.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1735"
+    },
+    {
+      "start": 1741.21,
+      "end": 1743.29,
+      "text": "All these things are pretty risky today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1741"
+    },
+    {
+      "start": 1743.85,
+      "end": 1747.93,
+      "text": "Way more risky than just having your persistent logins on your client on the browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1743"
+    },
+    {
+      "start": 1748.65,
+      "end": 1754.01,
+      "text": "Same issues exist with the operator, which tried to create like server-side versions of all your apps.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1748"
+    },
+    {
+      "start": 1754.65,
+      "end": 1757.21,
+      "text": "This is OpenAI's computer use tool operator.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1754"
+    },
+    {
+      "start": 1757.29,
+      "end": 1765.53,
+      "text": "Yeah. Exactly. I think there's going to be some good MCP connectors that we will definitely like integrate with like, uh, Linear or Notion.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1757"
+    },
+    {
+      "start": 1766.17,
+      "end": 1768.01,
+      "text": "I guess GitHub has an MCP connector.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1766"
+    },
+    {
+      "start": 1769.03,
+      "end": 1777.27,
+      "text": "So whenever it makes sense to use those over an agent that just opens these as tabs and scrolls through them and clicks on things, we're going to use that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1769"
+    },
+    {
+      "start": 1778.23,
+      "end": 1788.95,
+      "text": "But it's always going to be bottlenecked by how well these servers are maintained and how you kind of like orchestrate these agents to use the protocol in the right way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1778"
+    },
+    {
+      "start": 1789.67,
+      "end": 1793.19,
+      "text": "It doesn't solve the search problem on those servers, by the way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1789"
+    },
+    {
+      "start": 1793.67,
+      "end": 1796.95,
+      "text": "You still have to like go and figure out like what data to retrieve.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1793"
+    },
+    {
+      "start": 1797.35,
+      "end": 1798.95,
+      "text": "You define it as the orchestration layer.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1797"
+    },
+    {
+      "start": 1798.95,
+      "end": 1799.75,
+      "text": "It's not the orchestration.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1798"
+    },
+    {
+      "start": 1800.01,
+      "end": 1822.89,
+      "text": "Layer is just a protocol for communicating between servers and, um, the client, but or, or one server and another server, but it's, it's still not solving the problem of like the reasoning and what, you know, what knowing what, what information to extract and knowing what actions to take and like all that chaining together different steps, trying things when things don't work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1800"
+    },
+    {
+      "start": 1823.37,
+      "end": 1833.05,
+      "text": "Whereas the browser is like, like basically something that's been designed for humans to actually operate in, and, um, extracting the DOM and knowing what actions to take are.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1823"
+    },
+    {
+      "start": 1833.63,
+      "end": 1837.23,
+      "text": "Se seems to be something that these models, the reasoning models seem to be pretty good at.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1833"
+    },
+    {
+      "start": 1837.95,
+      "end": 1840.99,
+      "text": "So we're going to do a hybrid approach and see what works best.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1837"
+    },
+    {
+      "start": 1841.15,
+      "end": 1842.59,
+      "text": "At the end, it has to be fast.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1841"
+    },
+    {
+      "start": 1842.59,
+      "end": 1844.51,
+      "text": "It has to be reliable and it has to be cheap.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1842"
+    },
+    {
+      "start": 1845.15,
+      "end": 1848.75,
+      "text": "So if MCP lets us do that better than the browsing agent, then we'll do that, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1845"
+    },
+    {
+      "start": 1848.75,
+      "end": 1851.31,
+      "text": "Like there's no, uh, dogmatic vision here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1848"
+    },
+    {
+      "start": 1852.35,
+      "end": 1859.39,
+      "text": "At The Verge, we care a lot about the way our website looks and feels, the art of it, the visual experience.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1852"
+    },
+    {
+      "start": 1859.87,
+      "end": 1872.85,
+      "text": "And with all this agent talk and it collapsing into browsers, I'm curious what you think happens to the web and to websites that devote a lot to making their sites actually interesting to browse.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1859"
+    },
+    {
+      "start": 1873.17,
+      "end": 1881.73,
+      "text": "Does the web just become a series of databases that agents are crawling through MCP or whatever, and this entire economy of the web goes away?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1873"
+    },
+    {
+      "start": 1882.69,
+      "end": 1896.85,
+      "text": "No. I actually think like if you have a brand, uh, people are going to be interested in knowing what that brand thinks, and it might go to you, the individual, or it might go to words, or it might go to both.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1882"
+    },
+    {
+      "start": 1897.81,
+      "end": 1899.01,
+      "text": "Uh, doesn't matter, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1897"
+    },
+    {
+      "start": 1899.25,
+      "end": 1903.25,
+      "text": "So even within Verge, I might not be interested in articles written by some other people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1899"
+    },
+    {
+      "start": 1904.21,
+      "end": 1908.85,
+      "text": "I might be interested in specific people who have like, you know, like their content or something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1904"
+    },
+    {
+      "start": 1909.57,
+      "end": 1916.05,
+      "text": "So, um, I think the brand will play an even bigger role in, in a world where like both AIs and humans are surfing the web.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1909"
+    },
+    {
+      "start": 1916.93,
+      "end": 1918.85,
+      "text": "And so I don't think it's going to go away.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1916"
+    },
+    {
+      "start": 1918.85,
+      "end": 1921.25,
+      "text": "Maybe the traffic for you might not even come organically.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1918"
+    },
+    {
+      "start": 1921.25,
+      "end": 1922.77,
+      "text": "It might come through social media.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1921"
+    },
+    {
+      "start": 1923.25,
+      "end": 1925.25,
+      "text": "Like let's say you, you publish a new article.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1923"
+    },
+    {
+      "start": 1925.65,
+      "end": 1929.65,
+      "text": "Uh, some people might come click on it through Instagram or X or LinkedIn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1925"
+    },
+    {
+      "start": 1929.73,
+      "end": 1931.65,
+      "text": "Doesn't matter, right? And.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1929"
+    },
+    {
+      "start": 1932.21,
+      "end": 1941.73,
+      "text": "Whether it'll be possible for a new platform to build traffic from scratch by just doing the good old SEO tricks, I'm actually bearish on that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1932"
+    },
+    {
+      "start": 1943.25,
+      "end": 1947.57,
+      "text": "It's going to be difficult to create your own presence by just playing the old playbook.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1943"
+    },
+    {
+      "start": 1948.61,
+      "end": 1952.93,
+      "text": "You got to build your brand through a different manner in, in this in this time period.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1948"
+    },
+    {
+      "start": 1953.41,
+      "end": 1963.89,
+      "text": "And the existing ones who are lucky enough to already have a big brand presence, they have to maintain the brand also with a different playbook, not just doing SEO or like tr traditional like search engine growth tactics.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1953"
+    },
+    {
+      "start": 1965.89,
+      "end": 1967.09,
+      "text": "We need to take another quick break.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1965"
+    },
+    {
+      "start": 1967.09,
+      "end": 1967.81,
+      "text": "We'll be right back.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1967"
+    },
+    {
+      "start": 1979.09,
+      "end": 1980.53,
+      "text": "Hey everybody, Sue Bird here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1979"
+    },
+    {
+      "start": 1980.69,
+      "end": 1984.37,
+      "text": "Bird's Eye Views 30 Years of the W Series continues.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1980"
+    },
+    {
+      "start": 1984.61,
+      "end": 1989.89,
+      "text": "This week, my former Seattle Storm teammate Alicia Clark joins me to talk about Era 4.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1984"
+    },
+    {
+      "start": 1990.13,
+      "end": 1992.21,
+      "text": "That's years 2016 to 2020.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1990"
+    },
+    {
+      "start": 1992.37,
+      "end": 1996.45,
+      "text": "Alicia and I talk about the Storm's championship runs in 2018 and 2020.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1992"
+    },
+    {
+      "start": 1996.81,
+      "end": 2005.37,
+      "text": "What made our team's championship culture so strong, and why AC is not just a 3 and D player, she's a 3 and D and P player.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=1996"
+    },
+    {
+      "start": 2005.53,
+      "end": 2010.81,
+      "text": "We also discussed the wobble season and the political impact we had on the world that year.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2005"
+    },
+    {
+      "start": 2011.21,
+      "end": 2014.73,
+      "text": "Check out this week's Bird's Eye View on YouTube and wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2011"
+    },
+    {
+      "start": 2016.09,
+      "end": 2019.37,
+      "text": "AI is finding flaws in our software faster than we can fix them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2016"
+    },
+    {
+      "start": 2019.61,
+      "end": 2020.73,
+      "text": "So, what happens next?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2019"
+    },
+    {
+      "start": 2021.77,
+      "end": 2024.25,
+      "text": "We are in a situation that calls for some radical measures.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2021"
+    },
+    {
+      "start": 2024.57,
+      "end": 2029.29,
+      "text": "I would be telling both government operators, but private sector as well, start.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2024"
+    },
+    {
+      "start": 2029.55,
+      "end": 2034.19,
+      "text": "Thinking about what you can disconnect from the internet, even if it's going to impact your productivity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2029"
+    },
+    {
+      "start": 2034.59,
+      "end": 2036.59,
+      "text": "I'm John Finer. And I'm Jake Sullivan.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2034"
+    },
+    {
+      "start": 2036.83,
+      "end": 2040.27,
+      "text": "We're the hosts of The Long Game, a weekly national security podcast.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2036"
+    },
+    {
+      "start": 2040.59,
+      "end": 2047.71,
+      "text": "This week, we speak with cybersecurity expert Dmitry Alperovich, co-founder and former chief technology officer of CrowdStrike.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2040"
+    },
+    {
+      "start": 2047.95,
+      "end": 2049.15,
+      "text": "The episode is out now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2047"
+    },
+    {
+      "start": 2049.23,
+      "end": 2052.99,
+      "text": "Search for and follow The Long Game wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2049"
+    },
+    {
+      "start": 2054.67,
+      "end": 2056.75,
+      "text": "Is the Justice Department beyond repair?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2054"
+    },
+    {
+      "start": 2056.91,
+      "end": 2059.55,
+      "text": "There's no cure to despotism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2056"
+    },
+    {
+      "start": 2060.13,
+      "end": 2065.17,
+      "text": "That doesn't address character at some level, but you can screen for character more aggressively than we do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2060"
+    },
+    {
+      "start": 2065.33,
+      "end": 2072.93,
+      "text": "I'm Preet Barara. This week on Stay Tuned, acclaimed political journalist Rachel Maddow joins me to discuss her new book, The Department of Fate.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2065"
+    },
+    {
+      "start": 2073.33,
+      "end": 2076.37,
+      "text": "It's about the history of DOJ and its decline under Trump.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2073"
+    },
+    {
+      "start": 2077.01,
+      "end": 2078.61,
+      "text": "The episode is out now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2077"
+    },
+    {
+      "start": 2078.93,
+      "end": 2082.77,
+      "text": "Search for and follow Stay Tuned with Preet wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2078"
+    },
+    {
+      "start": 2089.01,
+      "end": 2098.31,
+      "text": "We're back. On Comet as a business, it's very compute intensive and it's still invite only.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2089"
+    },
+    {
+      "start": 2098.31,
+      "end": 2099.83,
+      "text": "I imagine you wish you could just throw.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2098"
+    },
+    {
+      "start": 2099.84,
+      "end": 2104.88,
+      "text": "The gates open and let anyone use it, but it would melt your servers or your AWS bills, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2099"
+    },
+    {
+      "start": 2105.28,
+      "end": 2106.8,
+      "text": "So how do you scale this thing?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2105"
+    },
+    {
+      "start": 2106.88,
+      "end": 2117.12,
+      "text": "Not only do you scale it from the product sense and it becoming a thing that normal people can easily use and understand that, that curve of learning it that we talked about, but also just the business of it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2106"
+    },
+    {
+      "start": 2117.2,
+      "end": 2119.2,
+      "text": "You're not profitable. You're venture backed.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2117"
+    },
+    {
+      "start": 2119.44,
+      "end": 2120.8,
+      "text": "You have to make money one day.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2119"
+    },
+    {
+      "start": 2120.96,
+      "end": 2122.0,
+      "text": "You have to be profitable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2120"
+    },
+    {
+      "start": 2122.32,
+      "end": 2126.4,
+      "text": "How do you scale something like this that is actually even more compute intensive than a chatbot?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2122"
+    },
+    {
+      "start": 2127.6,
+      "end": 2131.76,
+      "text": "I think if the reliability of these agents gets good enough.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2127"
+    },
+    {
+      "start": 2132.96,
+      "end": 2135.76,
+      "text": "You could imagine people paying usage-based pricing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2132"
+    },
+    {
+      "start": 2136.48,
+      "end": 2146.56,
+      "text": "You might not be part of the max subscription tier of like $200 a month or anything, but there's like one task you really desperately want to get done, and you don't want to spend like three hours doing that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2136"
+    },
+    {
+      "start": 2147.28,
+      "end": 2165.44,
+      "text": "As long as the agent actually completes and you're like satisfied with the response rate, the success rate, you'll be okay with trusting the agent to like paying an advance fee of like $20, and for like, you know, for the recruiting task I described, like give me all the Stanford alumni who worked at Anthropic.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2147"
+    },
+    {
+      "start": 2166.22,
+      "end": 2178.46,
+      "text": "I think that is a very interesting way of thinking about it, which is otherwise going to cost you a lot more time, or you have to like hire like a sourcing consultant, or you have to hire a full time sourcer whose only job is that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2166"
+    },
+    {
+      "start": 2179.42,
+      "end": 2181.34,
+      "text": "If you value your time, you're going to pay for it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2179"
+    },
+    {
+      "start": 2181.34,
+      "end": 2183.26,
+      "text": "Maybe like let me give you another example.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2181"
+    },
+    {
+      "start": 2183.26,
+      "end": 2185.58,
+      "text": "Like you want to put an ad on Meta, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2183"
+    },
+    {
+      "start": 2185.58,
+      "end": 2198.38,
+      "text": "Instagram, and you kind of want to like look at ads done by similar brands, pull that, study that, or like look at the AdWords pricing of like, you know, 100 different keywords and figure out how to price your thing competitively.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2185"
+    },
+    {
+      "start": 2198.94,
+      "end": 2199.9,
+      "text": "Like these are tasks that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2198"
+    },
+    {
+      "start": 2200.2,
+      "end": 2207.16,
+      "text": "Could definitely save you the hours and hours and maybe even give you an arbitrage over what you could do yourself because AI is able to do a lot more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2200"
+    },
+    {
+      "start": 2207.88,
+      "end": 2214.2,
+      "text": "At scale, if it helps you to make a few million bucks, does it not make sense to spend like two two thousand dollars for that prompt?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2207"
+    },
+    {
+      "start": 2215.16,
+      "end": 2221.56,
+      "text": "It does, right? I think we are going to be able to monetize in many more interesting ways than chatbots for the browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2215"
+    },
+    {
+      "start": 2222.36,
+      "end": 2245.02,
+      "text": "It's still early, but it's the, the, the signs of life are already there in terms of what kind of use cases people have and if you map reduce your like like cognitive labor In bulk to an AI that goes and does it reliably, it almost becomes like your personal AWS cluster with natural language described tasks.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2222"
+    },
+    {
+      "start": 2245.74,
+      "end": 2248.38,
+      "text": "And I think the, we have to execute on it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2245"
+    },
+    {
+      "start": 2248.7,
+      "end": 2256.86,
+      "text": "But if we, if we do execute on it and if the reasoning models are continuing to work well, you could imagine something that feels more like Claude Code for life.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2248"
+    },
+    {
+      "start": 2257.66,
+      "end": 2267.1,
+      "text": "And Claude Code is a product that people are paying thousand bucks a month also because even though it's expensive, it helps you maybe get a promotion faster because you're getting more work done and.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2257"
+    },
+    {
+      "start": 2267.32,
+      "end": 2269.8,
+      "text": "Your salary goes up, and it feels like the ROI is there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2267"
+    },
+    {
+      "start": 2270.84,
+      "end": 2279.8,
+      "text": "Are you betting so much on the browser for the next, you know, chapter of Perplexity because the traditional chatbot race has just been completely won by ChatGPT?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2270"
+    },
+    {
+      "start": 2280.2,
+      "end": 2285.48,
+      "text": "Like, is is Perplexity as it exists today going away, and the future of it is just Comet?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2280"
+    },
+    {
+      "start": 2286.6,
+      "end": 2291.16,
+      "text": "I wouldn't say that I'm betting on it because the ChatGPT, the, the chatbot race is over.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2286"
+    },
+    {
+      "start": 2292.12,
+      "end": 2293.64,
+      "text": "Let me, let me decouple the two things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2292"
+    },
+    {
+      "start": 2293.88,
+      "end": 2298.28,
+      "text": "The chatbot race does, does seem like it's over, uh, in the sense that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2293"
+    },
+    {
+      "start": 2298.84,
+      "end": 2304.36,
+      "text": "It's very unlikely that, uh, people think of another product for day-to-day chat.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2298"
+    },
+    {
+      "start": 2305.96,
+      "end": 2308.2,
+      "text": "From the beginning, we never competed on that market.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2305"
+    },
+    {
+      "start": 2308.2,
+      "end": 2309.72,
+      "text": "We were always competing on search.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2308"
+    },
+    {
+      "start": 2309.96,
+      "end": 2313.08,
+      "text": "We were trying to reimagine search in the conversational style.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2309"
+    },
+    {
+      "start": 2313.4,
+      "end": 2315.88,
+      "text": "Yes, uh, every chatbot has search integrations.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2313"
+    },
+    {
+      "start": 2316.12,
+      "end": 2317.0,
+      "text": "Some people like that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2316"
+    },
+    {
+      "start": 2317.0,
+      "end": 2319.96,
+      "text": "Some people still like a more search-like interface that we have.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2317"
+    },
+    {
+      "start": 2320.6,
+      "end": 2325.32,
+      "text": "So, uh, we're not gonna, we never wanted to go after that market and we're not competing there either.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2320"
+    },
+    {
+      "start": 2325.32,
+      "end": 2328.28,
+      "text": "It's, it's Google is trying to catch up and Grok's trying to catch up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2325"
+    },
+    {
+      "start": 2328.28,
+      "end": 2329.16,
+      "text": "Meta's trying to catch up.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2328"
+    },
+    {
+      "start": 2329.64,
+      "end": 2333.16,
+      "text": "But I, I feel like all that is like, uh, wasted labor in my opinion at this point.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2329"
+    },
+    {
+      "start": 2333.88,
+      "end": 2338.28,
+      "text": "The way I would phrase it is the browser is bigger than chat.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2333"
+    },
+    {
+      "start": 2339.32,
+      "end": 2343.08,
+      "text": "It's a more sticky product and it's the only way to build agents.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2339"
+    },
+    {
+      "start": 2343.72,
+      "end": 2345.72,
+      "text": "It's the only way to build end-to-end workflows.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2343"
+    },
+    {
+      "start": 2346.36,
+      "end": 2349.8,
+      "text": "It's the only way to build, uh, true personalization, memory, and context.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2346"
+    },
+    {
+      "start": 2350.6,
+      "end": 2357.56,
+      "text": "And so it's a bigger price, in my opinion, than trying to nail the chat game, especially in a market that's so fragmented.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2350"
+    },
+    {
+      "start": 2358.36,
+      "end": 2365.16,
+      "text": "It's a much harder problem to crack too, both in terms of intelligence, how you package it, how you context engineer it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2358"
+    },
+    {
+      "start": 2365.92,
+      "end": 2381.92,
+      "text": "How you deal with all the shortcomings at the current moment, as well as like end user facing, um, UX, which could be the front end, the back end, the security, privacy, and, and, and, uh, all the other bugs that you get to deal with when working with a much more multifaceted product like the browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2365"
+    },
+    {
+      "start": 2382.88,
+      "end": 2386.72,
+      "text": "Do you think that's why OpenAI is going to be releasing a browser?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2382"
+    },
+    {
+      "start": 2387.04,
+      "end": 2387.92,
+      "text": "Because they agree with that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2387"
+    },
+    {
+      "start": 2389.52,
+      "end": 2390.48,
+      "text": "I don't know if they are.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2389"
+    },
+    {
+      "start": 2390.72,
+      "end": 2393.92,
+      "text": "I, I I've read the same leaks that you have, and it was very interesting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2390"
+    },
+    {
+      "start": 2393.92,
+      "end": 2395.6,
+      "text": "It came two hours after we launched.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2393"
+    },
+    {
+      "start": 2396.24,
+      "end": 2398.48,
+      "text": "But, uh, I would say, um",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2396"
+    },
+    {
+      "start": 2400.11,
+      "end": 2405.15,
+      "text": "You, you also made another point about perplexity being ignored and Comet being the next thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2400"
+    },
+    {
+      "start": 2405.15,
+      "end": 2408.75,
+      "text": "I don't, I don't see it that way because you cannot build a browser without a search.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2405"
+    },
+    {
+      "start": 2409.71,
+      "end": 2415.47,
+      "text": "A lot of people praised the Comet browser because it doesn't feel like another browser because you know why?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2409"
+    },
+    {
+      "start": 2415.47,
+      "end": 2422.27,
+      "text": "One of the main reasons is, of course, we have the sidecar and we have the agent and all that, but the search, default search is perplexity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2415"
+    },
+    {
+      "start": 2423.71,
+      "end": 2429.31,
+      "text": "And we made it in a way where even if you're having an intent to navigate it, it'll, it'll understand that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2423"
+    },
+    {
+      "start": 2430.43,
+      "end": 2434.03,
+      "text": "It'll give you like four or five links if it feels like it's a navigational query.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2430"
+    },
+    {
+      "start": 2434.67,
+      "end": 2436.11,
+      "text": "It'll give you images pretty quickly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2434"
+    },
+    {
+      "start": 2436.11,
+      "end": 2438.59,
+      "text": "It'll give you like a very short answer also.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2436"
+    },
+    {
+      "start": 2439.07,
+      "end": 2446.35,
+      "text": "So you can combine informational queries or navigational queries, agent queries in like one single search box.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2439"
+    },
+    {
+      "start": 2446.99,
+      "end": 2452.27,
+      "text": "That is only doable if you actually are working on the search problem, which we've been working on since the last two and a half years, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2446"
+    },
+    {
+      "start": 2452.75,
+      "end": 2454.35,
+      "text": "So I don't see it as two separate things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2452"
+    },
+    {
+      "start": 2454.35,
+      "end": 2457.07,
+      "text": "Basically, you cannot build a product like Chrome without building Google.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2454"
+    },
+    {
+      "start": 2457.47,
+      "end": 2461.63,
+      "text": "Similarly, you cannot build a product like Comet without building Perplexity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2457"
+    },
+    {
+      "start": 2462.43,
+      "end": 2466.59,
+      "text": "So is there a Comet standalone mobile app and a standalone Perplexity app?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2462"
+    },
+    {
+      "start": 2467.07,
+      "end": 2469.63,
+      "text": "Yeah, there will be standalone apps for both.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2467"
+    },
+    {
+      "start": 2470.35,
+      "end": 2475.23,
+      "text": "Some people are going to use the standalone Comet app just like how they use Chrome or Safari, and it's okay.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2470"
+    },
+    {
+      "start": 2475.87,
+      "end": 2483.23,
+      "text": "They probably won't do that because it's going to have an AI that you can talk to on every web page, in including in voice mode actually.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2475"
+    },
+    {
+      "start": 2484.11,
+      "end": 2487.87,
+      "text": "But you still want to just navigate and get to a website quickly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2484"
+    },
+    {
+      "start": 2487.87,
+      "end": 2492.51,
+      "text": "Like I just want to like go and browse Verge without actually having any question in my mind.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2487"
+    },
+    {
+      "start": 2492.51,
+      "end": 2500.27,
+      "text": "That's fine. And I could go to Perplexity and have the all the other things the app has, like Discover Feeds and Spaces and like.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2492"
+    },
+    {
+      "start": 2500.77,
+      "end": 2503.81,
+      "text": "Just, just like quick, fast answers without the web interface.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2500"
+    },
+    {
+      "start": 2503.81,
+      "end": 2514.53,
+      "text": "That's fine too. And we're going to support like a packaged version of the browser Comet within the Perplexity app, just like how the Google app still supports navigation like Chrome.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2503"
+    },
+    {
+      "start": 2515.09,
+      "end": 2519.41,
+      "text": "So, by the way, both the Google app and the Chrome app are WebKit apps on iOS.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2515"
+    },
+    {
+      "start": 2520.21,
+      "end": 2524.05,
+      "text": "Similarly, both the Google app and the Chrome app are Chromium apps on Android.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2520"
+    },
+    {
+      "start": 2524.85,
+      "end": 2526.45,
+      "text": "We'll have to follow the same trajectory.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2524"
+    },
+    {
+      "start": 2527.57,
+      "end": 2532.13,
+      "text": "Speaking of competition, I'm curious what you think of Dia, what the browser company has done.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2527"
+    },
+    {
+      "start": 2532.29,
+      "end": 2534.21,
+      "text": "They released it around the same time as you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2532"
+    },
+    {
+      "start": 2534.77,
+      "end": 2537.09,
+      "text": "Uh, they're moving in this direction as well.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2534"
+    },
+    {
+      "start": 2537.41,
+      "end": 2545.89,
+      "text": "Obviously, they're a smaller startup, but they got a lot of buzz with, uh, Arc, their original browser, and now seem to be betting on the same idea that you have with Comet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2537"
+    },
+    {
+      "start": 2545.89,
+      "end": 2549.81,
+      "text": "I'm curious if you've gotten to try it or how you think it will stack up against Comet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2545"
+    },
+    {
+      "start": 2550.45,
+      "end": 2551.73,
+      "text": "I haven't tried it myself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2550"
+    },
+    {
+      "start": 2551.73,
+      "end": 2553.49,
+      "text": "I've seen what other people have said.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2551"
+    },
+    {
+      "start": 2553.81,
+      "end": 2559.09,
+      "text": "I think they have some interesting ideas on like the, the visuals and the front end.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2553"
+    },
+    {
+      "start": 2559.65,
+      "end": 2565.81,
+      "text": "If I were them, I would have just tried it in the same browser they had instead of going and trying to build distribution on a new one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2559"
+    },
+    {
+      "start": 2566.47,
+      "end": 2567.35,
+      "text": "But yeah, it's interesting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2566"
+    },
+    {
+      "start": 2567.51,
+      "end": 2573.51,
+      "text": "Like we, we we're definitely going to study every product out there and our focus though more goes on to Chrome.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2567"
+    },
+    {
+      "start": 2573.99,
+      "end": 2576.23,
+      "text": "Uh, it is the, the big, big brother.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2573"
+    },
+    {
+      "start": 2577.11,
+      "end": 2592.31,
+      "text": "And the way I think about it is even if I take, uh, 1% of the Chrome users set their default as Comet, that's a massive, massive win for us and a massive loss for them too, by the way, because any ad revenue lost is massive, like at that scale.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2577"
+    },
+    {
+      "start": 2593.75,
+      "end": 2599.43,
+      "text": "Is word of mouth the main way you're going to grow Comet or are you looking for distribution partnerships beyond that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2593"
+    },
+    {
+      "start": 2600.07,
+      "end": 2602.47,
+      "text": "In the beginning, we're going to do more word of mouth growth.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2600"
+    },
+    {
+      "start": 2602.79,
+      "end": 2606.63,
+      "text": "It's very powerful. It's worked out well for us in the past with Perplexity itself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2602"
+    },
+    {
+      "start": 2607.27,
+      "end": 2609.75,
+      "text": "And, uh, we're going to try to follow the same trajectory here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2607"
+    },
+    {
+      "start": 2610.39,
+      "end": 2615.67,
+      "text": "And luckily, we have an installed base of Perplexity already of like, you know, 30 to 40 million people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2610"
+    },
+    {
+      "start": 2615.67,
+      "end": 2628.07,
+      "text": "So even if we get a good chunk of those people to try out Comet and, and convert some of those people who tried it into setting it as default, it'll already be a massive victory without relying on any distribution partnerships.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2615"
+    },
+    {
+      "start": 2628.63,
+      "end": 2636.05,
+      "text": "And then we're obviously going to like try seeing like how to convert that progress into like, you know, a partnership like Google has with a bunch of people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2628"
+    },
+    {
+      "start": 2636.69,
+      "end": 2639.49,
+      "text": "I just want to like caveat by saying it's going to be extremely hard.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2636"
+    },
+    {
+      "start": 2639.97,
+      "end": 2646.37,
+      "text": "We've spoken about this in the past where Google makes sure every Android phone has Google Chrome as the default browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2639"
+    },
+    {
+      "start": 2647.01,
+      "end": 2649.09,
+      "text": "And you cannot change that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2647"
+    },
+    {
+      "start": 2649.81,
+      "end": 2651.81,
+      "text": "You lose a lot of money if you change that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2649"
+    },
+    {
+      "start": 2652.85,
+      "end": 2658.29,
+      "text": "Microsoft makes sure every Windows laptop is, uh, coming with Edge as the default browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2652"
+    },
+    {
+      "start": 2658.45,
+      "end": 2659.81,
+      "text": "Again, you you cannot change that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2658"
+    },
+    {
+      "start": 2659.81,
+      "end": 2661.41,
+      "text": "You you will lose a lot of money if you change that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2659"
+    },
+    {
+      "start": 2661.89,
+      "end": 2664.53,
+      "text": "Now the next step is okay, let them be the default browser.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2661"
+    },
+    {
+      "start": 2664.53,
+      "end": 2666.77,
+      "text": "At least can you have your app?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2664"
+    },
+    {
+      "start": 2667.37,
+      "end": 2671.29,
+      "text": "As part of the Android or Windows build, you still cannot change that that easily.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2667"
+    },
+    {
+      "start": 2671.53,
+      "end": 2677.61,
+      "text": "Especially on Windows, it's basically pretty impossible to convince like large OEMs to change that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2671"
+    },
+    {
+      "start": 2678.25,
+      "end": 2687.77,
+      "text": "So they have all these agreements that are like several years locked in, and you work with companies that plan for like the device that they're shipping two years in advance.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2678"
+    },
+    {
+      "start": 2688.33,
+      "end": 2690.09,
+      "text": "That's their moat in, in some sense.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2688"
+    },
+    {
+      "start": 2690.09,
+      "end": 2691.29,
+      "text": "It's not even the product.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2690"
+    },
+    {
+      "start": 2691.29,
+      "end": 2694.17,
+      "text": "It's, it's not even exactly in the distribution world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2691"
+    },
+    {
+      "start": 2694.17,
+      "end": 2699.45,
+      "text": "It's more in these legalities of how they crafted these agreements, which is why I'm like, like, you know, happy that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2694"
+    },
+    {
+      "start": 2700.31,
+      "end": 2707.19,
+      "text": "The DOJ is at least looking into Google and we've, uh, made a list of recommendations on that and I hope some something happens there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2700"
+    },
+    {
+      "start": 2707.67,
+      "end": 2713.03,
+      "text": "Yeah, they may have forced a spinoff of Chrome, which would be really interesting and reset things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2707"
+    },
+    {
+      "start": 2713.43,
+      "end": 2725.91,
+      "text": "You know, there's a lot of people that think Apple should buy you and Eddie Q, one of their top execs, actually had some pretty nice things to say about you on the stand when he was there during the, uh, Google trial and said that you guys had talked about working together.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2713"
+    },
+    {
+      "start": 2726.15,
+      "end": 2731.35,
+      "text": "Obviously you can't talk about something that hasn't been announced yet, especially with Apple, but what do you make of that and Apple?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2726"
+    },
+    {
+      "start": 2731.89,
+      "end": 2740.21,
+      "text": "I mean, I'm firstly honored by Eddie mentioning us in the trial as a product that he likes and he's heard from his circles that people like it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2731"
+    },
+    {
+      "start": 2740.85,
+      "end": 2746.85,
+      "text": "I would love to work with Apple on integrations with, you know, Safari or Siri or Apple Intelligence.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2740"
+    },
+    {
+      "start": 2747.49,
+      "end": 2752.37,
+      "text": "It's the one product that almost everybody loves using or it's a status symbol.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2747"
+    },
+    {
+      "start": 2752.37,
+      "end": 2755.09,
+      "text": "Like everybody wants to graduate to using an Apple device.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2752"
+    },
+    {
+      "start": 2755.09,
+      "end": 2763.25,
+      "text": "So I, I I'm, I'm pretty sure that, um, we share a lot of like design aesthetics in terms of like, you know, how we do things and how they do things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2755"
+    },
+    {
+      "start": 2763.67,
+      "end": 2768.31,
+      "text": "At the same time, like my goal is to make Perplexity as big as possible.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2763"
+    },
+    {
+      "start": 2768.63,
+      "end": 2777.99,
+      "text": "It's definitely possible that this browser is so platform agnostic that it can benefit Android and iOS ecosystems, Windows and Mac ecosystems.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2768"
+    },
+    {
+      "start": 2778.55,
+      "end": 2781.75,
+      "text": "And, uh, we can be pretty big on our own, just like Google was.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2778"
+    },
+    {
+      "start": 2782.07,
+      "end": 2791.99,
+      "text": "Of course, Google owns Android, but you could imagine like they would have been pretty successful if, if they just had the best search engine and the best browser and they didn't actually own the platform either.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2782"
+    },
+    {
+      "start": 2792.63,
+      "end": 2801.19,
+      "text": "I and others also reported that Mark Zuckerberg approached you about Uh, potentially joining Meta and working on his reboot of their AI efforts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2792"
+    },
+    {
+      "start": 2801.67,
+      "end": 2802.55,
+      "text": "What was Zuck's pitch?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2801"
+    },
+    {
+      "start": 2802.55,
+      "end": 2803.59,
+      "text": "I'm curious. Tell me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2802"
+    },
+    {
+      "start": 2804.39,
+      "end": 2809.59,
+      "text": "Zuck is awesome. Like he's doing a lot of awesome things, and I think like Meta has such a sticky product.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2804"
+    },
+    {
+      "start": 2809.59,
+      "end": 2818.07,
+      "text": "It's, it's fantastic. And we look at that as an example of like, you know, it's possible to build a large business without having any platform yourself.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2809"
+    },
+    {
+      "start": 2818.87,
+      "end": 2822.87,
+      "text": "Were you shocked by the numbers that Zuck is paying for top AI research?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2818"
+    },
+    {
+      "start": 2823.11,
+      "end": 2825.59,
+      "text": "These nine figure compensation offers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2823"
+    },
+    {
+      "start": 2825.83,
+      "end": 2830.31,
+      "text": "I think a lot of them are actually tied to Meta's stock needing to increase.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2825"
+    },
+    {
+      "start": 2830.83,
+      "end": 2832.75,
+      "text": "for those numbers to be paid.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2830"
+    },
+    {
+      "start": 2832.75,
+      "end": 2838.83,
+      "text": "So it's actually pretty contingent on, on the business and not just, you know, guaranteed payouts, but still huge numbers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2832"
+    },
+    {
+      "start": 2839.31,
+      "end": 2845.87,
+      "text": "Yeah, huge. And definitely I was surprised by the, by the magnitude of the numbers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2839"
+    },
+    {
+      "start": 2846.43,
+      "end": 2848.43,
+      "text": "Seems like it's needed at this point for them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2846"
+    },
+    {
+      "start": 2849.71,
+      "end": 2858.03,
+      "text": "But at the same time, like Elon and XAI have shown like, you know, you, you don't need to spend that much to train models competitive with OpenAI and Anthropic.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2849"
+    },
+    {
+      "start": 2858.75,
+      "end": 2862.27,
+      "text": "So I don't know if money alone solves every problem here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2858"
+    },
+    {
+      "start": 2863.03,
+      "end": 2870.63,
+      "text": "You do need to have a team that works well together, has a proper mission alignment and milestones.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2863"
+    },
+    {
+      "start": 2871.27,
+      "end": 2873.27,
+      "text": "In some sense, failure is not an option for them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2871"
+    },
+    {
+      "start": 2874.07,
+      "end": 2885.51,
+      "text": "The amount of investment is so big, and I feel like the way Zach probably thinks is, you know, I'm going to get all the people, I'm going to get all the compute, and I'm going to get all the like, like, you know, uh, milestones set up for you guys.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2874"
+    },
+    {
+      "start": 2885.51,
+      "end": 2890.31,
+      "text": "But now it's all on you to execute, and, and if you fail, like it's, it's going to look pretty bad on me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2885"
+    },
+    {
+      "start": 2890.31,
+      "end": 2891.19,
+      "text": "So you better not fail.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2890"
+    },
+    {
+      "start": 2891.35,
+      "end": 2892.87,
+      "text": "That's probably the, the deal.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2891"
+    },
+    {
+      "start": 2893.51,
+      "end": 2895.83,
+      "text": "What are the second order effects to the AI?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2893"
+    },
+    {
+      "start": 2896.13,
+      "end": 2899.97,
+      "text": "talent market you think after this after Zuck's hiring spree?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2896"
+    },
+    {
+      "start": 2901.25,
+      "end": 2904.77,
+      "text": "I mean, it's, it's definitely going to feel like a transfer market now right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2901"
+    },
+    {
+      "start": 2904.77,
+      "end": 2932.29,
+      "text": "Like with like, like with NBA or something yeah there's going to be a few individual stars who are like having so much leverage one thing I've noticed is anthropic researchers are not the ones getting poached mostly they have he has poached some but not, not, not as many yeah so, uh, it does feel like that's something labs need to work on which is truly like aligning people on one mission Uh, that like money alone is not the motivator for them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2904"
+    },
+    {
+      "start": 2933.01,
+      "end": 2941.49,
+      "text": "And as the company, your company is doing well, like, you know, the stock is going up and you feel dopamine from working there every day and it's, you're encountering new kind of challenges.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2933"
+    },
+    {
+      "start": 2941.65,
+      "end": 2942.69,
+      "text": "You feel a lot of growth.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2941"
+    },
+    {
+      "start": 2943.09,
+      "end": 2946.45,
+      "text": "You're learning new things and you're getting richer too along the way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2943"
+    },
+    {
+      "start": 2946.45,
+      "end": 2951.01,
+      "text": "Like, why would you want to go and just because you have some guaranteed payments?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2946"
+    },
+    {
+      "start": 2951.65,
+      "end": 2957.09,
+      "text": "Do you think strongly about getting perplexity to profitability to be able to control your own destiny, so to speak?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2951"
+    },
+    {
+      "start": 2958.37,
+      "end": 2960.29,
+      "text": "Definitely, it it's inevitable.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2958"
+    },
+    {
+      "start": 2960.29,
+      "end": 2962.13,
+      "text": "We need, we want to do it before the IPO.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2960"
+    },
+    {
+      "start": 2963.03,
+      "end": 2965.67,
+      "text": "And we think we can IPO in twenty twenty eight or nine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2963"
+    },
+    {
+      "start": 2966.55,
+      "end": 2974.07,
+      "text": "I would like to IPO, by the way, just just to be clear, I don't want to stay private forever like some of the companies have chosen to do so.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2966"
+    },
+    {
+      "start": 2974.47,
+      "end": 2988.15,
+      "text": "Even though it gives you advantages in M and A's and like decision making power, I do think the publicity and the marketing you get from an IPO and the fact that people can finally invest in a search alternative to Google is pretty massive opportunity for us to IPO.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2974"
+    },
+    {
+      "start": 2988.95,
+      "end": 2994.97,
+      "text": "But I don't think it makes sense to IPO before hitting like a billion dollars in revenue and Some profitability along the way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2988"
+    },
+    {
+      "start": 2995.21,
+      "end": 2999.69,
+      "text": "So that's, that's, uh, definitely something we want to get to in the next four years or three.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=2995"
+    },
+    {
+      "start": 3000.62,
+      "end": 3005.98,
+      "text": "But I don't want to like stunt our own growth and not be aggressive in trying new things today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3000"
+    },
+    {
+      "start": 3007.02,
+      "end": 3009.34,
+      "text": "Makes sense. Yeah. You launched Perplexity.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3007"
+    },
+    {
+      "start": 3009.5,
+      "end": 3015.66,
+      "text": "It's crazy that it's already been over th just over three years now, and it was right around when ChatGPT first launched.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3009"
+    },
+    {
+      "start": 3015.98,
+      "end": 3021.26,
+      "text": "And it's wild to think about everything we've talked about and that all this has happened in like barely three years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3015"
+    },
+    {
+      "start": 3021.74,
+      "end": 3025.1,
+      "text": "So maybe this is an impossible question, but I want to leave you with this question.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3021"
+    },
+    {
+      "start": 3025.1,
+      "end": 3029.82,
+      "text": "If you look out three years from now, you just talked about the IPO, which, which is interesting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3025"
+    },
+    {
+      "start": 3029.98,
+      "end": 3034.14,
+      "text": "But what does Perplexity look like three years from now?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3029"
+    },
+    {
+      "start": 3035.02,
+      "end": 3041.9,
+      "text": "I hope it becomes the, uh, one tool you think of when you want to actually get anything done.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3035"
+    },
+    {
+      "start": 3042.46,
+      "end": 3055.02,
+      "text": "And, uh, it has like a lot of like deep connection to you because it synchronizes with all your context and proactively things on your behalf and truly makes your life a lot easier.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3042"
+    },
+    {
+      "start": 3056.22,
+      "end": 3057.1,
+      "text": "All right, we'll leave it there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3056"
+    },
+    {
+      "start": 3057.18,
+      "end": 3058.46,
+      "text": "Arvind, thanks. Thank you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3057"
+    },
+    {
+      "start": 3062.06,
+      "end": 3065.66,
+      "text": "Thanks to Arvind for taking the time to speak with me and thank you for tuning in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3062"
+    },
+    {
+      "start": 3066.08,
+      "end": 3071.36,
+      "text": "If you'd like to let us know what you thought about this episode or what else you'd like us to cover, drop us a line.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3066"
+    },
+    {
+      "start": 3071.68,
+      "end": 3074.96,
+      "text": "You can email us at decoder at theverge.com.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3071"
+    },
+    {
+      "start": 3075.36,
+      "end": 3078.48,
+      "text": "We're also on TikTok and Instagram via at DecoderPod.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3075"
+    },
+    {
+      "start": 3079.52,
+      "end": 3083.68,
+      "text": "If you like Decoder, please share it with your friends and subscribe wherever you get your podcasts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3079"
+    },
+    {
+      "start": 3084.08,
+      "end": 3090.96,
+      "text": "And if you haven't already, don't forget to subscribe to The Verge, which gets you access to my newsletter command line and a bunch of other great stuff.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3084"
+    },
+    {
+      "start": 3091.84,
+      "end": 3095.36,
+      "text": "Decoder is a production of The Verge and is part of the Vox Media Podcast Network.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3091"
+    },
+    {
+      "start": 3095.92,
+      "end": 3098.0,
+      "text": "Our producers are Kate Cox and Nick Statt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3095"
+    },
+    {
+      "start": 3098.16,
+      "end": 3099.36,
+      "text": "Our editor is Ursa Wright.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3098"
+    },
+    {
+      "start": 3099.68,
+      "end": 3101.76,
+      "text": "The decoder music is by Breakmaster Cylinder.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3099"
+    },
+    {
+      "start": 3102.08,
+      "end": 3102.72,
+      "text": "See you next time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3102"
+    },
+    {
+      "start": 3109.6,
+      "end": 3115.12,
+      "text": "Support for the show comes from CrowdStrike, from education to healthcare to transportation and more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3109"
+    },
+    {
+      "start": 3115.6,
+      "end": 3118.0,
+      "text": "AI is reshaping every part of our lives.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3115"
+    },
+    {
+      "start": 3118.48,
+      "end": 3123.68,
+      "text": "As we lean into the cybersecurity conversation, enterprise leaders can get ahead of things with CrowdStrike.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3118"
+    },
+    {
+      "start": 3124.32,
+      "end": 3130.78,
+      "text": "AI Detection and Response, or AIDR, Is emerging as a new category of cybersecurity for the AI era.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3124"
+    },
+    {
+      "start": 3131.42,
+      "end": 3135.58,
+      "text": "It helps organizations see, monitor, and secure AI across the enterprise.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3131"
+    },
+    {
+      "start": 3136.14,
+      "end": 3139.34,
+      "text": "CrowdStrike, we secure AI, we stop breaches.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3136"
+    },
+    {
+      "start": 3139.74,
+      "end": 3143.42,
+      "text": "Go to CrowdStrike.com/slash decoder to learn more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP8736420127.mp3?updated=1753938765#t=3139"
+    }
+  ]
+}

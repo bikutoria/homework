@@ -1,0 +1,2417 @@
+{
+  "id": "ep03",
+  "podcast": "The Media Copilot",
+  "title": "What TIME Learned From a Month of Selling Ads to Bots, With COO Mark Howard",
+  "page": "https://mediacopilot.ai/what-time-learned-from-a-month-of-selling-ads-to-bots/",
+  "audio_url": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3",
+  "published": "Thu, 10 Sep 2026 12:00:00 +0000",
+  "duration": 3124.1,
+  "segments": [
+    {
+      "start": 2.64,
+      "end": 4.72,
+      "text": "Hi, welcome to the Media Copilot.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2"
+    },
+    {
+      "start": 5.12,
+      "end": 8.8,
+      "text": "It's a podcast about how AI is changing media, news, and communication.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=5"
+    },
+    {
+      "start": 9.36,
+      "end": 10.48,
+      "text": "My name's Pete Paschal.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=9"
+    },
+    {
+      "start": 10.64,
+      "end": 21.28,
+      "text": "I covered tech for a long time as a journalist, and now I have deep conversations with the media people, the builders, and the creators who are answering the question How will we get information in the future?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=10"
+    },
+    {
+      "start": 21.68,
+      "end": 26.32,
+      "text": "And how will that change the jobs and industries whose business is information, especially media?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=21"
+    },
+    {
+      "start": 28.32,
+      "end": 33.84,
+      "text": "One of the biggest questions in media right now is What happens when the audience isn't necessarily human anymore?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=28"
+    },
+    {
+      "start": 35.02,
+      "end": 39.74,
+      "text": "Publishers have spent decades building businesses centered around people coming to their websites.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=35"
+    },
+    {
+      "start": 40.46,
+      "end": 47.66,
+      "text": "Search got them traffic, people read stories, saw ads, clicked some affiliate links, subscribed, and hopefully came back.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=40"
+    },
+    {
+      "start": 49.1,
+      "end": 50.7,
+      "text": "AI is changing that bargain.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=49"
+    },
+    {
+      "start": 51.66,
+      "end": 57.9,
+      "text": "Chatbots can crawl a publisher site, absorb the reporting, and answer a user question without sending much of anything back.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=51"
+    },
+    {
+      "start": 58.78,
+      "end": 67.18,
+      "text": "And increasingly, AI agents may be doing research and choosing sources and narrowing options before a human ever sees them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=58"
+    },
+    {
+      "start": 68.6,
+      "end": 74.92,
+      "text": "So if bots are becoming a meaningful audience for publishers, can publishers actually make money from that audience?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=68"
+    },
+    {
+      "start": 75.88,
+      "end": 78.04,
+      "text": "My guest this week is trying to find out.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=75"
+    },
+    {
+      "start": 79.24,
+      "end": 81.8,
+      "text": "Mark Howard is the Chief Operating Officer of Time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=79"
+    },
+    {
+      "start": 82.44,
+      "end": 86.52,
+      "text": "When Mark was last on the show, we talked about Time's push to become an AI forward publisher.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=82"
+    },
+    {
+      "start": 87.24,
+      "end": 96.44,
+      "text": "That included licensing and distribution partnerships and the Time AI Agent, which gives readers a new way to interact with more than a century of Time journalism.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=87"
+    },
+    {
+      "start": 98.04,
+      "end": 100.6,
+      "text": "Well, now Time is testing a different kind of business model.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=98"
+    },
+    {
+      "start": 101.16,
+      "end": 108.12,
+      "text": "Through a partnership with Mobian, an ad tech startup, Time has begun putting sponsored content into machine readable versions of its pages.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=101"
+    },
+    {
+      "start": 109.0,
+      "end": 112.76,
+      "text": "The ads are labeled and designed for AI crawlers rather than human readers.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=109"
+    },
+    {
+      "start": 113.32,
+      "end": 117.24,
+      "text": "Ally Bank and Project Management Institute were the first announced buyers.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=113"
+    },
+    {
+      "start": 118.04,
+      "end": 123.56,
+      "text": "The theory is that an AI system may absorb the sponsored material and use it when somebody asks a relevant question.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=118"
+    },
+    {
+      "start": 124.2,
+      "end": 130.28,
+      "text": "That would turn a bot from an uncompensated scraper into something closer to an audience you can actually advertise to.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=124"
+    },
+    {
+      "start": 131.66,
+      "end": 137.58,
+      "text": "I'm really fascinated by this idea because it attempts to solve one of the biggest problems publishers have with AI right now.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=131"
+    },
+    {
+      "start": 137.98,
+      "end": 141.9,
+      "text": "Lots of machines consuming their work and very little economic value flowing back.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=137"
+    },
+    {
+      "start": 142.86,
+      "end": 144.86,
+      "text": "But this gets complicated very quickly.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=142"
+    },
+    {
+      "start": 146.14,
+      "end": 151.1,
+      "text": "Among the questions, what exactly is an advertiser buying if there's no guaranteed appearance in an answer?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=146"
+    },
+    {
+      "start": 151.42,
+      "end": 154.3,
+      "text": "How do you measure whether the message actually influenced an answer?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=151"
+    },
+    {
+      "start": 154.78,
+      "end": 156.46,
+      "text": "How should advertising be disclosed?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=154"
+    },
+    {
+      "start": 156.46,
+      "end": 159.34,
+      "text": "And what's the risk of the label never reaching the person reading the answer?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=156"
+    },
+    {
+      "start": 159.82,
+      "end": 163.58,
+      "text": "And what happens if companies building the AI systems decide they don't like this?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=159"
+    },
+    {
+      "start": 163.58,
+      "end": 165.66,
+      "text": "They don't, they don't want publishers doing it at all.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=163"
+    },
+    {
+      "start": 166.8,
+      "end": 174.96,
+      "text": "That last question became especially important when Perplexity called Time's approach deceptive and said it had blocked the sponsored material from influencing its index.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=166"
+    },
+    {
+      "start": 175.52,
+      "end": 180.0,
+      "text": "Time and Perplexity have been partners, which makes this, uh, more than a theoretical disagreement.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=175"
+    },
+    {
+      "start": 181.12,
+      "end": 192.56,
+      "text": "So this is a conversation about whether ads for bots are the beginning of a real market, what the early data actually says, and whether a publisher can monetize its authority without weakening the trust that makes the product valuable.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=181"
+    },
+    {
+      "start": 192.88,
+      "end": 193.92,
+      "text": "It's going to be a good one.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=192"
+    },
+    {
+      "start": 194.0,
+      "end": 195.52,
+      "text": "Before that though, quick note.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=194"
+    },
+    {
+      "start": 196.0,
+      "end": 199.44,
+      "text": "If you're listening on Apple or Spotify, please leave a five star review.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=196"
+    },
+    {
+      "start": 200.34,
+      "end": 201.38,
+      "text": "And maybe a nice comment.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=200"
+    },
+    {
+      "start": 201.78,
+      "end": 206.26,
+      "text": "And if you're watching on YouTube, please like the video and subscribe to the channel if you don't mind.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=201"
+    },
+    {
+      "start": 206.42,
+      "end": 209.46,
+      "text": "Those things really do help more people find the show.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=206"
+    },
+    {
+      "start": 210.42,
+      "end": 211.54,
+      "text": "All right, let's get started.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=210"
+    },
+    {
+      "start": 211.54,
+      "end": 213.78,
+      "text": "Mark Howard, welcome back to the Media Copilot.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=211"
+    },
+    {
+      "start": 214.34,
+      "end": 215.94,
+      "text": "Thanks, Pete. It's wonderful to be back.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=214"
+    },
+    {
+      "start": 217.22,
+      "end": 223.38,
+      "text": "Nice. So I want to get into all the thorny questions or thorny or otherwise that I just, uh, mentioned.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=217"
+    },
+    {
+      "start": 223.38,
+      "end": 228.9,
+      "text": "But first, I want to sort of, um, see where things are at with you with you and Time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=223"
+    },
+    {
+      "start": 229.3,
+      "end": 234.18,
+      "text": "Last time you were here, I, I think you described Time's AI strategy as a learn by doing.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=229"
+    },
+    {
+      "start": 234.66,
+      "end": 244.58,
+      "text": "Approach. So, what have you learned, and how did it lead you to this, um, sort of idea of ads for bots being essentially the next experiment worth running?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=234"
+    },
+    {
+      "start": 245.7,
+      "end": 258.9,
+      "text": "That's exactly right. We've adopted this mindset of we would rather be at the table and learning as we go, as opposed to just simply waiting for others to pave the way.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=245"
+    },
+    {
+      "start": 259.06,
+      "end": 267.38,
+      "text": "And I think that that has led us to this moment in time right now that you so elegantly described in the in the setup here.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=259"
+    },
+    {
+      "start": 267.86,
+      "end": 271.22,
+      "text": "About where we see an opportunity.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=267"
+    },
+    {
+      "start": 271.86,
+      "end": 300.02,
+      "text": "And that opportunity is we, everybody in the media industry has been observing for the last several years that fundamental shifts are occurring in terms of consumer behavior, the role of AI answer platforms, the emergence of agents across the web, and the explosion of those agents now being more dominant or a higher percentage of the total internet than human based traffic.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=271"
+    },
+    {
+      "start": 301.07,
+      "end": 307.79,
+      "text": "And so there's a number of variables that have all emerged to get us to this moment in time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=301"
+    },
+    {
+      "start": 308.43,
+      "end": 324.75,
+      "text": "What's really exciting and most interesting is we only launched the first agent ad, an ad targeted specifically to an agent who came to time.com one month ago, July 28th was was the launch date.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=308"
+    },
+    {
+      "start": 325.31,
+      "end": 335.51,
+      "text": "But since then, quite a bit has happened in terms of the evolution or the How we've evolved our thinking about this product offering.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=325"
+    },
+    {
+      "start": 336.15,
+      "end": 345.27,
+      "text": "You can only imagine the dozens of conversations that we've had with various brands and agencies that are super interested in this.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=336"
+    },
+    {
+      "start": 345.75,
+      "end": 358.87,
+      "text": "Um, we've also had a lot of conversations with other media companies who are curious about how exactly we're doing this and how the partnership with Mobian has created this opportunity for, for where we are.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=345"
+    },
+    {
+      "start": 359.35,
+      "end": 361.43,
+      "text": "So there's a lot to get into.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=359"
+    },
+    {
+      "start": 361.91,
+      "end": 364.95,
+      "text": "Um, but at the core is exactly what you just said.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=361"
+    },
+    {
+      "start": 365.19,
+      "end": 370.79,
+      "text": "We started on this journey back in 2023 focused on infrastructure.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=365"
+    },
+    {
+      "start": 371.19,
+      "end": 384.47,
+      "text": "And at that point, in partnership with our CDN, we layered on Tolbit and ScalePost to start tracking what agents and bots were coming to the site, what they were coming for, and what content they were consuming.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=371"
+    },
+    {
+      "start": 384.95,
+      "end": 391.35,
+      "text": "That foundation was critical and is critical for how we've been able to get to, to today.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=384"
+    },
+    {
+      "start": 392.31,
+      "end": 396.31,
+      "text": "That also led to the ability for us to do a number of licensing deals.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=392"
+    },
+    {
+      "start": 396.55,
+      "end": 405.67,
+      "text": "Those licensing deals have created strategic partnerships for us with companies like OpenAI, Amazon, and Perplexity, as you mentioned.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=396"
+    },
+    {
+      "start": 406.39,
+      "end": 419.51,
+      "text": "So we've got that foundation in place and it's enabled us to learn quite a bit through those relationships as we've gained access to their partnership teams as well as their senior executives through a series of meetings over the over the last several years.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=406"
+    },
+    {
+      "start": 420.15,
+      "end": 425.91,
+      "text": "So that has been critically important to framing some of the thinking that's enabled us to get to this point.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=420"
+    },
+    {
+      "start": 426.43,
+      "end": 430.03,
+      "text": "Our last conversation focused a lot on the release of the Time AI agent.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=426"
+    },
+    {
+      "start": 430.27,
+      "end": 450.19,
+      "text": "That was a huge process for us to take a 103-year archive, create a vectorized database, be able to create a tool that would enable people to interact in chat format with our, our tremendous archive of information chronicling the history of the world over that last century plus.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=430"
+    },
+    {
+      "start": 451.07,
+      "end": 460.75,
+      "text": "And then with that, we've now found ourselves in this position where, in spirit with Media Independence Day that Cloudflare operated in July 1st, 2020, 2020.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=451"
+    },
+    {
+      "start": 460.83,
+      "end": 464.99,
+      "text": "Five, we embrace that block that blocking initiative.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=460"
+    },
+    {
+      "start": 465.15,
+      "end": 469.47,
+      "text": "We've further evolved that to create now what is an allow list.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=465"
+    },
+    {
+      "start": 469.47,
+      "end": 485.87,
+      "text": "We have about 70 allowed or approved agents and bots that we allow through into the site, and we route all the, uh, unapproved bots and agents to a paywall, which they have the opportunity to pay a small fee in order to come through.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=469"
+    },
+    {
+      "start": 486.27,
+      "end": 491.95,
+      "text": "Uh, the vast majority, of course, do not, which is probably a topic we can get into later in terms of pay per crawl.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=486"
+    },
+    {
+      "start": 492.43,
+      "end": 522.89,
+      "text": "Um, but with that We also several months ago introduced the markdown page or the machine readable page, which is now where when an agent or bot arrives at time.com that is on the approved list, they are routed to this machine readable page versus the HTML page that you and I and everybody else who would visit time.com would experience that has the HTML, the JavaScript, the photos, the videos, all the things that",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=492"
+    },
+    {
+      "start": 523.29,
+      "end": 533.19,
+      "text": "we all believe makes For compelling storytelling and better consumption of, of content and information, the agents, of course, do not care about any of that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=523"
+    },
+    {
+      "start": 533.43,
+      "end": 536.23,
+      "text": "They want the metadata and they want the content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=533"
+    },
+    {
+      "start": 536.63,
+      "end": 540.07,
+      "text": "And so we've started separating that out several months ago.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=536"
+    },
+    {
+      "start": 540.07,
+      "end": 559.43,
+      "text": "And with that separation, introduced this concept of a new surface environment that is targeting this new hugely valuable audience, which are these agents and bots that are coming in increasingly, um, high numbers and growing every month.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=540"
+    },
+    {
+      "start": 560.05,
+      "end": 590.37,
+      "text": "So we view that as a big opportunity and we view the credibility and the authority of Time Journalism, which is why they're coming in the first place as a positive for being able to even launch this product, which we call agent ads, which at their core are brand verified facts presented in a very machine readable format so that it is easy for the agents to understand exactly where the ad begins and ends.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=560"
+    },
+    {
+      "start": 590.45,
+      "end": 594.29,
+      "text": "What is the ad and how that is separated from the editorial product?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=590"
+    },
+    {
+      "start": 594.91,
+      "end": 599.87,
+      "text": "And we now have a number of proof points that can verify that each of the major LLMs can.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=594"
+    },
+    {
+      "start": 599.99,
+      "end": 601.43,
+      "text": "Cypher, what is the ad and what is the?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=599"
+    },
+    {
+      "start": 602.39,
+      "end": 609.11,
+      "text": "Nice. I want to get to that in a second, but I just want to, um, uh, sort of reflect back a bit, but also fully understand.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=602"
+    },
+    {
+      "start": 609.11,
+      "end": 617.03,
+      "text": "So like, for, for like what are the sort of the, the boxes to check, the things you need in place?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=609"
+    },
+    {
+      "start": 617.03,
+      "end": 618.07,
+      "text": "You went over some of it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=617"
+    },
+    {
+      "start": 618.07,
+      "end": 621.67,
+      "text": "So I think what number one, it sounds like it's just simply a perspective.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=618"
+    },
+    {
+      "start": 621.91,
+      "end": 629.19,
+      "text": "Like don't think of bots necessarily as just, uh, distribution infrastructure, but also like an audience.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=621"
+    },
+    {
+      "start": 629.59,
+      "end": 632.31,
+      "text": "Like that's like advertising inventory essentially, like number one.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=629"
+    },
+    {
+      "start": 632.67,
+      "end": 658.11,
+      "text": "Like understand that. And then once you have that, like moving some technical places with the, the, the things you mentioned about, um, having the machine readable version of your articles or essentially making sure, um, you have very good, uh, you know, you're, you're basically paying attention to what the bots actually read per page on a page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=632"
+    },
+    {
+      "start": 658.27,
+      "end": 666.33,
+      "text": "And then, um, and then what, and then it sounds like what we're going to touch on very quickly is, Measurement, right?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=658"
+    },
+    {
+      "start": 666.33,
+      "end": 673.05,
+      "text": "Which is like, there's got to be some kind of way to verify, measure, and, uh, sort of present to the advertiser, like, what exactly you're buying, right?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=666"
+    },
+    {
+      "start": 673.05,
+      "end": 676.17,
+      "text": "So, like, first of all, uh, what am I leaving off that list?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=673"
+    },
+    {
+      "start": 676.17,
+      "end": 684.81,
+      "text": "Like, what are the sort of boxes to tick for anyone that needs to, wants to go into this that, um, you kind of need to put in place before you even attempt this?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=676"
+    },
+    {
+      "start": 685.29,
+      "end": 690.89,
+      "text": "And then let's get into that part of like, well, then what is, what is actually the advertiser buying?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=685"
+    },
+    {
+      "start": 690.89,
+      "end": 696.97,
+      "text": "And then what can you verify, um, et cetera, through, through, uh, the end-to-end AI?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=690"
+    },
+    {
+      "start": 697.55,
+      "end": 700.51,
+      "text": "Scraping, presenting process. How is that trackable?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=697"
+    },
+    {
+      "start": 700.83,
+      "end": 702.59,
+      "text": "Really want to get into that, but please.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=700"
+    },
+    {
+      "start": 702.99,
+      "end": 710.75,
+      "text": "It starts. It starts with the daily, weekly, monthly observation of which agents and bots are coming.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=702"
+    },
+    {
+      "start": 711.63,
+      "end": 716.67,
+      "text": "Are they coming for AI assist or web assist, meaning real time retrieval?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=711"
+    },
+    {
+      "start": 717.15,
+      "end": 718.67,
+      "text": "Are they coming for indexing?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=717"
+    },
+    {
+      "start": 718.67,
+      "end": 720.27,
+      "text": "Are they coming for training?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=718"
+    },
+    {
+      "start": 721.07,
+      "end": 723.31,
+      "text": "Which companies are they coming from?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=721"
+    },
+    {
+      "start": 723.31,
+      "end": 727.47,
+      "text": "They are supposed to at the CDN level declare who they are and what they're there for.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=723"
+    },
+    {
+      "start": 728.59,
+      "end": 730.99,
+      "text": "We believe that, we believe that the, the.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=728"
+    },
+    {
+      "start": 731.37,
+      "end": 736.97,
+      "text": "Folks on the list, the approved list, are accurately declaring who they are and what they're there for.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=731"
+    },
+    {
+      "start": 737.45,
+      "end": 757.29,
+      "text": "Um, we've observed interesting patterns that a vast majority of them will come and they'll go to our homepage or to various hub or index pages where all of our content is is presented to them in an easy for format for them to be able to then go on to the articles and consume the content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=737"
+    },
+    {
+      "start": 757.77,
+      "end": 762.25,
+      "text": "So we're, we're studying natural behaviors of the different agents that are coming.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=757"
+    },
+    {
+      "start": 762.65,
+      "end": 770.87,
+      "text": "Um, there's also differences in terms of Whether Anthropic is is coming for real time, we actually see that they come more for training.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=762"
+    },
+    {
+      "start": 771.19,
+      "end": 777.27,
+      "text": "Um, we see that ChatGPT is coming more often with AI assist, meaning more real time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=771"
+    },
+    {
+      "start": 777.75,
+      "end": 786.07,
+      "text": "We look over time to see do the patterns differ between the types of content that the different AI agents are coming for.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=777"
+    },
+    {
+      "start": 786.15,
+      "end": 790.31,
+      "text": "We see spikes in the content traffic.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=786"
+    },
+    {
+      "start": 790.39,
+      "end": 797.43,
+      "text": "A couple months ago, when we launched the Time 100 Creators List Which was really one of the aha moments for us.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=790"
+    },
+    {
+      "start": 797.43,
+      "end": 802.39,
+      "text": "We saw that there was this huge spike in AI assist agents coming.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=797"
+    },
+    {
+      "start": 802.39,
+      "end": 817.75,
+      "text": "So real time agents coming operating on behalf of people, obviously that were coming to the hub page of the creators, the creators launch and then going to the individual creators that were on that list.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=802"
+    },
+    {
+      "start": 817.83,
+      "end": 820.79,
+      "text": "And so that sparked for us this idea.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=817"
+    },
+    {
+      "start": 821.51,
+      "end": 828.71,
+      "text": "Uh, Ally was the sponsor, is the sponsor of the creators in terms of when you and I go to the site.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=821"
+    },
+    {
+      "start": 829.17,
+      "end": 831.09,
+      "text": "You'll see Ally ads on that page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=829"
+    },
+    {
+      "start": 831.09,
+      "end": 844.45,
+      "text": "They wanted that deep association with the types of people that are on the page and ideally the kinds of people that would be interested in understanding and reading about the people that we named to the Time 100 creators list.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=831"
+    },
+    {
+      "start": 845.09,
+      "end": 851.65,
+      "text": "Same time, we saw this huge spike in these AI assist agents coming to the markdown version of that page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=845"
+    },
+    {
+      "start": 851.65,
+      "end": 874.61,
+      "text": "And that was really sort of the big aha moment for us that there was a big opportunity here for us to use that markdown page as A new piece of inventory that is highly valuable because those agents were operating on behalf of people that were coming in huge numbers over the first several days that the list launched to get that information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=851"
+    },
+    {
+      "start": 875.09,
+      "end": 895.35,
+      "text": "And so that's when it really crystallized for us that we should go to Ally and we should talk to them about you should also have your version of a machine readable ad on that markdown page the same way that we're presenting The content to the agents on behalf of, of the Time editorial.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=875"
+    },
+    {
+      "start": 895.91,
+      "end": 898.31,
+      "text": "So, with that, we, we quickly sprung into action.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=895"
+    },
+    {
+      "start": 898.63,
+      "end": 899.83,
+      "text": "Um, we had",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=898"
+    },
+    {
+      "start": 899.94,
+      "end": 905.7,
+      "text": "Been having these conversations, um, as you mentioned, Project Management Institute and Ally were the two that we launched with.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=899"
+    },
+    {
+      "start": 905.78,
+      "end": 911.78,
+      "text": "We've been talking with Project Management Institute for quite a while, as well as a number of others about this premise.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=905"
+    },
+    {
+      "start": 911.86,
+      "end": 920.42,
+      "text": "But it was really that moment where we, we saw that behavior of the agents that it made it really clear that there was this immediate big opportunity.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=911"
+    },
+    {
+      "start": 920.42,
+      "end": 931.78,
+      "text": "And both of those, both of those partners were tremendous in terms of moving quickly with us to be able to capitalize on being first to get their ads live.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=920"
+    },
+    {
+      "start": 932.22,
+      "end": 935.26,
+      "text": "And we are now serving in cases of both.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=932"
+    },
+    {
+      "start": 935.26,
+      "end": 943.34,
+      "text": "They've received over a couple million agent impressions that we've been able to serve on these markdown pages on their behalf.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=935"
+    },
+    {
+      "start": 943.34,
+      "end": 947.42,
+      "text": "So one, it was understanding the agent traffic.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=943"
+    },
+    {
+      "start": 947.82,
+      "end": 958.14,
+      "text": "Two, it was having that infrastructure in place where we already had the markdown pages ready to go and we were observing the behavior of the different agents on those pages.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=947"
+    },
+    {
+      "start": 958.62,
+      "end": 976.82,
+      "text": "Um, three, it was partners who are dealing in every brand that we've spoken with, they are working through what AI visibility means, what GEO and AEO is, how to measure it, how do they show up, what are their opportunities.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=958"
+    },
+    {
+      "start": 976.98,
+      "end": 985.06,
+      "text": "Um, we know a lot of the different vendors that are out there and we've met with them that are selling them opportunities to do that form of measurement.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=976"
+    },
+    {
+      "start": 985.54,
+      "end": 994.34,
+      "text": "Um, but we actually are taking a little bit of a more nuanced approach to what we think the bigger opportunity is.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=985"
+    },
+    {
+      "start": 994.42,
+      "end": 1011.28,
+      "text": "And This is again where our deep partnership with Mobian, who we've been working with for, for three years now, first on the brand safety side and then on the measurement and AI persona targeting and so deeply integrated into, into our, our ad sales.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=994"
+    },
+    {
+      "start": 1011.68,
+      "end": 1020.4,
+      "text": "Um, what Mobian does is Mobian measures all the different paid advertising that exists on the open web and across social platforms.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1011"
+    },
+    {
+      "start": 1020.8,
+      "end": 1026.0,
+      "text": "And they build these very sophisticated brand briefs on each advertiser.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1020"
+    },
+    {
+      "start": 1026.5,
+      "end": 1047.06,
+      "text": "About what they are in market saying about themselves, and so how they are using their paid media to convey to people who they are, what their products are, what their product offerings are, their brand values, uh, the benefits of working with them-that is the baseline.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1026"
+    },
+    {
+      "start": 1047.38,
+      "end": 1051.7,
+      "text": "And so we, we start with that premise of what is their advertising saying?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1047"
+    },
+    {
+      "start": 1052.5,
+      "end": 1059.94,
+      "text": "Then we use that to generate dozens and dozens of prompts that we feed into each of the different LLMs.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1052"
+    },
+    {
+      "start": 1060.52,
+      "end": 1063.64,
+      "text": "To then generate, well, what does the AI say about you?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1060"
+    },
+    {
+      "start": 1064.28,
+      "end": 1069.64,
+      "text": "Is the AI saying the same thing about you that you are saying in your advertising?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1064"
+    },
+    {
+      "start": 1070.28,
+      "end": 1071.48,
+      "text": "And where is there a gap?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1070"
+    },
+    {
+      "start": 1072.2,
+      "end": 1078.6,
+      "text": "And that gap is where we think the opportunity is for the agent ad offering that we brought to the market.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1072"
+    },
+    {
+      "start": 1079.56,
+      "end": 1081.24,
+      "text": "Inevitably, there are gaps.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1079"
+    },
+    {
+      "start": 1081.48,
+      "end": 1093.96,
+      "text": "The AI is not conveying whether it's talking about them from a visibility standpoint in general, whether they're showing up when they are showing up, whether the AI is speaking favorably about them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1081"
+    },
+    {
+      "start": 1094.66,
+      "end": 1098.9,
+      "text": "And when it is, and when it's showing up, are the brand facts accurate?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1094"
+    },
+    {
+      "start": 1099.38,
+      "end": 1108.42,
+      "text": "So that framework of visibility, favorability, and accuracy is really how we frame the conversation with each brand.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1099"
+    },
+    {
+      "start": 1109.06,
+      "end": 1116.26,
+      "text": "And that in, that in represents how we then tailor what the agent ads are going to address.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1109"
+    },
+    {
+      "start": 1117.06,
+      "end": 1123.14,
+      "text": "Yeah, and then it sounds like, so that's, that's interesting because you have that gap, and the bigger the gap, the bigger their opportunity.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1117"
+    },
+    {
+      "start": 1123.62,
+      "end": 1140.16,
+      "text": "And then Then you can, um, have a good case for them to do this, but it also sounds like the data that you have can inform like who should do this and what, and also like what content specifically those ads might be most performant, right?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1123"
+    },
+    {
+      "start": 1140.72,
+      "end": 1152.56,
+      "text": "And so that leads to my sort of, um, uh, next question about it, like how important is both, well, I guess first editorial ad alignment, how much does that matter?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1140"
+    },
+    {
+      "start": 1153.12,
+      "end": 1162.44,
+      "text": "Um, and, you know, you think about, Um, you know, a running site or a running article where, you know, someone like Nike or Reebok would want to advertise.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1153"
+    },
+    {
+      "start": 1163.72,
+      "end": 1168.52,
+      "text": "Um, and like how much like does that play in the agent space?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1163"
+    },
+    {
+      "start": 1169.0,
+      "end": 1181.32,
+      "text": "At the same time, is there a scenario, maybe this is already in play or maybe it's something you thought like, is there ever a possibility that the human advertising and the agent advertising might be different?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1169"
+    },
+    {
+      "start": 1181.48,
+      "end": 1187.32,
+      "text": "Is that, um, give me, give me what how that, that alignment plays out in these scenarios?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1181"
+    },
+    {
+      "start": 1188.28,
+      "end": 1195.32,
+      "text": "We believe that time itself is the qualifier in terms of contextually appropriate.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1188"
+    },
+    {
+      "start": 1195.88,
+      "end": 1199.16,
+      "text": "We think that agents are coming to time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1195"
+    },
+    {
+      "start": 1199.94,
+      "end": 1212.34,
+      "text": "Disproportionately high volume because of the authority, because of the way that we still today put all of our editorial through a rigorous process of editors and fact checking.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1199"
+    },
+    {
+      "start": 1212.9,
+      "end": 1218.26,
+      "text": "We focus not on volume, but we focus on original storytelling.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1212"
+    },
+    {
+      "start": 1218.66,
+      "end": 1231.94,
+      "text": "We believe that provenance is critical and that if we can be the original source of information that is then either covered by other media outlets or becomes part of the ongoing story that there's huge value in that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1218"
+    },
+    {
+      "start": 1232.42,
+      "end": 1242.98,
+      "text": "Um, of course, accuracy is critical, and our ability to continue to use this, this rigorous publishing process is critical to the, the core concept.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1232"
+    },
+    {
+      "start": 1243.46,
+      "end": 1256.34,
+      "text": "Um, nothing has changed there, and, and that is at the core of what even enables all of this to happen is, is the great journalism that is taking place every single day and is being published through all of our different channels.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1243"
+    },
+    {
+      "start": 1256.82,
+      "end": 1266.02,
+      "text": "Um, but with that, uh, again, we, we do believe that time itself is what makes it contextually appropriate for these brand ads.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1256"
+    },
+    {
+      "start": 1266.72,
+      "end": 1275.36,
+      "text": "As you would imagine, the conversation naturally gravitates to contextually being aligned with the content on the, on the page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1266"
+    },
+    {
+      "start": 1276.16,
+      "end": 1282.88,
+      "text": "With Mobian, we built out that same type of targeting for agent ads that we offer for display ads to people.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1276"
+    },
+    {
+      "start": 1283.52,
+      "end": 1290.8,
+      "text": "You can mirror that same targeting capability with agent ads served across these markdown pages.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1283"
+    },
+    {
+      "start": 1291.44,
+      "end": 1295.36,
+      "text": "So we, we do see and we've created the targeting.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1291"
+    },
+    {
+      "start": 1295.36,
+      "end": 1296.8,
+      "text": "You could do it at a section level.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1295"
+    },
+    {
+      "start": 1296.8,
+      "end": 1298.32,
+      "text": "You could do it on a topic level.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1296"
+    },
+    {
+      "start": 1298.4,
+      "end": 1300.0,
+      "text": "You could do it on a persona level.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1298"
+    },
+    {
+      "start": 1300.72,
+      "end": 1302.08,
+      "text": "You can do it on the homepage.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1300"
+    },
+    {
+      "start": 1302.16,
+      "end": 1307.28,
+      "text": "You can do all the same things that advertisers are familiar with, with display.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1302"
+    },
+    {
+      "start": 1307.28,
+      "end": 1309.12,
+      "text": "You can do with these agent ads now.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1307"
+    },
+    {
+      "start": 1309.76,
+      "end": 1333.12,
+      "text": "We're not so sure that that necessarily matters because what we do know is that the agents, when they come and they scrape a page, whether it's the homepage or the creators hub or a specific article like the one that we put out today about OpenAI, uh, we know that the agents are Scraping the page and they're getting that information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1309"
+    },
+    {
+      "start": 1333.2,
+      "end": 1347.44,
+      "text": "They know that they're actually reading the agent ad and that they're able to decipher the ad from the content and they're able to store all of that information in their information layer for either real time presentation or future retrieval.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1333"
+    },
+    {
+      "start": 1348.56,
+      "end": 1378.84,
+      "text": "One thing that we've observed with some of our partners is we know that these agents are storing this information that they scrape and, and one of the proof points we have for that is that When we look at the referral traffic from the various AI platforms, which of course is relatively small but highly valuable, we do see that through our own, um, GEO and AEO measurement of time content being",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1348"
+    },
+    {
+      "start": 1378.84,
+      "end": 1391.16,
+      "text": "cited on the different AI platforms, oftentimes the most heavily referred articles will have more referrals than they have AI citations, which just isn't possible.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1378"
+    },
+    {
+      "start": 1391.78,
+      "end": 1402.9,
+      "text": "You, you of course would need to be cited significantly more times, assuming that only maybe on a good day, 1% of AI citations result in, in referral traffic.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1391"
+    },
+    {
+      "start": 1403.38,
+      "end": 1405.78,
+      "text": "Even 1% may be potentially high.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1403"
+    },
+    {
+      "start": 1406.26,
+      "end": 1416.58,
+      "text": "So you look at your referral traffic, you look at what the, the AEO GEO visibility for time content is showing in terms of the number of citations.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1406"
+    },
+    {
+      "start": 1416.58,
+      "end": 1421.14,
+      "text": "And we just know that you can't have more referrals than you have citations.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1416"
+    },
+    {
+      "start": 1421.14,
+      "end": 1423.22,
+      "text": "So clearly they're storing the information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1421"
+    },
+    {
+      "start": 1423.22,
+      "end": 1425.14,
+      "text": "They're able to retrieve it when appropriate.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1423"
+    },
+    {
+      "start": 1425.42,
+      "end": 1437.74,
+      "text": "Um, when needed later on for, for future queries, and so that storage in that information layer, the ability to be retrieved and displayed later becomes highly valuable.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1425"
+    },
+    {
+      "start": 1437.74,
+      "end": 1451.02,
+      "text": "We actually believe that because of that dynamic, these agent ad impressions are even more valuable than a single display impression served on an HTML page to a person.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1437"
+    },
+    {
+      "start": 1451.5,
+      "end": 1456.86,
+      "text": "That's interesting. So I don't think, I don't think people even realize it works that way.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1451"
+    },
+    {
+      "start": 1456.94,
+      "end": 1459.02,
+      "text": "You know, in that sense, it sounds like you're describing it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1456"
+    },
+    {
+      "start": 1459.02,
+      "end": 1459.9,
+      "text": "I don't know if it's called it's.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1459"
+    },
+    {
+      "start": 1460.12,
+      "end": 1466.68,
+      "text": "Caching or whatever, but so the they generally think of the retrieval as like it's done and poof, right?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1460"
+    },
+    {
+      "start": 1466.76,
+      "end": 1470.36,
+      "text": "Like it's like okay, it's done, but it sounds like it doesn't work that way.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1466"
+    },
+    {
+      "start": 1470.36,
+      "end": 1478.52,
+      "text": "It's, it's, it's stored somewhere and can inform, um, future, future, uh, referrals.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1470"
+    },
+    {
+      "start": 1478.84,
+      "end": 1485.56,
+      "text": "Um, and so, um, sort of sorry, I'm just thinking this through in real time as you as you're explaining.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1478"
+    },
+    {
+      "start": 1485.56,
+      "end": 1493.64,
+      "text": "That's exactly right. You've had more time with it, so yeah, that's, that's part of, you know, we, we study this, we look at it every day, we, we meet with our partners.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1485"
+    },
+    {
+      "start": 1493.82,
+      "end": 1499.82,
+      "text": "Weekly and monthly. Um, that was a discovery that ScalePost, who we've had on the site since the beginning.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1493"
+    },
+    {
+      "start": 1499.89,
+      "end": 1520.13,
+      "text": "I mean, we were really using for a lot of our, our own, um, AEO and our own, uh, AI visibility metrics, looking at the citations of our content, looking who, how many times we, our content was presented and what content was presented and what topics they were and what companies were part of those citations.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1499"
+    },
+    {
+      "start": 1520.53,
+      "end": 1528.45,
+      "text": "That's where this discovery was made about the mismatch between our most high, the highly referred articles and the number of citations.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1520"
+    },
+    {
+      "start": 1528.45,
+      "end": 1537.91,
+      "text": "And that disconnect is exactly that proof point of, They clearly are able to retain this information and present it back when appropriate.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1528"
+    },
+    {
+      "start": 1538.31,
+      "end": 1548.55,
+      "text": "I guess one of the things that I guess comes to mind, maybe it's related, maybe not, is there, you know, in my own sort of studying of this, it's like that first seven day window where most of your citations happen.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1538"
+    },
+    {
+      "start": 1549.19,
+      "end": 1553.91,
+      "text": "Uh, I guess in my mind, just off the top of my head, I would just reinforce the importance of that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1549"
+    },
+    {
+      "start": 1554.47,
+      "end": 1572.95,
+      "text": "Because if it is being stored and creating more of this, um, return traffic, especially in a competitive environment, if you're competing on the same story with other publications, um, ensuring that you get that sort of Early, uh, retrieval and storage would be, would be cr even more crucial given this.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1554"
+    },
+    {
+      "start": 1573.11,
+      "end": 1579.03,
+      "text": "I don't know. Yeah, and so it, it that's actually it's a data point, but it's, it's not the, the whole story here.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1573"
+    },
+    {
+      "start": 1579.03,
+      "end": 1596.23,
+      "text": "What's actually interesting is when we launch any of our, our franchises or our lists, um, that's very original information that, that is IP that we own, and in most cases these are franchises that we've had, um, for a couple of years or in some cases, um, decades.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1579"
+    },
+    {
+      "start": 1597.11,
+      "end": 1600.63,
+      "text": "We see that there is that spike like what happened with.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1597"
+    },
+    {
+      "start": 1600.69,
+      "end": 1605.89,
+      "text": "creators and then it followed with Time 100 Sports and now we've got Time 100 AI.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1600"
+    },
+    {
+      "start": 1606.61,
+      "end": 1620.77,
+      "text": "And so you do get those spikes around those content launches, but actually what we're seeing are a tremendous amount of agent, um, crawls of our archives, meaning anything over a year old.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1606"
+    },
+    {
+      "start": 1621.33,
+      "end": 1624.13,
+      "text": "And so we do have this tremendous long tail.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1621"
+    },
+    {
+      "start": 1624.61,
+      "end": 1630.53,
+      "text": "What we, what we see is a lot of traffic comes to homepage hubs and index pages.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1624"
+    },
+    {
+      "start": 1631.09,
+      "end": 1636.93,
+      "text": "And then you've got this very, very long tail of Traffic to different articles.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1631"
+    },
+    {
+      "start": 1637.33,
+      "end": 1643.01,
+      "text": "The articles actually make up the majority of the pages that are being crawled by the agents.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1637"
+    },
+    {
+      "start": 1643.41,
+      "end": 1648.93,
+      "text": "And actually the vast majority of those are are happening on archive pages.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1643"
+    },
+    {
+      "start": 1648.93,
+      "end": 1650.69,
+      "text": "So meaning a year plus older.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1648"
+    },
+    {
+      "start": 1651.17,
+      "end": 1655.25,
+      "text": "So that archive is hugely, hugely valuable in this scenario.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1651"
+    },
+    {
+      "start": 1655.73,
+      "end": 1672.33,
+      "text": "And clearly we believe that our authority, the trusted nature of our content and the being the, the source or the prominence, um, That you can go back to so much of this information that was originally reported on time is the reason for that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1655"
+    },
+    {
+      "start": 1672.73,
+      "end": 1687.29,
+      "text": "Nice. So we're almost a half hour in, and I feel like I, I need to get to the thing that we were teasing just like 15 minutes ago or so, which is that it's been a month, right, since you launched the agent ads, and, you know, presumably now you have some real data points.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1672"
+    },
+    {
+      "start": 1687.29,
+      "end": 1690.49,
+      "text": "Like, what do you know now that you didn't know when you launched?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1687"
+    },
+    {
+      "start": 1691.77,
+      "end": 1695.69,
+      "text": "The, the big thing, of course, everybody jumps right to measurement.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1691"
+    },
+    {
+      "start": 1695.85,
+      "end": 1696.97,
+      "text": "How, how do we know that?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1695"
+    },
+    {
+      "start": 1697.37,
+      "end": 1698.33,
+      "text": "This is going to work.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1697"
+    },
+    {
+      "start": 1698.49,
+      "end": 1707.61,
+      "text": "And the reality is like anything that's launched in terms of advertising and particularly digital advertising, you have to start somewhere.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1698"
+    },
+    {
+      "start": 1708.25,
+      "end": 1715.61,
+      "text": "And so the way that we're starting and, and Mobian designed this great research structure is really around two things.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1708"
+    },
+    {
+      "start": 1715.69,
+      "end": 1717.85,
+      "text": "One is causal ad lift.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1715"
+    },
+    {
+      "start": 1718.33,
+      "end": 1723.69,
+      "text": "So it's really when prompted versus when not prompted, not being prompted.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1718"
+    },
+    {
+      "start": 1723.93,
+      "end": 1727.21,
+      "text": "What are the outcomes of various, um, prompts?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1723"
+    },
+    {
+      "start": 1727.29,
+      "end": 1731.29,
+      "text": "Queries and, and how do the various answer platforms respond?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1727"
+    },
+    {
+      "start": 1731.29,
+      "end": 1736.97,
+      "text": "So we can run that same kind of test scenario for all of our advertisers.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1731"
+    },
+    {
+      "start": 1736.97,
+      "end": 1748.09,
+      "text": "And we start, um, seven days before launch so that we can establish a baseline before the agent ads are even live, um, so that we've got a baseline for all of this research.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1736"
+    },
+    {
+      "start": 1748.41,
+      "end": 1750.97,
+      "text": "And then the other is model impact.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1748"
+    },
+    {
+      "start": 1751.13,
+      "end": 1776.55,
+      "text": "So of course that would be the holy grail here for any brand is if we were able to prove That this being one of their techniques for how they're addressing AI visibility was able to move the needle in any of the, the different models in terms of how they show up again with that premise of visibility, favorability and accuracy.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1751"
+    },
+    {
+      "start": 1777.19,
+      "end": 1781.11,
+      "text": "So all of this is being tracked, um, right now.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1777"
+    },
+    {
+      "start": 1781.11,
+      "end": 1788.87,
+      "text": "Of course, being that we're live with our first two partners, we are going to launch with several others here throughout the remainder of the year.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1781"
+    },
+    {
+      "start": 1789.53,
+      "end": 1796.65,
+      "text": "Having more of this data over a period of time is going to be able to enable us to, to really drill in, uh, more specifically.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1789"
+    },
+    {
+      "start": 1796.73,
+      "end": 1799.69,
+      "text": "But it is a robust measurement infrastructure.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1796"
+    },
+    {
+      "start": 1799.85,
+      "end": 1808.09,
+      "text": "Structure around those two reporting frameworks that become the core of what we're able to report on and share.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1799"
+    },
+    {
+      "start": 1808.65,
+      "end": 1816.41,
+      "text": "We can show brands pre-launch how they're showing up, and then it's this concept of over a period of time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1808"
+    },
+    {
+      "start": 1816.81,
+      "end": 1828.25,
+      "text": "Now, the other important variable here is we believe that with agent ads, just like with display ads, that volume and recency do matter.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1816"
+    },
+    {
+      "start": 1828.65,
+      "end": 1853.95,
+      "text": "That even though the AI Um, is still caching or retrieve able to retrieve that information that as brands messaging in market changes, as the products that they're advertising in market change, that it's going to be critically important for them to continue to keep that updated in these agent ads and in front of the different models.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1828"
+    },
+    {
+      "start": 1854.11,
+      "end": 1866.61,
+      "text": "Um, we also know that with the models, the more that they actually do learn on the same information, the, the more it captures that information, the better it becomes informed on that information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1854"
+    },
+    {
+      "start": 1867.09,
+      "end": 1873.81,
+      "text": "I think one of the things that's really important here is actually understanding the construct of the ads themselves.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1867"
+    },
+    {
+      "start": 1874.45,
+      "end": 1879.41,
+      "text": "So the, the agent ads are designed in a couple of different ways.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1874"
+    },
+    {
+      "start": 1879.81,
+      "end": 1887.57,
+      "text": "Um, one, we take a URL in the case of Ally and the creator sponsorship, you if you click on the display ad, it takes you to a page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1879"
+    },
+    {
+      "start": 1888.05,
+      "end": 1890.61,
+      "text": "That page becomes a critical piece of the messaging.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1888"
+    },
+    {
+      "start": 1891.25,
+      "end": 1908.43,
+      "text": "The second is you can go to their homepage or any brand, their homepage or, or any other pages that really Define who they are and, and what they're trying to convey to the world about, about their, their, their value prop or their brand, their brand value.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1891"
+    },
+    {
+      "start": 1909.95,
+      "end": 1914.43,
+      "text": "So what I think is important is to understand how the agent ads are are built.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1909"
+    },
+    {
+      "start": 1915.31,
+      "end": 1930.67,
+      "text": "One of the things that we think about is from the homepage of any particular brand and, and first way to think about whether they are focused on this is if you add slash llms dot txt to their homepage URL.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1915"
+    },
+    {
+      "start": 1931.03,
+      "end": 1934.23,
+      "text": "To see if they've already created a markdown version of the page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1931"
+    },
+    {
+      "start": 1934.87,
+      "end": 1947.75,
+      "text": "How they constructed their, their markdown version is very telling in terms of the kind of corporate information that they're looking to convey and that they want the agents that are coming to their site to, to accurately reflect.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1934"
+    },
+    {
+      "start": 1948.31,
+      "end": 1957.51,
+      "text": "The other is looking at what is the click through URL of any ads that they're currently running because clearly that's what they're in market trying to talk about.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1948"
+    },
+    {
+      "start": 1957.99,
+      "end": 1963.83,
+      "text": "So we take both of those URLs and then we put them into an agent ad builder.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1957"
+    },
+    {
+      "start": 1964.03,
+      "end": 1965.31,
+      "text": "That Mobian built for us.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1964"
+    },
+    {
+      "start": 1965.31,
+      "end": 1967.63,
+      "text": "It's actually quite efficient.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1965"
+    },
+    {
+      "start": 1967.71,
+      "end": 1973.71,
+      "text": "We do it through ChatGPT and we just simply plug into the Mobian MCP.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1967"
+    },
+    {
+      "start": 1973.71,
+      "end": 1993.87,
+      "text": "We ask ChatGPT to build us an agent ad and to create a demo page that we can display it on a version of a Time article so that we can actually show the brand one, when we build this agent ad, what are the brand facts about the company that are going to be displayed?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1973"
+    },
+    {
+      "start": 1994.47,
+      "end": 1998.79,
+      "text": "Um, two, what are any mission statements or statements about the company?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1994"
+    },
+    {
+      "start": 1999.27,
+      "end": 2008.39,
+      "text": "And then three, building an FAQ to specifically address what they're trying to convey about themselves or their products or whatever they happen to be.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=1999"
+    },
+    {
+      "start": 2008.87,
+      "end": 2009.83,
+      "text": "That we talked about earlier.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2008"
+    },
+    {
+      "start": 2009.83,
+      "end": 2015.91,
+      "text": "Right? And that FAQ is where we can focus on that gap and where those, those challenges exist.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2009"
+    },
+    {
+      "start": 2016.31,
+      "end": 2025.67,
+      "text": "So then what gets created is a very structured data ad that we then use to place on that markdown page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2016"
+    },
+    {
+      "start": 2026.03,
+      "end": 2029.07,
+      "text": "Clearly labeled as sponsored content going into it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2026"
+    },
+    {
+      "start": 2029.55,
+      "end": 2033.87,
+      "text": "And then there's an exit tag that identifies that the ad has ended.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2029"
+    },
+    {
+      "start": 2034.03,
+      "end": 2045.39,
+      "text": "Also right before the end, we have the sources of all of the facts that are in that ad so that the agent is able to, to quickly verify or click through to, to see that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2034"
+    },
+    {
+      "start": 2045.79,
+      "end": 2056.75,
+      "text": "Um, those brand verified facts, uh, just like the name suggests, the brand has to verify that everything in fact is accurate and before and before that ad can actually go live.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2045"
+    },
+    {
+      "start": 2057.15,
+      "end": 2059.31,
+      "text": "Right. So that's we then go ahead.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2057"
+    },
+    {
+      "start": 2060.21,
+      "end": 2069.89,
+      "text": "Yeah, so we then take that agent ad in that structured data format, and then we place that, uh, onto the, the Time article.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2060"
+    },
+    {
+      "start": 2069.97,
+      "end": 2075.17,
+      "text": "Again, labeling where it starts, labeling where it ends, and clearly labeled as sponsored content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2069"
+    },
+    {
+      "start": 2075.57,
+      "end": 2086.37,
+      "text": "So the next logical question is: as that's ingested, how good are the models at sort of understanding all the labels, the disclosures?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2075"
+    },
+    {
+      "start": 2086.37,
+      "end": 2089.89,
+      "text": "And then if even if they do, how good are they at displaying them?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2086"
+    },
+    {
+      "start": 2089.89,
+      "end": 2099.79,
+      "text": "Right. So like. And, you know, obviously people, as we both know, they, people like their editorial, they're tolerant of ads, they simply want them labeled.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2089"
+    },
+    {
+      "start": 2099.84,
+      "end": 2101.2,
+      "text": "And so they know what they're looking at.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2099"
+    },
+    {
+      "start": 2101.6,
+      "end": 2113.76,
+      "text": "And so the, the adding this generative AI layer between what you're putting out clearly and some, uh, whatever the reader sees at the end seems to introduce a bit of a wild card here.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2101"
+    },
+    {
+      "start": 2113.76,
+      "end": 2118.72,
+      "text": "So what have you seen so far in terms of how the systems are interpreting all this?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2113"
+    },
+    {
+      "start": 2118.72,
+      "end": 2127.04,
+      "text": "And is it being displayed, um, you know, forget the numbers for a minute, but is it being displayed properly and to the satisfaction of, of you and the advertiser?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2118"
+    },
+    {
+      "start": 2128.0,
+      "end": 2136.02,
+      "text": "We actually believe that number one, these, These AI agents are very smart, of course.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2128"
+    },
+    {
+      "start": 2136.42,
+      "end": 2146.82,
+      "text": "Um, to right now, the way that they are going out to the web, they're mainly going to publisher websites and going to the HTML version of the page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2136"
+    },
+    {
+      "start": 2147.62,
+      "end": 2171.9,
+      "text": "If you look at the actual code of that page, oftentimes on a publisher article page, you'll have to sift through thirty, fifty, a hundred different mentions of advertisement and sponsorship and all the other code on the page of the JavaScript that they Agent is going to have to sift through in order to get to just the content that they actually care about.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2147"
+    },
+    {
+      "start": 2172.94,
+      "end": 2174.22,
+      "text": "You can do that comparison.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2172"
+    },
+    {
+      "start": 2174.22,
+      "end": 2176.86,
+      "text": "Our pages, it could be anywhere from 30 to 50 times.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2174"
+    },
+    {
+      "start": 2176.86,
+      "end": 2180.06,
+      "text": "They would have to sift through all of that information to get to the actual.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2176"
+    },
+    {
+      "start": 2180.22,
+      "end": 2189.82,
+      "text": "If you look at the markdown page, we've got one clearly labeled section that signals to the AI agent exactly where the ad is.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2180"
+    },
+    {
+      "start": 2190.3,
+      "end": 2191.34,
+      "text": "And you can test it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2190"
+    },
+    {
+      "start": 2191.42,
+      "end": 2198.06,
+      "text": "You can go into ChatGPT or Claude or, um, or Perplexity and ask it specifically.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2191"
+    },
+    {
+      "start": 2198.96,
+      "end": 2206.48,
+      "text": "When they go to page on time, are they able to see the Ally or the Project Management Institute ad and what does it say?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2198"
+    },
+    {
+      "start": 2206.48,
+      "end": 2222.64,
+      "text": "And it will come back and it will say to you in each of them have their own formats with how they, they speak back to you, but all of them very much can identify that the ad is there, that it's sponsored content and give you information about what was in there.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2206"
+    },
+    {
+      "start": 2222.64,
+      "end": 2226.48,
+      "text": "So they are absolutely able to determine the difference.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2222"
+    },
+    {
+      "start": 2226.88,
+      "end": 2230.64,
+      "text": "We think it's a way cleaner version where we're only giving one.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2226"
+    },
+    {
+      "start": 2231.4,
+      "end": 2241.24,
+      "text": "Ad versus the way that they have to actually go through an HTML page currently and determine what is ad content versus what is editorial content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2231"
+    },
+    {
+      "start": 2241.56,
+      "end": 2245.88,
+      "text": "So, I guess this gets at the benefit and maybe I'm interpreting something wrong, right?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2241"
+    },
+    {
+      "start": 2245.88,
+      "end": 2259.48,
+      "text": "To the benefit of the advertiser that is, which is to say, if it's even easier to understand what's ad and what's editorial for these, and if someone's asking about the editorial, then it's probably trivial for the thing to just throw away the ad.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2245"
+    },
+    {
+      "start": 2259.8,
+      "end": 2261.16,
+      "text": "So what is the ad doing?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2259"
+    },
+    {
+      "start": 2261.34,
+      "end": 2267.58,
+      "text": "You know, like is it, is it only being, uh, used when it's in, in different?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2261"
+    },
+    {
+      "start": 2267.58,
+      "end": 2268.7,
+      "text": "Am I interpreting this wrong?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2267"
+    },
+    {
+      "start": 2268.7,
+      "end": 2275.98,
+      "text": "In other words, is, is it the query about the brand that is thus lifted with the editorial that then is the thing?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2268"
+    },
+    {
+      "start": 2275.98,
+      "end": 2284.94,
+      "text": "And maybe that's the disconnect that I think people have from traditional advertising, which is dependent on someone being interested in the editorial.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2275"
+    },
+    {
+      "start": 2285.34,
+      "end": 2300.32,
+      "text": "Now it sounds like this is being more disconnected and the lift is more of a brand lift that's based on, As you've described the authority that time has and the long tail and being able to just generally inform AI answers and, and being crawled a lot.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2285"
+    },
+    {
+      "start": 2301.12,
+      "end": 2307.52,
+      "text": "That's right. Remember what we're really talking about with brands is their AI visibility.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2301"
+    },
+    {
+      "start": 2308.32,
+      "end": 2312.4,
+      "text": "And that is something that they have to address on a number of fronts.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2308"
+    },
+    {
+      "start": 2312.4,
+      "end": 2315.2,
+      "text": "They have to think about their own and operated content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2312"
+    },
+    {
+      "start": 2315.28,
+      "end": 2316.88,
+      "text": "They have to think about earned media.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2315"
+    },
+    {
+      "start": 2317.6,
+      "end": 2325.44,
+      "text": "They obviously are trying desperately to figure out what are the correlations between the lessons of the last 20 years with SEO.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2317"
+    },
+    {
+      "start": 2326.02,
+      "end": 2329.54,
+      "text": "To AEO and it appears today that it's, it's not.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2326"
+    },
+    {
+      "start": 2329.62,
+      "end": 2334.66,
+      "text": "It's a very different practice and it's a different art form for how trying to figure that out.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2329"
+    },
+    {
+      "start": 2335.54,
+      "end": 2357.7,
+      "text": "What we're bringing is an opportunity for another touch point, another surface in a credible environment with a high volume of AI agent scrapes and crawls happening to get that information, the brand verified facts properly into the knowledge layer of the different AIs.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2335"
+    },
+    {
+      "start": 2358.34,
+      "end": 2388.58,
+      "text": "And if we can continue to do that, we do believe based off of this reporting, both the causal and the model impact that over time we're going to be able to pro- pro- produce a positive outcome for them around that challenge of AI visibility, but tied very directly as we discussed today to where are the gaps between what they advertise about themselves and how can we as a platform that is now optimized very much",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2358"
+    },
+    {
+      "start": 2389.04,
+      "end": 2399.76,
+      "text": "For AI crawling and information retrieval, um, we do know that when the agents come, it requires far fewer tokens to consume a markdown page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2389"
+    },
+    {
+      "start": 2399.95,
+      "end": 2402.67,
+      "text": "It was actually discussed on one of your podcasts previously.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2399"
+    },
+    {
+      "start": 2403.15,
+      "end": 2412.51,
+      "text": "Um, I thought that was a fantastic, that actually was a huge validation point, that entire podcast for us about this model and what we've been developing.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2403"
+    },
+    {
+      "start": 2413.07,
+      "end": 2443.13,
+      "text": "And so we believe that while it's unproven at the moment, logically we believe that if it requires fewer tokens to get to information that is trusted, that has the prominence of the information that is an environment like a time where we are the contextually appropriate place for relevant brand facts to also be part of what we're offering to the AI agents that there is a",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2413"
+    },
+    {
+      "start": 2443.13,
+      "end": 2451.53,
+      "text": "big opportunity here. And to date, we, as mentioned, can prove that the AI can determine the difference between the ad and the content.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2443"
+    },
+    {
+      "start": 2451.61,
+      "end": 2456.97,
+      "text": "We can prove that they can surface that information when appropriate to answer a query.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2451"
+    },
+    {
+      "start": 2457.53,
+      "end": 2470.73,
+      "text": "And we can prove that over time when prompted versus prompted to look for the information in the causal study, That we can actually show an uplift in, in the results that comes back from the AI.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2457"
+    },
+    {
+      "start": 2471.13,
+      "end": 2473.61,
+      "text": "So again, this is very, very early.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2471"
+    },
+    {
+      "start": 2473.93,
+      "end": 2480.57,
+      "text": "This is version one of what will clearly evolve over the course of the next several months and couple of years.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2473"
+    },
+    {
+      "start": 2481.05,
+      "end": 2495.53,
+      "text": "But as more and more of the web is agents operating on behalf of people, then this idea that we need to be treating that audience as a highly valuable audience is clear.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2481"
+    },
+    {
+      "start": 2495.97,
+      "end": 2512.37,
+      "text": "Um, and so starting that journey with where we are, um, launching on July 28th, being one month in, um, but seeing just the evolution of the conversations and the measurement and what we think the opportunity is has been tremendous, um, in the last month.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2495"
+    },
+    {
+      "start": 2512.45,
+      "end": 2516.69,
+      "text": "It, it has definitely not been a dog days of summer August for us.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2512"
+    },
+    {
+      "start": 2517.01,
+      "end": 2546.07,
+      "text": "And in fact, we've got a couple of other ideas in terms of how to evolve this product, um, on the point that you made that is the domain authority of time, is the credibility of Time to the AI agents and our ability to surface brand verified facts in a format that's digestible and easily consumable to the AI in a way in which it can help make the AI actually smarter about these brands and their products.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2517"
+    },
+    {
+      "start": 2546.39,
+      "end": 2553.59,
+      "text": "And probably more importantly, can help make the AI more accurate in terms of being able to speak about their products or offerings.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2546"
+    },
+    {
+      "start": 2553.91,
+      "end": 2560.79,
+      "text": "Accuracy is going to be the name of the game for the AI platforms as they continue to compete with each other for consumers.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2553"
+    },
+    {
+      "start": 2561.27,
+      "end": 2568.87,
+      "text": "And so we believe that by providing them a trusted source of, of this structured information, can play a big role.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2561"
+    },
+    {
+      "start": 2569.51,
+      "end": 2585.11,
+      "text": "That's really interesting. That invites such a host of other questions about, uh, because I think one of the things that that you know, people have a tough time with is that it's, it's a huge opportunity, but the shape of that opportunity is is very different.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2569"
+    },
+    {
+      "start": 2585.27,
+      "end": 2592.63,
+      "text": "You know, and there's, there's so many different things that we do we don't know, but we are starting to learn the more we do it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2585"
+    },
+    {
+      "start": 2593.27,
+      "end": 2597.27,
+      "text": "I, I feel like we, we just started the conversation and I already have to wrap it up.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2593"
+    },
+    {
+      "start": 2597.75,
+      "end": 2600.07,
+      "text": "But, uh, I really have to ask about Perplexity.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2597"
+    },
+    {
+      "start": 2600.07,
+      "end": 2601.67,
+      "text": "So they've been a time partner.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2600"
+    },
+    {
+      "start": 2602.07,
+      "end": 2604.23,
+      "text": "They've called these units deceptive.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2602"
+    },
+    {
+      "start": 2604.71,
+      "end": 2608.39,
+      "text": "Uh, they said they were going to block it from influencing the Perplexity Index.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2604"
+    },
+    {
+      "start": 2609.03,
+      "end": 2610.63,
+      "text": "Have they spoken to you directly?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2609"
+    },
+    {
+      "start": 2610.63,
+      "end": 2611.91,
+      "text": "Are you still partners?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2610"
+    },
+    {
+      "start": 2612.07,
+      "end": 2616.39,
+      "text": "How is your interpretation of how is their interpretation differing from yours?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2612"
+    },
+    {
+      "start": 2616.55,
+      "end": 2618.79,
+      "text": "And can there be a meeting of the minds here?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2616"
+    },
+    {
+      "start": 2620.47,
+      "end": 2627.35,
+      "text": "We did meet with Perplexity and we, we actually walked them through the entire process and, and everything that we've developed.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2620"
+    },
+    {
+      "start": 2627.91,
+      "end": 2636.39,
+      "text": "Um, we showed them that example of looking at, at the source, uh, code on an HTML page versus looking at the markdown page.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2627"
+    },
+    {
+      "start": 2637.19,
+      "end": 2648.63,
+      "text": "We stand by our position that, uh, not only is this not deceptive, but it is the most transparent and cleanest way to present to an, an AI crawler the information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2637"
+    },
+    {
+      "start": 2649.19,
+      "end": 2661.11,
+      "text": "Um, we truly believe that brands need to get, whether it's their brand facts or their promotions in front of the LLMs in a way that they can accurately represent them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2649"
+    },
+    {
+      "start": 2661.37,
+      "end": 2666.01,
+      "text": "When appropriate based off of any kind of query that there's huge value in that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2661"
+    },
+    {
+      "start": 2666.41,
+      "end": 2670.89,
+      "text": "Um, we've spoken to a couple of the other AI companies as well.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2666"
+    },
+    {
+      "start": 2670.89,
+      "end": 2672.25,
+      "text": "We've shown them what we're doing.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2670"
+    },
+    {
+      "start": 2672.33,
+      "end": 2676.97,
+      "text": "We do not and don't intend to operate deceptively at all.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2672"
+    },
+    {
+      "start": 2676.97,
+      "end": 2678.81,
+      "text": "We are hugely transparent about it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2676"
+    },
+    {
+      "start": 2678.81,
+      "end": 2683.05,
+      "text": "We are out there publicly talking about it to you and many others.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2678"
+    },
+    {
+      "start": 2683.53,
+      "end": 2685.21,
+      "text": "The information is all available.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2683"
+    },
+    {
+      "start": 2685.29,
+      "end": 2692.97,
+      "text": "If you just simply look at the markdown or the machine readable version of our page, everything is there for anybody to be able to see.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2685"
+    },
+    {
+      "start": 2693.39,
+      "end": 2696.11,
+      "text": "So that is an ongoing conversation with them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2693"
+    },
+    {
+      "start": 2696.43,
+      "end": 2699.63,
+      "text": "Um, we believe that we will continue to.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2696"
+    },
+    {
+      "start": 2699.83,
+      "end": 2707.99,
+      "text": "Add value to them in terms of bringing these brand facts, um, to the surface and making them easily accessible for them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2699"
+    },
+    {
+      "start": 2708.39,
+      "end": 2717.51,
+      "text": "Um, and I can tell you as of today, we have seen no dip in the volume of, of Perplexity agents and traffic crawling our site.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2708"
+    },
+    {
+      "start": 2717.51,
+      "end": 2728.87,
+      "text": "So, um, you can go into Perplexity, you can ask it questions about whether they can see Ally or Product Management Institute on time pages and it can and it, they continue to be able to surface that information.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2717"
+    },
+    {
+      "start": 2728.87,
+      "end": 2742.33,
+      "text": "So, um, we feel Comfortable that with what we're doing and how we're approaching it, the transparency and the openness with all of our partners and the marketplace in general, that this is only a value add for everybody.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2728"
+    },
+    {
+      "start": 2742.73,
+      "end": 2753.85,
+      "text": "OpenAI, also a partner, uh, they're clearly building out their own ad infrastructure and have introduced ads and are are giving a lot of indications they're going to lean much harder in that direction.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2742"
+    },
+    {
+      "start": 2754.41,
+      "end": 2756.49,
+      "text": "Yeah, and we've and we've shown them what we're doing.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2754"
+    },
+    {
+      "start": 2756.49,
+      "end": 2761.69,
+      "text": "And, and, you know, interestingly, right, they're creating a version of a display ad to serve the people.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2756"
+    },
+    {
+      "start": 2762.13,
+      "end": 2766.61,
+      "text": "Um, we're creating versions of an agent readable ad to serve to agents.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2762"
+    },
+    {
+      "start": 2767.01,
+      "end": 2771.73,
+      "text": "Um, they have been complimentary to date about our approach.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2767"
+    },
+    {
+      "start": 2771.89,
+      "end": 2774.69,
+      "text": "Um, you know, they're building a huge ads business.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2771"
+    },
+    {
+      "start": 2775.25,
+      "end": 2780.13,
+      "text": "I think that they've got a different goal in mind than the way that we're thinking about it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2775"
+    },
+    {
+      "start": 2780.45,
+      "end": 2783.33,
+      "text": "But yeah, we've been totally transparent with them.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2780"
+    },
+    {
+      "start": 2783.33,
+      "end": 2791.25,
+      "text": "We shared with them what we're doing and everybody seems to be, um, highly, highly, uh, responsive in terms of the way we're thinking about it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2783"
+    },
+    {
+      "start": 2791.73,
+      "end": 2793.97,
+      "text": "Responsive. Good word. Complimentary.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2791"
+    },
+    {
+      "start": 2795.83,
+      "end": 2809.35,
+      "text": "They, they, they are engaged, um, to the point where, um, I feel good that we have been like any partner would, um, fully transparent about what we're doing and, and to date they've been complimentary about the approach that we've taken.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2795"
+    },
+    {
+      "start": 2809.99,
+      "end": 2831.61,
+      "text": "So I just have like one sort of other topic question for you and because it touches on something you mentioned at the outset which is the 70 crawlers that you allow and I'm curious like a little bit on the criteria because it's probably not just people you have licensing deals and certainly when you have advertising like we've just been talking about for 40 minutes that The, the, the more surfaces you can get it on, the better.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2809"
+    },
+    {
+      "start": 2832.09,
+      "end": 2858.09,
+      "text": "Um, that said, you know, there are these, uh, companies, many of them, like some of them, uh, the bigger ones like Exa, Parallel, you know, have, have these agents and, um, and there's, there's, uh, you know, again, I'm not trying to loop them into, I call them sort of gray market because I know they also work with guy you and guys like you about or companies like yours on on how do they can sort of surface the stuff legitimately.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2832"
+    },
+    {
+      "start": 2858.65,
+      "end": 2864.33,
+      "text": "But I I'm curious on, you know, just what what's a legit crawler, I guess, in terms of in, in your eyes.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2858"
+    },
+    {
+      "start": 2865.13,
+      "end": 2874.73,
+      "text": "Yeah. Um, so that's that is a huge question mark right now about those companies that you mentioned and how they operate.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2865"
+    },
+    {
+      "start": 2875.29,
+      "end": 2880.65,
+      "text": "Um, right now, we are not putting those types of companies on the approved list.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2875"
+    },
+    {
+      "start": 2881.05,
+      "end": 2886.49,
+      "text": "They are routed via Tolbit to a pay gate where they have the opportunity to pay.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2881"
+    },
+    {
+      "start": 2886.89,
+      "end": 2888.73,
+      "text": "Uh, as we know, they aren't doing that.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2886"
+    },
+    {
+      "start": 2889.37,
+      "end": 2897.05,
+      "text": "And so whether they're then circumventing the blocking and still coming in and, and scraping, some are, some aren't.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2889"
+    },
+    {
+      "start": 2897.21,
+      "end": 2902.33,
+      "text": "Um, that is the cat and mouse game that unfortunately all media is playing with those companies.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2897"
+    },
+    {
+      "start": 2902.89,
+      "end": 2912.73,
+      "text": "Um, there will be a bigger question about in the future whether there's value in us serving up agent ads to them and, and letting them through.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2902"
+    },
+    {
+      "start": 2912.73,
+      "end": 2918.81,
+      "text": "Right now we're very controlled over how we build the allow list, who is on it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2912"
+    },
+    {
+      "start": 2919.65,
+      "end": 2934.29,
+      "text": "It's more focused. There is definitely a potential in the future that perhaps if they're going to continue their practices, that we do want our agent ads to be discoverable and, and scraped as part of that experience.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2919"
+    },
+    {
+      "start": 2934.77,
+      "end": 2941.57,
+      "text": "To date, that's not part of the strategy, but it is definitely something that is being discussed and could potentially change.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2934"
+    },
+    {
+      "start": 2942.77,
+      "end": 2950.85,
+      "text": "So, last question: um, What is one thing you are concerned about in this AI future that that you're mapping out here?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2942"
+    },
+    {
+      "start": 2950.95,
+      "end": 2957.59,
+      "text": "for the publishing world and what's a thing you're hopeful about, uh, that could happen over the next six months to a year?",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2950"
+    },
+    {
+      "start": 2958.39,
+      "end": 2959.99,
+      "text": "It's tied to the same answer.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2958"
+    },
+    {
+      "start": 2960.31,
+      "end": 2962.15,
+      "text": "It's paper crawl, paper use.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2960"
+    },
+    {
+      "start": 2962.39,
+      "end": 2973.59,
+      "text": "Uh, I still really want to continue to participate in industry working groups and with the organizations, the bigger tech companies that are focused on building marketplaces.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2962"
+    },
+    {
+      "start": 2975.27,
+      "end": 2977.67,
+      "text": "There was a lot of excitement and energy around it.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2975"
+    },
+    {
+      "start": 2977.83,
+      "end": 2979.11,
+      "text": "It's sort of slowed down.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2977"
+    },
+    {
+      "start": 2979.59,
+      "end": 2990.59,
+      "text": "Um, some Big companies are are staying the course in terms of trying to develop how to build that pay per crawl, pay per use, uh, mechanism.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2979"
+    },
+    {
+      "start": 2990.75,
+      "end": 2999.63,
+      "text": "I, I still remain concerned about whether that will materialize in any short order, um, but I'm optimistic.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2990"
+    },
+    {
+      "start": 2999.9,
+      "end": 3027.5,
+      "text": "There's really great minds that are working on it with huge resources, and if we can get to a model where so much of the value exchange is based off of that pay per model, that there can be a new economic, uh, underlay that can help journalists, journalism, and media companies survive through this explosion of the agentic web.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=2999"
+    },
+    {
+      "start": 3027.9,
+      "end": 3042.44,
+      "text": "Um, clearly, the, the, the TAM on that agentic web, when you think about the projections of what It could be, um, is massive, and then fractions of a penny off of that volume is still material.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3027"
+    },
+    {
+      "start": 3042.44,
+      "end": 3048.6,
+      "text": "I don't think we're anywhere near, and that that will be the underlying business model by any means.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3042"
+    },
+    {
+      "start": 3048.6,
+      "end": 3052.44,
+      "text": "In the near future, it's an insignificant revenue line item.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3048"
+    },
+    {
+      "start": 3052.92,
+      "end": 3064.12,
+      "text": "But, uh, I'm, I'm concerned, but I'm also optimistic that that will emerge, and it will become a part of how we think about running a media organization in the future.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3052"
+    },
+    {
+      "start": 3065.08,
+      "end": 3067.48,
+      "text": "Nice. Future, hopefully monetizable.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3065"
+    },
+    {
+      "start": 3068.2,
+      "end": 3072.6,
+      "text": "Mark Howard, thanks so much for dropping by, telling about all the cool stuff you guys are up to at Time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3068"
+    },
+    {
+      "start": 3072.6,
+      "end": 3075.48,
+      "text": "Love to check in with you again, uh, sometime in the future.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3072"
+    },
+    {
+      "start": 3075.72,
+      "end": 3076.2,
+      "text": "See how it all works.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3075"
+    },
+    {
+      "start": 3076.2,
+      "end": 3077.64,
+      "text": "Love to. Thanks. Thanks, Pete.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3076"
+    },
+    {
+      "start": 3077.72,
+      "end": 3078.68,
+      "text": "Thanks for having me again.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3077"
+    },
+    {
+      "start": 3079.08,
+      "end": 3079.64,
+      "text": "All right. Take care.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3079"
+    },
+    {
+      "start": 3079.88,
+      "end": 3083.48,
+      "text": "Thanks for listening to my conversation with Mark Howard, Chief Operating Officer of Time.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3079"
+    },
+    {
+      "start": 3084.04,
+      "end": 3089.56,
+      "text": "Media Copilot is a podcast, so please follow or subscribe to us on the platform you're listening to us on.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3084"
+    },
+    {
+      "start": 3090.52,
+      "end": 3094.12,
+      "text": "If you're on Spotify or Apple, please leave a five-star review and a note about what you like.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3090"
+    },
+    {
+      "start": 3094.44,
+      "end": 3097.56,
+      "text": "And if you're on YouTube, please like the video and subscribe to the channel.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3094"
+    },
+    {
+      "start": 3097.82,
+      "end": 3101.5,
+      "text": "All those things really do help the show because they put the podcast in front of more people.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3097"
+    },
+    {
+      "start": 3102.7,
+      "end": 3105.42,
+      "text": "The Media Copilot is produced by Muso Media.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3102"
+    },
+    {
+      "start": 3105.58,
+      "end": 3109.9,
+      "text": "Look for their link in the show notes and don't forget to subscribe to the Media Copilot newsletter as well.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3105"
+    },
+    {
+      "start": 3110.7,
+      "end": 3111.58,
+      "text": "Thanks again for being here.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3110"
+    },
+    {
+      "start": 3111.9,
+      "end": 3113.18,
+      "text": "Seeing you in the future.",
+      "link": "https://media.transistor.fm/34a3cc4c/61a926ef.mp3#t=3111"
+    }
+  ]
+}

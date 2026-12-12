@@ -1,0 +1,2303 @@
+{
+  "id": "ep01",
+  "podcast": "The Media Copilot",
+  "title": "How Factiva built an AI engine on 100% licensed content with Traci Mabrey",
+  "page": "https://share.transistor.fm/s/eda1f051",
+  "audio_url": "https://media.transistor.fm/eda1f051/051d92e1.mp3",
+  "published": "Fri, 07 Mar 2025 13:00:00 -0100",
+  "duration": 2374.9,
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 15.12,
+      "text": "Generative AI has moved, in my opinion, from the last even several months, from a wish list would be amazing to be able to add to a component or a delivery to nearing table stakes.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=0"
+    },
+    {
+      "start": 22.56,
+      "end": 24.48,
+      "text": "Hello, and welcome to the Media Copilot.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=22"
+    },
+    {
+      "start": 24.96,
+      "end": 29.28,
+      "text": "It's a podcast that explores how AI is changing media, journalism, and content creation.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=24"
+    },
+    {
+      "start": 30.16,
+      "end": 33.28,
+      "text": "I'm Pete Paschal, longtime tech journalist and founder of the Media Copilot.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=30"
+    },
+    {
+      "start": 33.56,
+      "end": 41.4,
+      "text": "And I'm excited to bring you fascinating conversations with fellow journalists, media executives, and the people building how the business of news will work in the AI future.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=33"
+    },
+    {
+      "start": 42.6,
+      "end": 44.6,
+      "text": "This week, I'm excited to welcome Tracy Mabry.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=42"
+    },
+    {
+      "start": 45.56,
+      "end": 52.04,
+      "text": "Tracy is the general manager of Factiva, which is a business intelligence service owned by Dow Jones, which is, of course, part of News Corporation.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=45"
+    },
+    {
+      "start": 53.0,
+      "end": 60.76,
+      "text": "Basically, Factiva looks at all the content out there across all kinds of industries, so you, the subscriber, get only the stuff that's relevant to you and your business.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=53"
+    },
+    {
+      "start": 62.12,
+      "end": 66.04,
+      "text": "Back in the fall, Factiva launched an AI-powered feature called Smart Summaries.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=62"
+    },
+    {
+      "start": 66.58,
+      "end": 71.14,
+      "text": "Which lets you query the service in natural language and then gives you the key points and relevant sources.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=66"
+    },
+    {
+      "start": 71.94,
+      "end": 82.74,
+      "text": "Now, that in and of itself is pretty common in AI, but what isn't common is that Factiva has signed licensing agreements with every single one of the 5,000 content providers who are contributing to those summaries.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=71"
+    },
+    {
+      "start": 84.26,
+      "end": 93.14,
+      "text": "That practice is a big change from the frontier AI companies, which have trained their models on all kinds of internet data solely on the basis that it's publicly available.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=84"
+    },
+    {
+      "start": 94.34,
+      "end": 106.62,
+      "text": "While the rest of the world waits for the courts to make some kind of ruling on copyright and what it means for publishers, Factiva appears to be in a great position, building its moat through the hard work of persuasion and making sure it has content licenses from the get go.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=94"
+    },
+    {
+      "start": 107.74,
+      "end": 110.06,
+      "text": "Now, were some of those publishers harder to convince than others?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=107"
+    },
+    {
+      "start": 110.22,
+      "end": 115.42,
+      "text": "Yes. And Tracy and I get into how Factiva had to educate its various partners.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=110"
+    },
+    {
+      "start": 116.06,
+      "end": 126.62,
+      "text": "We also talk about copyright, security, hallucinations, and what Google said when Factiva told it it wanted to index 3 billion articles for its private cloud.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=116"
+    },
+    {
+      "start": 127.98,
+      "end": 132.22,
+      "text": "I hope you enjoy the conversation, and if you do, I'd encourage you to share it with a friend or a colleague.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=127"
+    },
+    {
+      "start": 132.7,
+      "end": 136.38,
+      "text": "And I'd be grateful if you'd consider subscribing to the Media Copilot newsletter if you haven't already.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=132"
+    },
+    {
+      "start": 136.54,
+      "end": 137.66,
+      "text": "Links in the show notes.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=136"
+    },
+    {
+      "start": 138.22,
+      "end": 142.94,
+      "text": "And by the way, I've also announced a second cohort for my AI training course for PR and media professionals.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=138"
+    },
+    {
+      "start": 143.18,
+      "end": 152.06,
+      "text": "It's a six week course filled with lots of hand on live instruction on how to use AI tools to automate workflows, craft campaigns, and just work smarter.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=143"
+    },
+    {
+      "start": 153.1,
+      "end": 156.86,
+      "text": "You can learn more and sign up for the course at mediacopilot.ai.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=153"
+    },
+    {
+      "start": 157.9,
+      "end": 162.38,
+      "text": "Okay, here's my conversation with Tracy Mabry, General Manager of Dow Jones Factiva.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=157"
+    },
+    {
+      "start": 163.74,
+      "end": 165.58,
+      "text": "Tracy, welcome to the Media Copilot.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=163"
+    },
+    {
+      "start": 166.14,
+      "end": 167.9,
+      "text": "Oh, thanks, Pete. Thanks for having me.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=166"
+    },
+    {
+      "start": 168.3,
+      "end": 175.1,
+      "text": "Sure, my pleasure. So I'm excited to hear your perspective on AI, media, copyright, all the things.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=168"
+    },
+    {
+      "start": 175.58,
+      "end": 185.02,
+      "text": "Uh, I know your team at Factiva has been doing some really innovative stuff, and not just with summaries, but with business models and everything that, uh, powers what you're doing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=175"
+    },
+    {
+      "start": 185.5,
+      "end": 190.22,
+      "text": "But before I get to that, honestly, like a lot of my listeners might not even be all that familiar with Factiva itself.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=185"
+    },
+    {
+      "start": 190.7,
+      "end": 197.26,
+      "text": "So why don't you give me a quick, really short elevator pitch on what Factiva even does and.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=190"
+    },
+    {
+      "start": 197.86,
+      "end": 199.06,
+      "text": "Uh, you know, what is it?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=197"
+    },
+    {
+      "start": 199.06,
+      "end": 202.66,
+      "text": "What's the content? Who are your customers and, and competitors, et cetera?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=199"
+    },
+    {
+      "start": 203.54,
+      "end": 209.14,
+      "text": "Yeah, I think that's a great opportunity because Factiva has actually been around for 25 years.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=203"
+    },
+    {
+      "start": 209.14,
+      "end": 217.7,
+      "text": "So it has been a very prolific component of not only the media industry, but for corporations, financial services, and beyond.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=209"
+    },
+    {
+      "start": 217.78,
+      "end": 231.78,
+      "text": "Uh, we are a very robust aggregation and business intelligence platform, uh, that brings together thousands of content sources from publications to media to company information to people data.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=217"
+    },
+    {
+      "start": 232.18,
+      "end": 239.86,
+      "text": "And what we do is we bring that together in a very transparent way in order to serve it up for all sorts of corporate use cases.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=232"
+    },
+    {
+      "start": 239.86,
+      "end": 249.38,
+      "text": "So we very much are looking at professional environments, businesses, uh, but really at our core is the content that brings Factiva to life.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=239"
+    },
+    {
+      "start": 249.38,
+      "end": 254.74,
+      "text": "Um, and we've been monetizing content and bringing in licensed content, uh, since our inception.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=249"
+    },
+    {
+      "start": 254.74,
+      "end": 258.1,
+      "text": "So, uh, we're really looking forward to this next chapter in our journey.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=254"
+    },
+    {
+      "start": 258.66,
+      "end": 263.3,
+      "text": "So would you classify it as kind of a high end information curator for businesses?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=258"
+    },
+    {
+      "start": 263.9,
+      "end": 265.9,
+      "text": "I think that's a lovely way to put it, actually.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=263"
+    },
+    {
+      "start": 265.9,
+      "end": 267.42,
+      "text": "So I think, yes, very much.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=265"
+    },
+    {
+      "start": 267.42,
+      "end": 271.5,
+      "text": "Uh, the, the curation component is, is very much part of what we do.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=267"
+    },
+    {
+      "start": 271.5,
+      "end": 275.1,
+      "text": "And we really focus on, uh, multiple corporate use cases.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=271"
+    },
+    {
+      "start": 275.58,
+      "end": 278.06,
+      "text": "And, you know, we focus on it around the world, too.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=275"
+    },
+    {
+      "start": 278.06,
+      "end": 281.9,
+      "text": "So we're in, we've got content from, uh, 200 different countries.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=278"
+    },
+    {
+      "start": 281.9,
+      "end": 287.18,
+      "text": "We, uh, provide information now in 32 or 33 languages.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=281"
+    },
+    {
+      "start": 287.18,
+      "end": 288.94,
+      "text": "I might have to check my stat on that one.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=287"
+    },
+    {
+      "start": 289.02,
+      "end": 294.22,
+      "text": "But, uh, yeah, it's a, it's a pretty great, uh, great thing to be able to deliver and a great place to be.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=289"
+    },
+    {
+      "start": 295.0,
+      "end": 297.16,
+      "text": "Nice. And you said thousands.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=295"
+    },
+    {
+      "start": 297.16,
+      "end": 298.6,
+      "text": "Do you have like an actual count on that?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=297"
+    },
+    {
+      "start": 298.6,
+      "end": 299.16,
+      "text": "Is it like...",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=298"
+    },
+    {
+      "start": 300.03,
+      "end": 303.71,
+      "text": "So, you know, 5,000, 10,000, are we into five digits here?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=300"
+    },
+    {
+      "start": 304.11,
+      "end": 315.23,
+      "text": "Can you say? We are, we are actually in, uh, well into, uh, the five digits for our content sources globally across, um, what have really been our, um, kind of our heritage use cases.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=304"
+    },
+    {
+      "start": 315.39,
+      "end": 318.27,
+      "text": "So, it's a, it's a great, robust, uh, source.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=315"
+    },
+    {
+      "start": 318.67,
+      "end": 328.51,
+      "text": "Nice. And so, um, you know, I like, uh, talking to you, and I think it's a very interesting business to think about with respect to AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=318"
+    },
+    {
+      "start": 328.51,
+      "end": 331.55,
+      "text": "And I know that let's kind of get into that because.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=328"
+    },
+    {
+      "start": 332.29,
+      "end": 342.61,
+      "text": "You know, if you think about a curated set of content like you guys have, as opposed to the entire internet, I think that's almost a more helpful way to think about how to deploy this technology.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=332"
+    },
+    {
+      "start": 342.61,
+      "end": 346.69,
+      "text": "So, so tell me first of all, like what, how are you guys using AI?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=342"
+    },
+    {
+      "start": 346.77,
+      "end": 349.41,
+      "text": "Obviously, you know, you've been there for a number of years now.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=346"
+    },
+    {
+      "start": 349.41,
+      "end": 350.77,
+      "text": "I think since 2021, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=349"
+    },
+    {
+      "start": 351.09,
+      "end": 363.33,
+      "text": "So you've had a, a good time to think about this and figure things out and, um, see the generative AI, well revolution, I guess, even though it's cliche, um, sort of come alive and what it means.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=351"
+    },
+    {
+      "start": 363.43,
+      "end": 369.11,
+      "text": "for content. So when it came out, how did you first approach it and then, then how did you come to what you're doing now?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=363"
+    },
+    {
+      "start": 369.99,
+      "end": 370.87,
+      "text": "Yeah, I love that.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=369"
+    },
+    {
+      "start": 371.03,
+      "end": 378.39,
+      "text": "It, um, really, you know, it certainly it came onto us, I think, like everyone else that's in industries or in our, our, our personal lives, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=371"
+    },
+    {
+      "start": 378.39,
+      "end": 381.03,
+      "text": "It really burst onto the market now just about two years ago.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=378"
+    },
+    {
+      "start": 381.03,
+      "end": 390.71,
+      "text": "And as you really think about everything that has happened and continues to happen since that, that point, it is just the, the pace of change has just been incredible.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=381"
+    },
+    {
+      "start": 390.79,
+      "end": 403.99,
+      "text": "And I think that's where we really started out with this, you know, kind of Excitement and exhilaration over you know this change opportunity, um, that also certainly comes I think from an industry perspective with a bit of anxiety too.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=390"
+    },
+    {
+      "start": 403.99,
+      "end": 427.03,
+      "text": "Our, our rules are changing, and the rules are changing not only for content creation, rules are changing for content consumption, rules are changing for content distribution, and as we looked at all of those, uh, we really very quickly, um, approached it as we have from a guidepost basis of our businesses, uh, to this point and looking back on other historical changes.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=403"
+    },
+    {
+      "start": 427.45,
+      "end": 430.49,
+      "text": "Um, One, um, we are a publisher first.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=427"
+    },
+    {
+      "start": 430.49,
+      "end": 432.25,
+      "text": "Um, we're a content creator first.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=430"
+    },
+    {
+      "start": 432.25,
+      "end": 442.89,
+      "text": "So, intellectual property and the responsibility of ensuring intellectual property and having a mutual understanding and respect for intellectual property is is at the core.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=432"
+    },
+    {
+      "start": 442.89,
+      "end": 444.89,
+      "text": "Content is is the core.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=442"
+    },
+    {
+      "start": 445.29,
+      "end": 456.41,
+      "text": "Uh, then it leads us into our second guiding principle, which is the fact that Factiva, very specifically as part of Dow Jones, is an arbiter for publishers and media institutions globally.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=445"
+    },
+    {
+      "start": 456.81,
+      "end": 460.73,
+      "text": "Um, we feel a very deep and purposeful responsibility to.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=456"
+    },
+    {
+      "start": 461.13,
+      "end": 473.05,
+      "text": "Uh, behave and, and be a convening power and a convening body for publishers that have been part of our ecosystem, many for the 25, almost three decades that we have been in business.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=461"
+    },
+    {
+      "start": 473.05,
+      "end": 490.17,
+      "text": "So it's a very critical, um, you know, juncture to reinforce that, you know, with our intellectual property content is at the core principle, that we need to not only be doing that for our publications that are part of the Dow Jones, um, uh, property institutions, but also at the, uh, arbiter level with publishers.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=473"
+    },
+    {
+      "start": 490.65,
+      "end": 501.55,
+      "text": "And then with those two guiding principles in mind, How do we innovate and how do we know how do we not only keep up with the pace of change but do that with the governance and the ethics, uh, that we know to be in place?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=490"
+    },
+    {
+      "start": 501.87,
+      "end": 525.87,
+      "text": "And when we put all those three together, Pete, what we started out with, um, I think now, uh, you know somewhat quietly in the market is that we erred on the side of speaking to our corpus of publications and of media institutions and of market and reference data providers to say, what are the licensing requirements going forward for generative AI?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=501"
+    },
+    {
+      "start": 526.11,
+      "end": 530.27,
+      "text": "Knowing even two years ago, we didn't know what we didn't know two years ago, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=526"
+    },
+    {
+      "start": 530.27,
+      "end": 532.99,
+      "text": "So we were essentially kind of skating to where the puck was going.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=530"
+    },
+    {
+      "start": 533.47,
+      "end": 548.67,
+      "text": "And we have been having conversations, and this probably seems a bit potentially even dramatic, but we have gone publisher by publisher, title by title, to request additional rights for licensing for Gen.AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=533"
+    },
+    {
+      "start": 548.99,
+      "end": 552.19,
+      "text": "And we have been incredibly transparent.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=548"
+    },
+    {
+      "start": 552.19,
+      "end": 552.99,
+      "text": "We have been very candid.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=552"
+    },
+    {
+      "start": 553.95,
+      "end": 557.71,
+      "text": "And we have been, you know, along the way, early days, it was a bit of education.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=553"
+    },
+    {
+      "start": 558.09,
+      "end": 562.89,
+      "text": "Um, for some of our publishing counterparties, but we have publications that are from every part of the world.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=558"
+    },
+    {
+      "start": 563.21,
+      "end": 568.57,
+      "text": "They are big and small, they are broad and narrow, they are niche, they are multiple geography.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=563"
+    },
+    {
+      "start": 568.89,
+      "end": 580.81,
+      "text": "So we have, you know, wanted to go out to every publication we have, and we have reached out to every publication within our corpus, and we've been working through and getting those additional rights literally one institution by one institution.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=568"
+    },
+    {
+      "start": 580.97,
+      "end": 587.61,
+      "text": "I want to go over more of that in a second and sort of the conversations you've been having and the sort of copyright implications of them.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=580"
+    },
+    {
+      "start": 588.01,
+      "end": 590.33,
+      "text": "But let's zoom in really tight right now, okay?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=588"
+    },
+    {
+      "start": 590.33,
+      "end": 596.89,
+      "text": "Because I want to really understand this as someone, you know, forgive me, but I I'm not a subscriber to Factiva, so I don't, don't know quite how it works.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=590"
+    },
+    {
+      "start": 596.89,
+      "end": 599.85,
+      "text": "So, so in terms of your customer",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=596"
+    },
+    {
+      "start": 599.99,
+      "end": 615.91,
+      "text": "Yours, what you would get prior to this Gen AI sort of layer that you have now is a curated set of info, uh, as well as some, I guess, analysis or summarization that was done by humans prior on on your end.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=599"
+    },
+    {
+      "start": 616.23,
+      "end": 617.03,
+      "text": "Uh, is that fair to say?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=616"
+    },
+    {
+      "start": 617.03,
+      "end": 625.03,
+      "text": "You get kind of a report and, and, uh, links and, and essentially a content package, depending on what your interest is in terms of the industries?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=617"
+    },
+    {
+      "start": 625.03,
+      "end": 626.95,
+      "text": "Is that fair? Like, can you elaborate on that?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=625"
+    },
+    {
+      "start": 626.95,
+      "end": 631.19,
+      "text": "Basically, I want to know exactly what people were getting before, and now what are they getting with?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=626"
+    },
+    {
+      "start": 631.37,
+      "end": 634.97,
+      "text": "AI because I really like thinking about the first principles of this, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=631"
+    },
+    {
+      "start": 634.97,
+      "end": 638.81,
+      "text": "Like if you're someone who basically just wants business intelligence, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=634"
+    },
+    {
+      "start": 638.81,
+      "end": 643.29,
+      "text": "You, you want the actionable stuff and you want to get there as fast as possible.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=638"
+    },
+    {
+      "start": 643.85,
+      "end": 661.21,
+      "text": "And so what I sort of under as I understand what you're doing is that okay, before I was getting a good chunk of that filtering and curation done, and I would still need to as a human, you know, apply some interpretation to that, and even within that find the actionable things.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=643"
+    },
+    {
+      "start": 661.69,
+      "end": 662.65,
+      "text": "And now you're like, well, you know what?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=661"
+    },
+    {
+      "start": 662.65,
+      "end": 664.41,
+      "text": "We can deploy AI and now we can do that.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=662"
+    },
+    {
+      "start": 664.67,
+      "end": 679.55,
+      "text": "And, and I want to get, uh, I want to appreciate the stuff you were saying about copyright and agreements, but right now I just want to understand sort of the mechanics of what you're doing, and then we can talk about like some of how, how you came to these agreements with, uh, your, your licensing partners.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=664"
+    },
+    {
+      "start": 680.19,
+      "end": 689.23,
+      "text": "Absolutely, absolutely. So kind of taking a walk back into how Factiva was cultivated and built and, and brought out to market.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=680"
+    },
+    {
+      "start": 689.55,
+      "end": 694.67,
+      "text": "Factiva was created and was, um, incorporated.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=689"
+    },
+    {
+      "start": 694.89,
+      "end": 704.17,
+      "text": "If you will, as a joint venture, it was incorporated really back at the time when financial services was really growing into quantitative research next to qualitative research, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=694"
+    },
+    {
+      "start": 704.17,
+      "end": 714.09,
+      "text": "And kind of to use it in the human and machine term, qualitative was a research analyst out there saying, \"I'm going to buy, sell, I'm going to do those things,\" and that was based on their information as a person.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=704"
+    },
+    {
+      "start": 714.09,
+      "end": 717.61,
+      "text": "Quantitative, very much of, you know, a model driven activity.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=714"
+    },
+    {
+      "start": 718.01,
+      "end": 731.95,
+      "text": "So the Factiva joint venture at its launch was to say, \"We need to be able to, as a news industry, bring.\" All of the information and make it available, um, for the human in the loop or for the machine in the loop.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=718"
+    },
+    {
+      "start": 732.27,
+      "end": 739.95,
+      "text": "And as we moved forward with Factiva, the AI that was really at the heart of Factiva's ecosystem, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=732"
+    },
+    {
+      "start": 739.95,
+      "end": 745.79,
+      "text": "And when I say AI, that's the machine learning component, rules management, filter capabilities.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=739"
+    },
+    {
+      "start": 745.95,
+      "end": 749.63,
+      "text": "Right. This is this isn't the sort of surface layer where it's summarizing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=745"
+    },
+    {
+      "start": 749.63,
+      "end": 753.23,
+      "text": "This is like the real sort of information curation at the core of it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=749"
+    },
+    {
+      "start": 753.39,
+      "end": 758.91,
+      "text": "Absolutely. Absolutely. This is where you get data scientists and developers and all of the core of that.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=753"
+    },
+    {
+      "start": 759.07,
+      "end": 769.87,
+      "text": "Yeah. So that fact that it was really built upon that, it was built with a mindset of a human is going to be interacting with all this content to create really robust searches, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=759"
+    },
+    {
+      "start": 769.87,
+      "end": 772.43,
+      "text": "So we kind of take the search paradigm pre-AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=769"
+    },
+    {
+      "start": 772.91,
+      "end": 778.51,
+      "text": "And that would, and I'm sure there's going to be younger listeners, I may say this and younger listeners are going to be like, That's a what?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=772"
+    },
+    {
+      "start": 779.15,
+      "end": 797.17,
+      "text": "But Boolean, um, indicators and Boolean queries, really an advanced query of putting in all of the parameters that would include everything from relativity information, Recency information, contextualizing information, talking about an apple as a company versus an apple as a fruit.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=779"
+    },
+    {
+      "start": 797.49,
+      "end": 802.45,
+      "text": "All of those things would be Boolean operators as Factiva was was growing up in the early days.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=797"
+    },
+    {
+      "start": 802.85,
+      "end": 821.17,
+      "text": "And what we have also built alongside the technical, um, deep query capabilities with the system was an expert service of, of humans that know all of the data that's going into Factiva, know all of the data that's coming out of Factiva, that can partner with our corporate clients to build.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=802"
+    },
+    {
+      "start": 821.67,
+      "end": 824.79,
+      "text": "Expert searches, build, um, specific queries.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=821"
+    },
+    {
+      "start": 825.11,
+      "end": 832.87,
+      "text": "So it's definitely not as though Factiva has been or ever will be a specific curated set of information.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=825"
+    },
+    {
+      "start": 832.87,
+      "end": 835.19,
+      "text": "It won't ever be a subset of the corpus.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=832"
+    },
+    {
+      "start": 835.59,
+      "end": 845.59,
+      "text": "Our idea and our belief system, as it has been, as it is, and as it will always be, is that all of the information that we can provide is what we want to provide.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=835"
+    },
+    {
+      "start": 845.59,
+      "end": 853.83,
+      "text": "How our customers choose to use it, leverage it, and make those critical business decisions off of it is what we, uh, strive for.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=845"
+    },
+    {
+      "start": 854.17,
+      "end": 860.49,
+      "text": "So we have taken that same scenario as we've built the, um, the smart summary in our Gen AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=854"
+    },
+    {
+      "start": 860.57,
+      "end": 865.53,
+      "text": "So a legacy kind of use case would be that you go in and create the Boolean operators.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=860"
+    },
+    {
+      "start": 865.53,
+      "end": 867.69,
+      "text": "You'd look at geopolitics.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=865"
+    },
+    {
+      "start": 867.69,
+      "end": 869.05,
+      "text": "You would look at energy information.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=867"
+    },
+    {
+      "start": 869.05,
+      "end": 872.41,
+      "text": "You would look at, uh, reputational risk or regulatory risk.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=869"
+    },
+    {
+      "start": 872.81,
+      "end": 875.61,
+      "text": "All of those elements would be Boolean query enabled.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=872"
+    },
+    {
+      "start": 875.61,
+      "end": 876.81,
+      "text": "They would be deep research.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=875"
+    },
+    {
+      "start": 877.21,
+      "end": 881.29,
+      "text": "Now what we've built in addition to that, all of that is still available.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=877"
+    },
+    {
+      "start": 881.61,
+      "end": 884.09,
+      "text": "Now you can go in and ask it a question.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=881"
+    },
+    {
+      "start": 884.09,
+      "end": 885.37,
+      "text": "Like I could ask you a question.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=884"
+    },
+    {
+      "start": 885.37,
+      "end": 886.97,
+      "text": "What has been going on in the markets today?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=885"
+    },
+    {
+      "start": 887.17,
+      "end": 896.61,
+      "text": "And now Factiva will offer you a response with, uh, federated content that has new Gen.AI licensed content in it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=887"
+    },
+    {
+      "start": 898.29,
+      "end": 899.73,
+      "text": "And just to stick with the.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=898"
+    },
+    {
+      "start": 899.94,
+      "end": 901.22,
+      "text": "Features a little bit.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=899"
+    },
+    {
+      "start": 901.3,
+      "end": 911.94,
+      "text": "Is there a certain degree of personalization that this does, or even learning about sort of preferences or, or, um, taking into account your own data?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=901"
+    },
+    {
+      "start": 912.26,
+      "end": 913.62,
+      "text": "Um, how does that work?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=912"
+    },
+    {
+      "start": 914.34,
+      "end": 925.7,
+      "text": "Well, in terms of the data that is delivered along our, our smart summary and how we're delivering and, and really, um, going forward with Gen AI, we, we are we are very much agnostic in terms of data.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=914"
+    },
+    {
+      "start": 925.7,
+      "end": 932.34,
+      "text": "We want to be delivering as much data that is relevant, that is recent, and that is contextually.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=925"
+    },
+    {
+      "start": 932.82,
+      "end": 934.5,
+      "text": "Um, composed as possible.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=932"
+    },
+    {
+      "start": 934.5,
+      "end": 944.1,
+      "text": "So we want to be delivering all content, uh, that includes any content that would be from Dow Jones and any content that we have within our corpus with our publishing and media partners.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=934"
+    },
+    {
+      "start": 944.1,
+      "end": 947.62,
+      "text": "So it's, it's everybody's in the mix and that will always be that way.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=944"
+    },
+    {
+      "start": 948.18,
+      "end": 961.46,
+      "text": "Um, but from a personalization standpoint and how we can continue to deliver things like tone and preferences and that deep personalization, that is certainly, um, on our roadmap is what we want to continue to do.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=948"
+    },
+    {
+      "start": 961.86,
+      "end": 967.42,
+      "text": "Um, our initial foray was launching our Uh, smart summary, which is our Gen AI summarization.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=961"
+    },
+    {
+      "start": 967.42,
+      "end": 969.9,
+      "text": "So, um, we, uh, we just launched that in November.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=967"
+    },
+    {
+      "start": 970.06,
+      "end": 971.18,
+      "text": "So more will be coming.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=970"
+    },
+    {
+      "start": 971.58,
+      "end": 973.74,
+      "text": "Nice. Okay, so you come up with this great product.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=971"
+    },
+    {
+      "start": 973.74,
+      "end": 975.66,
+      "text": "You're like, hey, we can do these summaries.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=973"
+    },
+    {
+      "start": 976.22,
+      "end": 984.54,
+      "text": "Uh, we can make it so that you don't have to be a data scientist and create a whole equation of, of Boolean operators to, to get the things that you want.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=976"
+    },
+    {
+      "start": 985.18,
+      "end": 990.78,
+      "text": "Um, sounds awesome. And now you're like, well, wait a minute, we need to talk to the publishers, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=985"
+    },
+    {
+      "start": 991.26,
+      "end": 996.14,
+      "text": "And make sure this is because, you know, this is obviously new stuff, obviously wasn't in your contracts.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=991"
+    },
+    {
+      "start": 996.14,
+      "end": 998.94,
+      "text": "You had and you like you said, you had to go one by one on all of these.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=996"
+    },
+    {
+      "start": 999.6,
+      "end": 1005.36,
+      "text": "You mentioned earlier a word that I really want to double click on, which is it took some education for some of your partners.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=999"
+    },
+    {
+      "start": 1005.36,
+      "end": 1016.08,
+      "text": "Can you walk me through maybe some of the issues that they had and, and how you had to sort of, um, show them the value of this and, and how beneficial it could be to them?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1005"
+    },
+    {
+      "start": 1016.08,
+      "end": 1017.2,
+      "text": "How did those, how did those go?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1016"
+    },
+    {
+      "start": 1017.2,
+      "end": 1024.24,
+      "text": "Those people who might have been a little reluctant to sort of, I don't know, maybe I don't want my stuff ingested in your AI tools or whatever.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1017"
+    },
+    {
+      "start": 1024.88,
+      "end": 1026.48,
+      "text": "Uh, how did, how did you get them on board?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1024"
+    },
+    {
+      "start": 1026.96,
+      "end": 1032.72,
+      "text": "Well, I think, I think that last bit that you just said was, was really where the starting point was because AI was so new.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1026"
+    },
+    {
+      "start": 1033.14,
+      "end": 1040.02,
+      "text": "It kind of it went from that exhilarating, exciting to oh I have anxiety that it's a great idea but oh how do I apply it?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1033"
+    },
+    {
+      "start": 1040.1,
+      "end": 1045.62,
+      "text": "I still need to run a business, I still need to make money, we still have journalists that are at the core of everything that we do.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1040"
+    },
+    {
+      "start": 1046.5,
+      "end": 1063.38,
+      "text": "All of that was very much central to early very early conversations that we had, but then at the same time because we again have a very wide swath of publishers within our, our ecosystem, it also almost became a bit of an education on AI again in the very early days, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1046"
+    },
+    {
+      "start": 1063.38,
+      "end": 1064.98,
+      "text": "Everybody was learning together.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1063"
+    },
+    {
+      "start": 1065.42,
+      "end": 1071.58,
+      "text": "And when we were talking, I mean, RAG model, that wasn't in anyone's ethos or thought process, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1065"
+    },
+    {
+      "start": 1071.58,
+      "end": 1075.42,
+      "text": "Retrieval augmented generation. It was a word that came up and was built.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1071"
+    },
+    {
+      "start": 1075.58,
+      "end": 1082.54,
+      "text": "Agents was new. Hoovering up data and hallucinations, all of these AI terms were very, very new.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1075"
+    },
+    {
+      "start": 1082.54,
+      "end": 1091.58,
+      "text": "And then once it was a bit of an AI education, it did very much become of, okay, number one, how are you going to ensure that my content is secure, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1082"
+    },
+    {
+      "start": 1091.58,
+      "end": 1096.46,
+      "text": "I think that was one of the very central and early conversations that we had in earnest.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1091"
+    },
+    {
+      "start": 1096.92,
+      "end": 1104.52,
+      "text": "And we were very, very excited to have it because this is where, too, us being in this business now for almost three decades, we have always been secure.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1096"
+    },
+    {
+      "start": 1104.76,
+      "end": 1114.12,
+      "text": "We always put content at the core of what is in Factiva and secure delivery in the heart of how we promote and bring Factiva to market.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1104"
+    },
+    {
+      "start": 1114.36,
+      "end": 1127.64,
+      "text": "So, ensuring that we would be within a closed ecosystem, if you will, that there would not be any other content coming in that would wrap around or be making additional kind of assumptions within a summarization.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1114"
+    },
+    {
+      "start": 1127.84,
+      "end": 1132.4,
+      "text": "Et cetera, the content that is permissioned for Gen AI is the content that is delivered in our summarizations.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1127"
+    },
+    {
+      "start": 1132.72,
+      "end": 1134.0,
+      "text": "And that's always going to continue.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1132"
+    },
+    {
+      "start": 1134.0,
+      "end": 1145.92,
+      "text": "Only the Gen AI content licensed for Gen AI is going to be within our Gen AI tools, whether they are our tools or our data capabilities that we'll be powering with our Gen AI content.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1134"
+    },
+    {
+      "start": 1146.24,
+      "end": 1149.2,
+      "text": "So it was really important to know one, we were secure, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1146"
+    },
+    {
+      "start": 1149.6,
+      "end": 1152.32,
+      "text": "And that you're not going to be sending the data elsewhere, all of those things.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1149"
+    },
+    {
+      "start": 1152.32,
+      "end": 1155.84,
+      "text": "So there was this definitely the security component on the education.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1152"
+    },
+    {
+      "start": 1156.16,
+      "end": 1160.08,
+      "text": "And then finally, it, it does come down to well, this is all great.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1156"
+    },
+    {
+      "start": 1160.24,
+      "end": 1163.92,
+      "text": "And we have been in a royalty ecosystem with you as part of Factiva.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1160"
+    },
+    {
+      "start": 1164.32,
+      "end": 1166.88,
+      "text": "Um, so, how are we going to be compensated?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1164"
+    },
+    {
+      "start": 1166.88,
+      "end": 1173.28,
+      "text": "Because if we're going to be doing something new, going to new places with new faces, how are we going to be?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1166"
+    },
+    {
+      "start": 1173.76,
+      "end": 1178.64,
+      "text": "Uh, does this mean we're going to be hopefully getting more, uh, compensation for it?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1173"
+    },
+    {
+      "start": 1178.96,
+      "end": 1188.8,
+      "text": "And that was the that was the really the third education question to speak to publishers that have been with us for quite some time that are coming on, um, in this new AI journey with us.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1178"
+    },
+    {
+      "start": 1189.28,
+      "end": 1191.28,
+      "text": "How are we going to be compensating publishers?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1189"
+    },
+    {
+      "start": 1191.36,
+      "end": 1199.84,
+      "text": "And we have had a very robust Royalty structure, uh, for these nearly three decades we've been in business, and it's a royalty structure that has.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1191"
+    },
+    {
+      "start": 1200.26,
+      "end": 1204.18,
+      "text": "Evolved and continued to develop and change over time as the industry has.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1200"
+    },
+    {
+      "start": 1204.5,
+      "end": 1217.46,
+      "text": "And the fact that we're now able to introduce, as we have called it, new royalty moments within generative AI, that became a very positive contributing factor for publishers signing on.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1204"
+    },
+    {
+      "start": 1218.02,
+      "end": 1221.7,
+      "text": "I always love the royalty moment cards, those are the best in the business.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1218"
+    },
+    {
+      "start": 1221.78,
+      "end": 1223.38,
+      "text": "You had a great royalty moment.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1221"
+    },
+    {
+      "start": 1223.38,
+      "end": 1227.38,
+      "text": "No. Um, okay, I want to actually zero in on both of those things and ask some stuff.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1223"
+    },
+    {
+      "start": 1227.38,
+      "end": 1232.1,
+      "text": "So, first of all, the security question, um, obviously, very, very important.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1227"
+    },
+    {
+      "start": 1232.32,
+      "end": 1242.64,
+      "text": "Uh, to really everyone who uses AI, honestly, it's an ongoing thing in, in the courses I teach in terms of making sure everyone understands what actually happens when you interact with an AI, particularly a public AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1232"
+    },
+    {
+      "start": 1242.72,
+      "end": 1247.04,
+      "text": "Now, obviously, you have a you're not a public chatbot, you have your own system.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1242"
+    },
+    {
+      "start": 1247.36,
+      "end": 1248.8,
+      "text": "Walk me through the basic components of it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1247"
+    },
+    {
+      "start": 1248.8,
+      "end": 1253.04,
+      "text": "Do you have your own model or are you using APIs?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1248"
+    },
+    {
+      "start": 1253.12,
+      "end": 1258.72,
+      "text": "And, uh, you know, what is what is your vendor relationship look like?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1253"
+    },
+    {
+      "start": 1258.72,
+      "end": 1262.56,
+      "text": "I, I was reading that you, uh, are doing this through Google, is that right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1258"
+    },
+    {
+      "start": 1262.64,
+      "end": 1264.08,
+      "text": "Or is that, uh, your main partner?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1262"
+    },
+    {
+      "start": 1264.56,
+      "end": 1267.98,
+      "text": "Tell me how, how you Uh, make sure everything is secure.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1264"
+    },
+    {
+      "start": 1267.98,
+      "end": 1285.26,
+      "text": "Sure, sure. So I think, you know, from a from a Dow Jones perspective, let me kind of zoom out there and say that, you know, from a Dow Jones perspective, data security, information security, um, identity security, cybersecurity, again, those are, you know, those are driving principles for us from a technology landscape.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1267"
+    },
+    {
+      "start": 1285.42,
+      "end": 1299.66,
+      "text": "And within that vein, anything that we're doing technically, we're looking at our best opportunities in terms of running things in-house and how we would partner with best in breed, uh, technology organizations and sources and infrastructure externally.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1285"
+    },
+    {
+      "start": 1300.02,
+      "end": 1308.98,
+      "text": "So, from a broad AI standpoint across Dow Jones, we want to be both model agnostic and we want to be cloud agnostic in terms of our AI delivery.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1300"
+    },
+    {
+      "start": 1309.3,
+      "end": 1319.38,
+      "text": "Now, what that means is that we want to pick the best provider for any use case that we want to employ, any solution that we want to be driving from.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1309"
+    },
+    {
+      "start": 1319.78,
+      "end": 1331.14,
+      "text": "For Factiva, uh, we selected, uh, Google Gemini on Google Cloud for our, uh, enhanced semantic search, which is which is at the foundation of all the summarization tools.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1319"
+    },
+    {
+      "start": 1331.54,
+      "end": 1332.9,
+      "text": "And we selected them.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1331"
+    },
+    {
+      "start": 1333.54,
+      "end": 1335.7,
+      "text": "Primarily for their security.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1333"
+    },
+    {
+      "start": 1335.94,
+      "end": 1340.42,
+      "text": "I remember when they came to me about probably a year and a half or a little bit more ago.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1335"
+    },
+    {
+      "start": 1340.58,
+      "end": 1342.02,
+      "text": "Again, we're all in the learning curve, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1340"
+    },
+    {
+      "start": 1342.02,
+      "end": 1344.66,
+      "text": "We go back to those days and you're like, What are you going to do?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1342"
+    },
+    {
+      "start": 1345.38,
+      "end": 1358.18,
+      "text": "And I was not only talked to about security, I was very mindful and truly applaud them for also being as candid and transparent with us as I always intend to be with our publishers.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1345"
+    },
+    {
+      "start": 1358.58,
+      "end": 1366.34,
+      "text": "They showed us a network architecture diagram, they showed us exactly how we would be, um, having our, uh, our infrastructure built.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1358"
+    },
+    {
+      "start": 1366.52,
+      "end": 1376.44,
+      "text": "In secure, uh, in the in the secure network, uh, our, uh, infrastructure that would be able to deliver everything that we needed for the full Factiva corpus of data.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1366"
+    },
+    {
+      "start": 1376.92,
+      "end": 1389.56,
+      "text": "And now keep in mind when you talk about large technology players, et cetera, our search requirements are based off of as I've said a few times, they're based off of relevancy, recency, and context.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1376"
+    },
+    {
+      "start": 1389.56,
+      "end": 1391.88,
+      "text": "Really those core drivers of semantic search.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1389"
+    },
+    {
+      "start": 1392.2,
+      "end": 1394.92,
+      "text": "So we really wanted to have true search, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1392"
+    },
+    {
+      "start": 1395.0,
+      "end": 1397.96,
+      "text": "We just wanted a very robust search capability.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1395"
+    },
+    {
+      "start": 1397.96,
+      "end": 1399.32,
+      "text": "So that was point one.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1397"
+    },
+    {
+      "start": 1399.92,
+      "end": 1413.04,
+      "text": "Point two was that our corpus of content, not only are we bringing in data on an ongoing daily basis, we have data within Factiva that dates back, I believe, to 1944 or maybe before.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1399"
+    },
+    {
+      "start": 1413.36,
+      "end": 1419.84,
+      "text": "We have nearly 3 billion with a B articles in our Factiva archive.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1413"
+    },
+    {
+      "start": 1420.16,
+      "end": 1430.56,
+      "text": "And all of that needed to be brought into the full corpus, uh, that we would be managing across our search because our semantic search is powering both our generative AI summarization.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1420"
+    },
+    {
+      "start": 1431.02,
+      "end": 1435.9,
+      "text": "And our semantic search in our non generative AI, uh, capabilities as well.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1431"
+    },
+    {
+      "start": 1435.9,
+      "end": 1439.58,
+      "text": "So we needed a very strong partner, uh, to do that with.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1435"
+    },
+    {
+      "start": 1439.58,
+      "end": 1445.5,
+      "text": "And, and Google serves, uh, has served and is serving a, a great, uh, partnership for us.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1439"
+    },
+    {
+      "start": 1445.58,
+      "end": 1453.74,
+      "text": "And we will continue to make selections for, uh, future services based on who is going to be the, the best of breed provider for our specific needs.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1445"
+    },
+    {
+      "start": 1454.22,
+      "end": 1459.42,
+      "text": "Yeah, I'm sure the Google guy was like three billion like, you know, challenge us like we do the whole internet.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1454"
+    },
+    {
+      "start": 1459.66,
+      "end": 1463.02,
+      "text": "I, I, I gotta tell you I and I would I we could.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1459"
+    },
+    {
+      "start": 1463.42,
+      "end": 1465.66,
+      "text": "We can definitely validate this with our Google partners.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1463"
+    },
+    {
+      "start": 1465.9,
+      "end": 1469.1,
+      "text": "At some point they were like, three with a B?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1465"
+    },
+    {
+      "start": 1469.42,
+      "end": 1471.34,
+      "text": "And I'm like, three with a B.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1469"
+    },
+    {
+      "start": 1471.74,
+      "end": 1472.62,
+      "text": "And it took them a bit.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1471"
+    },
+    {
+      "start": 1472.62,
+      "end": 1475.02,
+      "text": "So we were, we were pretty proud of that as well.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1472"
+    },
+    {
+      "start": 1475.02,
+      "end": 1485.34,
+      "text": "So Right, but I think as I understand it, and correct me if I'm wrong, it sounds like you have obviously your you have basically your version of Gemini running in your private cloud that you've tuned to your content.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1475"
+    },
+    {
+      "start": 1485.82,
+      "end": 1489.74,
+      "text": "Um, I might be using not quite the exact right terms, but I, I, I, I get it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1485"
+    },
+    {
+      "start": 1490.3,
+      "end": 1495.38,
+      "text": "Um, but it glad you said sort of you were Um, you're agnostic about it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1490"
+    },
+    {
+      "start": 1495.38,
+      "end": 1499.78,
+      "text": "So there's no stance at all that you want something private as opposed to open source.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1495"
+    },
+    {
+      "start": 1500.69,
+      "end": 1503.25,
+      "text": "Um, but I, I guess I just put that question to you.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1500"
+    },
+    {
+      "start": 1503.25,
+      "end": 1506.21,
+      "text": "Is there any reason you would be against an open source model?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1503"
+    },
+    {
+      "start": 1507.25,
+      "end": 1512.45,
+      "text": "Um, well, I can't speak for our CTO, so I kind of will put that, put that out there.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1507"
+    },
+    {
+      "start": 1512.45,
+      "end": 1520.93,
+      "text": "But, you know, again, I'll just reiterate, best of breed solutions that are going to, um, serve our needs, serve our customers, and ensure the intellectual privacy and property.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1512"
+    },
+    {
+      "start": 1521.49,
+      "end": 1522.21,
+      "text": "Got it, got it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1521"
+    },
+    {
+      "start": 1522.53,
+      "end": 1529.65,
+      "text": "So let's talk about the second factor and you all that when you talked about the royalties and, and the, the moments and all of that, and that sounds great.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1522"
+    },
+    {
+      "start": 1530.17,
+      "end": 1532.33,
+      "text": "Um, how, how do you do that exactly?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1530"
+    },
+    {
+      "start": 1532.33,
+      "end": 1550.65,
+      "text": "I like I, I recently talked to someone from ProRata who I think in a sort of more open way because they do the whole they're, they're doing their own sort of, um, version of, uh, essentially searching publishers and getting them in their, um, AI search.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1532"
+    },
+    {
+      "start": 1550.97,
+      "end": 1554.65,
+      "text": "Uh, I think I'm putting that badly, but I think you know what I mean.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1550"
+    },
+    {
+      "start": 1554.97,
+      "end": 1558.73,
+      "text": "And you, you have sort of this private version of that essentially.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1554"
+    },
+    {
+      "start": 1558.73,
+      "end": 1562.41,
+      "text": "And so they had to build their own attribution system.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1558"
+    },
+    {
+      "start": 1562.77,
+      "end": 1571.49,
+      "text": "In a sense, to make sure that they would know when a particular piece of content contributed to a generative answer, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1562"
+    },
+    {
+      "start": 1571.57,
+      "end": 1575.33,
+      "text": "And is that essentially something you have done as well?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1571"
+    },
+    {
+      "start": 1575.65,
+      "end": 1578.61,
+      "text": "Um, is that something that's more done on the Google end?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1575"
+    },
+    {
+      "start": 1578.61,
+      "end": 1582.93,
+      "text": "And then you, you, you know, they've shown you enough of their process that they trust that?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1578"
+    },
+    {
+      "start": 1582.93,
+      "end": 1591.65,
+      "text": "And how do you, uh, then once you have that path, determine like what is a fair royalty for whatever thing?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1582"
+    },
+    {
+      "start": 1591.65,
+      "end": 1596.29,
+      "text": "Like, you know, is it, you know, like you have a generative answer, is it?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1591"
+    },
+    {
+      "start": 1596.97,
+      "end": 1601.69,
+      "text": "20% this one and 80% that one, or, you know, it could be sliced, the pie could be sliced a bunch of different ways.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1596"
+    },
+    {
+      "start": 1601.69,
+      "end": 1602.89,
+      "text": "Is that kind of how it works?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1601"
+    },
+    {
+      "start": 1602.89,
+      "end": 1609.13,
+      "text": "Like, can tell me like how that, how the attribution and then the sort of monetization works on a, on a generated summary?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1602"
+    },
+    {
+      "start": 1609.85,
+      "end": 1619.61,
+      "text": "Well, the attribute, the attribution and the compensation from our publishing perspective operates really the same way that it has in Factiva for its nearly three decades, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1609"
+    },
+    {
+      "start": 1619.61,
+      "end": 1628.65,
+      "text": "Our content licensing and our publisher licensing, both infrastructure from a royalty basis and from an actual delivery basis within the system.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1619"
+    },
+    {
+      "start": 1629.11,
+      "end": 1631.59,
+      "text": "We've, we've owned that space for nearly three decades.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1629"
+    },
+    {
+      "start": 1631.59,
+      "end": 1641.75,
+      "text": "So, um, what others are trying to enter the space now, and we absolutely welcome that and, um, are going to be very excited to see what they're going to be able to offer.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1631"
+    },
+    {
+      "start": 1642.07,
+      "end": 1654.31,
+      "text": "But, you know, our, our Factiva is grounded in our transparency, and we're ensuring our publishers know exactly how their content is being used, where it's being distributed, and how they're being compensated.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1642"
+    },
+    {
+      "start": 1654.63,
+      "end": 1660.39,
+      "text": "So, we definitely have a full and robust, um, citation structure.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1654"
+    },
+    {
+      "start": 1660.77,
+      "end": 1665.89,
+      "text": "And a royalty and audit flow that has been part of the system since our inception.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1660"
+    },
+    {
+      "start": 1666.61,
+      "end": 1673.01,
+      "text": "Nice. Kira, do you, I imagine you do, because you have so many publishing partners, but there must be some holdouts, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1666"
+    },
+    {
+      "start": 1673.01,
+      "end": 1678.77,
+      "text": "There must be a certain portion that are just like, okay, we, we don't want to be participating in this AI thing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1673"
+    },
+    {
+      "start": 1679.25,
+      "end": 1687.17,
+      "text": "Um, and can you give me a rough kind of estimate of how many, how many there are, or in terms of the proportion?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1679"
+    },
+    {
+      "start": 1688.13,
+      "end": 1699.41,
+      "text": "Well, what I will tell you is when we, uh, launched our smart summary in November, uh, we had almost 4,000 publishers that were part of our Gen AI rights license corpus.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1688"
+    },
+    {
+      "start": 1699.73,
+      "end": 1705.41,
+      "text": "And that had rapidly grown from just 2,000 sources, um, not even six months prior.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1699"
+    },
+    {
+      "start": 1705.41,
+      "end": 1709.09,
+      "text": "So we saw a very significant increase in velocity.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1705"
+    },
+    {
+      "start": 1709.33,
+      "end": 1715.49,
+      "text": "We're now nearing 5,000 sources that are part of our Gen AI rights licensed, uh, content corpus.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1709"
+    },
+    {
+      "start": 1715.81,
+      "end": 1720.61,
+      "text": "And what that really means is that is a portion of our overall content corpus.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1715"
+    },
+    {
+      "start": 1720.69,
+      "end": 1723.81,
+      "text": "And we know 5,000 is going to continue to grow over time.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1720"
+    },
+    {
+      "start": 1724.21,
+      "end": 1737.95,
+      "text": "But because Factiva has been in The attribution business, the citation business, and our royalty business since our inception, these same properties are applied to our Gen AI corpus as are applied to our full non Gen AI corpus.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1724"
+    },
+    {
+      "start": 1738.27,
+      "end": 1743.87,
+      "text": "And so we know exactly who is permissioned for Gen AI content and who is not permissioned for Gen AI content.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1738"
+    },
+    {
+      "start": 1743.87,
+      "end": 1748.27,
+      "text": "And we manage those royalty flows in separate streams, if you will.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1743"
+    },
+    {
+      "start": 1748.99,
+      "end": 1759.71,
+      "text": "And as this grows, and I guess usage of your smart summaries grows, I would imagine the sort of revenue, you know, you'd have a certain amount for.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1748"
+    },
+    {
+      "start": 1759.97,
+      "end": 1768.93,
+      "text": "I don't know, I guess what you might call normal or, or non-generative or just the standard stuff, and then a certain portion of that must be attributable to these sort of royalty moments you talk about.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1759"
+    },
+    {
+      "start": 1769.01,
+      "end": 1773.81,
+      "text": "And I imagine that whatever that portion is, is growing over time as well.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1769"
+    },
+    {
+      "start": 1773.81,
+      "end": 1774.61,
+      "text": "Is that fair to say?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1773"
+    },
+    {
+      "start": 1775.25,
+      "end": 1776.93,
+      "text": "For, for the people who are in the system?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1775"
+    },
+    {
+      "start": 1776.93,
+      "end": 1779.41,
+      "text": "I don't know. I guess it's so new, maybe you don't know yet.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1776"
+    },
+    {
+      "start": 1779.41,
+      "end": 1781.57,
+      "text": "I mean, it's just November and we're here, what is it, February?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1779"
+    },
+    {
+      "start": 1781.57,
+      "end": 1789.57,
+      "text": "So. Right, right. And, and look, we're seeing great numbers so far, is which is, you know, everything we, we can, you know, want, uh, to see.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1781"
+    },
+    {
+      "start": 1789.81,
+      "end": 1796.39,
+      "text": "But I think, you know, if we kind of Talk a little bit of, of kind of a, you know, a look forward and kind of what would we anticipate going forward.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1789"
+    },
+    {
+      "start": 1796.63,
+      "end": 1799.43,
+      "text": "You know, the conversations that we continue to have is that, you know.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1796"
+    },
+    {
+      "start": 1799.85,
+      "end": 1815.37,
+      "text": "Generative AI has moved, in my opinion, from the last even several months, from a wish list would be amazing to be able to add to a component or a delivery to nearing table stakes.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1799"
+    },
+    {
+      "start": 1815.53,
+      "end": 1821.45,
+      "text": "And start to, you know, make this, you know, kind of next leg in this AI journey together.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1815"
+    },
+    {
+      "start": 1821.85,
+      "end": 1829.93,
+      "text": "You know, certainly the royalty moments for publishers that are going to be, um, coming into an ecosystem with Gen AI rights and harnessing our collective.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1821"
+    },
+    {
+      "start": 1830.27,
+      "end": 1835.55,
+      "text": "Convening power, um, those royalty moments are going to continue to accelerate over time.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1830"
+    },
+    {
+      "start": 1835.95,
+      "end": 1858.75,
+      "text": "And what we you know continue to talk to publishers about that potentially are not ready to move or, or potentially don't have, um, the technical technical infrastructure themselves, uh, to move is that you know we do know that we're probably going to start to see an incline of, uh, royalty moments for those that have said yes to permission and, uh, you know a potential you know different path for, for those that haven't.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1835"
+    },
+    {
+      "start": 1858.75,
+      "end": 1861.95,
+      "text": "So you know it's a constant conversation that we have and.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1858"
+    },
+    {
+      "start": 1862.33,
+      "end": 1892.49,
+      "text": "As part of, you know, us from our community and our convening power is that we continue to have conversations with publishers that both have agreed and those that haven't yet to say this is what we're doing, this is where the market is going, and to make sure that we're fulfilling the responsibility that we feel to not only be a participant from, um, a business standpoint but be an industry participant as well because it's a big part of what we do to ensure that journalists and institutions around the world understand what's going",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1862"
+    },
+    {
+      "start": 1892.49,
+      "end": 1894.97,
+      "text": "on in this world and understand that they're both protected.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1892"
+    },
+    {
+      "start": 1895.33,
+      "end": 1897.97,
+      "text": "And they're going to have advantageous revenue if they join us.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1895"
+    },
+    {
+      "start": 1899.09,
+      "end": 1907.25,
+      "text": "So one of the things we haven't talked about is, uh, simply the integrity of the information that is in the summary because hallucinations are a reality.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1899"
+    },
+    {
+      "start": 1907.41,
+      "end": 1914.29,
+      "text": "Uh, I often talk about, you know, the difference between a knowledge task and a language task, and it sounds like a lot of what you do is kind of more like a language.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1907"
+    },
+    {
+      "start": 1914.29,
+      "end": 1922.21,
+      "text": "So there's probably fewer chances to hallucinate, but, you know, all these systems seem to do it some percentage of the time, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1914"
+    },
+    {
+      "start": 1922.37,
+      "end": 1924.37,
+      "text": "How do you account for that?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1922"
+    },
+    {
+      "start": 1924.93,
+      "end": 1927.97,
+      "text": "Um, how do you, how do you deal with it?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1924"
+    },
+    {
+      "start": 1928.43,
+      "end": 1935.07,
+      "text": "Uh, you know, uh, I could just tell me how you're dealing with hallucinations in these summaries if, if they're occurring.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1928"
+    },
+    {
+      "start": 1936.11,
+      "end": 1942.91,
+      "text": "Well, you know, again, I'll reiterate that since our inception, right, the Factiva information is delivered in a transparent and trustful way.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1936"
+    },
+    {
+      "start": 1942.99,
+      "end": 1951.95,
+      "text": "We want to be incredibly transparent and we want to be incredibly, um, mindful of, uh, the principles that that we have, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1942"
+    },
+    {
+      "start": 1952.03,
+      "end": 1956.35,
+      "text": "We're only creating licensing deals too that we would sign, we would sign ourselves.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1952"
+    },
+    {
+      "start": 1956.67,
+      "end": 1966.39,
+      "text": "And because we bring our content to bear It is with these, you know, the three, um, uh, SEO principles relevancy, recency, and context.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1956"
+    },
+    {
+      "start": 1966.63,
+      "end": 1968.07,
+      "text": "We have no advertising.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1966"
+    },
+    {
+      "start": 1968.39,
+      "end": 1974.63,
+      "text": "Nothing informs our readers of the research besides the trusted information that best supports their query.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1968"
+    },
+    {
+      "start": 1975.11,
+      "end": 1978.87,
+      "text": "And the same remains true for our generative AI offering, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1975"
+    },
+    {
+      "start": 1978.95,
+      "end": 1987.67,
+      "text": "We're source neutral. We provide information based on what is literally being asked, searched, and not by any preference to a publisher, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1978"
+    },
+    {
+      "start": 1987.99,
+      "end": 1991.35,
+      "text": "And so that's exactly why we want to ensure that we're valuing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1987"
+    },
+    {
+      "start": 1991.55,
+      "end": 2008.75,
+      "text": "All sources, not just from a licensing standpoint, but from a content delivery and servicing standpoint, whether they're large, small, niche, broad, um, all these sources are delivered, and we don't want to be capitalizing, um, on, um, you know, one publisher in lieu of another.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=1991"
+    },
+    {
+      "start": 2008.75,
+      "end": 2013.23,
+      "text": "We really want to be delivering the answer to the question, no more, no less.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2008"
+    },
+    {
+      "start": 2013.95,
+      "end": 2020.03,
+      "text": "Right, but, but, you know, the answers I think in almost any Gen AI system sometimes just come muddled up.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2013"
+    },
+    {
+      "start": 2020.03,
+      "end": 2023.47,
+      "text": "Sometimes something's wrong. Is there simply a disclaimer or disclosure?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2020"
+    },
+    {
+      "start": 2023.47,
+      "end": 2024.51,
+      "text": "Hey, this is generative.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2023"
+    },
+    {
+      "start": 2025.05,
+      "end": 2026.17,
+      "text": "It's kind of an experiment.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2025"
+    },
+    {
+      "start": 2026.17,
+      "end": 2028.33,
+      "text": "Like, is that on your smart summary?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2026"
+    },
+    {
+      "start": 2028.41,
+      "end": 2030.81,
+      "text": "Do you have that, uh, disclaimer?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2028"
+    },
+    {
+      "start": 2030.81,
+      "end": 2036.49,
+      "text": "And, um, do you have sort of a rough idea on sort of how often it hallucinates at this point?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2030"
+    },
+    {
+      "start": 2037.53,
+      "end": 2039.61,
+      "text": "Um, well, we definitely have the disclaimer.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2037"
+    },
+    {
+      "start": 2039.61,
+      "end": 2041.53,
+      "text": "So I think that's that is an important point.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2039"
+    },
+    {
+      "start": 2041.53,
+      "end": 2047.61,
+      "text": "We do note very directly that we have a Gen AI, um, initiated summary.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2041"
+    },
+    {
+      "start": 2047.61,
+      "end": 2054.65,
+      "text": "And I think that's really important for any user, whether we are a professional user or a consumer user, that you have it noted that this is a Gen AI.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2047"
+    },
+    {
+      "start": 2055.05,
+      "end": 2067.93,
+      "text": "Uh, initiated summary. It is also certainly, we do have a disclaimer and we do have a deep explanation with probably more technical detail than a lot of our users would want in terms of how our search algorithm is built and the surfacing of information.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2055"
+    },
+    {
+      "start": 2068.25,
+      "end": 2076.25,
+      "text": "So there's a lot of, uh, of, of kind of, of, of robust, um, analysis that goes around the search delivery.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2068"
+    },
+    {
+      "start": 2076.25,
+      "end": 2085.05,
+      "text": "But keep in mind, this is also a search summarization tool that only uses the Gen.AI licensed sources that we bring into it.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2076"
+    },
+    {
+      "start": 2085.05,
+      "end": 2089.21,
+      "text": "So it is a it is a very closed ecosystem in that standpoint.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2085"
+    },
+    {
+      "start": 2089.83,
+      "end": 2092.95,
+      "text": "Yeah, that's kind of what I meant with, uh, the language task thing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2089"
+    },
+    {
+      "start": 2092.95,
+      "end": 2095.03,
+      "text": "It's not going deep into its knowledge base.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2092"
+    },
+    {
+      "start": 2095.19,
+      "end": 2097.91,
+      "text": "In fact, it sounds like it's explicitly forbidden from doing that.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2095"
+    },
+    {
+      "start": 2097.99,
+      "end": 2099.83,
+      "text": "And then it is, it can only.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2097"
+    },
+    {
+      "start": 2099.84,
+      "end": 2101.28,
+      "text": "with the information that you have.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2099"
+    },
+    {
+      "start": 2101.28,
+      "end": 2103.44,
+      "text": "And that always sort of reduces the chance of hallucination.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2101"
+    },
+    {
+      "start": 2104.0,
+      "end": 2108.08,
+      "text": "Um, that said, it said like obviously it's of great interest.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2104"
+    },
+    {
+      "start": 2108.08,
+      "end": 2123.12,
+      "text": "Uh, this is a, a thing I think about and write about quite often, uh, because as AI gets more common in the real world, I do feel like people kind of get used to this idea, are more used to the idea of hallucination than they were.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2108"
+    },
+    {
+      "start": 2123.12,
+      "end": 2126.32,
+      "text": "And I I'm again, I'm not, I think there are degrees, right?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2123"
+    },
+    {
+      "start": 2126.32,
+      "end": 2135.82,
+      "text": "There was the whole thing with the Apple intelligence that happened a few weeks back and They kind of had to pull the feature, so you can still have egregious errors that you need to address.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2126"
+    },
+    {
+      "start": 2135.9,
+      "end": 2139.5,
+      "text": "But I also like this is the thing I'm observing just as a reality.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2135"
+    },
+    {
+      "start": 2139.5,
+      "end": 2147.02,
+      "text": "I do feel like there's a little bit of tolerance building up among users of AI, and that oh, I get it, yeah, I've got to actually check the thing.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2139"
+    },
+    {
+      "start": 2147.5,
+      "end": 2149.58,
+      "text": "Um, that said, I don't know if that's good or bad.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2147"
+    },
+    {
+      "start": 2149.58,
+      "end": 2150.86,
+      "text": "I'm just it's not for me to say.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2149"
+    },
+    {
+      "start": 2150.86,
+      "end": 2153.98,
+      "text": "It's just it's kind of happening because that's the inherent nature of these systems.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2150"
+    },
+    {
+      "start": 2154.78,
+      "end": 2157.9,
+      "text": "Um, okay, so just, uh, moving on.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2154"
+    },
+    {
+      "start": 2157.9,
+      "end": 2162.46,
+      "text": "You, you talked a little bit about, um, the roadmap a bit when I asked about personalization.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2157"
+    },
+    {
+      "start": 2162.72,
+      "end": 2171.28,
+      "text": "Um, is there anything else that, um, you've got plans for, either broadly or specifically with, um, Factiva and how you can enhance its AI capabilities?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2162"
+    },
+    {
+      "start": 2172.32,
+      "end": 2176.48,
+      "text": "Uh, we've got lots and lots of plans, so I would tell everyone out there to stay tuned.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2172"
+    },
+    {
+      "start": 2176.48,
+      "end": 2182.24,
+      "text": "This is going to be this is going to be a, uh, a, a, a Oh come on, you can do better than stay tuned.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2176"
+    },
+    {
+      "start": 2182.56,
+      "end": 2184.24,
+      "text": "I know agents, aren't you?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2182"
+    },
+    {
+      "start": 2184.48,
+      "end": 2187.76,
+      "text": "I know. You're gonna be a Factiva agent you just chat with all the time.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2184"
+    },
+    {
+      "start": 2188.48,
+      "end": 2190.48,
+      "text": "I, I can neither confirm nor deny.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2188"
+    },
+    {
+      "start": 2190.48,
+      "end": 2192.64,
+      "text": "So I think I will just say voice mode.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2190"
+    },
+    {
+      "start": 2193.08,
+      "end": 2204.6,
+      "text": "I exactly. I mean, I will just say this as you know, our at, at Dow Jones certainly Factiva is very much a, a capability that that we leverage that is, um, a product set externally.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2193"
+    },
+    {
+      "start": 2204.6,
+      "end": 2213.24,
+      "text": "So there's lots of different things that Factiva has done for us that does for us and, and will be able to do for us and our clients, um, and the publishing community obviously.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2204"
+    },
+    {
+      "start": 2213.64,
+      "end": 2221.96,
+      "text": "Um, but with you know really our core AI principles in mind, uh, we are very very mindful that we need to keep moving forward.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2213"
+    },
+    {
+      "start": 2222.12,
+      "end": 2224.52,
+      "text": "Right? AI is here to stay.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2222"
+    },
+    {
+      "start": 2224.6,
+      "end": 2226.04,
+      "text": "It has become part of the.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2224"
+    },
+    {
+      "start": 2226.14,
+      "end": 2239.42,
+      "text": "consumer lexicon. And as soon as that starts to happen, uh, we know that we need to be moving both quickly and ensuring that we are bringing forward things that we know are going to be important, not only to our users of today, but users of tomorrow.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2226"
+    },
+    {
+      "start": 2240.06,
+      "end": 2246.46,
+      "text": "And we, but we need to continue to do that in an IP respected way and in a highly secure way.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2240"
+    },
+    {
+      "start": 2246.7,
+      "end": 2250.06,
+      "text": "So we're looking at a lot of different things that are are coming online.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2246"
+    },
+    {
+      "start": 2250.06,
+      "end": 2260.82,
+      "text": "And not only for Factiva, I would say, you know, out there in the world, if anyone has not, um, heard of Joanna Bot, and hopefully you listen to this and you'll, you'll Hear it after today.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2250"
+    },
+    {
+      "start": 2260.82,
+      "end": 2268.42,
+      "text": "Um, one of our most amazing, um, personal tech, uh, reporters at the Journal, Joanna Stern, she went ahead and created a, a Joanna bot.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2260"
+    },
+    {
+      "start": 2268.5,
+      "end": 2273.14,
+      "text": "So, uh, we're looking at conversational AI, we're looking at, um, agents.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2268"
+    },
+    {
+      "start": 2273.14,
+      "end": 2284.26,
+      "text": "So, as you can imagine, the, the AI lingo, uh, that continues to come forward, we are without question looking at how we can base, you know, best place ourselves, you know, in the center of what our customers need.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2273"
+    },
+    {
+      "start": 2284.9,
+      "end": 2291.22,
+      "text": "Nice, and I'm just going to quickly sneak in a plug for myself since I interviewed Joanna back in the fall about Joanna bot.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2284"
+    },
+    {
+      "start": 2291.42,
+      "end": 2295.9,
+      "text": "And you can go back to the episode of the Media Copilot podcast that did a deep dive on that.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2291"
+    },
+    {
+      "start": 2296.06,
+      "end": 2296.86,
+      "text": "Uh, it was good times.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2296"
+    },
+    {
+      "start": 2297.42,
+      "end": 2299.66,
+      "text": "Um, Tracy, this has been great.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2297"
+    },
+    {
+      "start": 2299.74,
+      "end": 2305.74,
+      "text": "Uh, how can people, uh, find out what you are doing online, uh, and, and check into more what Factiva is up to?",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2299"
+    },
+    {
+      "start": 2306.46,
+      "end": 2312.78,
+      "text": "Oh, well, I have, uh, I DowJones.com is absolutely the best, uh, place to go and to start.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2306"
+    },
+    {
+      "start": 2312.78,
+      "end": 2320.06,
+      "text": "We have a lot of information there about Factiva, about Gen AI, and we're going to be, uh, bringing up, uh, even more information as we go along.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2312"
+    },
+    {
+      "start": 2320.06,
+      "end": 2322.3,
+      "text": "So I would say keep checking DowJones.com.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2320"
+    },
+    {
+      "start": 2322.68,
+      "end": 2326.44,
+      "text": "Um, we've got a robust presence out there on LinkedIn and all the socials as well.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2322"
+    },
+    {
+      "start": 2326.44,
+      "end": 2329.56,
+      "text": "So, uh, you can take a look for me, for Factiva, for Dow Jones.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2326"
+    },
+    {
+      "start": 2329.56,
+      "end": 2333.4,
+      "text": "But, uh, uh, we would love, uh, any interaction that everybody wants.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2329"
+    },
+    {
+      "start": 2333.4,
+      "end": 2336.52,
+      "text": "The more information that we get back is, uh, the best for us.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2333"
+    },
+    {
+      "start": 2337.32,
+      "end": 2338.84,
+      "text": "Appreciate the time. Thanks so much.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2337"
+    },
+    {
+      "start": 2339.64,
+      "end": 2345.4,
+      "text": "Thanks so much. Thanks for listening to my conversation with Factiva's Tracy Mabry.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2339"
+    },
+    {
+      "start": 2346.52,
+      "end": 2351.32,
+      "text": "If you like what you heard, please just take a minute to leave a rating or review for the Media Copilot in your podcast app.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2346"
+    },
+    {
+      "start": 2352.12,
+      "end": 2354.52,
+      "text": "Also, don't forget to subscribe to the Media Copilot newsletter.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2352"
+    },
+    {
+      "start": 2354.88,
+      "end": 2361.2,
+      "text": "And check out mediacopilot.ai for our classes on AI for journalists, PR professionals, and communicators.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2354"
+    },
+    {
+      "start": 2361.68,
+      "end": 2363.2,
+      "text": "Seeing you in the future.",
+      "link": "https://media.transistor.fm/eda1f051/051d92e1.mp3#t=2361"
+    }
+  ]
+}

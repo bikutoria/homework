@@ -1,0 +1,3443 @@
+{
+  "id": "ep11",
+  "podcast": "Channels with Peter Kafka",
+  "title": "\"We’re in a Race Against Time,\" Joe Kahn on Running the New York Times in the Age of AI Slop",
+  "page": "https://podcasts.apple.com/za/podcast/were-in-a-race-against-time-joe-kahn-on-running-the/id1080467174?i=1000775950830",
+  "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3",
+  "published": "Wed, 08 Jul 2026 08:00:00 -0000",
+  "duration": 3757.4,
+  "segments": [
+    {
+      "start": 1.12,
+      "end": 4.48,
+      "text": "Running a business shouldn't feel like surviving a software group project.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1"
+    },
+    {
+      "start": 4.72,
+      "end": 9.92,
+      "text": "One app for accounting, another for inventory, another for sales, and somehow none of them talk to each other.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=4"
+    },
+    {
+      "start": 10.24,
+      "end": 15.44,
+      "text": "That's where Odoo comes in an all in one business management software that brings every part of your business together.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=10"
+    },
+    {
+      "start": 15.68,
+      "end": 19.36,
+      "text": "From sales and accounting to inventory and marketing, all in one powerful platform.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=15"
+    },
+    {
+      "start": 19.6,
+      "end": 23.92,
+      "text": "No messy integrations, no bouncing between tabs, and best of all, no spreadsheets.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=19"
+    },
+    {
+      "start": 24.24,
+      "end": 28.08,
+      "text": "Stop managing software and start managing your business with one unified system.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=24"
+    },
+    {
+      "start": 28.4,
+      "end": 30.96,
+      "text": "Try for free today at odoo.com/vox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=28"
+    },
+    {
+      "start": 31.56,
+      "end": 33.96,
+      "text": "O D O O dot com slash Vox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=31"
+    },
+    {
+      "start": 41.96,
+      "end": 45.96,
+      "text": "From the Vox Media Podcast Network, this is Channels with Peter Kafka.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=41"
+    },
+    {
+      "start": 46.44,
+      "end": 49.88,
+      "text": "That is me. I'm also chief correspondent at Business Insider.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=46"
+    },
+    {
+      "start": 50.52,
+      "end": 53.88,
+      "text": "And today we're talking about running the world's most important news organization.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=50"
+    },
+    {
+      "start": 54.28,
+      "end": 59.96,
+      "text": "That would be the New York Times, and the man running it, or most of it, really, is executive editor Joe Kahn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=54"
+    },
+    {
+      "start": 60.76,
+      "end": 63.4,
+      "text": "Kahn has been in that job since 2022.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=60"
+    },
+    {
+      "start": 64.02,
+      "end": 72.9,
+      "text": "A lot of the coverage of his tenure since then is about how the Times covers some hot button issues and how that has changed under him, and we'll talk about that in this conversation too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=64"
+    },
+    {
+      "start": 74.02,
+      "end": 80.5,
+      "text": "But if you get to ask the executive editor of the New York Times some questions, you want to ask as many questions as you can, so I did.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=74"
+    },
+    {
+      "start": 81.06,
+      "end": 93.78,
+      "text": "We talk a lot about the nuts and bolts of the Times, like how and how much people get paid, what games like Wordle do and don't do for the Times, and how the Times does and doesn't use AI and how that could change in the future.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=81"
+    },
+    {
+      "start": 95.12,
+      "end": 98.08,
+      "text": "That also means we talked a lot about video, which surprised me a bit.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=95"
+    },
+    {
+      "start": 98.4,
+      "end": 104.24,
+      "text": "You can tell the Times cares a lot about video these days because there's a video on the Times homepage almost every day.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=98"
+    },
+    {
+      "start": 105.04,
+      "end": 109.28,
+      "text": "But Kahn says this is more than just getting some print reporters to sit for an occasional interview.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=105"
+    },
+    {
+      "start": 109.76,
+      "end": 112.16,
+      "text": "He says it's a real transformation at the Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=109"
+    },
+    {
+      "start": 112.8,
+      "end": 115.52,
+      "text": "So let's listen to him talk about it in his own words.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=112"
+    },
+    {
+      "start": 116.0,
+      "end": 118.24,
+      "text": "Here's me talking to the Times' Joe Kahn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=116"
+    },
+    {
+      "start": 120.4,
+      "end": 122.96,
+      "text": "I'm here with Joe Kahn, the executive editor of the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=120"
+    },
+    {
+      "start": 122.96,
+      "end": 124.64,
+      "text": "Welcome, Joe. Yeah, thank you, Peter.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=122"
+    },
+    {
+      "start": 124.8,
+      "end": 125.92,
+      "text": "Delighted to join you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=124"
+    },
+    {
+      "start": 126.16,
+      "end": 128.0,
+      "text": "You've had this job for four years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=126"
+    },
+    {
+      "start": 128.0,
+      "end": 131.12,
+      "text": "I describe it as the most important job in journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=128"
+    },
+    {
+      "start": 131.12,
+      "end": 135.04,
+      "text": "You're the top editor at, at the most important news organization in the world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=131"
+    },
+    {
+      "start": 136.4,
+      "end": 139.52,
+      "text": "But tell us what that job is, just to do some level setting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=136"
+    },
+    {
+      "start": 139.52,
+      "end": 143.28,
+      "text": "What do you do during the day, day to day?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=139"
+    },
+    {
+      "start": 143.28,
+      "end": 144.72,
+      "text": "What's your big picture focus?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=143"
+    },
+    {
+      "start": 144.8,
+      "end": 147.44,
+      "text": "Because I think I get it, but I think a lot of people listening to this won't.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=144"
+    },
+    {
+      "start": 148.8,
+      "end": 159.12,
+      "text": "So I'm executive editor of the New York Times Newsroom, which now has Roughly 2,200 journalists.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=148"
+    },
+    {
+      "start": 159.36,
+      "end": 183.68,
+      "text": "Uh, so I oversee the New York Times News Report every day, which means first and foremost, really thinking really hard about what we're prioritizing in terms of our coverage, uh, that shows up, uh, now primarily in the sort of hierarchy of the, uh, big stories that we're covering digitally.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=159"
+    },
+    {
+      "start": 183.76,
+      "end": 187.44,
+      "text": "Obviously, we still have a print edition as well, so we care about that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=183"
+    },
+    {
+      "start": 187.52,
+      "end": 209.98,
+      "text": "But what is most important in this kind of multimedia age is showcasing our best journalism, uh, in the most prominent spots in our digital experience every day and making a series of decisions about what we're doing and who's doing it and how to prioritize our coverage that we think is the best original reporting on those subjects.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=187"
+    },
+    {
+      "start": 210.06,
+      "end": 217.1,
+      "text": "And then big picture, I mean, you, you just announced you'd hired a new editor for T Magazine, which maybe folks aren't paying attention to day to day.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=210"
+    },
+    {
+      "start": 217.5,
+      "end": 222.46,
+      "text": "Um, but just give us an idea of the full remit because it includes a lot of stuff and then doesn't include a few things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=217"
+    },
+    {
+      "start": 223.24,
+      "end": 242.36,
+      "text": "So the, the New York Times newsroom, of course, is sort of grew out of the traditional New York Times newspaper, which itself was a bundle, you know, which itself included, uh, a Sunday magazine and what we call T Magazine, which is our fashion and design and lifestyle, uh, magazine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=223"
+    },
+    {
+      "start": 242.36,
+      "end": 254.44,
+      "text": "And yes, we just named a new and very talented editor of T, uh, who herself is a New York Times veteran and returning to the Times after many years, most recently at New York Magazine, um.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=242"
+    },
+    {
+      "start": 254.78,
+      "end": 257.98,
+      "text": "Jody Kwan, who I think is going to be a spectacular editor of T.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=254"
+    },
+    {
+      "start": 258.78,
+      "end": 271.58,
+      "text": "So it includes, uh, uh, T and the New York Times Sunday Magazine and the New York Times newspaper and then the digital operation of the New York Times, which is the heart and soul of the newsroom today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=258"
+    },
+    {
+      "start": 271.66,
+      "end": 275.82,
+      "text": "And the stuff that's not in there is the op-ed section, which we'll talk about a little later.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=271"
+    },
+    {
+      "start": 275.9,
+      "end": 287.26,
+      "text": "The opinion section in general, including op-ed or what we now call guest essays, is a separate part of the New York Times news organization that reports directly to the publisher and not to the editor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=275"
+    },
+    {
+      "start": 287.38,
+      "end": 289.14,
+      "text": "And then obviously you don't control the business side.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=287"
+    },
+    {
+      "start": 289.22,
+      "end": 290.98,
+      "text": "That's Meredith Levian, the CEO.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=289"
+    },
+    {
+      "start": 291.62,
+      "end": 295.86,
+      "text": "I am freed from the duties of, uh, I, I spend the money, I don't make it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=291"
+    },
+    {
+      "start": 296.18,
+      "end": 297.14,
+      "text": "But you still have to keep an eye on it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=296"
+    },
+    {
+      "start": 297.14,
+      "end": 298.26,
+      "text": "We'll, we'll talk about that too.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=297"
+    },
+    {
+      "start": 298.42,
+      "end": 300.02,
+      "text": "What do people, what do you think out?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=298"
+    },
+    {
+      "start": 300.03,
+      "end": 302.75,
+      "text": "Outsiders misunderstand about your job?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=300"
+    },
+    {
+      "start": 304.99,
+      "end": 335.09,
+      "text": "Well, I, I would say something that outsiders don't always, uh, understand or perhaps understand and don't want to understand in this moment is the role, uh, of really good original reporting and independent journalism in a moment like the one that we're in, uh, a deeply polarized moment where I have a deep commitment, uh, as editor to make sure that we're making people Smarter in a well rounded way about the issues that they feel",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=304"
+    },
+    {
+      "start": 335.65,
+      "end": 361.97,
+      "text": "most passionate about. And the more passionate people feel, the more work we have to do to explore those issues from a variety of perspectives, which almost inevitably infuriates some subset of our readership because they want to see the New York Times or their news organization of choice often.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=335"
+    },
+    {
+      "start": 362.39,
+      "end": 368.87,
+      "text": "Affirming their beliefs, as opposed to informing them of things that potentially challenge their beliefs.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=362"
+    },
+    {
+      "start": 369.67,
+      "end": 400.09,
+      "text": "So, in many ways, the hardest part of the job is just continuously challenging ourselves to explore issues as fully and independently as possible, even when the feedback that you're getting from readers, from people in your peer group, is often, \"Why can't you do more stuff that just holds so and so to account, or, you know, that goes after the bad guys, or what they see as the bad guys?\" and I still see it as our responsibility to make everybody, uh,",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=369"
+    },
+    {
+      "start": 400.17,
+      "end": 409.21,
+      "text": "somewhat smarter about perspectives that aren't necessarily their own, but are worth at least considering in the course of sort of examining the issues that we're all confronting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=400"
+    },
+    {
+      "start": 409.37,
+      "end": 410.41,
+      "text": "I want to come back to that idea.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=409"
+    },
+    {
+      "start": 410.57,
+      "end": 414.89,
+      "text": "Um, I said in the intro, the New York Times is the most powerful news organization in the world.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=410"
+    },
+    {
+      "start": 414.89,
+      "end": 415.77,
+      "text": "You nodded your head.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=414"
+    },
+    {
+      "start": 415.77,
+      "end": 418.73,
+      "text": "Do you, you comfortable with that, with that description?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=415"
+    },
+    {
+      "start": 419.69,
+      "end": 427.53,
+      "text": "I mean, I will say, and you know this well, Peter, there are, are a large number of really good news organizations out there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=419"
+    },
+    {
+      "start": 427.53,
+      "end": 438.39,
+      "text": "We write a lot about the death of the, mm-hmm News media and local newspapers and regional newspapers in particular, but also local broadcast, uh, are under a lot of pressure.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=427"
+    },
+    {
+      "start": 439.03,
+      "end": 456.95,
+      "text": "But we have a lot of really good, uh, motivated, mission driven competition out there in the world from, uh, you know, the wire services, you know, some of our peer legacy companies from the newspaper heritage, but also broadcast, you know, which is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=439"
+    },
+    {
+      "start": 457.83,
+      "end": 459.99,
+      "text": "That said, I think we.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=457"
+    },
+    {
+      "start": 461.05,
+      "end": 485.85,
+      "text": "In my view, uh, are in something of a sweet spot in terms of where news media is headed because we have a very large and growing roster of talented journalists, beat reporters, experts, well-sourced people in many different areas, whether it's geographies or topics, you know, from the White House to wellness, essentially.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=461"
+    },
+    {
+      "start": 486.73,
+      "end": 491.45,
+      "text": "And that is the core of an engine of original reporting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=486"
+    },
+    {
+      "start": 491.93,
+      "end": 512.17,
+      "text": "Which I think can show up in a variety of different media forms, obviously text, but also in video, in audio, uh, in, you know, kind of graphics and visualizations where we have the ability to tell stories really however people want to get those stories and understand the news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=491"
+    },
+    {
+      "start": 512.65,
+      "end": 518.97,
+      "text": "And I think that we're in a better position to deliver on that than any other news organization out there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=512"
+    },
+    {
+      "start": 518.97,
+      "end": 521.69,
+      "text": "I mean, you're bigger, you're more successful.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=518"
+    },
+    {
+      "start": 522.33,
+      "end": 528.09,
+      "text": "Giant staff, um, you're financially stable, which was not the case not that long ago.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=522"
+    },
+    {
+      "start": 528.57,
+      "end": 538.17,
+      "text": "Um, but I think in the olden days, sort of the idea would be the New York Times and the Washington Post and the Wall Street Journal and maybe the LA Times would be in competition for whatever the biggest stories were that day.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=528"
+    },
+    {
+      "start": 538.17,
+      "end": 542.49,
+      "text": "And if the Journal or the Post scooped you guys, you'd be upset and you'd figure out how to come back.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=538"
+    },
+    {
+      "start": 542.49,
+      "end": 544.01,
+      "text": "I'm still upset. Still upset.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=542"
+    },
+    {
+      "start": 544.33,
+      "end": 547.45,
+      "text": "Um, but who, what does that universe look like to you now?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=544"
+    },
+    {
+      "start": 547.45,
+      "end": 549.61,
+      "text": "What are you reading in the morning besides the Times?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=547"
+    },
+    {
+      "start": 549.85,
+      "end": 552.33,
+      "text": "Those same, you know, largely those same.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=549"
+    },
+    {
+      "start": 552.81,
+      "end": 563.13,
+      "text": "Peer competitors. I know the Post has been through, obviously, a period of significant turmoil, but they're still doing really good reporting on many subjects that we care deeply about, about Washington.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=552"
+    },
+    {
+      "start": 563.13,
+      "end": 570.89,
+      "text": "I think the Wall Street Journal, uh, is in a, is in a strong position with a strong staff, and they're making smart editorial decisions.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=563"
+    },
+    {
+      "start": 571.13,
+      "end": 582.89,
+      "text": "Uh, you know, I see organizations, uh, uh, like Bloomberg coming up, you know, very often with, uh, smart, you know, business oriented, but not limited to business.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=571"
+    },
+    {
+      "start": 582.89,
+      "end": 586.01,
+      "text": "They're doing a lot of great original reporting, um.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=582"
+    },
+    {
+      "start": 586.89,
+      "end": 597.85,
+      "text": "Uh, digital news organizations like Axios are smart and have hired a lot of, uh, uh, you know, first-rate reporters, and they present their journalism in easily accessible form.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=586"
+    },
+    {
+      "start": 597.85,
+      "end": 599.85,
+      "text": "So I, I feel, and I read all of.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=597"
+    },
+    {
+      "start": 600.39,
+      "end": 604.95,
+      "text": "And I read a bunch of Substacks and I, uh, I What's your Substack of choice?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=600"
+    },
+    {
+      "start": 605.67,
+      "end": 607.03,
+      "text": "You know, what'd you read this morning?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=605"
+    },
+    {
+      "start": 607.91,
+      "end": 622.31,
+      "text": "There's this, uh, uh, uh, John, John Ellis puts together a kind of, uh, uh, kind of news nuggets Substack every day, which I always, uh, there's always something in there that I otherwise would have missed.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=607"
+    },
+    {
+      "start": 622.47,
+      "end": 628.39,
+      "text": "Uh, you know, he reads very, very widely and summarizes in a very pithy way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=622"
+    },
+    {
+      "start": 628.39,
+      "end": 629.99,
+      "text": "I find that very useful in the morning.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=628"
+    },
+    {
+      "start": 630.07,
+      "end": 631.35,
+      "text": "I saw something there this morning.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=630"
+    },
+    {
+      "start": 631.49,
+      "end": 636.85,
+      "text": "So on the one hand, the there's a lot of competition, a lot of places people can get news.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=631"
+    },
+    {
+      "start": 636.85,
+      "end": 642.37,
+      "text": "On the other hand, you mentioned this, the, the business underpinning a lot of this stuff is kind of fragile.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=636"
+    },
+    {
+      "start": 643.09,
+      "end": 645.41,
+      "text": "The Post has has gone through a whole bunch of retrenchment.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=643"
+    },
+    {
+      "start": 645.89,
+      "end": 648.13,
+      "text": "What does that mean in terms of managing your staff?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=645"
+    },
+    {
+      "start": 648.13,
+      "end": 656.37,
+      "text": "Because it used to be not very long ago that one of the best ways is to get a raise or a promotion at the Times was to get an offer from the Washington Post or similar.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=648"
+    },
+    {
+      "start": 656.85,
+      "end": 664.13,
+      "text": "Um, I'm assuming those are those offers are harder to get and it's something that makes it harder for someone to negotiate with you guys internally.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=656"
+    },
+    {
+      "start": 664.53,
+      "end": 665.33,
+      "text": "How do you think about that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=664"
+    },
+    {
+      "start": 666.85,
+      "end": 690.69,
+      "text": "Uh, there are still organizations out there that are making offers to our people, and, uh, uh, and there are also opportunities, as you know, well, for, uh, journalists who make a name for themselves at the times, you know, potentially to go out independently and, and try to capitalize on that, whether it's on Substack or starting a show of some kind.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=666"
+    },
+    {
+      "start": 691.01,
+      "end": 700.21,
+      "text": "You know, so, so there is a there is obviously a pathway, and we're still in a competitive, uh, environment for, for, for talent.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=691"
+    },
+    {
+      "start": 700.53,
+      "end": 703.25,
+      "text": "You can't just tell people, \"Look, we all know you're not going.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=700"
+    },
+    {
+      "start": 703.33,
+      "end": 705.49,
+      "text": "You're, you're staying. You're going to stay at the Times.\" And so let's.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=703"
+    },
+    {
+      "start": 705.65,
+      "end": 707.49,
+      "text": "I hope. I hope most of them will.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=705"
+    },
+    {
+      "start": 707.57,
+      "end": 713.41,
+      "text": "I mean, I think the idea is not just obviously that you have no place to go, because you do have places to go.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=707"
+    },
+    {
+      "start": 713.57,
+      "end": 722.45,
+      "text": "Uh, but that being part of this kind of engine of journalism actually has a ton of benefits.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=713"
+    },
+    {
+      "start": 722.45,
+      "end": 728.77,
+      "text": "For one, for those who really care about the story, the best reporters, at the end of the day, are pretty collaborative.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=722"
+    },
+    {
+      "start": 729.01,
+      "end": 742.15,
+      "text": "You know, putting, putting a great You know, reporter on camera video together, you know, doing a big investigation that makes the best use of sort of data research and data visualizations.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=729"
+    },
+    {
+      "start": 742.15,
+      "end": 745.19,
+      "text": "These are not one person shows anymore.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=742"
+    },
+    {
+      "start": 745.19,
+      "end": 755.51,
+      "text": "These are team efforts and we don't, there's no better place if you care about doing journalism in the fullest way than to do it at the Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=745"
+    },
+    {
+      "start": 755.59,
+      "end": 758.31,
+      "text": "We also have the best legal staff in the business.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=755"
+    },
+    {
+      "start": 758.31,
+      "end": 760.15,
+      "text": "We have the best security team in the business.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=758"
+    },
+    {
+      "start": 760.15,
+      "end": 761.19,
+      "text": "We can keep you safe.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=760"
+    },
+    {
+      "start": 761.87,
+      "end": 767.23,
+      "text": "will protect you if you get a backlash to what you're doing and are taken to court.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=761"
+    },
+    {
+      "start": 767.31,
+      "end": 780.91,
+      "text": "If you really care about doing big, impactful journalism, you're a little bit, uh, you you're just much better off in a much more committed, mission-driven environment at the New York Times than you would be almost any place else.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=767"
+    },
+    {
+      "start": 780.99,
+      "end": 788.99,
+      "text": "Traditionally, the, the line about the Times was, it's a great job, it's prestigious, you won't make as much as you could make somewhere else.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=780"
+    },
+    {
+      "start": 789.23,
+      "end": 803.65,
+      "text": "Um, and I'm curious When you guys reported about yourselves, you did this story about Diana Rossini, the reporter who left The Athletic under controversy, and there was a line there about her making $800,000 a year, and that raised everyone's eyebrows.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=789"
+    },
+    {
+      "start": 803.89,
+      "end": 807.81,
+      "text": "Did you? What was the internal discussion about that when that number became public?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=803"
+    },
+    {
+      "start": 807.81,
+      "end": 818.77,
+      "text": "Were there, were there people knocking on your door saying, \"If Diana Rossini can make that much, I should be able to make at least half that much, or the same amount as she, she does.\" uh, It was a notable figure.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=807"
+    },
+    {
+      "start": 818.85,
+      "end": 823.93,
+      "text": "I think the one of the things, you know, you know, Peter It's worth mentioning.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=818"
+    },
+    {
+      "start": 823.93,
+      "end": 829.29,
+      "text": "The Athletic is one of the parts of the New York Times company that isn't directly part of the New York Times newsroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=823"
+    },
+    {
+      "start": 829.29,
+      "end": 833.77,
+      "text": "It's a, uh, we purchased the Athle, uh, Athletic several years ago.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=829"
+    },
+    {
+      "start": 833.77,
+      "end": 840.57,
+      "text": "It has its own editor and its publisher, uh, and, and we run that separately at arm's length.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=833"
+    },
+    {
+      "start": 840.57,
+      "end": 849.77,
+      "text": "And it it's, it's a sports news organization which is committed to doing really good actually journalism, but directed at sports fans.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=840"
+    },
+    {
+      "start": 849.77,
+      "end": 854.89,
+      "text": "So it's, it's in depth, uh, uh, on teams and leagues.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=849"
+    },
+    {
+      "start": 854.89,
+      "end": 855.85,
+      "text": "It's a different beast.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=854"
+    },
+    {
+      "start": 856.27,
+      "end": 865.47,
+      "text": "It's a different beast, and it operates according to a very high set of principles, but not identical to the ones that the New York Times newsroom does.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=856"
+    },
+    {
+      "start": 865.47,
+      "end": 879.15,
+      "text": "So, you know, they, they have recruited, you know, uh, some sort of insider style journalists who are, uh, compensated appropriately, and, and, and, you know, that's, that's different from the Times newsroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=865"
+    },
+    {
+      "start": 879.15,
+      "end": 882.27,
+      "text": "So I don't think I'm not getting that direct comparison.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=879"
+    },
+    {
+      "start": 882.27,
+      "end": 884.59,
+      "text": "Because you guys have star reporters of your own.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=882"
+    },
+    {
+      "start": 884.91,
+      "end": 887.23,
+      "text": "We do. Some of them have a book out right now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=884"
+    },
+    {
+      "start": 887.23,
+      "end": 888.43,
+      "text": "I mean, I could imagine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=887"
+    },
+    {
+      "start": 888.77,
+      "end": 896.61,
+      "text": "Various people on your staff saying, \"I am the Diana Rossini of Washington coverage,\" or \"Name your thing,\" yeah, and I deserve, I deserve that same kind of comp.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=888"
+    },
+    {
+      "start": 897.81,
+      "end": 899.89,
+      "text": "Uh, yeah, I haven't had.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=897"
+    },
+    {
+      "start": 899.94,
+      "end": 902.02,
+      "text": "Anybody suggest that directly to me?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=899"
+    },
+    {
+      "start": 902.02,
+      "end": 907.54,
+      "text": "Obviously, people care about their compensation, and we want to pay pay them fairly and incentivize them properly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=902"
+    },
+    {
+      "start": 907.7,
+      "end": 931.22,
+      "text": "Uh, and we, we do have, uh, you know, some really top talent in the New York Times, and we're developing a system that makes sure that people are compensated fairly and incentivized to stay, and at the same time reflects the fact that we have a much larger, uh, and more extensive organization behind them than would be the case almost anywhere else.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=907"
+    },
+    {
+      "start": 931.22,
+      "end": 936.92,
+      "text": "So they are. Benefiting from being part of a larger organization that costs a lot of money to run.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=931"
+    },
+    {
+      "start": 937.4,
+      "end": 948.84,
+      "text": "So, if you're just looking for the maximum individual comp that you can possibly get out there in the market based on your individual name, the New York Times may not be the best place for you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=937"
+    },
+    {
+      "start": 949.24,
+      "end": 964.68,
+      "text": "But we want very top talent to feel like they're invested in the whole and benefiting from the fact that they're at the New York Times, they have the platform of the New York Times, and they're benefiting from the news staff that we have and the original reporting that we do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=949"
+    },
+    {
+      "start": 965.04,
+      "end": 975.92,
+      "text": "So I th I don't think it's like, uh, you know, we've always lived, for example, in the environment where people can go and be a television anchor and broadcast and make a multiple of what they could make as a journalist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=965"
+    },
+    {
+      "start": 975.92,
+      "end": 979.52,
+      "text": "And that's still going to be the case for some time to come.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=975"
+    },
+    {
+      "start": 979.6,
+      "end": 985.68,
+      "text": "But we will pay very well, and we do pay very well by the standards of the news media industry for our top talent.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=979"
+    },
+    {
+      "start": 985.68,
+      "end": 990.32,
+      "text": "And we have a differentiated pay scale based on merit, uh, within our system.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=985"
+    },
+    {
+      "start": 990.4,
+      "end": 999.2,
+      "text": "You mentioned Substacks. Um, a lot of edit and business leaders that come into this room and talk to me say they're very interested to try to figure out how to work with Substack.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=990"
+    },
+    {
+      "start": 999.24,
+      "end": 1010.84,
+      "text": "Stars or individual creators, um, however you want to describe them, and trying to figure out how they can run their publication, but also bring in outside voices that have their own following and their own comp.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=999"
+    },
+    {
+      "start": 1011.0,
+      "end": 1018.36,
+      "text": "Is that something that you're interested in, or do you want The Times to be the place where you read stuff from people at The Times, and sort of it's, it's a clear line?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1011"
+    },
+    {
+      "start": 1018.52,
+      "end": 1028.68,
+      "text": "Yeah, we we're not looking to have, uh, uh, you know, full time staff split their loyalties between.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1018"
+    },
+    {
+      "start": 1029.32,
+      "end": 1039.32,
+      "text": "You know, are I guess I'm thinking, what if some yeah, yeah, I always use Emily Sundberg as the, as the stand-in, but you can use anybody, any anyone with notoriety and fame and influence who's got their own Substack.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1029"
+    },
+    {
+      "start": 1039.32,
+      "end": 1046.68,
+      "text": "I'm just using Substack generically, and says, I don't want to work at the New York Times, but, you know, maybe there's a way to work with them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1039"
+    },
+    {
+      "start": 1046.68,
+      "end": 1051.16,
+      "text": "And then the New York Times of the world are saying, We really wish we could work with these people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1046"
+    },
+    {
+      "start": 1051.16,
+      "end": 1054.44,
+      "text": "They have following. We th we think there's some value exchange we can do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1051"
+    },
+    {
+      "start": 1054.84,
+      "end": 1074.64,
+      "text": "Yeah. I, I think that there are ways for people who You know, have Substacks and care about their own individual audience within Substack to do to make contributions to the New York Times, but I don't think we're in the business of making, you know, special deals to have people split their time between Substack and the Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1054"
+    },
+    {
+      "start": 1074.64,
+      "end": 1082.32,
+      "text": "I, I know some are doing that with the creator economy, but I, you know, we're mainly looking for journalists who are all in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1074"
+    },
+    {
+      "start": 1082.72,
+      "end": 1086.88,
+      "text": "And spell out why, why, why, why, why, why that distinction?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1082"
+    },
+    {
+      "start": 1086.88,
+      "end": 1089.12,
+      "text": "Why are you pursuing a different path than a lot of your peers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1086"
+    },
+    {
+      "start": 1090.24,
+      "end": 1102.94,
+      "text": "We're. You know, we are, we are a subscription news site, so we're driving, you know, our main focus is in driving a, a really engaged and large audience and ultimately a paying audience for the journalism that we do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1090"
+    },
+    {
+      "start": 1103.58,
+      "end": 1112.3,
+      "text": "I don't think that we want, uh, you know, staff that's also trying to separately monetize an individual audience or that feels conflicted in that way.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1103"
+    },
+    {
+      "start": 1112.94,
+      "end": 1125.1,
+      "text": "So, uh, you know, it, it might work if somebody is not running a subscription news site and is partnering with someone who is running an individual subscription site off to the side.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1112"
+    },
+    {
+      "start": 1125.52,
+      "end": 1132.64,
+      "text": "I don't think that that the, the subscription business marries very well with somebody who's also doing a separate subscription business.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1125"
+    },
+    {
+      "start": 1133.68,
+      "end": 1135.44,
+      "text": "I said you you've had this job for four years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1133"
+    },
+    {
+      "start": 1135.44,
+      "end": 1138.0,
+      "text": "When you took it, there you talked about this a lot.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1135"
+    },
+    {
+      "start": 1138.0,
+      "end": 1143.12,
+      "text": "There's a lot of coverage about sort of one of your focuses was moving the Times to the center.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1138"
+    },
+    {
+      "start": 1143.12,
+      "end": 1156.24,
+      "text": "I don't think you necessarily used those words, um, but it was post George Floyd, post pandemic, um, and there was a lot of discussion about sort of excess during that time, um, and.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1143"
+    },
+    {
+      "start": 1156.62,
+      "end": 1164.38,
+      "text": "It seemed to be a focus of yours to sort of you can say move to the center, move to the right, however you want to describe that motion.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1156"
+    },
+    {
+      "start": 1164.78,
+      "end": 1168.94,
+      "text": "Um, Yeah, I wouldn't say specifically to the center or to the right.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1164"
+    },
+    {
+      "start": 1169.18,
+      "end": 1183.74,
+      "text": "What I would say is that we want a really broad number of curious people, regardless of their own political leanings, to be able to get a lot of value out of the reporting that the New York Times does.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1169"
+    },
+    {
+      "start": 1184.38,
+      "end": 1197.36,
+      "text": "And the best way to achieve that is to make sure that we have Beat reporters and editors all over the newsroom who are looking at every area that we cover and asking themselves questions about what are we missing here?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1184"
+    },
+    {
+      "start": 1197.84,
+      "end": 1199.6,
+      "text": "What's an angle on this story?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1197"
+    },
+    {
+      "start": 1199.94,
+      "end": 1209.78,
+      "text": "What might be a perspective that someone might need to know or have explored with good reporting that will make them smarter about this?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1199"
+    },
+    {
+      "start": 1209.94,
+      "end": 1221.14,
+      "text": "And that includes people who are coming to us from, you know, the left, from the right, from the center, you know, internationally who don't understand all the issues.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1209"
+    },
+    {
+      "start": 1221.38,
+      "end": 1227.46,
+      "text": "But the, the general perception was you were talking about the, you know, the Times is staffed with primarily liberal people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1221"
+    },
+    {
+      "start": 1227.46,
+      "end": 1229.22,
+      "text": "It's not there's no litmus test to work there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1227"
+    },
+    {
+      "start": 1229.46,
+      "end": 1231.86,
+      "text": "Um There's definitely no litmus test to work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1229"
+    },
+    {
+      "start": 1231.94,
+      "end": 1240.18,
+      "text": "But it definitely in the your comments at the time were, you know, we're getting people who are coming out of college and, and they're expecting a safe space and not to be challenged.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1231"
+    },
+    {
+      "start": 1240.18,
+      "end": 1253.62,
+      "text": "And it was generally directed at a sort of left-leaning group of people that you were talking about saying, we're gonna we're gonna upset you, whether you're an employee or a reader, we're gonna ask you to do things or read things that you may not want to do or read.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1240"
+    },
+    {
+      "start": 1254.9,
+      "end": 1255.94,
+      "text": "Is that a fair summary?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1254"
+    },
+    {
+      "start": 1257.14,
+      "end": 1259.78,
+      "text": "Uh, I understand what you're getting at with the summary.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1257"
+    },
+    {
+      "start": 1259.86,
+      "end": 1263.86,
+      "text": "It's not Exactly fair because I think they do want to read those things.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1259"
+    },
+    {
+      "start": 1264.02,
+      "end": 1278.1,
+      "text": "I think when we, uh, explore issues that you th, uh, that are on polarizing topics and we do so from a variety of perspectives, those, those pieces of journalism do really well.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1264"
+    },
+    {
+      "start": 1278.1,
+      "end": 1279.62,
+      "text": "So they are really well read.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1278"
+    },
+    {
+      "start": 1280.26,
+      "end": 1294.02,
+      "text": "So it may be that people, uh, in some cases hope that we'll only cover things from the perspective that meets with their own preset set of expectations or beliefs about something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1280"
+    },
+    {
+      "start": 1294.54,
+      "end": 1304.22,
+      "text": "But actually when we explore things from a variety of perspectives and maybe take in another point of view in the course of our coverage, that's actually really well read.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1294"
+    },
+    {
+      "start": 1304.38,
+      "end": 1306.78,
+      "text": "It actually helps the journalism perform better.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1304"
+    },
+    {
+      "start": 1307.26,
+      "end": 1310.94,
+      "text": "So it's not really like we're giving people things that they don't want to read.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1307"
+    },
+    {
+      "start": 1311.5,
+      "end": 1329.84,
+      "text": "Uh, we are challenging people to think about the issues of the day from a variety of perspectives, including their own, but also others, people from other geographies, people from other experiences and background, people who Potentially come at something from a secular perspective or a religious perspective.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1311"
+    },
+    {
+      "start": 1329.84,
+      "end": 1336.64,
+      "text": "People that come at something from the left or the right, you know, who are passionate about something or skeptical about something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1329"
+    },
+    {
+      "start": 1337.12,
+      "end": 1344.72,
+      "text": "What are the different questions that people bring to bear about these issues, and what can we do journalistically to try to highlight that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1337"
+    },
+    {
+      "start": 1345.36,
+      "end": 1349.52,
+      "text": "So, if, if you call that going to the center, I don't exactly call it to the center.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1345"
+    },
+    {
+      "start": 1349.52,
+      "end": 1351.76,
+      "text": "There are sometimes when we miss things on the left.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1349"
+    },
+    {
+      "start": 1351.84,
+      "end": 1357.04,
+      "text": "Sure, and, and this is something you came to when you started this job in 2020.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1351"
+    },
+    {
+      "start": 1357.38,
+      "end": 1361.06,
+      "text": "It seemed to be a reaction to the previous couple of years in particular.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1357"
+    },
+    {
+      "start": 1361.14,
+      "end": 1381.54,
+      "text": "I think we all remember, uh, you know, that period of sort of the intensity of the pandemic and the isolation that was facing people and the, you know, that kind of summer of fury around George Floyd and, and, you know, the, the presidential election and, and, uh, January sixth.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1361"
+    },
+    {
+      "start": 1381.62,
+      "end": 1390.02,
+      "text": "I mean, those were really intense periods where emotions were running at a fever pitch and, and, and the coverage reflected that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1381"
+    },
+    {
+      "start": 1390.22,
+      "end": 1392.86,
+      "text": "As, as always, coverage will in those moments.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1390"
+    },
+    {
+      "start": 1393.34,
+      "end": 1411.26,
+      "text": "I do think there was an opportunity for us after that, you know, to step back and just look at the range of, you know, commitments that we had to beat reporting, where people were positioned, the, the sorts of stories that we were covering, to make sure that we had that kind of full news report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1393"
+    },
+    {
+      "start": 1411.26,
+      "end": 1425.68,
+      "text": "And we did invest heavily in that, both in terms of adding to our staff and filling out the roster of our journalism, but also Consistently, day in and day out, asking ourselves tough questions: Are we missing something here?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1411"
+    },
+    {
+      "start": 1425.68,
+      "end": 1427.44,
+      "text": "Is there a perspective we need to pursue?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1425"
+    },
+    {
+      "start": 1428.0,
+      "end": 1434.72,
+      "text": "Uh, and I think, as a result, we do have a more well-rounded report, uh, that I think serves our readership better.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1428"
+    },
+    {
+      "start": 1434.88,
+      "end": 1447.44,
+      "text": "So you took that job in 2022, in 2023, you have the October 7th attacks, in 2024, you have the, the election, and in both, both those stories, you were getting a ton of criticism for coverage, for choices, for headlines.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1434"
+    },
+    {
+      "start": 1448.0,
+      "end": 1452.64,
+      "text": "Um, when it comes to Gaza and Israel, it's sort of a both sides are upset with you for various reasons.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1448"
+    },
+    {
+      "start": 1453.02,
+      "end": 1461.66,
+      "text": "Um, a lot of people on the left were upset with you about the way you covered Biden but didn't cover Trump or the way you covered Trump but it wasn't however they thought, um, you should have covered it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1453"
+    },
+    {
+      "start": 1461.9,
+      "end": 1463.42,
+      "text": "Same thing with trans issues.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1461"
+    },
+    {
+      "start": 1463.98,
+      "end": 1482.14,
+      "text": "And your general the way I'm going to summarize it, but it seemed to be your reaction to those criticisms was the people who are making these critiques are activists essentially and you want your news to reflect a certain point of view and thus if you're complaining we we're going to kind of ignore you essentially.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1463"
+    },
+    {
+      "start": 1482.46,
+      "end": 1483.9,
+      "text": "He didn't say those words.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1482"
+    },
+    {
+      "start": 1484.12,
+      "end": 1485.4,
+      "text": "I think you did use the word activist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1484"
+    },
+    {
+      "start": 1485.48,
+      "end": 1491.64,
+      "text": "Essentially, if you're complaining, it's because you don't like the reality that we're presenting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1485"
+    },
+    {
+      "start": 1491.8,
+      "end": 1494.12,
+      "text": "You want us to present a different reality than the one we're covering.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1491"
+    },
+    {
+      "start": 1494.2,
+      "end": 1497.24,
+      "text": "Yeah, I wouldn't, I wouldn't say that exactly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1494"
+    },
+    {
+      "start": 1497.32,
+      "end": 1499.48,
+      "text": "I do, we get a lot of",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1497"
+    },
+    {
+      "start": 1499.89,
+      "end": 1507.57,
+      "text": "Criticism, as you know, and on some issues we're getting intensive criticism from seemingly opposite sides.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1499"
+    },
+    {
+      "start": 1507.57,
+      "end": 1508.77,
+      "text": "So that is true.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1507"
+    },
+    {
+      "start": 1508.85,
+      "end": 1524.29,
+      "text": "And to some extent, in those moments, those things can cancel each other out to some degree because it's impossible to, uh, please everybody all the time, particularly on a emotive issue like, you know, the Gaza War, for example.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1508"
+    },
+    {
+      "start": 1524.29,
+      "end": 1526.93,
+      "text": "There's going to be intense emotions on all sides.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1524"
+    },
+    {
+      "start": 1526.93,
+      "end": 1542.67,
+      "text": "And to some extent, I do think the editor needs to tune some of that out and just Follow the journalism, follow the facts, follow the stories, do the best that we can from whatever perspective without worrying too much about how those things will land.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1526"
+    },
+    {
+      "start": 1542.67,
+      "end": 1549.47,
+      "text": "Because if you're worried too much about how your audience reacts, you're going to kind of lose the North Star journalistically, in my view.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1542"
+    },
+    {
+      "start": 1549.63,
+      "end": 1551.55,
+      "text": "Which is the challenge when you run a subscription site, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1549"
+    },
+    {
+      "start": 1551.55,
+      "end": 1553.07,
+      "text": "People are paying you for something.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1551"
+    },
+    {
+      "start": 1553.63,
+      "end": 1565.15,
+      "text": "But I believe deeply that people are paying us at the end of the day for doing that good journalism and following, uh, you know, following what we think will be the most compelling stories.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1553"
+    },
+    {
+      "start": 1565.53,
+      "end": 1576.57,
+      "text": "They're not necessarily the loudest part of the audience, but they're the most important part of the audience, which are people who are still curious and open-minded and want fact-based reporting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1565"
+    },
+    {
+      "start": 1577.05,
+      "end": 1578.49,
+      "text": "That's the most important part there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1577"
+    },
+    {
+      "start": 1578.57,
+      "end": 1586.97,
+      "text": "If you don't want that, or if you're angry that we're doing that, you're never going to be satisfied with the New York Times because that's the core of our mission.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1578"
+    },
+    {
+      "start": 1587.29,
+      "end": 1594.73,
+      "text": "Uh, I actually think that most of those people who are even the among the loudest critics actually do want us to be doing that work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1587"
+    },
+    {
+      "start": 1594.81,
+      "end": 1597.05,
+      "text": "They don't always say that they want us to be doing the work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1594"
+    },
+    {
+      "start": 1597.09,
+      "end": 1607.97,
+      "text": "But they do, and they respect it when we do because we have authority and because we are accurate and because we help expose things that wouldn't otherwise be known to the public.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1597"
+    },
+    {
+      "start": 1608.05,
+      "end": 1612.77,
+      "text": "And that's the first, first and foremost, the most important role of a good news media organization.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1608"
+    },
+    {
+      "start": 1613.01,
+      "end": 1624.21,
+      "text": "In the last election, there was, there was a strain of critique that said Donald Trump is an existential threat to democracy, press freedom, lots of other things, and the Times is not being loud enough about that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1613"
+    },
+    {
+      "start": 1624.53,
+      "end": 1631.25,
+      "text": "Um, and your answer was, our job is to report the facts, which is essentially what you just said now, um, not to tell you what to do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1624"
+    },
+    {
+      "start": 1631.95,
+      "end": 1633.07,
+      "text": "Um, we're not going to be prescriptive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1631"
+    },
+    {
+      "start": 1633.63,
+      "end": 1643.47,
+      "text": "Um, given what's happened in the Trump administration since his election, and a lot of these, you know, a lot of the concerns about the press freedom, for instance, have been borne out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1633"
+    },
+    {
+      "start": 1643.95,
+      "end": 1648.99,
+      "text": "Um, do you have any regrets about, about your about the Times coverage in 2024?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1643"
+    },
+    {
+      "start": 1648.99,
+      "end": 1649.55,
+      "text": "Do you ever wish?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1648"
+    },
+    {
+      "start": 1649.63,
+      "end": 1654.99,
+      "text": "Oh, I wish we'd been a little louder or more forthright about some of the stuff that might be happening under a Trump administration?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1649"
+    },
+    {
+      "start": 1655.71,
+      "end": 1662.67,
+      "text": "I think we, we were ahead of everybody else in giving people a preview of what, what was going to happen after a.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1655"
+    },
+    {
+      "start": 1663.15,
+      "end": 1666.51,
+      "text": "You know, a, a, a victory in 2024 by Donald Trump.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1663"
+    },
+    {
+      "start": 1666.51,
+      "end": 1669.95,
+      "text": "I mean, our, our coverage of Project 2025.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1666"
+    },
+    {
+      "start": 1670.27,
+      "end": 1693.39,
+      "text": "Uh, you mentioned Maggie Haberman and Jonathan Swan, but Charlie Savage as well, and a big team of people who devoted huge amount of resources and reporting to telling, you know, our readers what was in the what was in Trump's mind and what was in his, his, his staff and his future cabinet's agenda in terms of retribution.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1670"
+    },
+    {
+      "start": 1693.57,
+      "end": 1719.25,
+      "text": "Against enemies in terms of the immigration and deportation agenda, uh, his skepticism about NATO and his desire to do something fundamentally to shift the US role in the world, you know, his continued, uh, kind of, uh, sympathy for Vladimir Putin and his skepticism about Ukraine-all of those things were were amply forecast in the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1693"
+    },
+    {
+      "start": 1719.41,
+      "end": 1723.89,
+      "text": "I think more prominently than in any other news organization, they provided.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1719"
+    },
+    {
+      "start": 1724.57,
+      "end": 1733.77,
+      "text": "Uh, our readership and our audience with as much or more information than you will ever get about an incoming presidential candidate.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1724"
+    },
+    {
+      "start": 1733.77,
+      "end": 1743.53,
+      "text": "So I think we more than did our job in informing the public about, you know, the whether you like it or hate it, what a second Donald Trump presidency would look like.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1733"
+    },
+    {
+      "start": 1743.53,
+      "end": 1751.45,
+      "text": "So when people complain and you've got the receipts and you can say, look, we've published all the stuff you said we didn't publish and we published it a lot and we published it on the homepage.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1743"
+    },
+    {
+      "start": 1752.01,
+      "end": 1756.57,
+      "text": "Um, do you think they, they are really complaining about the fact that it wasn't?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1752"
+    },
+    {
+      "start": 1756.59,
+      "end": 1766.19,
+      "text": "Prominent enough, or it should have been louder, or used a bigger font for the headline, or do you think they're unhappy with something else, and you're the and you're the thing they can complain about?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1756"
+    },
+    {
+      "start": 1767.71,
+      "end": 1769.23,
+      "text": "You'll have to have some of them on your show.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1767"
+    },
+    {
+      "start": 1769.23,
+      "end": 1772.11,
+      "text": "I'm not. I'm, I'm honestly not always sure.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1769"
+    },
+    {
+      "start": 1772.19,
+      "end": 1776.83,
+      "text": "I think people do, and, and you know, I take this seriously.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1772"
+    },
+    {
+      "start": 1776.91,
+      "end": 1788.51,
+      "text": "I think people think we're a leading news organization, and they want to see us as prominently as possible, flagging, highlighting, emphasizing the issues that they care about the most.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1776"
+    },
+    {
+      "start": 1788.51,
+      "end": 1789.23,
+      "text": "And I get that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1788"
+    },
+    {
+      "start": 1789.31,
+      "end": 1791.63,
+      "text": "That is. It's a natural response.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1789"
+    },
+    {
+      "start": 1791.63,
+      "end": 1798.11,
+      "text": "If we weren't important, if we were a niche publication off on the side, they wouldn't be that worried about what we're doing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1791"
+    },
+    {
+      "start": 1798.99,
+      "end": 1799.47,
+      "text": "Coming...",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1798"
+    },
+    {
+      "start": 1800.09,
+      "end": 1811.29,
+      "text": "Together with the responsibility of being one of the leading news organizations in the world is also the scrutiny saying, Hey, you played this story above that story, but this other story was the most important one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1800"
+    },
+    {
+      "start": 1811.29,
+      "end": 1816.09,
+      "text": "Why wasn't this the lead of the website or on the front page yesterday?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1811"
+    },
+    {
+      "start": 1816.09,
+      "end": 1817.45,
+      "text": "Of course that comes with it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1816"
+    },
+    {
+      "start": 1817.45,
+      "end": 1818.81,
+      "text": "People are second guessing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1817"
+    },
+    {
+      "start": 1819.21,
+      "end": 1829.45,
+      "text": "People want to see the things that they care about the most highlighted, you know, uh, emphasized with the, with the biggest font, with the largest headline at the top of the homepage above the fold.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1819"
+    },
+    {
+      "start": 1830.13,
+      "end": 1831.97,
+      "text": "I get that. How do you reality check yourself?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1830"
+    },
+    {
+      "start": 1831.97,
+      "end": 1834.53,
+      "text": "How do you or sanity check yourself or whatever the right term is?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1831"
+    },
+    {
+      "start": 1834.61,
+      "end": 1840.13,
+      "text": "Um, saying because you don't want to reflexively say any complaints are because you're a hater, essentially.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1834"
+    },
+    {
+      "start": 1840.61,
+      "end": 1842.29,
+      "text": "Um, no, sometimes they're right.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1840"
+    },
+    {
+      "start": 1842.37,
+      "end": 1845.17,
+      "text": "I mean, so how do you, how do you, how do you sort of process?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1842"
+    },
+    {
+      "start": 1845.25,
+      "end": 1848.93,
+      "text": "Well, maybe they got a point there versus no, this is, this is someone who's always going to be angry.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1845"
+    },
+    {
+      "start": 1850.85,
+      "end": 1855.89,
+      "text": "Look, I we, we kind of process we talked to the beginning about this is a 24-7 news operation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1850"
+    },
+    {
+      "start": 1855.89,
+      "end": 1861.33,
+      "text": "So you, you know, we have incoming information, including feedback.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1855"
+    },
+    {
+      "start": 1861.73,
+      "end": 1867.57,
+      "text": "All the time, basically, people saying, uh, The New York Times isn't doing enough with this story.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1861"
+    },
+    {
+      "start": 1868.05,
+      "end": 1870.37,
+      "text": "Uh, I get emails to my inbox.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1868"
+    },
+    {
+      "start": 1870.37,
+      "end": 1874.05,
+      "text": "Reporters and, and, and other editors are getting feedback all the time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1870"
+    },
+    {
+      "start": 1874.53,
+      "end": 1883.65,
+      "text": "Sometimes you'll see that and say, Wait a minute, I think we did underplay this, or we are underplaying it, or maybe our headline doesn't fully capture it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1874"
+    },
+    {
+      "start": 1883.65,
+      "end": 1886.93,
+      "text": "What's an example where you've gone back and gone, Oh, these, these guys, they have a point.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1883"
+    },
+    {
+      "start": 1887.09,
+      "end": 1889.65,
+      "text": "Let's, let's rethink this headline or this story or this coverage?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1887"
+    },
+    {
+      "start": 1889.81,
+      "end": 1892.69,
+      "text": "I mean, there there's, there's ten of them today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1889"
+    },
+    {
+      "start": 1893.19,
+      "end": 1905.51,
+      "text": "Honestly, right? I mean, where I wake up at six o'clock in the morning and take a look at our at, at, at our at our site and wonder, what do we need now to reflect the fact?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1893"
+    },
+    {
+      "start": 1905.51,
+      "end": 1916.47,
+      "text": "You know, we just we just commissioned a story this morning on the aftermath of the US loss in the World Cup after Trump's really dramatic intervention.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1905"
+    },
+    {
+      "start": 1916.79,
+      "end": 1922.63,
+      "text": "Where does that leave sort of people's enthusiasm for soccer and the sense of Trump in the world?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1916"
+    },
+    {
+      "start": 1922.71,
+      "end": 1924.31,
+      "text": "He's headed off to NATO today.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1922"
+    },
+    {
+      "start": 1924.31,
+      "end": 1926.71,
+      "text": "We didn't have a story this morning that directly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1924"
+    },
+    {
+      "start": 1927.13,
+      "end": 1930.25,
+      "text": "Addressed all of that, but we commissioned one, and we will have one.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1927"
+    },
+    {
+      "start": 1930.57,
+      "end": 1932.33,
+      "text": "I mean, that kind of give and take.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1930"
+    },
+    {
+      "start": 1932.33,
+      "end": 1934.73,
+      "text": "Thank you for serving me because that's the story that I wanted to read.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1932"
+    },
+    {
+      "start": 1934.97,
+      "end": 1939.85,
+      "text": "Well, I and I got some feedback saying, \"Hey, you know, what's the meld of these two things?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1934"
+    },
+    {
+      "start": 1939.85,
+      "end": 1945.21,
+      "text": "You know, kind of Trump's intervention and the US loss, and where does that kind of leave us?\" So we will have something on that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1939"
+    },
+    {
+      "start": 1945.21,
+      "end": 1948.25,
+      "text": "But that's the kind of thing where you're, you're looking in real time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1945"
+    },
+    {
+      "start": 1948.25,
+      "end": 1953.69,
+      "text": "We don't have a perfect picture once a day, the way people's image of a newspaper is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1948"
+    },
+    {
+      "start": 1953.77,
+      "end": 1961.45,
+      "text": "We have an ever evolving one, where some of that is audience feedback, some of that is new information that's coming in, but we're constantly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1953"
+    },
+    {
+      "start": 1962.01,
+      "end": 1971.21,
+      "text": "Evolving and commissioning new pieces of journalism and tweaking headlines and trying to get it right as best we can based on the information that we have in that moment.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1962"
+    },
+    {
+      "start": 1971.69,
+      "end": 1974.81,
+      "text": "We'll be right back with Joe Kahn, but first, a word from a sponsor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1971"
+    },
+    {
+      "start": 1980.33,
+      "end": 1983.37,
+      "text": "Hi, I'm Maria Sharapova, host of the Pretty Tough Podcast.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1980"
+    },
+    {
+      "start": 1983.85,
+      "end": 1989.05,
+      "text": "In each episode, I sit down with high achieving women to discuss the pursuit of excellence without apology.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1983"
+    },
+    {
+      "start": 1989.53,
+      "end": 1993.61,
+      "text": "Check out our new episode with cook, author, and food lover Allison Roman.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1989"
+    },
+    {
+      "start": 1993.93,
+      "end": 1998.01,
+      "text": "If you have the itch, An inclination to bet on yourself, you should.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1993"
+    },
+    {
+      "start": 1998.25,
+      "end": 2003.69,
+      "text": "And I feel like the things that have moved me forward professionally or personally have always come from the biggest swings.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=1998"
+    },
+    {
+      "start": 2004.17,
+      "end": 2006.57,
+      "text": "New episodes of Pretty Tough come out every Wednesday.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2004"
+    },
+    {
+      "start": 2006.81,
+      "end": 2009.69,
+      "text": "You can watch it on YouTube or listen in your favorite podcast app.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2006"
+    },
+    {
+      "start": 2012.25,
+      "end": 2016.09,
+      "text": "Did you know that some of your money has an expiration date and it's December 31st?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2012"
+    },
+    {
+      "start": 2016.25,
+      "end": 2025.85,
+      "text": "Every year we tell ourselves we'll get our finances together in January, but by the time the ball drops, the 401k contributions, the FSA dollars, and the tax breaks with your name on them are already gone.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2016"
+    },
+    {
+      "start": 2026.03,
+      "end": 2032.83,
+      "text": "So this week on Net Worth and Chill, I'm walking you through the must-do things you need to do before the new year in the order you should actually do them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2026"
+    },
+    {
+      "start": 2032.91,
+      "end": 2045.55,
+      "text": "We're talking about doing your money wrapped, canceling the Black Friday free trials that are about to start charging you, the brand new 2026 tax break nobody's talking about, and how to put 2027 you on autopilot so next year is your richest one yet.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2032"
+    },
+    {
+      "start": 2045.71,
+      "end": 2051.15,
+      "text": "Listen to Net Worth and Chill wherever you get your podcasts or watch on YouTube.com/yourrichbff.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2045"
+    },
+    {
+      "start": 2052.35,
+      "end": 2056.75,
+      "text": "The holidays are a time for gathering, sharing, and of course, great food.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2052"
+    },
+    {
+      "start": 2057.13,
+      "end": 2061.29,
+      "text": "And there's no better companion for the season than our podcast, The Splendid Table.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2057"
+    },
+    {
+      "start": 2061.77,
+      "end": 2070.65,
+      "text": "Join us for inspiration from some of the world's most celebrated chefs and food writers, including Yotam Orolengi, Melissa Clark, Kenji Lopez Alt, and more.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2061"
+    },
+    {
+      "start": 2070.97,
+      "end": 2078.09,
+      "text": "From fresh recipe ideas to holiday etiquette tips, The Splendid Table serves up everything you need to make this season more delicious.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2070"
+    },
+    {
+      "start": 2078.57,
+      "end": 2082.17,
+      "text": "Listen and access free recipes at splendidtable.org.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2078"
+    },
+    {
+      "start": 2088.01,
+      "end": 2093.61,
+      "text": "And we're back. I want to switch over to the business of the times, which you don't run, but you still have to operate in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2088"
+    },
+    {
+      "start": 2093.61,
+      "end": 2094.89,
+      "text": "I do. You spend the money.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2093"
+    },
+    {
+      "start": 2095.37,
+      "end": 2098.97,
+      "text": "Um, there's this flip.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2095"
+    },
+    {
+      "start": 2100.08,
+      "end": 2102.8,
+      "text": "But flip idea, but I think people take it seriously.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2100"
+    },
+    {
+      "start": 2102.96,
+      "end": 2104.24,
+      "text": "It's just a cliche, you know it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2102"
+    },
+    {
+      "start": 2104.56,
+      "end": 2108.16,
+      "text": "Uh, the New York Times is a games company that has also a newspaper attached to it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2104"
+    },
+    {
+      "start": 2108.72,
+      "end": 2112.32,
+      "text": "Um, and I know you don't believe that because you're not running the games.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2108"
+    },
+    {
+      "start": 2112.32,
+      "end": 2113.28,
+      "text": "Well, because it's not true.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2112"
+    },
+    {
+      "start": 2113.28,
+      "end": 2123.84,
+      "text": "So explain, explain what is wrong about that because there is, right, there, there are effective infographics that show time spent on games much higher than on the news report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2113"
+    },
+    {
+      "start": 2124.24,
+      "end": 2135.54,
+      "text": "Um, and if you look at your subscription data up through last year, it looked like the non-news part of the Times was growing in terms of subscriptions faster than the core news part of the of the Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2124"
+    },
+    {
+      "start": 2136.66,
+      "end": 2152.74,
+      "text": "Uh, almost any way that you look at it and cut it, the, the core news business of the New York Times is far and away the most important part of the New York Times company, as well as the sort of defining center of the mission of the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2136"
+    },
+    {
+      "start": 2152.9,
+      "end": 2182.46,
+      "text": "Uh, our colleagues in games, I mean, games, uh, we are super lucky to have, uh, you know Our affiliation with a games team that first of all grew out of the New York Times newsroom, uh, grew out of the newspaper when Crossword was invented by the New York Times as a news organization has always wanted to provide a variety of experiences, uh, to people, including things that will be fun, things that will be brain teasers, things that will keep you engaged in other ways.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2152"
+    },
+    {
+      "start": 2182.62,
+      "end": 2185.34,
+      "text": "Recipes also grew out of the New York Times newspaper.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2182"
+    },
+    {
+      "start": 2185.74,
+      "end": 2191.42,
+      "text": "So these are organic, they actually are organic growth, uh, out of the news organization.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2185"
+    },
+    {
+      "start": 2192.32,
+      "end": 2200.72,
+      "text": "Today, the company has made a, a big investment in continuing to develop those games, and they are a point of entry for a lot of people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2192"
+    },
+    {
+      "start": 2200.72,
+      "end": 2206.0,
+      "text": "The biggest games that are out there, uh, the most popular games, are still free.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2200"
+    },
+    {
+      "start": 2206.16,
+      "end": 2210.4,
+      "text": "Wordle. Wordle is is still free for the internet to play.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2206"
+    },
+    {
+      "start": 2210.4,
+      "end": 2215.68,
+      "text": "So it is a, you know, it is a kind of a top of the funnel draw for many millions of people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2210"
+    },
+    {
+      "start": 2215.68,
+      "end": 2221.04,
+      "text": "We're happy to have people come play Wordle for free in the hope that some of them will eventually subscribe to The Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2215"
+    },
+    {
+      "start": 2221.12,
+      "end": 2223.76,
+      "text": "And also, we understand that people who subscribe to The Times also want to play Wordle.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2221"
+    },
+    {
+      "start": 2224.64,
+      "end": 2233.68,
+      "text": "Exactly, and, and there are some people who play Wordle who ultimately become subscribers to games or get, you know, kind of habituated on other games.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2224"
+    },
+    {
+      "start": 2233.76,
+      "end": 2238.24,
+      "text": "Uh, some also, you know, will get more exposed to the journalism that we're doing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2233"
+    },
+    {
+      "start": 2238.64,
+      "end": 2255.6,
+      "text": "But in terms of actually what's driving subscriptions, what is driving the revenue from subscriptions and the loyalty from subscribers, the news product is still very much the sun under which, which these other satellite products revolve around, uh, as opposed to being.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2238"
+    },
+    {
+      "start": 2255.92,
+      "end": 2256.96,
+      "text": "We're a games company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2255"
+    },
+    {
+      "start": 2257.04,
+      "end": 2261.28,
+      "text": "And I, I think, Peter, if you think about it, you don't really think about us as a games company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2257"
+    },
+    {
+      "start": 2261.28,
+      "end": 2264.72,
+      "text": "You're not having me on your podcast to talk about games.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2261"
+    },
+    {
+      "start": 2264.88,
+      "end": 2268.56,
+      "text": "I have a great colleague who does go out and talk about games, Jonathan Knight.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2264"
+    },
+    {
+      "start": 2268.56,
+      "end": 2269.28,
+      "text": "He's head of games.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2268"
+    },
+    {
+      "start": 2269.68,
+      "end": 2275.36,
+      "text": "And there are a lot of enthusiasts of games, particularly these kind of brain teaser kind of games, and they do great work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2269"
+    },
+    {
+      "start": 2275.84,
+      "end": 2278.4,
+      "text": "But I don't think it's the definition of the New York Times company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2275"
+    },
+    {
+      "start": 2278.4,
+      "end": 2282.88,
+      "text": "I don't think it's how most people think about or spend their time with the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2278"
+    },
+    {
+      "start": 2282.88,
+      "end": 2293.72,
+      "text": "They think very much of us as a news organization because commercially, Editorially, in terms of mission, in terms of identity, news is very much, uh, the center of the company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2282"
+    },
+    {
+      "start": 2293.8,
+      "end": 2300.68,
+      "text": "Games, recipes, audio, this idea of sort of adding things to the bundle to make it more attractive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2293"
+    },
+    {
+      "start": 2301.16,
+      "end": 2313.48,
+      "text": "Um, is there anything you wouldn't add to the bundle that you know flat out, look, people have come to us with this, you added the athletic, um, where you'd say that that might make sense financially and it does not fit with what we want to do with the Times?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2301"
+    },
+    {
+      "start": 2314.28,
+      "end": 2318.6,
+      "text": "And do you have the power to, to nix a proposed expansion or, or new category?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2314"
+    },
+    {
+      "start": 2318.68,
+      "end": 2337.32,
+      "text": "I mean, ultimately adding, you know, Uh, especially acquiring some kind of other product that, uh, would be, uh, potentially part of, of the bundle and a complementary part of the bundle would be a, you know, a decision for the leadership of the company and I'm part of the leadership of the company.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2318"
+    },
+    {
+      "start": 2337.8,
+      "end": 2340.92,
+      "text": "Uh, so I'd probably have some voice in that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2337"
+    },
+    {
+      "start": 2341.0,
+      "end": 2342.6,
+      "text": "Ultimately, it would be A.G.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2341"
+    },
+    {
+      "start": 2342.68,
+      "end": 2357.42,
+      "text": "Solzberger and Meredith Copia-Levian who make the decisions on finance, but the editor has a seat at the table and, and I, and I do believe that The overall identity of the New York Times, uh, matters.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2342"
+    },
+    {
+      "start": 2357.42,
+      "end": 2367.42,
+      "text": "So, you know, if there's a, if there's a satellite product, we want it to be something that represents the brand value, the journalistic value.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2357"
+    },
+    {
+      "start": 2367.42,
+      "end": 2371.5,
+      "text": "All of the things that we've invested in, by the way, do have journalistic value.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2367"
+    },
+    {
+      "start": 2371.66,
+      "end": 2374.22,
+      "text": "Games have journalists who are editors.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2371"
+    },
+    {
+      "start": 2374.7,
+      "end": 2380.62,
+      "text": "Wirecutter is a news organization that covers products and makes recommendations.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2374"
+    },
+    {
+      "start": 2380.62,
+      "end": 2391.48,
+      "text": "Cooking, uh, has. has expert food journalists who are testing and refining recipes and creators who are sharing their ideas.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2380"
+    },
+    {
+      "start": 2391.64,
+      "end": 2397.88,
+      "text": "Uh, The Athletic of course is a large sports journalism newsroom that's carefully edited and presented.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2391"
+    },
+    {
+      "start": 2397.88,
+      "end": 2399.64,
+      "text": "All of these things are journalistic products.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2397"
+    },
+    {
+      "start": 2400.03,
+      "end": 2405.47,
+      "text": "So if something came along that didn't feel journalistic at all, but potentially money making, a dating site.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2400"
+    },
+    {
+      "start": 2405.79,
+      "end": 2408.19,
+      "text": "Yeah, I don't think, I don't think I would be interested.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2405"
+    },
+    {
+      "start": 2408.19,
+      "end": 2410.67,
+      "text": "I don't think AG or Meredith would be interested in that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2408"
+    },
+    {
+      "start": 2410.75,
+      "end": 2415.23,
+      "text": "We want things that are complementary, that really feel like they belong together in a bundle.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2410"
+    },
+    {
+      "start": 2415.79,
+      "end": 2420.91,
+      "text": "Um, there's a ton of video on the Times homepage right now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2415"
+    },
+    {
+      "start": 2421.31,
+      "end": 2424.43,
+      "text": "If we go to the homepage right now, there's Tyler Prager talking about the NATO summit.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2421"
+    },
+    {
+      "start": 2424.43,
+      "end": 2427.23,
+      "text": "Yeah. Um, that is something new.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2424"
+    },
+    {
+      "start": 2427.55,
+      "end": 2428.91,
+      "text": "Lots of folks have remarked on it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2427"
+    },
+    {
+      "start": 2429.15,
+      "end": 2430.43,
+      "text": "I think I talked to AG about it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2429"
+    },
+    {
+      "start": 2430.83,
+      "end": 2434.35,
+      "text": "But I'm curious, what, what, what do you think the value of having video?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2430"
+    },
+    {
+      "start": 2434.83,
+      "end": 2436.03,
+      "text": "on the site is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2434"
+    },
+    {
+      "start": 2436.11,
+      "end": 2438.19,
+      "text": "Is it for the existing readers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2436"
+    },
+    {
+      "start": 2438.19,
+      "end": 2439.95,
+      "text": "Is it to bring in new readers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2438"
+    },
+    {
+      "start": 2440.19,
+      "end": 2441.15,
+      "text": "I'm using the word reader.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2440"
+    },
+    {
+      "start": 2441.47,
+      "end": 2443.07,
+      "text": "Yeah. Um, it's the wrong word.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2441"
+    },
+    {
+      "start": 2443.23,
+      "end": 2444.35,
+      "text": "Um, what is the point of it?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2443"
+    },
+    {
+      "start": 2445.39,
+      "end": 2467.23,
+      "text": "So that that actually is the, the biggest and most important transformation that's underway now in the newsroom is the, uh, what we believe is our own proprietary, uh, formula for integrating great video journalism with the rest of our journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2445"
+    },
+    {
+      "start": 2467.55,
+      "end": 2481.05,
+      "text": "Uh, and that I believe has the, uh, has the potential to allow us to bring really good quality original reporting to a much larger audience than we currently have.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2467"
+    },
+    {
+      "start": 2481.29,
+      "end": 2481.93,
+      "text": "What, what does that mean?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2481"
+    },
+    {
+      "start": 2481.93,
+      "end": 2488.81,
+      "text": "Does it mean more people will come to the Times because there's video on it, or that video will be distributed on TikTok and Reels and both?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2481"
+    },
+    {
+      "start": 2489.13,
+      "end": 2519.25,
+      "text": "Uh, it's, it's both a way to bring push journalism out to, uh, you know, a, a wide demographic of, uh, curious people out there on the internet who are Preferring now to get news and information in short form, short video form, uh, with a direct conversational, uh, you know, kind of approach from an expert journalist or",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2489"
+    },
+    {
+      "start": 2519.25,
+      "end": 2529.73,
+      "text": "to be taken directly to the scene of a news event and exposed directly to what that individual is seeing and reporting at the time.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2519"
+    },
+    {
+      "start": 2529.89,
+      "end": 2546.89,
+      "text": "Uh, it's traveling very well on, you know, TikTok and Instagram and YouTube Shorts, but it's also performing very well on our own site and, and increasingly is very seamlessly integrated into the journal, into the storytelling that we have.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2529"
+    },
+    {
+      "start": 2546.97,
+      "end": 2554.49,
+      "text": "Is a is a video is someone who's watching video on the New York Times different than someone who's reading the New York Times?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2546"
+    },
+    {
+      "start": 2554.49,
+      "end": 2557.05,
+      "text": "Are you guys able to sort of understand the audience for that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2554"
+    },
+    {
+      "start": 2557.21,
+      "end": 2558.57,
+      "text": "On our own site, no.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2557"
+    },
+    {
+      "start": 2558.57,
+      "end": 2566.91,
+      "text": "We're getting, you know, uh, really good reaction from subscribers who are Are reading and watching.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2558"
+    },
+    {
+      "start": 2567.15,
+      "end": 2597.55,
+      "text": "Uh, off platform, I do think we are reaching an audience, uh, that is not at least now habituated to, to reading long form, to reading long form journalism, but is very open to having a journalist who has spent, you know, days, weeks, sometimes months reporting on a certain subject, give them a two or three minute summary of that work, and in two or three minutes actually you can convey quite",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2567"
+    },
+    {
+      "start": 2597.55,
+      "end": 2599.31,
+      "text": "a bit of really valuable information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2597"
+    },
+    {
+      "start": 2600.03,
+      "end": 2608.11,
+      "text": "Those are doing enormously well, uh, in people's feeds and are introducing people to our journalists, the work that they're doing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2600"
+    },
+    {
+      "start": 2608.75,
+      "end": 2609.87,
+      "text": "It's long arc work.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2608"
+    },
+    {
+      "start": 2609.87,
+      "end": 2614.51,
+      "text": "It doesn't lead. It's not part of the link economy the way Google search was.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2609"
+    },
+    {
+      "start": 2614.51,
+      "end": 2620.67,
+      "text": "So, are people? You don't believe people are watching a New York Times video on TikTok and then moving over to the Times to read more?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2614"
+    },
+    {
+      "start": 2621.23,
+      "end": 2627.15,
+      "text": "There's no way of tracking it the way we could track, uh, you know, links that are exposed on Google.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2621"
+    },
+    {
+      "start": 2627.15,
+      "end": 2629.23,
+      "text": "And there wasn't much of that when you could track the links, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2627"
+    },
+    {
+      "start": 2629.23,
+      "end": 2631.87,
+      "text": "When Facebook and Twitter were well, Google, yes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2629"
+    },
+    {
+      "start": 2631.99,
+      "end": 2639.43,
+      "text": "Social media and Google Search were enormous sources of off-platform traffic for us and still are, uh, especially Google Search.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2631"
+    },
+    {
+      "start": 2639.43,
+      "end": 2641.91,
+      "text": "It's declining, but it's still a very large source.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2639"
+    },
+    {
+      "start": 2642.07,
+      "end": 2651.03,
+      "text": "Uh, we know that people who discover journalism through Google will come and interact with that journalism directly, and some of those become habituated readers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2642"
+    },
+    {
+      "start": 2651.43,
+      "end": 2656.87,
+      "text": "There's less of a direct pathway for these, uh, videos, but we're not worried about that in the moment.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2651"
+    },
+    {
+      "start": 2656.87,
+      "end": 2668.85,
+      "text": "What we're worried about in the moment is making sure that we compete with really good quality journalism On these platforms, which are otherwise being inundated, as you've reported well, with slop.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2656"
+    },
+    {
+      "start": 2668.93,
+      "end": 2670.93,
+      "text": "So you want to, you want to be there.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2668"
+    },
+    {
+      "start": 2672.05,
+      "end": 2674.45,
+      "text": "Branding is maybe the wrong word, but maybe it's not the wrong word.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2672"
+    },
+    {
+      "start": 2674.53,
+      "end": 2678.05,
+      "text": "Um, to say, we're the New York Times, we're delivering good information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2674"
+    },
+    {
+      "start": 2678.93,
+      "end": 2682.61,
+      "text": "You may not show up on our site for a long time, but we want you to know we're here.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2678"
+    },
+    {
+      "start": 2683.49,
+      "end": 2685.25,
+      "text": "I would, I, I agree with that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2683"
+    },
+    {
+      "start": 2685.33,
+      "end": 2687.81,
+      "text": "I think the. And you're not monetizing that for the most part.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2685"
+    },
+    {
+      "start": 2688.21,
+      "end": 2693.17,
+      "text": "There's no immediate way to monetize that, and we're not worried about monetizing it now, uh.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2688"
+    },
+    {
+      "start": 2693.65,
+      "end": 2699.57,
+      "text": "I, I believe strongly that as people get more exposed to high quality reporting and",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2693"
+    },
+    {
+      "start": 2699.75,
+      "end": 2703.67,
+      "text": "Information on their feeds in the form that they want.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2699"
+    },
+    {
+      "start": 2704.39,
+      "end": 2707.67,
+      "text": "Uh, they will ultimately want to turn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2704"
+    },
+    {
+      "start": 2707.75,
+      "end": 2709.03,
+      "text": "They'll want more of that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2707"
+    },
+    {
+      "start": 2709.27,
+      "end": 2712.71,
+      "text": "It will raise their expectations for what good reporting is.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2709"
+    },
+    {
+      "start": 2712.71,
+      "end": 2718.23,
+      "text": "It will differentiate us from sort of influencers who are not doing original reporting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2712"
+    },
+    {
+      "start": 2718.71,
+      "end": 2723.19,
+      "text": "And it will help seed the environment for quality news and information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2718"
+    },
+    {
+      "start": 2723.19,
+      "end": 2730.23,
+      "text": "Sometimes that people will need to go and seek out, but we will also go and present it to them in the place that they want it to be.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2723"
+    },
+    {
+      "start": 2730.53,
+      "end": 2731.89,
+      "text": "Journalists have all kinds of different skills.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2730"
+    },
+    {
+      "start": 2731.89,
+      "end": 2733.81,
+      "text": "Some are better reporters than they are writers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2731"
+    },
+    {
+      "start": 2734.29,
+      "end": 2735.73,
+      "text": "Um, some people are good on camera.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2734"
+    },
+    {
+      "start": 2735.73,
+      "end": 2745.73,
+      "text": "What happens at, at the times as you're making this video push with reporters who are great and maybe just not good on camera or not comfortable on camera or don't want to be on camera?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2735"
+    },
+    {
+      "start": 2745.73,
+      "end": 2747.81,
+      "text": "How do how should they be thinking about their careers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2745"
+    },
+    {
+      "start": 2749.17,
+      "end": 2756.45,
+      "text": "There will be plenty of reporters who ultimately reporters and editors who, who, who don't have a, a video presence.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2749"
+    },
+    {
+      "start": 2756.45,
+      "end": 2758.85,
+      "text": "We're not insisting that everybody does.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2756"
+    },
+    {
+      "start": 2758.85,
+      "end": 2762.21,
+      "text": "At the at the moment we have A little bit the opposite problem.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2758"
+    },
+    {
+      "start": 2762.21,
+      "end": 2775.09,
+      "text": "This is a huge investment for us, uh, but the demand, uh, to have video to accompany the good journalism that we're doing, uh, is, is, is, is sort of exceeding the supply of it that we can do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2762"
+    },
+    {
+      "start": 2775.09,
+      "end": 2790.45,
+      "text": "We're building. You got people knocking on your door and saying, \"I want to be on camera.\" Yeah, I mean, we're adding, you know, we're adding scores of, uh, you know, of video journalists, uh, both in centralized teams and integrating them into the operation on, on all the news desks that we're.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2775"
+    },
+    {
+      "start": 2791.23,
+      "end": 2802.27,
+      "text": "Uh, that we have in order to have more ability to do video first journalism in these moments and to make sure that our best journalism has video components.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2791"
+    },
+    {
+      "start": 2802.27,
+      "end": 2804.75,
+      "text": "Sometimes it will be video journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2802"
+    },
+    {
+      "start": 2804.75,
+      "end": 2809.47,
+      "text": "Sometimes there will be text and video or other forms in video.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2804"
+    },
+    {
+      "start": 2809.87,
+      "end": 2817.71,
+      "text": "But the capacity to do that, I mean, you know, an individual journalist and a couple of editors can produce a piece of text journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2809"
+    },
+    {
+      "start": 2818.19,
+      "end": 2825.47,
+      "text": "You have to multiply that times two or three to get a good reporter on camera video that's two minutes long, that's integrating graphics.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2818"
+    },
+    {
+      "start": 2825.79,
+      "end": 2828.91,
+      "text": "That's integrating clips. That number's probably going to come down.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2825"
+    },
+    {
+      "start": 2829.55,
+      "end": 2834.83,
+      "text": "I hope it will come down as we get more efficient, but they are more intensive to produce.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2829"
+    },
+    {
+      "start": 2834.83,
+      "end": 2842.03,
+      "text": "So this is a huge investment and transformation for our newsroom as we try to do more of this at scale.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2834"
+    },
+    {
+      "start": 2842.27,
+      "end": 2845.87,
+      "text": "You've already started to see some of the scale because it's available every day.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2842"
+    },
+    {
+      "start": 2845.87,
+      "end": 2850.43,
+      "text": "We actually have a, a watch feed in the New York Times app now.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2845"
+    },
+    {
+      "start": 2850.43,
+      "end": 2858.03,
+      "text": "So for people who just want a TikTok style scroll through, those people exist who I want to watch TikTok style videos on the New York Times.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2850"
+    },
+    {
+      "start": 2858.03,
+      "end": 2859.87,
+      "text": "Quite a few. Uh, there are.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2858"
+    },
+    {
+      "start": 2860.13,
+      "end": 2869.81,
+      "text": "There are times of the day when people are busy, maybe they're on an elevator or they're on a train and they just kind of want to watch, they don't have time to read, and we're, we're seeing pretty good take up for that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2860"
+    },
+    {
+      "start": 2870.05,
+      "end": 2876.53,
+      "text": "And you know, uh, that is a scaling process, and over the next couple of years you're going to see that scale pretty massively.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2870"
+    },
+    {
+      "start": 2876.85,
+      "end": 2880.45,
+      "text": "We'll be right back with the New York Times Joe Kahn, but first a word from a sponsor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2876"
+    },
+    {
+      "start": 2888.93,
+      "end": 2893.17,
+      "text": "And we're back. You've talked about wanting the New York Times brand to be more accessible, that's why you're on TikTok.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2888"
+    },
+    {
+      "start": 2893.25,
+      "end": 2900.61,
+      "text": "TikTok, et cetera. There's people who are familiar with the New York Times and the division of labor and how opinion is different than news report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2893"
+    },
+    {
+      "start": 2900.61,
+      "end": 2903.57,
+      "text": "And there's, I think, everybody else who just thinks it's all one thing.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2900"
+    },
+    {
+      "start": 2904.05,
+      "end": 2912.05,
+      "text": "Um, there was a Nick Kristof piece about, uh, accusations of rape in, in, in Gaza by the Israeli military and settlers.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2904"
+    },
+    {
+      "start": 2912.45,
+      "end": 2913.65,
+      "text": "A lot of controversy about that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2912"
+    },
+    {
+      "start": 2913.73,
+      "end": 2916.05,
+      "text": "That was ran in the opinion section.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2913"
+    },
+    {
+      "start": 2916.45,
+      "end": 2921.81,
+      "text": "Would that story have run the same format with all the same facts in the news, in the news report?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2916"
+    },
+    {
+      "start": 2922.77,
+      "end": 2925.17,
+      "text": "I, I mean, it's a little bit of a hypothetical, Nick.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2922"
+    },
+    {
+      "start": 2925.43,
+      "end": 2928.63,
+      "text": "As you, as you know, is an opinion columnist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2925"
+    },
+    {
+      "start": 2928.79,
+      "end": 2943.51,
+      "text": "Uh, he's also a very accomplished New York Times foreign correspondent, uh, who, um, you know, made his name in various overseas assignments in, in China, around the world, reporting out of Africa, Japan.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2928"
+    },
+    {
+      "start": 2943.75,
+      "end": 2946.23,
+      "text": "Um, he's a very accomplished journalist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2943"
+    },
+    {
+      "start": 2946.39,
+      "end": 2953.83,
+      "text": "Uh, in his opinion column, he also does a lot of original reporting on the road.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2946"
+    },
+    {
+      "start": 2954.47,
+      "end": 2963.43,
+      "text": "Uh, so Nick has his own Uh, brand and area of expertise, uh, and that piece was edited by our opinion section.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2954"
+    },
+    {
+      "start": 2963.43,
+      "end": 2965.03,
+      "text": "It wasn't edited by the newsroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2963"
+    },
+    {
+      "start": 2965.27,
+      "end": 2971.75,
+      "text": "Um, so it, it, it, it's distinct, but it's not, you know, it's not a categorical difference.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2965"
+    },
+    {
+      "start": 2971.83,
+      "end": 2975.83,
+      "text": "You know, would, it's impossible to say whether we would have done the identical piece.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2971"
+    },
+    {
+      "start": 2975.83,
+      "end": 2989.51,
+      "text": "We probably wouldn't have because it's not, you know, Nick is a, has a particular focus on kind of human rights and war, and it is kind of part of his, uh, Area of focus as a columnist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2975"
+    },
+    {
+      "start": 2989.83,
+      "end": 2991.75,
+      "text": "So to say, would we have done that exact piece?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2989"
+    },
+    {
+      "start": 2991.75,
+      "end": 2993.27,
+      "text": "No, we wouldn't have done that exact piece.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2991"
+    },
+    {
+      "start": 2993.27,
+      "end": 2994.39,
+      "text": "But we've, we've reported.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2993"
+    },
+    {
+      "start": 2994.39,
+      "end": 2998.55,
+      "text": "We have reported very similarly on abuses in the Israeli prison system.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2994"
+    },
+    {
+      "start": 2999.03,
+      "end": 2999.67,
+      "text": "We have also.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2999"
+    },
+    {
+      "start": 2999.74,
+      "end": 3007.9,
+      "text": "Reported on sexual abuses by Hamas against Israeli prisoners or against Israelis, uh, during the October seventh attack.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=2999"
+    },
+    {
+      "start": 3008.38,
+      "end": 3015.58,
+      "text": "So we've reported on sexual abuse on both sides of that, and every time we do it, it excites a lot of controversy.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3008"
+    },
+    {
+      "start": 3016.14,
+      "end": 3017.9,
+      "text": "Nick's piece did as well.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3016"
+    },
+    {
+      "start": 3018.06,
+      "end": 3025.98,
+      "text": "This one happened to be done by the opinion section by him as a columnist, but I, you know, I have confidence in my opinion colleagues that they, that they edit with rigor.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3018"
+    },
+    {
+      "start": 3026.3,
+      "end": 3028.14,
+      "text": "Mentioned John Swan and Maggie Haberman.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3026"
+    },
+    {
+      "start": 3028.14,
+      "end": 3029.18,
+      "text": "They've got this book out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3028"
+    },
+    {
+      "start": 3029.34,
+      "end": 3032.12,
+      "text": "It is. astonishingly fast turnaround for a book.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3029"
+    },
+    {
+      "start": 3032.12,
+      "end": 3035.32,
+      "text": "It's written more or less real time about the Trump administration.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3032"
+    },
+    {
+      "start": 3035.8,
+      "end": 3044.68,
+      "text": "Whenever star reporters like this come out with a book, especially when it's about Trump and other high profile stuff, you guys get a critique saying, Well, why is all this information in a book and not in the New York Times?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3035"
+    },
+    {
+      "start": 3045.32,
+      "end": 3049.56,
+      "text": "It seems to me that you made a concerted effort to handle that this time around.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3045"
+    },
+    {
+      "start": 3049.64,
+      "end": 3053.48,
+      "text": "Um, there were excerpts coming out way earlier than the book was published.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3049"
+    },
+    {
+      "start": 3054.04,
+      "end": 3055.48,
+      "text": "Um, was that intentional?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3054"
+    },
+    {
+      "start": 3055.48,
+      "end": 3063.24,
+      "text": "Did you because you knew you were going to get that criticism or because this book was a particularly different beast, um?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3055"
+    },
+    {
+      "start": 3064.6,
+      "end": 3070.2,
+      "text": "Jonathan and Maggie, both of them, are so all in on on reporting.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3064"
+    },
+    {
+      "start": 3070.28,
+      "end": 3078.36,
+      "text": "You know, they had a book leave, uh, and, and reporters every once in a while ask for and earn a book leave, and they did have a book leave.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3070"
+    },
+    {
+      "start": 3079.0,
+      "end": 3083.0,
+      "text": "You might not have known that by reading the New York Times over the year.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3079"
+    },
+    {
+      "start": 3083.08,
+      "end": 3087.88,
+      "text": "I noticed that Maggie was absent for quite some time, but she was still big presence in the report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3083"
+    },
+    {
+      "start": 3087.96,
+      "end": 3090.76,
+      "text": "She was in close touch with us about what she was finding.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3087"
+    },
+    {
+      "start": 3090.76,
+      "end": 3091.96,
+      "text": "She's a great colleague.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3090"
+    },
+    {
+      "start": 3091.96,
+      "end": 3094.04,
+      "text": "She was always feeding stuff to people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3091"
+    },
+    {
+      "start": 3094.52,
+      "end": 3097.64,
+      "text": "Uh, and, uh, you're right, their book came out.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3094"
+    },
+    {
+      "start": 3098.1,
+      "end": 3117.86,
+      "text": "Kind of at warp speed for the book publishing industry, they also had, you know, uh, some degree of sort of almost breaking news in their book, including an excerpt that we had on the, you know, the, the, the run up to the Iran conflict inside the Situation Room, inside the Situation Room, which, which we published an excerpt of.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3098"
+    },
+    {
+      "start": 3117.86,
+      "end": 3119.62,
+      "text": "We did a couple of other excerpts.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3117"
+    },
+    {
+      "start": 3119.62,
+      "end": 3122.5,
+      "text": "We had another excerpt actually just this morning.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3119"
+    },
+    {
+      "start": 3122.5,
+      "end": 3130.74,
+      "text": "We had an, uh, you know, information extracted from the reporting that they did for their book about the Trump administration and the Smithsonian.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3122"
+    },
+    {
+      "start": 3130.92,
+      "end": 3139.64,
+      "text": "And, and, and the way that, uh, kind of conflict unfolded with the curators of the Smithsonian and pressure from Trump and J.D.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3130"
+    },
+    {
+      "start": 3139.64,
+      "end": 3145.0,
+      "text": "Vance's role. So they were they're, they're, they're a magical team, honestly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3139"
+    },
+    {
+      "start": 3145.0,
+      "end": 3146.68,
+      "text": "They're very integrated to our report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3145"
+    },
+    {
+      "start": 3146.68,
+      "end": 3152.6,
+      "text": "They're terrific colleagues. I'm Are they telling you, Hey, we have this stuff, it's going to be in the book.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3146"
+    },
+    {
+      "start": 3153.4,
+      "end": 3159.08,
+      "text": "We're not ready to publish it now, but you know, just be aware this is coming in two months or three months.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3153"
+    },
+    {
+      "start": 3159.08,
+      "end": 3162.04,
+      "text": "And are they collaborating with you as they're writing the book?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3159"
+    },
+    {
+      "start": 3162.28,
+      "end": 3166.36,
+      "text": "Yes. Uh, you know, the, the they're reporting actively for the book.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3162"
+    },
+    {
+      "start": 3166.52,
+      "end": 3169.8,
+      "text": "Uh, they're in touch with us throughout that process.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3166"
+    },
+    {
+      "start": 3169.8,
+      "end": 3172.36,
+      "text": "And do you ever say, \"Well, no, run that now\"?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3169"
+    },
+    {
+      "start": 3174.04,
+      "end": 3189.0,
+      "text": "You know, when you're dealing with, with good reporters like Maggie and Jonathan, really have a high degree of confidence in their own judgment about when they really have something versus something that they may be hearing and reporting out but isn't fully baked.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3174"
+    },
+    {
+      "start": 3189.64,
+      "end": 3192.44,
+      "text": "You know, they're talking to many different people.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3189"
+    },
+    {
+      "start": 3192.92,
+      "end": 3210.68,
+      "text": "Getting full confirmation of things is hard, uh, and they're trying to do that in real time as they close chapters, uh, uh, for their book, where they really think they have something that feels like it's timely and it's perishable, as that Situation Room account was.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3192"
+    },
+    {
+      "start": 3211.32,
+      "end": 3214.92,
+      "text": "They moved heaven and earth to give us that excerpt.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3211"
+    },
+    {
+      "start": 3215.0,
+      "end": 3219.08,
+      "text": "They came to you and said, \"We should this should run in the paper.\" Yeah, yeah, the report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3215"
+    },
+    {
+      "start": 3219.32,
+      "end": 3223.16,
+      "text": "Yeah, so they we were in close touch about that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3219"
+    },
+    {
+      "start": 3223.24,
+      "end": 3234.96,
+      "text": "They were, you know Uh, they did great work to try to get that book out quickly, but they also kept thinking about us and our report and make sure that their competitive information was in the report as quickly as it could be.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3223"
+    },
+    {
+      "start": 3235.28,
+      "end": 3247.04,
+      "text": "So, in that, it was a great example, actually, of how, you know, I'm a little bit reluctant, honestly, as editor to grant too many book leaves because we lose key people in key moments like that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3235"
+    },
+    {
+      "start": 3247.12,
+      "end": 3252.08,
+      "text": "And if I had my druthers, we wouldn't have so many people who wanted to go and do books.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3247"
+    },
+    {
+      "start": 3252.08,
+      "end": 3263.72,
+      "text": "But if I had to point to an example of where, Two great reporters had a commitment to do a book together, but also a continued commitment to make sure our report was competitive.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3252"
+    },
+    {
+      "start": 3263.72,
+      "end": 3265.0,
+      "text": "This was it. That's the model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3263"
+    },
+    {
+      "start": 3265.08,
+      "end": 3265.8,
+      "text": "This is the model.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3265"
+    },
+    {
+      "start": 3266.68,
+      "end": 3268.92,
+      "text": "Uh, can't let you leave without asking about AI.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3266"
+    },
+    {
+      "start": 3269.08,
+      "end": 3275.08,
+      "text": "You guys have a mostly no AI in the newsroom policy, but then you can kind of use it for some stuff.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3269"
+    },
+    {
+      "start": 3275.56,
+      "end": 3278.44,
+      "text": "I wouldn't say we have a mostly no AI in the newsroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3275"
+    },
+    {
+      "start": 3278.6,
+      "end": 3291.0,
+      "text": "We, we have we've drawn some red lines, uh, but we actively want people To be gaining experience with the ways in which AI tools can enhance what they do.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3278"
+    },
+    {
+      "start": 3291.88,
+      "end": 3299.64,
+      "text": "The red lines include, uh, essentially, we believe that journalism needs at every stage.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3291"
+    },
+    {
+      "start": 3299.69,
+      "end": 3304.81,
+      "text": "Age of the process to have human editorial oversight.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3299"
+    },
+    {
+      "start": 3304.81,
+      "end": 3312.57,
+      "text": "So we're not going to entrust any individual part of the process to AI without human supervision.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3304"
+    },
+    {
+      "start": 3313.45,
+      "end": 3321.61,
+      "text": "But and, and we also believe that when you're doing any original journalism, the first draft should be human made.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3313"
+    },
+    {
+      "start": 3321.61,
+      "end": 3330.01,
+      "text": "So I can't assemble my notes and turn to ChatGPT and say, \"Help me structure this into a piece.\" uh, Particularly not Chat.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3321"
+    },
+    {
+      "start": 3330.17,
+      "end": 3335.85,
+      "text": "GPT for various reasons, but, uh, but not, not the company you're suing, but let's say another, another LLM.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3330"
+    },
+    {
+      "start": 3335.85,
+      "end": 3340.65,
+      "text": "But any tool that potentially is searching the entire internet, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3335"
+    },
+    {
+      "start": 3340.73,
+      "end": 3345.77,
+      "text": "Because the, the original journalism that we're doing wants to be tr truly original.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3340"
+    },
+    {
+      "start": 3345.77,
+      "end": 3351.29,
+      "text": "What AI does is gather information from other published sources essentially and spit it back to you.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3345"
+    },
+    {
+      "start": 3351.93,
+      "end": 3363.37,
+      "text": "So if you're, if you're doing in the first order a piece of journalism that potentially includes information from other sources but not properly attributed, that's going to get you in trouble.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3351"
+    },
+    {
+      "start": 3363.85,
+      "end": 3372.97,
+      "text": "So. Using AI to help refine something that you have originally drafted from your own work is something that we're experimenting with.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3363"
+    },
+    {
+      "start": 3372.97,
+      "end": 3374.65,
+      "text": "So here's a draft that I've written.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3372"
+    },
+    {
+      "start": 3374.89,
+      "end": 3376.73,
+      "text": "Right. What do you think of it, Claude?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3374"
+    },
+    {
+      "start": 3377.21,
+      "end": 3389.45,
+      "text": "Yeah. I mean, you know, I wouldn't mind if journalists occasionally do that and say, Hey, you know, could I convey this information a little bit more quickly, you know, and taking less time, uh, a little shorter form?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3377"
+    },
+    {
+      "start": 3389.85,
+      "end": 3391.37,
+      "text": "What would be some suggestions for that?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3389"
+    },
+    {
+      "start": 3392.25,
+      "end": 3396.65,
+      "text": "Whatever those suggestions are, you have to process them yourself as a human journalist.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3392"
+    },
+    {
+      "start": 3396.87,
+      "end": 3400.07,
+      "text": "But, but actually using that for feedback should be fine.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3396"
+    },
+    {
+      "start": 3400.15,
+      "end": 3405.27,
+      "text": "You know, it have I, have I present have I kind of presented this in the most compelling way?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3400"
+    },
+    {
+      "start": 3405.27,
+      "end": 3407.19,
+      "text": "Where would a reader get bogged down in this?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3405"
+    },
+    {
+      "start": 3407.19,
+      "end": 3409.99,
+      "text": "Where would, where would I lose their focus and interest?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3407"
+    },
+    {
+      "start": 3409.99,
+      "end": 3414.31,
+      "text": "Your primary concern is originality and where did this come from and do we know it's true?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3409"
+    },
+    {
+      "start": 3414.95,
+      "end": 3420.47,
+      "text": "A original work is the most important thing and that original work is done by human beings.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3414"
+    },
+    {
+      "start": 3420.47,
+      "end": 3431.49,
+      "text": "And B that it any, any input or refinement or research that you get from AI to enhance that work Needs to be human verified.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3420"
+    },
+    {
+      "start": 3431.65,
+      "end": 3433.33,
+      "text": "Have you changed your standards or relaxed them?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3431"
+    },
+    {
+      "start": 3433.33,
+      "end": 3437.25,
+      "text": "I mean, ChatGPT is going to be what three years old this, this fall.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3433"
+    },
+    {
+      "start": 3437.57,
+      "end": 3439.65,
+      "text": "Um, still a very new technology.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3437"
+    },
+    {
+      "start": 3439.65,
+      "end": 3440.85,
+      "text": "We don't have an agreement.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3439"
+    },
+    {
+      "start": 3441.09,
+      "end": 3443.17,
+      "text": "Uh, we have a lawsuit against ChatGPT.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3441"
+    },
+    {
+      "start": 3443.17,
+      "end": 3444.53,
+      "text": "Yeah, but you're using it generically.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3443"
+    },
+    {
+      "start": 3444.53,
+      "end": 3459.57,
+      "text": "But yes, OpenAI. Uh, so we, we, we encourage the, uh, within our guidelines the use of tools where we have an agreement to protect our copyrighted information and our proprietary information.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3444"
+    },
+    {
+      "start": 3459.57,
+      "end": 3460.61,
+      "text": "And if you were to settle that.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3459"
+    },
+    {
+      "start": 3460.87,
+      "end": 3468.31,
+      "text": "That lawsuit or prevail in the lawsuit against OpenAI, however, it's going to get resolved one way or the other, that then opens up the use of those tools in the newsroom?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3460"
+    },
+    {
+      "start": 3468.47,
+      "end": 3488.23,
+      "text": "Potentially, yeah. Uh, there are a wide variety of tools that that can be used in the newsroom now, uh, and you know, in particular, we have widespread use of, you know, Google's Gemini, um, but also Notebook LM and a variety of other tools, and, and I hope over time there will be more of those that are sort of inside the authorized suite.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3468"
+    },
+    {
+      "start": 3488.39,
+      "end": 3490.23,
+      "text": "Are prediction markets interesting to you?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3488"
+    },
+    {
+      "start": 3490.23,
+      "end": 3497.41,
+      "text": "A lot of a lot of other news organizations are are Doing deals with Kelshi and Polymarket and presenting data from them to readers?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3490"
+    },
+    {
+      "start": 3499.17,
+      "end": 3502.29,
+      "text": "I think we'll be pretty cautious about that, honestly.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3499"
+    },
+    {
+      "start": 3502.37,
+      "end": 3516.69,
+      "text": "I, I think that the, you know, it's, it's a great story what's happening with prediction markets and, and understanding how they work and, and, and, uh, their integration with big events, uh, and how they're potentially affecting those events.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3502"
+    },
+    {
+      "start": 3516.77,
+      "end": 3530.23,
+      "text": "I don't think that we want, uh, you know, a direct link between our journalism and prediction markets or providing journalism that would provide fuel for the prediction markets at this point.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3516"
+    },
+    {
+      "start": 3530.47,
+      "end": 3533.83,
+      "text": "Um, we do, you know, sort of happening anyway, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3530"
+    },
+    {
+      "start": 3533.83,
+      "end": 3537.27,
+      "text": "I mean, someone's, someone's reading the New York Times and that may inform their bet on Calci.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3533"
+    },
+    {
+      "start": 3537.27,
+      "end": 3539.75,
+      "text": "Just not a one-to-one collaboration between them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3537"
+    },
+    {
+      "start": 3539.83,
+      "end": 3552.39,
+      "text": "I mean, people are welcome to read our report just as they always have been and go to the, you know, go to the racing track and make a bet based on something that they learned and they can do that with Calci or Polymarket.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3539"
+    },
+    {
+      "start": 3552.87,
+      "end": 3557.19,
+      "text": "I don't think we're going to provide that link as part of our journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3552"
+    },
+    {
+      "start": 3557.19,
+      "end": 3559.43,
+      "text": "It's not the motivation for us to do the journalism.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3557"
+    },
+    {
+      "start": 3559.43,
+      "end": 3561.67,
+      "text": "It's a it's, it's somebody's own personal use.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3559"
+    },
+    {
+      "start": 3562.27,
+      "end": 3577.23,
+      "text": "Um, we, we do look at the prediction markets and incorporate some of the data from them just as we would from like third party polls, you know, because they can be interesting contextualized, they can be interesting snapshots of sentiment about certain issues.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3562"
+    },
+    {
+      "start": 3577.23,
+      "end": 3579.31,
+      "text": "So we're not ignoring them.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3577"
+    },
+    {
+      "start": 3579.31,
+      "end": 3583.87,
+      "text": "It it's just not directly integrated into our, into our coverage or into our report.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3579"
+    },
+    {
+      "start": 3584.27,
+      "end": 3590.83,
+      "text": "I want to come back to, to sort of where you've, where you've been at this job for the last four years and, and you'll have it for another four years, right?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3584"
+    },
+    {
+      "start": 3590.83,
+      "end": 3593.95,
+      "text": "You're 61. We have a mandatory retirement age, yeah.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3590"
+    },
+    {
+      "start": 3594.77,
+      "end": 3596.13,
+      "text": "Uh, from the top of the masthead.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3594"
+    },
+    {
+      "start": 3596.21,
+      "end": 3599.41,
+      "text": "What's, what's on the, what's on the top of your to-do list for the next four years?",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3596"
+    },
+    {
+      "start": 3600.21,
+      "end": 3627.65,
+      "text": "The, uh, you know, that, uh, transformation of the New York Times newsroom into what I expect will be, uh, you know, the leading multimedia news organization where we're providing journalism, uh, in multiple forms, but also now including video first forms that serve a much larger readership that wants to get their news and information in that form is a massive transformation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3600"
+    },
+    {
+      "start": 3627.73,
+      "end": 3629.41,
+      "text": "It's as big a transformation.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3627"
+    },
+    {
+      "start": 3630.03,
+      "end": 3638.59,
+      "text": "as the print to digital transformation that, you know, I and many others were involved in for the last, you know, 15 or 20 years.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3630"
+    },
+    {
+      "start": 3638.59,
+      "end": 3647.71,
+      "text": "This is as big a structural adjustment for us and a priority in terms of our journalistic storytelling as that print to digital.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3638"
+    },
+    {
+      "start": 3647.87,
+      "end": 3649.79,
+      "text": "I'm surprised to hear you put that much emphasis on it.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3647"
+    },
+    {
+      "start": 3649.79,
+      "end": 3655.71,
+      "text": "I would think from my perspective, all right, you've got a dedicated team that makes videos and some of your reporters will be on camera.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3649"
+    },
+    {
+      "start": 3656.43,
+      "end": 3663.31,
+      "text": "Um, but you seem to think it's much more ambitious and Yeah, because I think it's gonna, it's gonna touch, it's gonna touch every part of the newsroom.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3656"
+    },
+    {
+      "start": 3664.03,
+      "end": 3670.59,
+      "text": "And the way that we do, you know, a large subset of our stories, I think that we need to be prepared.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3664"
+    },
+    {
+      "start": 3671.47,
+      "end": 3685.87,
+      "text": "We will always provide good journalism in text form, but the idea that we can just continue to refine the text form as, as, as people's, you know, viewing habits shift, I think is kind of head in the sand.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3671"
+    },
+    {
+      "start": 3685.87,
+      "end": 3714.33,
+      "text": "I think we we're in a race against time to make sure that good quality journalism competes with AI generated slop and influencer Uh, generated non-original journalism out there on the internet, and it's imperative for us to be able to translate the good work that we're doing into the forms that people who are open-minded about that, you know, want to consume their journalism in.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3685"
+    },
+    {
+      "start": 3714.89,
+      "end": 3717.85,
+      "text": "That's, that's sort of an urgent transformation to me.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3714"
+    },
+    {
+      "start": 3717.85,
+      "end": 3723.21,
+      "text": "And if in the next four years, it's going to take a lot longer four years to kind of realize it at scale.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3717"
+    },
+    {
+      "start": 3723.21,
+      "end": 3735.83,
+      "text": "But if in the next four years we can make, you know, a really important down payment On integrating that into the core of the New York Times, I'll consider that to be a pretty significant transformation of the place.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3723"
+    },
+    {
+      "start": 3736.15,
+      "end": 3739.03,
+      "text": "Okay, I'll be watching and reading and listening.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3736"
+    },
+    {
+      "start": 3739.27,
+      "end": 3739.83,
+      "text": "See how it goes.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3739"
+    },
+    {
+      "start": 3739.83,
+      "end": 3740.79,
+      "text": "Thank you, Peter. Thank you, Joe.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3739"
+    },
+    {
+      "start": 3741.91,
+      "end": 3742.95,
+      "text": "Thanks again to Joe Kahn.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3741"
+    },
+    {
+      "start": 3743.35,
+      "end": 3745.91,
+      "text": "Thanks again to Charlotte Silver, who produces and edits this show.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3743"
+    },
+    {
+      "start": 3745.99,
+      "end": 3749.03,
+      "text": "Thanks to our advertisers who bring this show to you for free.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3745"
+    },
+    {
+      "start": 3749.67,
+      "end": 3750.63,
+      "text": "Thanks to you guys for listening.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3749"
+    },
+    {
+      "start": 3750.87,
+      "end": 3751.27,
+      "text": "See you soon.",
+      "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6197052274.mp3#t=3750"
+    }
+  ]
+}

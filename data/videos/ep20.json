@@ -1,0 +1,1829 @@
+{
+  "id": "ep20",
+  "podcast": "OxyCast — Oxylabs",
+  "title": "Data Parsing: The Basic, the Easy, and the Difficult | Episode 3",
+  "page": "https://podcasters.spotify.com/pod/show/oxylabs/episodes/Data-Parsing-The-Basic--the-Easy--and-the-Difficult--Episode-3-e1gf7vj",
+  "audio_url": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3",
+  "published": "Wed, 30 Mar 2022 06:43:38 GMT",
+  "duration": 1912.0,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 15.92,
+      "text": "Uh, I wanted to, uh, to parse this, uh, catalog, a company's catalog, yeah, and everything went good until, uh, one important piece of information, the phone number, uh, was not a text based, but it was an image.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=0"
+    },
+    {
+      "start": 16.32,
+      "end": 19.76,
+      "text": "So the, the they tried to protect the data that way, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=16"
+    },
+    {
+      "start": 20.4,
+      "end": 22.64,
+      "text": "Um, yeah, and that was kind of challenge.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=20"
+    },
+    {
+      "start": 22.72,
+      "end": 24.72,
+      "text": "Um, how did you what, what to do?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=22"
+    },
+    {
+      "start": 24.88,
+      "end": 26.16,
+      "text": "Yeah, how did you solve that?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=24"
+    },
+    {
+      "start": 26.64,
+      "end": 30.24,
+      "text": "I came up with a solution just to use some OCR, uh, technology like.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=26"
+    },
+    {
+      "start": 30.38,
+      "end": 32.7,
+      "text": "That's right. OCR is what exactly?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=30"
+    },
+    {
+      "start": 32.7,
+      "end": 35.18,
+      "text": "It's optical character recognition.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=32"
+    },
+    {
+      "start": 35.18,
+      "end": 38.22,
+      "text": "Yeah, basically, you can recognize characters from image.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=35"
+    },
+    {
+      "start": 38.62,
+      "end": 51.1,
+      "text": "Okay. Hello, and welcome to the Oxycast, the podcast show where we talk about everything web scraping related.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=38"
+    },
+    {
+      "start": 51.58,
+      "end": 60.54,
+      "text": "Today's episode is about parsing, and I don't think that there are a lot of people better suited to talk about this topic than my colleague that's sitting here on the other side of this table.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=51"
+    },
+    {
+      "start": 60.98,
+      "end": 62.18,
+      "text": "Why don't you introduce yourself?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=60"
+    },
+    {
+      "start": 62.58,
+      "end": 64.42,
+      "text": "Uh, hi everyone, my name is Pavlis.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=62"
+    },
+    {
+      "start": 64.5,
+      "end": 70.58,
+      "text": "Uh, I'm a software engineer here at Tox Labs and I've been doing web scraping for well quite some, some time now.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=64"
+    },
+    {
+      "start": 71.54,
+      "end": 81.06,
+      "text": "And that particular sentence that you've been doing web scraping for quite some time now, that is exactly why I think that you're the best person for this particular topic.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=71"
+    },
+    {
+      "start": 81.38,
+      "end": 92.26,
+      "text": "Because I remember talking to you previously and you told me about your like how your career started in general and that you've been doing like web scraping and parsing for pretty much forever.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=81"
+    },
+    {
+      "start": 92.42,
+      "end": 93.54,
+      "text": "Can you tell us a little bit?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=92"
+    },
+    {
+      "start": 93.68,
+      "end": 123.84,
+      "text": "about that? Forever it's quite a strong word but, uh, yeah actually in general my path to, to software engineering wasn't this traditional one, uh, i remember first book i got was, uh, when i was 13 years old it was, uh, Turbo Pascal this old programming language yeah I've heard about that one yeah, um, and then the passion for software engineering kind of, uh, appeared, uh, but i always thought that, uh, maybe it's not for me because, uh, you have to be i",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=93"
+    },
+    {
+      "start": 123.84,
+      "end": 129.92,
+      "text": "had this imagination that you have to be very good at math Uh, you have to be this geeky person or whatever.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=123"
+    },
+    {
+      "start": 130.16,
+      "end": 135.6,
+      "text": "No. Uh, so I kind of laid aside that, that, um, that dream.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=130"
+    },
+    {
+      "start": 136.16,
+      "end": 144.4,
+      "text": "Uh, and then into like business because I liked sales, I liked marketing, so I started studying business and then eventually opened my own business.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=136"
+    },
+    {
+      "start": 144.4,
+      "end": 159.52,
+      "text": "And it was going quite well, uh, for some time, but later on I just, uh, well had to close it and found myself with this, uh, pretty scary situation where you don't know what's, what's next, you know, what you're gonna do, who you are, and so on.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=144"
+    },
+    {
+      "start": 160.0,
+      "end": 166.0,
+      "text": "Uh, so My friend offered me to go to Norway to work in this fish factory.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=160"
+    },
+    {
+      "start": 166.64,
+      "end": 175.04,
+      "text": "And I thought, okay, maybe it's like a good time for me, yeah, just to figure out, uh, what to do next, just have some time, earn some money.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=166"
+    },
+    {
+      "start": 175.36,
+      "end": 183.2,
+      "text": "So I took that opportunity and, uh, yeah, so I started working in this, uh, Norway town in a fish factory.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=175"
+    },
+    {
+      "start": 184.0,
+      "end": 187.84,
+      "text": "And to be fair, it was a very, you know, harsh environment.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=184"
+    },
+    {
+      "start": 188.24,
+      "end": 190.8,
+      "text": "I was working in this warehouse, it's freezing cold.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=188"
+    },
+    {
+      "start": 191.36,
+      "end": 196.0,
+      "text": "Physically, it was hard, uh, but most mostly mentally, it was hard because.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=191"
+    },
+    {
+      "start": 196.8,
+      "end": 202.48,
+      "text": "No, I just, I just got probably a bit different vision, uh, what I want to do, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=196"
+    },
+    {
+      "start": 202.88,
+      "end": 210.16,
+      "text": "So, uh, that gave me a lot of motivation to, to just pursue my old, uh, passion, you know, for software engineering.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=202"
+    },
+    {
+      "start": 210.16,
+      "end": 217.2,
+      "text": "So I worked, uh, shifts, uh, in the day and in the evening I was studying, uh, Python programming language.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=210"
+    },
+    {
+      "start": 217.36,
+      "end": 222.24,
+      "text": "Okay. Um, yeah, and it was for almost nine months, I think.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=217"
+    },
+    {
+      "start": 222.32,
+      "end": 235.46,
+      "text": "Uh, uh, and, uh, so, you know, when you're learning, uh, software engineering, uh At some point you think I don't know anything, then you learn something and then I can build anything now.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=222"
+    },
+    {
+      "start": 236.02,
+      "end": 245.54,
+      "text": "That feeling. So I was at that feeling, uh, where I think I can do anything, uh, and so I went on and looked for some freelance jobs.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=236"
+    },
+    {
+      "start": 246.98,
+      "end": 256.34,
+      "text": "Uh, and I got some, uh, just realizing that okay, I actually I don't have the skill to, to, to deliver those, uh, so I had to study even more.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=246"
+    },
+    {
+      "start": 256.9,
+      "end": 258.82,
+      "text": "Uh, but yeah, so.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=256"
+    },
+    {
+      "start": 259.4,
+      "end": 265.4,
+      "text": "Those freelance jobs that I got, uh, was actually web scraping, so that's how I got into web scraping field.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=259"
+    },
+    {
+      "start": 266.12,
+      "end": 272.04,
+      "text": "Yeah. Um, and okay, you had to do a few of these like web scraping jobs.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=266"
+    },
+    {
+      "start": 272.44,
+      "end": 274.92,
+      "text": "So, what do you think about them?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=272"
+    },
+    {
+      "start": 274.92,
+      "end": 276.12,
+      "text": "Were they like easy?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=274"
+    },
+    {
+      "start": 276.12,
+      "end": 281.56,
+      "text": "Were they hard? Or, I mean, there's, uh, different cases.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=276"
+    },
+    {
+      "start": 281.64,
+      "end": 283.64,
+      "text": "Uh, those some, some was easy.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=281"
+    },
+    {
+      "start": 283.64,
+      "end": 292.52,
+      "text": "You know, we have great frameworks, uh, in Python, uh, programming language for building, uh, scrapers, but some, some, some jobs are, uh, yeah.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=283"
+    },
+    {
+      "start": 292.76,
+      "end": 294.12,
+      "text": "It's some jobs are hard.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=292"
+    },
+    {
+      "start": 294.76,
+      "end": 299.96,
+      "text": "Okay, so when you say that like some jobs are easy, can you give me a an easy?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=294"
+    },
+    {
+      "start": 300.03,
+      "end": 306.99,
+      "text": "Example maybe of, of like since we're talking about parsing, I want you to focus on the parsing part of, of the job.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=300"
+    },
+    {
+      "start": 307.47,
+      "end": 313.63,
+      "text": "Can you give me like some examples of something that was like super easy to do when it comes to parsing?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=307"
+    },
+    {
+      "start": 313.63,
+      "end": 322.51,
+      "text": "I mean, in general, talking like it's easy to let's say have some microservice, yeah, which, uh, takes an input, uh, an HTML and spits out a JSON.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=313"
+    },
+    {
+      "start": 322.99,
+      "end": 328.59,
+      "text": "So it it's kind of easy to, to build such a microservice.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=322"
+    },
+    {
+      "start": 328.59,
+      "end": 335.15,
+      "text": "You we just need like And library to build an element tree, you know, from our source, uh, HTML.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=328"
+    },
+    {
+      "start": 335.55,
+      "end": 337.79,
+      "text": "Why would you need an element tree in the first place?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=335"
+    },
+    {
+      "start": 338.51,
+      "end": 344.67,
+      "text": "Well, uh, you see, like HTML is a hierarchical structure, yeah, which can be represented as a tree.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=338"
+    },
+    {
+      "start": 345.71,
+      "end": 353.71,
+      "text": "And, uh, to be able to, but as a tree in, in sense that a trunk would be like a top HTML element.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=345"
+    },
+    {
+      "start": 354.27,
+      "end": 360.83,
+      "text": "Uh, then we have two branches, like head and body branch, and that body branch will will branch out into more branches.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=354"
+    },
+    {
+      "start": 361.07,
+      "end": 363.31,
+      "text": "So that's representable as an element.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=361"
+    },
+    {
+      "start": 363.75,
+      "end": 371.43,
+      "text": "Tree and when we have this kind of object, we can, uh, access it, uh, access the, the, the branches and the elements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=363"
+    },
+    {
+      "start": 371.59,
+      "end": 380.95,
+      "text": "Yeah, but I'm just wondering, why can't you use like any sort of, um, string searching algorithm to just find the parts that you're interested in?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=371"
+    },
+    {
+      "start": 381.03,
+      "end": 384.63,
+      "text": "Why would you actually need something like an element tree in the first place?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=381"
+    },
+    {
+      "start": 385.03,
+      "end": 393.27,
+      "text": "Because it's, it's, um, well, you might use like regex, for example, yeah, to access some, some part of it, uh, but.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=385"
+    },
+    {
+      "start": 393.69,
+      "end": 402.49,
+      "text": "Really not efficient because like with regex, regex is more like for working with, uh, text and when you want to find some string in that text.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=393"
+    },
+    {
+      "start": 402.97,
+      "end": 405.53,
+      "text": "But, uh, when we have a website, it's very dynamic.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=402"
+    },
+    {
+      "start": 405.53,
+      "end": 406.89,
+      "text": "It's like life organism.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=405"
+    },
+    {
+      "start": 406.89,
+      "end": 409.45,
+      "text": "It changes constantly. Layout is changing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=406"
+    },
+    {
+      "start": 409.85,
+      "end": 415.69,
+      "text": "Uh, so it would be super hard to write, uh, you know, sustainable regex that would work all the time.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=409"
+    },
+    {
+      "start": 416.09,
+      "end": 422.97,
+      "text": "So that's when we have the elementary and we can use like selectors to access, uh, different objects.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=416"
+    },
+    {
+      "start": 422.97,
+      "end": 439.35,
+      "text": "What's a selector? Well, you can think about it as a As a like query language, which we can use, uh, write a pattern and, and use that query language to, uh, query and get some element in that element tree.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=422"
+    },
+    {
+      "start": 439.51,
+      "end": 453.11,
+      "text": "Mm-hmm, um, okay, so you have a selector, you use that sort that selector thing to select a particular element from the element tree, which is actually the HTML that you got earlier.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=439"
+    },
+    {
+      "start": 453.11,
+      "end": 453.91,
+      "text": "Yeah, in this case, yeah.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=453"
+    },
+    {
+      "start": 454.23,
+      "end": 458.79,
+      "text": "Right. Um, okay, tell me more about these selectors, like.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=454"
+    },
+    {
+      "start": 459.01,
+      "end": 464.13,
+      "text": "Um, is there just one type of selector or are there multiple types of selectors or?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=459"
+    },
+    {
+      "start": 464.69,
+      "end": 466.85,
+      "text": "There's not a lot of types of selectors.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=464"
+    },
+    {
+      "start": 466.85,
+      "end": 471.73,
+      "text": "We have two main selectors which would be like CSS selector and XPath selector.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=466"
+    },
+    {
+      "start": 472.53,
+      "end": 485.09,
+      "text": "And, uh, well, in Oxlabs we use XPath all the time and it's, there's no like clear advantage, uh, uh, it's more of type of preference which one you choose.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=472"
+    },
+    {
+      "start": 485.65,
+      "end": 497.53,
+      "text": "I would probably mention on XPath it has like function contains which allows you to select An element based on, uh, text it has, which sometimes can be useful.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=485"
+    },
+    {
+      "start": 497.93,
+      "end": 504.09,
+      "text": "Uh, the other part is that with XPath you can traverse, um, up through the element tree.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=497"
+    },
+    {
+      "start": 504.33,
+      "end": 506.81,
+      "text": "That means that you can, uh, select a parent of a child.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=504"
+    },
+    {
+      "start": 507.37,
+      "end": 509.85,
+      "text": "Uh, you cannot do that with a CSS selector.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=507"
+    },
+    {
+      "start": 510.49,
+      "end": 517.37,
+      "text": "And last but probably not least would be, um, the community in web scraping.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=510"
+    },
+    {
+      "start": 517.93,
+      "end": 522.33,
+      "text": "Like in web scraping, XPath is, is a bit, uh, more popular, so you would get.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=517"
+    },
+    {
+      "start": 522.73,
+      "end": 525.61,
+      "text": "More examples, more help, uh, when you use XPath.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=522"
+    },
+    {
+      "start": 525.61,
+      "end": 527.45,
+      "text": "More links and Stack Overflow and all that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=525"
+    },
+    {
+      "start": 527.45,
+      "end": 530.17,
+      "text": "Exactly. Yeah, exactly. All right.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=527"
+    },
+    {
+      "start": 530.33,
+      "end": 535.29,
+      "text": "So you have a selector, which can be XPath or CSS selectors.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=530"
+    },
+    {
+      "start": 535.37,
+      "end": 538.09,
+      "text": "Um, and is regex.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=535"
+    },
+    {
+      "start": 538.25,
+      "end": 544.49,
+      "text": "Oh, so regex is not like one of those elementary selectors because it doesn't work with elementaries, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=538"
+    },
+    {
+      "start": 544.57,
+      "end": 547.29,
+      "text": "Exactly. You cannot say that regex is is a selector.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=544"
+    },
+    {
+      "start": 547.85,
+      "end": 553.05,
+      "text": "Okay. Um, well, I guess we could show a little.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=547"
+    },
+    {
+      "start": 553.61,
+      "end": 560.09,
+      "text": "Example of, uh, how an XPath or how a CSS selector looks on screen, which will do that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=553"
+    },
+    {
+      "start": 560.09,
+      "end": 563.29,
+      "text": "If you're watching us on YouTube right now, you should see a little image right here.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=560"
+    },
+    {
+      "start": 563.93,
+      "end": 570.57,
+      "text": "Um, I'm also interested in like when should you use like each of those?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=563"
+    },
+    {
+      "start": 570.73,
+      "end": 572.81,
+      "text": "You mentioned it's a matter of preference.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=570"
+    },
+    {
+      "start": 572.81,
+      "end": 574.09,
+      "text": "Is that all there is to it?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=572"
+    },
+    {
+      "start": 574.33,
+      "end": 577.69,
+      "text": "Or, uh, basically, yeah.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=574"
+    },
+    {
+      "start": 577.77,
+      "end": 586.57,
+      "text": "It's, it's actually I, I mean, uh, if you are someone who's listening using CSS selector, the, the there's no, uh, strong reason to switch to XPath.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=577"
+    },
+    {
+      "start": 586.81,
+      "end": 594.89,
+      "text": "No, but if you have an, uh, option to, to choose now, which one I would personally I would recommend Expat because of the reasons I mentioned before.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=586"
+    },
+    {
+      "start": 596.25,
+      "end": 599.85,
+      "text": "So, I guess it's easy when all you have is.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=596"
+    },
+    {
+      "start": 599.99,
+      "end": 607.91,
+      "text": "Like a minimal case where you need to, um, find like some specific elements in, in like some HTML code.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=599"
+    },
+    {
+      "start": 608.55,
+      "end": 618.63,
+      "text": "Um, personally, I've had like these situations where, um, you know, as you mentioned before, websites are usually a, a sort of an organism, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=608"
+    },
+    {
+      "start": 618.95,
+      "end": 621.75,
+      "text": "They constantly change because well, they are.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=618"
+    },
+    {
+      "start": 622.87,
+      "end": 624.79,
+      "text": "It's usually generated content, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=622"
+    },
+    {
+      "start": 624.87,
+      "end": 631.03,
+      "text": "And it depends like the content of the website depends on the sort of like descriptions a product has.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=624"
+    },
+    {
+      "start": 631.03,
+      "end": 633.35,
+      "text": "If we're talking about some e-commerce websites.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=631"
+    },
+    {
+      "start": 633.87,
+      "end": 641.87,
+      "text": "Um, and if we're talking about SEO websites, then, you know, the amount of results that we could get, you know, could be different.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=633"
+    },
+    {
+      "start": 642.59,
+      "end": 647.79,
+      "text": "How do you write a selector that withstands all of those changes?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=642"
+    },
+    {
+      "start": 647.87,
+      "end": 652.43,
+      "text": "That's, that's a very good question, actually, because, um, there is a difference.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=647"
+    },
+    {
+      "start": 652.43,
+      "end": 653.79,
+      "text": "You know, you to write.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=652"
+    },
+    {
+      "start": 655.55,
+      "end": 659.07,
+      "text": "I can give you a, a good bad selector example.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=655"
+    },
+    {
+      "start": 659.07,
+      "end": 665.55,
+      "text": "So if you go to the browser, uh, you open the developer tools, and you select some element in the, uh, in the DOM tree.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=659"
+    },
+    {
+      "start": 665.97,
+      "end": 672.29,
+      "text": "You would, uh, and right click, uh, on it, uh, you would get an option to copy, uh, XPath.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=665"
+    },
+    {
+      "start": 672.85,
+      "end": 676.61,
+      "text": "That would be a, a really bad example of, of this, uh, of.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=672"
+    },
+    {
+      "start": 676.69,
+      "end": 677.33,
+      "text": "Why is it bad?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=676"
+    },
+    {
+      "start": 677.81,
+      "end": 682.61,
+      "text": "Because it won't sustain, uh, I mean, it won't survive any turbulence of the website.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=677"
+    },
+    {
+      "start": 683.17,
+      "end": 685.49,
+      "text": "Something could change, uh, and, and that's it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=683"
+    },
+    {
+      "start": 685.65,
+      "end": 689.65,
+      "text": "So any single change will make that particular XPath string invalid.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=685"
+    },
+    {
+      "start": 689.73,
+      "end": 719.41,
+      "text": "Yeah, you could think about it like, uh, in the city, if you want to find some building and for your taxi driver, you describe the road, so you would say, you would, wouldn't give Uh, uh, the coordinates, uh, or address you would say, you know, okay now go straight, uh, three blocks and at the third road you turn right and so on and, uh, so that's same with bad, uh, expat, you know, you, you, uh, if you have, uh, straight direct, uh, directions, uh, to the element you're particularly interested.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=689"
+    },
+    {
+      "start": 719.89,
+      "end": 735.85,
+      "text": "Uh, if some road is closed the taxi driver is gonna be lost yeah because some change in the, in the, in the, um, in the road is But I've also had like these particular scenarios where you can't really give your taxi driver an address.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=719"
+    },
+    {
+      "start": 736.09,
+      "end": 738.73,
+      "text": "Um, sometimes there's just nothing to hook on.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=736"
+    },
+    {
+      "start": 739.05,
+      "end": 750.25,
+      "text": "You know, it's great that when your website has like a specific ID on that HTML element, you can just say, Hey, find me an element in the DOM tree that has this particular ID, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=739"
+    },
+    {
+      "start": 750.65,
+      "end": 753.05,
+      "text": "So those kind of situations are easy to deal with.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=750"
+    },
+    {
+      "start": 753.53,
+      "end": 760.33,
+      "text": "But what about, um, when the data is like in a super generic element, like a UL?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=753"
+    },
+    {
+      "start": 760.55,
+      "end": 765.03,
+      "text": "Right, which is, uh, a, a numbered list element, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=760"
+    },
+    {
+      "start": 765.11,
+      "end": 766.71,
+      "text": "I'm pretty sure that's what it's called.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=765"
+    },
+    {
+      "start": 766.95,
+      "end": 768.47,
+      "text": "Sorry if I'm mistaken.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=766"
+    },
+    {
+      "start": 768.95,
+      "end": 786.07,
+      "text": "Um, so, how do you write an XPath that would withstand the turbulence of, you know, a changing website, but, um, the XPath could still find the particular element that you're, you know, thinking about?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=768"
+    },
+    {
+      "start": 786.71,
+      "end": 793.11,
+      "text": "Well, the example you gave us actually would be a pretty bad HTML, and it's not that all.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=786"
+    },
+    {
+      "start": 793.19,
+      "end": 800.87,
+      "text": "Often that you would find like a list of elements, uh, without any class or attribute on which you could, you know, hook your, your selector.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=793"
+    },
+    {
+      "start": 801.35,
+      "end": 814.47,
+      "text": "So, um, yeah, you just have to, have to find a way to look for those classes and attributes or some particular text that you could, uh, that you could use to select an element.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=801"
+    },
+    {
+      "start": 814.71,
+      "end": 823.19,
+      "text": "So am I understanding you correctly that if there's like no particular class that you can hook onto in order to find that particular?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=814"
+    },
+    {
+      "start": 823.57,
+      "end": 827.73,
+      "text": "Particular element that you're interested in, so you're basically lost.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=823"
+    },
+    {
+      "start": 827.81,
+      "end": 834.53,
+      "text": "You can't really. Uh, if you're not lost, you could probably say that okay, I need a third element in this, uh, list.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=827"
+    },
+    {
+      "start": 834.77,
+      "end": 837.57,
+      "text": "Yeah, that's, that's very, uh, well dangerous.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=834"
+    },
+    {
+      "start": 837.65,
+      "end": 841.97,
+      "text": "No, because if another element, uh, will appear in that list, that's it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=837"
+    },
+    {
+      "start": 842.69,
+      "end": 851.97,
+      "text": "Um, okay, so all of this is like still like the easy case for, for when we from when we are talking about parsing in general.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=842"
+    },
+    {
+      "start": 852.21,
+      "end": 853.89,
+      "text": "What about the hard cases?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=852"
+    },
+    {
+      "start": 853.89,
+      "end": 856.21,
+      "text": "Can you think of like something that was.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=853"
+    },
+    {
+      "start": 856.95,
+      "end": 867.83,
+      "text": "Um, you know, still parsing related, but, um, situations where parsing a specific piece of data from an HTML website was kind of hard.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=856"
+    },
+    {
+      "start": 868.55,
+      "end": 871.19,
+      "text": "I mean, there was, uh, some cases.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=868"
+    },
+    {
+      "start": 871.19,
+      "end": 888.87,
+      "text": "One thing that comes to my mind is like, uh, I wanted to, uh, to parse this, uh, catalog, uh, company's catalog, yeah, and everything went good until, uh, one important piece of information, the phone number, uh Was not a text based, but it was an image.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=871"
+    },
+    {
+      "start": 889.03,
+      "end": 892.71,
+      "text": "So the, the they tried to protect the data that way, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=889"
+    },
+    {
+      "start": 893.35,
+      "end": 895.59,
+      "text": "Um, yeah, and that was kind of challenge.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=893"
+    },
+    {
+      "start": 895.75,
+      "end": 897.67,
+      "text": "Um, how did you what, what to do?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=895"
+    },
+    {
+      "start": 897.83,
+      "end": 899.19,
+      "text": "Yeah, how did you solve that?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=897"
+    },
+    {
+      "start": 899.94,
+      "end": 903.94,
+      "text": "up with a solution just to use some OCR, uh, technology like Tesseract.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=899"
+    },
+    {
+      "start": 903.94,
+      "end": 905.62,
+      "text": "OCR is what exactly?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=903"
+    },
+    {
+      "start": 905.62,
+      "end": 908.1,
+      "text": "It's optical character recognition.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=905"
+    },
+    {
+      "start": 908.1,
+      "end": 911.14,
+      "text": "Yeah, basically, you can recognize characters from image.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=908"
+    },
+    {
+      "start": 911.54,
+      "end": 914.1,
+      "text": "Okay. Yeah. So, so you have to.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=911"
+    },
+    {
+      "start": 914.1,
+      "end": 914.98,
+      "text": "It took some time, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=914"
+    },
+    {
+      "start": 914.98,
+      "end": 923.06,
+      "text": "You had to download every single one of those images and run it through like some piece of software that would recognize the phone numbers from those particular images.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=914"
+    },
+    {
+      "start": 923.22,
+      "end": 924.9,
+      "text": "Yeah, exactly. So it took some time.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=923"
+    },
+    {
+      "start": 924.9,
+      "end": 929.14,
+      "text": "I had to like tweak the settings, uh, because I didn't have like previous experience before.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=924"
+    },
+    {
+      "start": 929.22,
+      "end": 930.42,
+      "text": "I'm pretty sure that I.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=929"
+    },
+    {
+      "start": 930.74,
+      "end": 938.42,
+      "text": "Came up, I stumbled upon Tesseract in the past, um, and you know, my particular scenario was a bit different.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=930"
+    },
+    {
+      "start": 938.66,
+      "end": 943.14,
+      "text": "Um, my ex girlfriend used to work as a, as a translations coordinator.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=938"
+    },
+    {
+      "start": 943.78,
+      "end": 949.86,
+      "text": "She would often get, um, requests from her clients to translate like some documents, basically.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=943"
+    },
+    {
+      "start": 950.42,
+      "end": 956.34,
+      "text": "Rather than translating the documents herself, she would have to, you know, find a translator that would do those particular documents.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=950"
+    },
+    {
+      "start": 956.34,
+      "end": 957.3,
+      "text": "But that's besides the point.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=956"
+    },
+    {
+      "start": 957.62,
+      "end": 964.58,
+      "text": "The point is that once in a while she would get like these documents that were actually images.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=957"
+    },
+    {
+      "start": 965.24,
+      "end": 968.36,
+      "text": "And so, you know, translators don't like to work with images.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=965"
+    },
+    {
+      "start": 968.36,
+      "end": 980.44,
+      "text": "They, you know, have their specific pieces of software that helps them to, um, basically, um, map out specific words into, into translated phrases that they've done in the past.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=968"
+    },
+    {
+      "start": 981.0,
+      "end": 990.44,
+      "text": "And, you know, I used TestRag, I believe, as well, and it just didn't work for that particular use case because the accuracy of it was horrible, really.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=981"
+    },
+    {
+      "start": 990.52,
+      "end": 996.2,
+      "text": "I mean, it was better than nothing, but, But this was scanned document or it was like an I'm pretty sure that it was a scanned document.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=990"
+    },
+    {
+      "start": 996.74,
+      "end": 1000.74,
+      "text": "That might be a problem, you know, uh, because the quality is a bit different.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=996"
+    },
+    {
+      "start": 1000.82,
+      "end": 1012.9,
+      "text": "But, uh, uh, in my case, it was quite easy because it wasn't like, um, it was just a, a string, uh, of digits, uh, converted to the image.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1000"
+    },
+    {
+      "start": 1013.06,
+      "end": 1015.3,
+      "text": "So it was pretty, pretty good quality, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1013"
+    },
+    {
+      "start": 1015.3,
+      "end": 1021.54,
+      "text": "So all it took me is just to find the right settings, you know, to get that, uh, string.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1015"
+    },
+    {
+      "start": 1021.94,
+      "end": 1029.78,
+      "text": "Okay. So if I'm understanding you correctly, all you had to do is just play around with the Tesseract settings and, and.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1021"
+    },
+    {
+      "start": 1029.94,
+      "end": 1030.9,
+      "text": "That was basically it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1029"
+    },
+    {
+      "start": 1031.7,
+      "end": 1032.98,
+      "text": "What was your accuracy?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1031"
+    },
+    {
+      "start": 1033.14,
+      "end": 1035.14,
+      "text": "Do you remember? It was very high.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1033"
+    },
+    {
+      "start": 1035.14,
+      "end": 1036.74,
+      "text": "I think close to 100%.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1035"
+    },
+    {
+      "start": 1037.54,
+      "end": 1042.66,
+      "text": "Okay. So, you know, one or two images, uh, the fact that you didn't...",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1037"
+    },
+    {
+      "start": 1043.54,
+      "end": 1044.98,
+      "text": "is translating the right word?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1043"
+    },
+    {
+      "start": 1045.14,
+      "end": 1045.94,
+      "text": "Let's assume it is.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1045"
+    },
+    {
+      "start": 1045.94,
+      "end": 1047.78,
+      "text": "Converting, maybe. Parsing. Parsing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1045"
+    },
+    {
+      "start": 1047.94,
+      "end": 1049.22,
+      "text": "Parsing. Yeah, that's right.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1047"
+    },
+    {
+      "start": 1050.02,
+      "end": 1056.1,
+      "text": "So, uh, one or two, um, incorrectly parsed images weren't a big deal for your particular case.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1050"
+    },
+    {
+      "start": 1056.1,
+      "end": 1059.7,
+      "text": "Yeah. I mean, parsing is, yeah, it's, it's a...",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1056"
+    },
+    {
+      "start": 1060.1,
+      "end": 1062.74,
+      "text": "Big topic. There is different cases.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1060"
+    },
+    {
+      "start": 1063.3,
+      "end": 1064.9,
+      "text": "Um, like now I remember it.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1063"
+    },
+    {
+      "start": 1064.9,
+      "end": 1077.54,
+      "text": "One, one more case that we have like with this with one of the search engines, we have this case where the HTML source is not well, how do I say it?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1064"
+    },
+    {
+      "start": 1077.62,
+      "end": 1088.9,
+      "text": "Like not, not complete or the data is there in the source, but it's, uh, hidden in JavaScript, uh, objects and code, which is in, in the same HTML.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1077"
+    },
+    {
+      "start": 1089.3,
+      "end": 1102.52,
+      "text": "So. Yeah, it's kind of, uh, edge case, but, uh, but, uh, was, uh, well from what I know, like these particular cases, at the very least in OxyLabs, they are usually solved by just having a headless browser.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1089"
+    },
+    {
+      "start": 1102.76,
+      "end": 1116.28,
+      "text": "So we're basically running an actual browser that, you know, just clicks a few buttons in order to get, you know, the fully, um, complete HTML that is actually ready for us to parse.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1102"
+    },
+    {
+      "start": 1116.68,
+      "end": 1118.52,
+      "text": "That's another like scraping part, you know?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1116"
+    },
+    {
+      "start": 1118.68,
+      "end": 1127.3,
+      "text": "Yeah. When you do and, uh, we use headless if, uh, we need To do an additional request, like, uh, well, request with JavaScript.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1118"
+    },
+    {
+      "start": 1127.62,
+      "end": 1142.1,
+      "text": "But this case that I'm describing is, um, that the data is already there, there is no any additional request, so, um, but the thing is that, uh, when you go to the search engine, um, and there is a section of questions with expandable bars.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1127"
+    },
+    {
+      "start": 1142.58,
+      "end": 1150.58,
+      "text": "And when you click on that bar, the JavaScript, uh, runs and it takes some piece of data, you know, HTML, it puts it into that box.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1142"
+    },
+    {
+      "start": 1151.22,
+      "end": 1164.48,
+      "text": "So, yeah, in that case, we kind of had to, you know, think about, uh Logic that happens, nothing what the front end, uh, programmer was intended to do, and you kind of have to well replicate that on the parser level.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1151"
+    },
+    {
+      "start": 1165.04,
+      "end": 1169.12,
+      "text": "So th that's, that's, uh, uh, that challenge.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1165"
+    },
+    {
+      "start": 1169.2,
+      "end": 1187.12,
+      "text": "I'm guessing that in this particular case, evaluating the JavaScript was a little bit too expensive, and that's why like you weren't running a full like browser in order to get the, the HTML that you actually would need to use to actually parse the data easily.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1169"
+    },
+    {
+      "start": 1188.04,
+      "end": 1199.88,
+      "text": "Exactly, that's the reason that we, we can can't afford ourselves at the parsing level to just, you know, fire up a headless browser because it takes resources and it takes time and, you know, we, we have to",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1188"
+    },
+    {
+      "start": 1199.94,
+      "end": 1201.94,
+      "text": "To, uh, parse it, uh, fast.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1199"
+    },
+    {
+      "start": 1202.34,
+      "end": 1213.54,
+      "text": "Okay. Um, so, what you did there, if I'm understanding you correctly, what you did there, you were just looking at the JavaScript code and you replicated the whole thing but in Python?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1202"
+    },
+    {
+      "start": 1214.1,
+      "end": 1224.82,
+      "text": "Uh, well, similarly to that, with some parts of the, the JavaScript that runs, we have to replicate those actions in order to be able to get, uh, the, the data, get the full HTML.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1214"
+    },
+    {
+      "start": 1224.82,
+      "end": 1228.74,
+      "text": "Then we could, uh, load it to the elementary and, and, and do all the parsing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1224"
+    },
+    {
+      "start": 1229.46,
+      "end": 1233.22,
+      "text": "How do you monitor parsers in general?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1229"
+    },
+    {
+      "start": 1233.86,
+      "end": 1244.18,
+      "text": "Like, I mean, we talked about the usual case where you have to write, um, selectors that withstand some turbulence within like changing websites, right?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1233"
+    },
+    {
+      "start": 1244.66,
+      "end": 1250.98,
+      "text": "But the scenario where a website completely changes is still probably possible.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1244"
+    },
+    {
+      "start": 1251.22,
+      "end": 1262.5,
+      "text": "Um, well, not probably, it's definitely possible that some, you know, front end developer that maintains another website will suddenly decide, oh, this is a good day to update our website and our whole design.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1251"
+    },
+    {
+      "start": 1263.06,
+      "end": 1265.78,
+      "text": "So, in those particular scenarios, your select.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1263"
+    },
+    {
+      "start": 1266.08,
+      "end": 1267.36,
+      "text": "probably don't work anymore.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1266"
+    },
+    {
+      "start": 1268.0,
+      "end": 1268.8,
+      "text": "How do you, how do you?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1268"
+    },
+    {
+      "start": 1268.96,
+      "end": 1271.12,
+      "text": "It's possible, yeah, you're right, it's possible.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1268"
+    },
+    {
+      "start": 1271.2,
+      "end": 1279.68,
+      "text": "It doesn't have happen so often, but, uh, more we have like a slight changes in layout, slight changes in, in, in some elements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1271"
+    },
+    {
+      "start": 1280.24,
+      "end": 1282.96,
+      "text": "And well visibility is a big part.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1280"
+    },
+    {
+      "start": 1283.2,
+      "end": 1292.8,
+      "text": "Um, visibility is becoming become a big part and you know, um, your, your client your service is a crucial part of your client's business.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1283"
+    },
+    {
+      "start": 1293.04,
+      "end": 1302.78,
+      "text": "So we have to, um, visibility has to be very important for us because we have to catch Very fast, uh, that our parsers is, uh, not doing well.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1293"
+    },
+    {
+      "start": 1302.86,
+      "end": 1308.54,
+      "text": "So we constantly, with visibility, we constantly ask ourselves, uh, how is our parser doing?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1302"
+    },
+    {
+      "start": 1309.02,
+      "end": 1311.66,
+      "text": "And, uh, what is the success rate of our parsers?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1309"
+    },
+    {
+      "start": 1312.38,
+      "end": 1314.14,
+      "text": "So, how do you measure success rate?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1312"
+    },
+    {
+      "start": 1315.02,
+      "end": 1320.46,
+      "text": "Um, well, we have this, uh, status codes for our parsers, uh, for the job that we, we do.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1315"
+    },
+    {
+      "start": 1320.94,
+      "end": 1328.46,
+      "text": "And, well, you know, when we are, uh, writing the parsers, we kind of describe what fields are going to be, uh, what is the output, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1320"
+    },
+    {
+      "start": 1328.7,
+      "end": 1335.18,
+      "text": "So. Uh, we might have like optional fields, and we, but we, and we definitely have the required fields.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1328"
+    },
+    {
+      "start": 1335.9,
+      "end": 1349.66,
+      "text": "So whenever we fail to parse the required field, that means that there's some error, and that's an indication that maybe the layout change changed or, or any, um, other, um, changes happened on the website.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1335"
+    },
+    {
+      "start": 1349.98,
+      "end": 1358.54,
+      "text": "So we, if we get an error, we assign a specific, uh, status code for the job, uh, and we track those status codes.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1349"
+    },
+    {
+      "start": 1358.78,
+      "end": 1362.94,
+      "text": "So anything less than 99% of success is, is kind of not acceptable.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1358"
+    },
+    {
+      "start": 1363.68,
+      "end": 1372.56,
+      "text": "Okay. Um, it's kind of weird because what's the point of having required fields in general?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1363"
+    },
+    {
+      "start": 1372.8,
+      "end": 1374.24,
+      "text": "I mean, wouldn't it be...",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1372"
+    },
+    {
+      "start": 1374.88,
+      "end": 1385.92,
+      "text": "Okay, I'm going to assume that you're going to say something like, um, you know, you're scraping an e-commerce website and one of the required fields would probably be something like the title.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1374"
+    },
+    {
+      "start": 1386.0,
+      "end": 1391.12,
+      "text": "And if you can't find the title of the product, then, you know, the whole job goes to hell, basically.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1386"
+    },
+    {
+      "start": 1391.12,
+      "end": 1394.8,
+      "text": "Exactly. But, um, I'm thinking, isn't it?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1391"
+    },
+    {
+      "start": 1396.62,
+      "end": 1403.34,
+      "text": "Isn't it better to, um, fail to parse the title and then return everything else?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1396"
+    },
+    {
+      "start": 1404.78,
+      "end": 1408.54,
+      "text": "Hmm, well, we actually do that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1404"
+    },
+    {
+      "start": 1408.54,
+      "end": 1414.86,
+      "text": "Yeah, if we just fail to parse some required element, doesn't mean that we just, you know, uh, fail all job.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1408"
+    },
+    {
+      "start": 1415.5,
+      "end": 1420.38,
+      "text": "Uh, we do return the result, but we clearly indicate that this field has an error.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1415"
+    },
+    {
+      "start": 1420.38,
+      "end": 1422.3,
+      "text": "We have we failed to parse this field.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1420"
+    },
+    {
+      "start": 1422.3,
+      "end": 1426.54,
+      "text": "Okay, so, uh, but there is case when we fail the job because we sometimes we just.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1422"
+    },
+    {
+      "start": 1426.72,
+      "end": 1445.68,
+      "text": "I know it's, it's, uh, example that comes to mind if you won't find the, uh, body branch, you know, in the tree that's right those are like critical failures yeah that's a critical failure because if there's no body you basically can't find anything in the elementary yeah I can, I can understand that are there a lot of cases like this?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1426"
+    },
+    {
+      "start": 1446.08,
+      "end": 1448.72,
+      "text": "When we have to, you know, critically fail, uh, the job?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1446"
+    },
+    {
+      "start": 1448.96,
+      "end": 1461.88,
+      "text": "No, I mean, in general when like websites are changing their design and then yeah that's, that's, that's our life You know, um, marketing guys doing like A/B testings and so on.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1448"
+    },
+    {
+      "start": 1461.88,
+      "end": 1465.24,
+      "text": "The website change, evolve, and, and that that's, that's everyday life.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1461"
+    },
+    {
+      "start": 1465.24,
+      "end": 1478.92,
+      "text": "So, um, you know, in our office, we have on the on the, uh, on the wall these big screen TVs with, uh, Grafana dashboards, you know, where we can clearly see what's the success rate of our parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1465"
+    },
+    {
+      "start": 1479.4,
+      "end": 1484.44,
+      "text": "And we even have this, uh, parser duty thing that that's a rotation.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1479"
+    },
+    {
+      "start": 1484.84,
+      "end": 1487.0,
+      "text": "Every week, we have one person.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1484"
+    },
+    {
+      "start": 1487.3,
+      "end": 1497.38,
+      "text": "Assigned to the parser duty, so, uh, his task is to just watch those screens, watch the Grafana, uh, dashboard, and, you know, react quickly if we see that something is failing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1487"
+    },
+    {
+      "start": 1497.38,
+      "end": 1499.86,
+      "text": "You know, if we have, uh, do they have to wake up at night?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1497"
+    },
+    {
+      "start": 1499.97,
+      "end": 1501.01,
+      "text": "To fix those changes?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1499"
+    },
+    {
+      "start": 1501.01,
+      "end": 1504.05,
+      "text": "Not at night. Yeah, not at night, but that's, that's no.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1501"
+    },
+    {
+      "start": 1504.61,
+      "end": 1514.53,
+      "text": "So, um, it's like a specific, um, job that you give one of your colleagues to just respond quickly to websites that change their design.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1504"
+    },
+    {
+      "start": 1514.69,
+      "end": 1517.09,
+      "text": "Yeah, because it's a thing, you know, websites change.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1514"
+    },
+    {
+      "start": 1517.09,
+      "end": 1528.05,
+      "text": "They probably have to like drop everything that they're doing and, and go to fix that particular website, or, or do you still like consider the priorities of, of fixing a particular parser?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1517"
+    },
+    {
+      "start": 1528.29,
+      "end": 1533.65,
+      "text": "Uh, that's, that's a priority, yeah, because we can deliver data, you know, and.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1528"
+    },
+    {
+      "start": 1534.17,
+      "end": 1536.57,
+      "text": "The parsers that you already have are the priority.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1534"
+    },
+    {
+      "start": 1536.89,
+      "end": 1545.37,
+      "text": "Okay. What kind of, um, other like breaking things in the parsers have you noticed within the last year?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1536"
+    },
+    {
+      "start": 1545.61,
+      "end": 1550.09,
+      "text": "Have there been situations where like parsers just in general stopped working?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1545"
+    },
+    {
+      "start": 1551.69,
+      "end": 1554.73,
+      "text": "Um, just in general, like, uh, what do you mean?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1551"
+    },
+    {
+      "start": 1555.05,
+      "end": 1560.33,
+      "text": "Um, any sort of like downtimes that you remember that you had like with parsers in general?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1555"
+    },
+    {
+      "start": 1561.45,
+      "end": 1563.69,
+      "text": "Uh, it's rarely happened.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1561"
+    },
+    {
+      "start": 1563.85,
+      "end": 1565.05,
+      "text": "Uh, we kind of know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1563"
+    },
+    {
+      "start": 1566.41,
+      "end": 1575.53,
+      "text": "The, the stability of our services is also like a crucial part, so, uh, we, we try to make sure that we wouldn't have any downtime.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1566"
+    },
+    {
+      "start": 1576.17,
+      "end": 1580.57,
+      "text": "Uh, so no parsers went completely down within the last.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1576"
+    },
+    {
+      "start": 1580.57,
+      "end": 1583.61,
+      "text": "Maybe it was some cases, yeah, but it's definitely not often.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1580"
+    },
+    {
+      "start": 1583.77,
+      "end": 1585.61,
+      "text": "You're just not aware of it, I guess.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1583"
+    },
+    {
+      "start": 1586.33,
+      "end": 1588.17,
+      "text": "Um, all right, so.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1586"
+    },
+    {
+      "start": 1589.61,
+      "end": 1597.61,
+      "text": "I mean, you know, uh, just on the topic, like, uh, it's very important not to release something, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1589"
+    },
+    {
+      "start": 1597.95,
+      "end": 1603.71,
+      "text": "Bad to the production, uh, server, so yeah, so we, we kind of have to do this testing of the code.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1597"
+    },
+    {
+      "start": 1603.71,
+      "end": 1608.59,
+      "text": "You know, we try to prevent any anything that you know might might, uh, create this downtime.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1603"
+    },
+    {
+      "start": 1608.75,
+      "end": 1611.23,
+      "text": "Right. So how do you test your parsers then?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1608"
+    },
+    {
+      "start": 1611.71,
+      "end": 1616.83,
+      "text": "Um, well, ironically, we don't write any test, uh, for, for parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1611"
+    },
+    {
+      "start": 1616.91,
+      "end": 1620.27,
+      "text": "Uh, but the how do you know that you didn't break your parser then?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1616"
+    },
+    {
+      "start": 1620.43,
+      "end": 1631.47,
+      "text": "It's, uh, it's cool thing that we have, uh, in the in the parsers is that, uh, we have these two files, uh, for each, um.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1620"
+    },
+    {
+      "start": 1631.75,
+      "end": 1640.79,
+      "text": "Well, parsing case like our target website, uh, which would be like one file is the fixture, uh, which is, which is a JSON file.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1631"
+    },
+    {
+      "start": 1641.11,
+      "end": 1646.79,
+      "text": "Uh, it has some metadata about the job, and most importantly, it has an HTML of the target website.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1641"
+    },
+    {
+      "start": 1646.95,
+      "end": 1650.39,
+      "text": "Mm-hmm. And the other file is this, uh, golden file.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1646"
+    },
+    {
+      "start": 1650.55,
+      "end": 1655.59,
+      "text": "It's like a source of truth, you know, the expected output of the parsers.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1650"
+    },
+    {
+      "start": 1655.99,
+      "end": 1662.47,
+      "text": "So, whenever you write, uh, any changes on your, uh, code, uh, you kind of run the tests.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1655"
+    },
+    {
+      "start": 1662.63,
+      "end": 1672.47,
+      "text": "Uh, yeah. And, uh, it takes the input file, uh, the fixture, and it matches, looks, uh, that do we match or not with the golden file?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1662"
+    },
+    {
+      "start": 1672.47,
+      "end": 1677.83,
+      "text": "So, what I'm hearing here is that you don't have unit tests, but you have functional tests.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1672"
+    },
+    {
+      "start": 1678.15,
+      "end": 1679.83,
+      "text": "Yeah, it would be like functional tests.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1678"
+    },
+    {
+      "start": 1679.99,
+      "end": 1687.27,
+      "text": "Okay. So, I'm hearing that, um, there's quite a lot of nuance to parsing in general.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1679"
+    },
+    {
+      "start": 1688.15,
+      "end": 1692.31,
+      "text": "But I'm also wondering about what do you think the future is?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1688"
+    },
+    {
+      "start": 1693.75,
+      "end": 1696.31,
+      "text": "Like, how is the future of parsing going to look like?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1693"
+    },
+    {
+      "start": 1697.55,
+      "end": 1703.71,
+      "text": "Well, I think like a lot of things, uh, are impacted today by the machine learning.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1697"
+    },
+    {
+      "start": 1703.79,
+      "end": 1707.47,
+      "text": "Yeah, so same as with, with this field, with parsing field.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1703"
+    },
+    {
+      "start": 1707.95,
+      "end": 1714.99,
+      "text": "I think the machine learning will, will do more and more, uh, will replace more and more manual, uh, tasks that we do.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1707"
+    },
+    {
+      "start": 1715.39,
+      "end": 1720.99,
+      "text": "And to be fair, like even now in Ox Labs, I believe that we have this grasp of future.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1715"
+    },
+    {
+      "start": 1720.99,
+      "end": 1724.59,
+      "text": "You know, uh, here because we have this universal parser.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1720"
+    },
+    {
+      "start": 1724.83,
+      "end": 1728.43,
+      "text": "Uh, it's done by our R and D department, and we already have it in production.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1724"
+    },
+    {
+      "start": 1728.43,
+      "end": 1730.43,
+      "text": "Our clients are using it, uh.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1728"
+    },
+    {
+      "start": 1730.77,
+      "end": 1741.73,
+      "text": "This fascinating piece of software, uh, I always think if I would have it back then when I was freelancing, it would be, um, I would made a fortune, you know, at that time.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1730"
+    },
+    {
+      "start": 1741.81,
+      "end": 1757.81,
+      "text": "But basically, so that piece of software doesn't have to know anything, uh, about the target website, and you provide the HTML document, uh, of an e-commerce page, and it kind of gives back you, gives, uh, back you the parsed, uh, elements.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1741"
+    },
+    {
+      "start": 1758.21,
+      "end": 1760.45,
+      "text": "Yeah, so is this for e-commerce right now?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1758"
+    },
+    {
+      "start": 1760.61,
+      "end": 1761.81,
+      "text": "Yeah, it's for e-commerce.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1760"
+    },
+    {
+      "start": 1761.89,
+      "end": 1778.75,
+      "text": "Oh, I see So I'm guessing that one of like the ways that, um, OxyLabs is going to improve is just by keeping, um, that we'll keep working on this particular universal parser and that we'll probably make it work for SEO websites as well, maybe?",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1761"
+    },
+    {
+      "start": 1778.99,
+      "end": 1783.79,
+      "text": "It might be. I don't know the, uh, these plans, but, uh, I believe that it should be, you know.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1778"
+    },
+    {
+      "start": 1784.27,
+      "end": 1790.03,
+      "text": "And eventually we will just be in Mexico drinking margaritas and, uh, machine learning will do that.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1784"
+    },
+    {
+      "start": 1790.11,
+      "end": 1793.31,
+      "text": "Hopefully. Or maybe we'll find something else interesting to do.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1790"
+    },
+    {
+      "start": 1793.87,
+      "end": 1799.67,
+      "text": "I'm guessing that when it comes to Scraping, parsing, and everything like web.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1793"
+    },
+    {
+      "start": 1799.85,
+      "end": 1811.29,
+      "text": "Related in general, there are there's always going to be work for us, and, um, even when machine learning gets developed, I'm pretty sure that for the next 50 years we'll still have things to do.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1799"
+    },
+    {
+      "start": 1813.45,
+      "end": 1831.05,
+      "text": "I mean, from one side, you would like hope that machine learning improves enough to, um, uh, basically allow us to parse websites easily, but, you know, not everything that we do here in Oxylabs is just, you know, about the scraping or about the parsing.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1813"
+    },
+    {
+      "start": 1831.55,
+      "end": 1837.23,
+      "text": "I'm pretty sure that by now we consider ourselves a data extraction company rather than just a parsing one.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1831"
+    },
+    {
+      "start": 1837.31,
+      "end": 1838.35,
+      "text": "Yeah, I would agree.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1837"
+    },
+    {
+      "start": 1838.43,
+      "end": 1860.03,
+      "text": "Yeah. So I'm guessing, you know, if you were to ask my personal opinion, I'm pretty sure that we're going to work on like products that, hmm, maybe allow clients to write less code and instead like get specific parse results for themselves without having to write any code at all.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1838"
+    },
+    {
+      "start": 1860.03,
+      "end": 1861.79,
+      "text": "Like almost like a no code platform.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1860"
+    },
+    {
+      "start": 1861.95,
+      "end": 1867.35,
+      "text": "Yeah. Um, that being said, um Crawling.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1861"
+    },
+    {
+      "start": 1868.71,
+      "end": 1878.15,
+      "text": "Right. Um, when you think about scraping, parsing, um, if you watched our previous episode, you probably heard about the term crawling, and I'm pretty sure you know about it already.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1868"
+    },
+    {
+      "start": 1878.31,
+      "end": 1884.31,
+      "text": "Yeah. Um, it's a topic that I want to introduce to our viewers on our next episode.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1878"
+    },
+    {
+      "start": 1884.47,
+      "end": 1890.39,
+      "text": "I'm hoping that you guys will stay around, uh, and find out what we have to say about this particular topic.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1884"
+    },
+    {
+      "start": 1890.87,
+      "end": 1896.87,
+      "text": "That being said, I'd like to remind you all that you can find us on SoundCloud, YouTube, Apple Podcasts, Spotify.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1890"
+    },
+    {
+      "start": 1897.27,
+      "end": 1899.27,
+      "text": "I'm pretty sure I'm not forgetting anything this time.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1897"
+    },
+    {
+      "start": 1899.61,
+      "end": 1903.21,
+      "text": "Um, and you know, guys, scrape responsibly and parse safely.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1899"
+    },
+    {
+      "start": 1903.85,
+      "end": 1904.17,
+      "text": "Bye bye.",
+      "link": "https://anchor.fm/s/7d6b0abc/podcast/play/49831347/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2022-2-30%2F080e5073-0227-1cde-7842-8318312da3f2.mp3#t=1903"
+    }
+  ]
+}
